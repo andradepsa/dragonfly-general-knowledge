@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "tomatoes-cheaper-harvest-dearer-corner-shop-price-gap",
-      "title": "Tomatoes cheaper after harvest yet dearer at the corner shop",
+      "slug": "furniture-assembly-diagrams-without-words-reversed-step",
+      "title": "Furniture assembly diagrams without words and the step everyone reverses",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS103",
+      "bncc": "EM13LP048",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why tomatoes can become cheaper at the farm gate after a heavy harvest while remaining dear, or even rising, at the corner shop. The method combines price transmission research, studies of marketing margins and a declared price diary following one crate from field to shelf. The result is that the retail price contains transport, spoilage, rent, labour and the risk of unsold stock, so a fall in the farm price is diluted, delayed and sometimes absorbed before it reaches the shopper. Evidence from asymmetric transmission studies shows that rises travel faster than falls. The conclusion is that the gap is not proof of cheating by itself; it becomes a fair question only when the margin widens beyond the costs that perishability, transport, rent, labour and small scale can honestly explain to a shopper who compares the two prices on the same morning.",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why furniture assembly diagrams without words so often lead builders to reverse one crucial panel. The method compares research on visual instructions, cognitive load and diagram comprehension with a declared step by step reading of a composite bookcase manual. The result is that wordless diagrams remove language barriers while creating new ambiguity about orientation, sequence and hidden faces. Evidence from diagram studies shows that arrows, exploded views and part labels carry the argument that sentences would normally state. The conclusion is that a good wordless manual behaves like a careful text, with clear reference, consistent viewpoint and warnings placed before the step everyone reverses, not after the screws are already tightened and the bookcase must be taken apart again on the living room floor. Reference, orientation, sequence and warning placement decide whether wordless instructions include every builder or quietly exclude the readers they were meant to serve across languages, ages and levels of experience.",
       "keywords": [
-        "tomato price",
-        "price transmission",
-        "marketing margin",
-        "harvest glut",
-        "corner shop",
-        "spoilage"
+        "assembly diagrams",
+        "visual instructions",
+        "wordless manuals",
+        "cognitive load",
+        "flat pack furniture",
+        "reversed panel"
       ],
-      "code": "WvkZYnPHapCy"
+      "code": "h4yMRqfezTRw"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 40865,
+  "batch_inbox_bytes": 46260,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WvkZYnPHapCy"
+    "Dragonfly-h4yMRqfezTRw"
   ]
 }
