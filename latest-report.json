@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "bakery-queue-grows-before-bread-leaves-oven",
-      "title": "The bakery queue that grows before the bread leaves the oven",
+      "slug": "stained-family-recipe-card-read-historical-source",
+      "title": "A stained family recipe card read as a historical source",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS103",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:47:00Z",
-      "published_long": "25 December 2026, 20:47 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the bakery queue that grows before the bread leaves the oven and how such everyday patterns should be explained. The method reviews hypothesis formation, social thresholds and queue behaviour, then applies a declared protocol to a composite neighbourhood bakery. The result is that timing, batch size, habit and social proof combine, so the queue itself becomes evidence that attracts more customers. Evidence shows that a queue can signal quality, scarcity or simply a bus arriving, and each explanation predicts different patterns across the morning. The conclusion is that everyday hypotheses should be tested against timing, alternatives and counterexamples before becoming common sense. Therefore observers should count arrivals, batch times and departures before declaring why a queue forms. This contribution offers a new framework for testing explanations in ordinary life. A line at the bakery door and trays still inside the oven are two readings of the same morning, and both must be timed together.",
+      "published_at": "2026-12-25T20:33:00Z",
+      "published_long": "25 December 2026, 20:33 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a stained family recipe card read as a historical source and what its marks reveal beyond ingredients. The method reviews source criticism, material culture and food history, then applies a declared protocol to a composite kitchen archive. The result is that stains, handwriting, substitutions and folded corners record migration, scarcity, taste and care that printed cookbooks omit. Evidence shows that a card corrected across generations can date ingredient availability, household income and who cooked for whom. The conclusion is that family recipe cards deserve archival care and critical reading like letters or photographs. Therefore families and schools should photograph both sides, record memories beside cards and preserve originals flat and dry. This contribution offers a new framework for reading kitchen paper as evidence. A grease spot on a card and a name pencilled in its margin are two readings of the same past, and both must be preserved together.",
       "keywords": [
-        "bakery queue",
-        "hypothesis testing",
-        "social proof",
-        "threshold models",
-        "everyday evidence"
+        "recipe card",
+        "historical source",
+        "material culture",
+        "food history",
+        "family archive"
       ],
-      "code": "kT4vTWN9R064"
-    },
-    {
-      "slug": "headline-question-mark-turns-claim-into-rumour",
-      "title": "A headline question mark that quietly turns a claim into a rumour",
-      "discipline": "General Knowledge",
-      "bncc": "EM13LP048",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:54:00Z",
-      "published_long": "25 December 2026, 20:54 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a headline question mark that quietly turns a claim into a rumour and how punctuation shapes news reading. The method reviews discourse analysis, news language and misinformation research, then applies a declared protocol to a composite front page. The result is that question headlines imply suspicion while avoiding assertion, so readers remember the claim and forget the uncertainty. Evidence shows that sharing, memory and search behaviour treat questioned claims as findings, especially when articles answer weakly or late. The conclusion is that headlines should state what is known, what is asked and what evidence would settle it. Therefore editors should reserve question marks for genuine open questions and answer them early in the text. This contribution offers a new framework for punctuation literacy in news reading. A question mark above a story and a rumour repeated at breakfast are two readings of the same headline, and both must be checked together.",
-      "keywords": [
-        "headline",
-        "question mark",
-        "rumour",
-        "news literacy",
-        "discourse analysis"
-      ],
-      "code": "LEtUuroMy0Ew"
+      "code": "sEYnFndBEikK"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 100566,
+  "batch_inbox_bytes": 50625,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-kT4vTWN9R064",
-    "Dragonfly-LEtUuroMy0Ew"
+    "Dragonfly-sEYnFndBEikK"
   ]
 }
