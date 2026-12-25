@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "weather-app-sun-icon-rain-falling-outside-window",
-      "title": "A weather application sun icon while rain falls outside the window",
+      "slug": "photocopied-map-scale-bar-distances-grow",
+      "title": "The photocopied map whose scale bar makes distances grow",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CHS106",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:40:00Z",
-      "published_long": "25 December 2026, 20:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a weather application sun icon while rain falls outside the window and what that mismatch teaches about forecasts. The method reviews numerical weather prediction, probability communication and science literacy, then applies a declared protocol to a composite rainy afternoon. The result is that icons compress area, timing and uncertainty into one symbol, so local rain can fall inside a broadly correct forecast. Evidence shows that grid size, update time and probability thresholds explain many apparent failures better than model incompetence. The conclusion is that weather applications should show timing, probability and location precision beside every icon. Therefore users should read hourly chances, radar and update stamps before judging a forecast wrong. This contribution offers a new framework for icon literacy in everyday science. A sun symbol on a phone and rain on the window are two readings of the same atmosphere, and both must be interpreted together.",
+      "published_at": "2026-12-25T21:33:00Z",
+      "published_long": "25 December 2026, 21:33 UTC (GMT)",
+      "abstract": "The objective of this review is to examine the photocopied map whose scale bar makes distances grow and what it reveals about everyday life. The method reviews cartography, measurement and everyday map literacy, then applies a declared protocol to a composite school map photocopied at the wrong enlargement. The result is that the bar scale survives photocopying while the printed ratio silently expires, so copied maps punish readers who trust numbers over graphics. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that every copied map should carry a bar scale and a warning that ratios die at the photocopier glass. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
       "keywords": [
-        "weather forecast",
-        "probability",
-        "icon literacy",
-        "numerical prediction",
-        "science communication"
+        "map scale",
+        "photocopy",
+        "distance",
+        "cartography",
+        "measurement"
       ],
-      "code": "7ooDxlVOzrhO"
+      "code": "eCiOA1ebJ8M5"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50471,
+  "batch_inbox_bytes": 45856,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-7ooDxlVOzrhO"
+    "Dragonfly-eCiOA1ebJ8M5"
   ]
 }
