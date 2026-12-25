@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "stained-family-recipe-card-read-historical-source",
-      "title": "A stained family recipe card read as a historical source",
+      "slug": "weather-app-sun-icon-rain-falling-outside-window",
+      "title": "A weather application sun icon while rain falls outside the window",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CNT303",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:33:00Z",
-      "published_long": "25 December 2026, 20:33 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a stained family recipe card read as a historical source and what its marks reveal beyond ingredients. The method reviews source criticism, material culture and food history, then applies a declared protocol to a composite kitchen archive. The result is that stains, handwriting, substitutions and folded corners record migration, scarcity, taste and care that printed cookbooks omit. Evidence shows that a card corrected across generations can date ingredient availability, household income and who cooked for whom. The conclusion is that family recipe cards deserve archival care and critical reading like letters or photographs. Therefore families and schools should photograph both sides, record memories beside cards and preserve originals flat and dry. This contribution offers a new framework for reading kitchen paper as evidence. A grease spot on a card and a name pencilled in its margin are two readings of the same past, and both must be preserved together.",
+      "published_at": "2026-12-25T20:40:00Z",
+      "published_long": "25 December 2026, 20:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a weather application sun icon while rain falls outside the window and what that mismatch teaches about forecasts. The method reviews numerical weather prediction, probability communication and science literacy, then applies a declared protocol to a composite rainy afternoon. The result is that icons compress area, timing and uncertainty into one symbol, so local rain can fall inside a broadly correct forecast. Evidence shows that grid size, update time and probability thresholds explain many apparent failures better than model incompetence. The conclusion is that weather applications should show timing, probability and location precision beside every icon. Therefore users should read hourly chances, radar and update stamps before judging a forecast wrong. This contribution offers a new framework for icon literacy in everyday science. A sun symbol on a phone and rain on the window are two readings of the same atmosphere, and both must be interpreted together.",
       "keywords": [
-        "recipe card",
-        "historical source",
-        "material culture",
-        "food history",
-        "family archive"
+        "weather forecast",
+        "probability",
+        "icon literacy",
+        "numerical prediction",
+        "science communication"
       ],
-      "code": "sEYnFndBEikK"
+      "code": "7ooDxlVOzrhO"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50625,
+  "batch_inbox_bytes": 50471,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-sEYnFndBEikK"
+    "Dragonfly-7ooDxlVOzrhO"
   ]
 }
