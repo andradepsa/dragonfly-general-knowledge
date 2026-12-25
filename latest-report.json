@@ -1,44 +1,36 @@
 {
   "approved": [
     {
-      "slug": "microscope-photograph-tinted-purple-textbook-caption-lost",
-      "title": "A microscope photograph tinted purple after its textbook caption was lost",
+      "slug": "tomatoes-cheaper-harvest-dearer-corner-shop-price-gap",
+      "title": "Tomatoes cheaper after harvest yet dearer at the corner shop",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CHS103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T19:40:00Z",
       "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what readers learn, and mislearn, when a microscope photograph is tinted purple in a textbook and the caption explaining the false colour is lost in reprinting. The method combines image integrity guidelines, microscopy practice and science communication research with a declared comparison of the same image under three captions. The result is that colour in such an image is a code for structures or signals, not a portrait of how the specimen looked, and without the caption students reasonably read purple as a property of the cell itself. Evidence from image manipulation guidelines shows that undisclosed colour changes mislead even when no data are falsified. The conclusion is that false colour should travel with an inseparable label, printed on the image itself, stating what each colour codes and that the specimen was never purple at all, however confident the printed page may look to a student meeting it for the first time.",
+      "abstract": "The objective of this review is to examine why tomatoes can become cheaper at the farm gate after a heavy harvest while remaining dear, or even rising, at the corner shop. The method combines price transmission research, studies of marketing margins and a declared price diary following one crate from field to shelf. The result is that the retail price contains transport, spoilage, rent, labour and the risk of unsold stock, so a fall in the farm price is diluted, delayed and sometimes absorbed before it reaches the shopper. Evidence from asymmetric transmission studies shows that rises travel faster than falls. The conclusion is that the gap is not proof of cheating by itself; it becomes a fair question only when the margin widens beyond the costs that perishability, transport, rent, labour and small scale can honestly explain to a shopper who compares the two prices on the same morning.",
       "keywords": [
-        "false colour",
-        "microscope photograph",
-        "textbook caption",
-        "image integrity",
-        "science communication",
-        "purple tint"
+        "tomato price",
+        "price transmission",
+        "marketing margin",
+        "harvest glut",
+        "corner shop",
+        "spoilage"
       ],
-      "code": "Pbp8qYvubt2X"
+      "code": "WvkZYnPHapCy"
     }
   ],
-  "rejected": [
-    {
-      "file": "grandmother-dictating-bank-password-grandson-kitchen-table.json",
-      "reasons": [
-        "title too similar to published 'using-resistance-bands-to-strengthen-shoulders-at-a-kitchen-table' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'at', 'kitchen', 'table', 'to']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grandmother-dictating-bank-password-grandson-kitchen-table | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'using-resistance-bands-to-strengthen-shoulders-at-a-kitchen-table' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'at', 'kitchen', 'table', 'to']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 86145,
+  "batch_inbox_bytes": 40865,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Pbp8qYvubt2X"
+    "Dragonfly-WvkZYnPHapCy"
   ]
 }
