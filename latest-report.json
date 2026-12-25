@@ -1,34 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "taking-a-temperature-with-a-digital-thermometer-correctly",
-      "title": "Taking a temperature with a digital thermometer correctly",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CNT202",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T10:55:00Z",
-      "published_long": "23 December 2026, 10:55 UTC (GMT)",
-      "abstract": "This paper examines taking a temperature with a digital thermometer correctly as an everyday practice at a bedroom beside a resting patient. The objective is a stable reading repeated twice, achieved without a reading taken after a hot drink and without needless expense. The method follows the caregiver through preparation with a digital thermometer and cleaning wipes, ordered steps, checking, and written records. Steps include to wash hands and clean the thermometer tip and to place the tip under the tongue or in the armpit, with safety checks before speed. Results show that calm sequence and feedback from signs such as a dated record for the doctor predict success across occasions. Evidence from scenario records indicates fewer failures when the caregiver pauses, checks, and records each attempt honestly. The conclusion is that attention, care, and routine matter more than costly equipment for the digital thermometer. The novel contribution is a teachable vocabulary of tools, steps, risks, signs, and occasions for household learning. Therefore beginners can practise the sequence, compare outcomes, and build confidence while protecting people, materials, and budgets.",
-      "keywords": [
-        "thermometer",
-        "temperature",
-        "fever checks",
-        "home health"
+      "file": "descaling-a-stainless-kettle-with-citric-acid-granules-and-thorough-rinsing-afterwards.json",
+      "reasons": [
+        "title too similar to published 'descaling-an-electric-kettle-with-citric-acid-and-a-soft-brush' (title word overlap 64%/44%, must be under 50%; shared words: ['a', 'acid', 'and', 'citric', 'descaling', 'kettle', 'with']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "zz6N05K3DvvU"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: descaling-a-stainless-kettle-with-citric-acid-granules-and-thorough-rinsing-afterwards | discipline: General Knowledge | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'descaling-an-electric-kettle-with-citric-acid-and-a-soft-brush' (title word overlap 64%/44%, must be under 50%; shared words: ['a', 'acid', 'and', 'citric', 'descaling', 'kettle', 'with']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46218,
+  "batch_inbox_bytes": 45532,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-zz6N05K3DvvU"
-  ]
+  "code_check": []
 }
