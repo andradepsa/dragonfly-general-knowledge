@@ -1,36 +1,36 @@
 {
   "approved": [
     {
-      "slug": "rain-probability-forecasts-open-air-market-vendors",
-      "title": "Rain probability in weather forecasts read by open air market vendors",
+      "slug": "clothes-swap-rail-neighbours-exchange-garments",
+      "title": "A clothes swap rail where neighbours exchange garments without money",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how open air market vendors read rain probability in weather forecasts before deciding what stock to bring. The method compares forecast verification research, uncertainty communication studies and decision theory with a declared market morning scenario. The result is that a percentage such as 40 percent rain is often read as area, duration or confidence, while vendors need it as a risk to perishable stock and footfall. Evidence from communication studies shows that frequencies, time windows and consequence framing improve decisions more than a bare percentage. The conclusion is that forecasts serve vendors best when probability arrives with its time window, its spatial meaning and its likely impact on trade, so a 40 percent chance becomes a planning tool rather than a riddle at dawn. Definition, timing, intensity and consequence belong beside the percentage on every forecast screen that informal traders use to protect perishable stock and daily income.",
+      "published_at": "2026-12-25T20:35:00Z",
+      "published_long": "25 December 2026, 20:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a clothes swap rail where neighbours exchange garments without money works in practice. The method compares sustainable fashion research, circular economy studies and community sharing practice with a declared composite neighbourhood swap rail in a community hall. The main result is that swaps extend garment life and build social trust when quality rules, sizing honesty and leftover management are clear. Evidence from the composite shows stained, broken or unsuitable items undermining confidence faster than scarcity does. The conclusion is that a swap rail is social infrastructure, not a free shop. This contribution links wardrobe behaviour to textile waste and neighbourhood reciprocity. The review also examines reseller extraction, size scarcity, hygiene norms and repair corners, and argues that volunteer stewardship and leftover planning decide whether swaps reduce waste or merely relocate it. Therefore organisers should set quality standards, welcome all sizes, and plan responsibly for unclaimed clothes.",
       "keywords": [
-        "rain probability",
-        "weather forecast",
-        "market vendors",
-        "uncertainty communication",
-        "decision making",
-        "forecast verification"
+        "clothes swap",
+        "garment exchange",
+        "fast fashion",
+        "circular economy",
+        "community sharing",
+        "textile waste"
       ],
-      "code": "J9bH49J96P1H"
+      "code": "CUnzVNQfrgU2"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47457,
+  "batch_inbox_bytes": 49598,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-J9bH49J96P1H"
+    "Dragonfly-CUnzVNQfrgU2"
   ]
 }
