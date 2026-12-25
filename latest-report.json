@@ -1,86 +1,19 @@
 {
-  "approved": [
-    {
-      "slug": "brass-plaque-demolished-cinema-lists-films-nobody-verify",
-      "title": "A brass plaque on a demolished cinema lists films nobody can verify",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:30:00Z",
-      "published_long": "25 December 2026, 22:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a brass plaque on a demolished cinema that lists films nobody can verify and what it teaches about historical sources. The method reviews memory studies, heritage research and source criticism, then applies a declared protocol to composite plaques, newspaper archives and oral accounts. The result is that plaques compress uncertain memory into authoritative metal, while verification requires triangulation across programmes, newspapers, photographs and witnesses. Evidence shows errors surviving because bronze looks final and questioning it feels disrespectful. The conclusion is that plaques should invite checking, cite sources and admit uncertainty where records are thin. Therefore councils should audit inscriptions, publish evidence trails and correct errors without shame. This contribution offers a new framework linking plaque, cinema, memory and verification in one account. It is an original advance because it follows engraved film titles until large questions of evidence become visible on one wall.",
-      "keywords": [
-        "brass plaque",
-        "demolished cinema",
-        "historical sources",
-        "memory",
-        "verification"
-      ],
-      "code": "VzaRvzr07f9L"
-    },
-    {
-      "slug": "clinic-posters-draw-one-arrow-risk-rises-gradually",
-      "title": "Clinic posters draw one arrow for a risk that rises gradually",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:30:00Z",
-      "published_long": "25 December 2026, 22:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine clinic posters that draw one arrow for a risk that rises gradually and what the arrow hides from patients. The method reviews risk communication, health literacy and visual aid research, then applies a declared protocol to composite waiting-room posters. The result is that single arrows turn gradual, uncertain risk into false certainty, while icon arrays, absolute numbers and time horizons support better decisions. Evidence shows patients misread relative risk, missing baselines and steep arrows as personal fate. The conclusion is that posters should show starting risk, change over time, uncertainty and actions that help. Therefore clinics should test posters with patients, use plain language and avoid fear without guidance. This contribution offers a new framework linking arrow, baseline, uncertainty and action in one account. It is an original advance because it follows a red arrow until large questions of scientific communication become visible.",
-      "keywords": [
-        "clinic posters",
-        "risk communication",
-        "health literacy",
-        "visual aids",
-        "gradual risk"
-      ],
-      "code": "BI6cXaH7mHVB"
-    },
-    {
-      "slug": "recipe-headnotes-promise-grandmother-secrets-before-ingredients",
-      "title": "Recipe headnotes promise grandmother secrets before listing the ingredients",
-      "discipline": "General Knowledge",
-      "bncc": "EM13LGG101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:30:00Z",
-      "published_long": "25 December 2026, 22:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine recipe headnotes that promise grandmother secrets before listing the ingredients and how text parts guide readers. The method reviews paratext theory, cookbook history and food media research, then applies a declared protocol to composite headnotes, ingredient lists and methods. The result is that headnotes build trust, memory and appetite, while delaying practical information and sometimes inventing lineage. Evidence shows readers using headnotes to judge authenticity, difficulty and belonging before cooking. The conclusion is that headnotes should honour memory honestly, credit sources and keep ingredients easy to find. Therefore writers and platforms should separate story from instructions without killing either. This contribution offers a new framework linking headnote, secret, ingredient and trust in one account. It is an original advance because it follows a grandmother story until large questions of textual authority, memory, credit and kitchen usability become visible for every reader who cooks.",
-      "keywords": [
-        "recipe headnotes",
-        "paratext",
-        "grandmother",
-        "food writing",
-        "text structure"
-      ],
-      "code": "qVYCew5kqjxX"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "general-knowledge-climate-consumption-secondary-schools-history-and-development-81.json",
+      "file": "theatre-ticket-access-myths-general-knowledge.json",
       "reasons": [
-        "title too similar to published 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-climate-consumption-secondary-schools-history-and-development-81 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'development', 'history', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-3z2YHwjkljIZ; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 200505,
+  "batch_inbox_bytes": 43126,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-VzaRvzr07f9L",
-    "Dragonfly-BI6cXaH7mHVB",
-    "Dragonfly-qVYCew5kqjxX"
-  ]
+  "code_check": []
 }
