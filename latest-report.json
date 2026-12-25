@@ -1,36 +1,58 @@
 {
   "approved": [
     {
-      "slug": "furniture-assembly-diagrams-without-words-reversed-step",
-      "title": "Furniture assembly diagrams without words and the step everyone reverses",
+      "slug": "navigation-apps-sending-drivers-quiet-side-street",
+      "title": "Navigation apps sending every driver down the same quiet side street",
       "discipline": "General Knowledge",
-      "bncc": "EM13LP048",
+      "bncc": "EM13CHS202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why furniture assembly diagrams without words so often lead builders to reverse one crucial panel. The method compares research on visual instructions, cognitive load and diagram comprehension with a declared step by step reading of a composite bookcase manual. The result is that wordless diagrams remove language barriers while creating new ambiguity about orientation, sequence and hidden faces. Evidence from diagram studies shows that arrows, exploded views and part labels carry the argument that sentences would normally state. The conclusion is that a good wordless manual behaves like a careful text, with clear reference, consistent viewpoint and warnings placed before the step everyone reverses, not after the screws are already tightened and the bookcase must be taken apart again on the living room floor. Reference, orientation, sequence and warning placement decide whether wordless instructions include every builder or quietly exclude the readers they were meant to serve across languages, ages and levels of experience.",
+      "abstract": "The objective of this review is to examine what happens when navigation apps send every driver down the same quiet side street to escape congestion. The method compares transport research, routing theory and urban studies with a declared neighbourhood scenario of app guided diversion. The result is that individually fastest routes can collectively overload streets never designed for through traffic, shifting delay, noise and danger onto residents. Evidence from congestion studies shows that selfish routing can worsen total travel time and that street hierarchy exists to prevent exactly this spillover. The conclusion is that navigation apps should route with street capacity, resident impact and network effects in view, so a quiet side street remains a place to live rather than becoming an unpaid relief road for the whole city each rush hour. Street hierarchy, routing caps, modal filters and person based accounting can protect residents, bus passengers and school children without denying drivers honest, reliable guidance through the city network.",
       "keywords": [
-        "assembly diagrams",
-        "visual instructions",
-        "wordless manuals",
-        "cognitive load",
-        "flat pack furniture",
-        "reversed panel"
+        "navigation apps",
+        "traffic routing",
+        "side street",
+        "congestion",
+        "urban mobility",
+        "algorithmic governance"
       ],
-      "code": "h4yMRqfezTRw"
+      "code": "G2ISN0YCWjxk"
+    },
+    {
+      "slug": "old-photograph-main-street-same-corner-today-comparison",
+      "title": "An old photograph of the main street held against the same corner today",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine what an old photograph of the main street can prove when it is held against the same corner today. The method compares repeat photography, visual source criticism and urban history, using a declared alignment protocol for viewpoint, season, framing and caption evidence. The result is that the paired images reliably show changes in buildings, signs, road surfaces and street furniture, but they explain causes poorly on their own. Evidence from photography studies shows that framing selects some changes and hides others outside the edges. The conclusion is that the old photograph and the same corner today form a strong question machine, provided the comparison records alignment, dates, captions and missing views before it claims that the main street has simply improved or declined over time in any simple direction at all. Alignment, season, framing and caption provenance decide how far the comparison can travel.",
+      "keywords": [
+        "main street photograph",
+        "repeat photography",
+        "urban change",
+        "visual evidence",
+        "local history",
+        "same corner"
+      ],
+      "code": "AnPEl1T1XLQU"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46260,
+  "batch_inbox_bytes": 90768,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-h4yMRqfezTRw"
+    "Dragonfly-G2ISN0YCWjxk",
+    "Dragonfly-AnPEl1T1XLQU"
   ]
 }
