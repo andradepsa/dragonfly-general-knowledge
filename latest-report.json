@@ -1,58 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "post-box-collection-plate-times-last-posting",
-      "title": "A post box collection plate showing the time of the last posting",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:35:00Z",
-      "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what a post box collection plate showing the time of the last posting does for a neighbourhood. The method compares postal history, universal service research and everyday infrastructure studies with a declared composite street corner post box used by residents, small shops and older letter writers. The main result is that a small enamel plate coordinates trust, timing and access far beyond its size, and that removing collections quietly excludes people who cannot travel to distant offices. Evidence from the composite shows missed deadlines, longer journeys and lost confidence following reduced collections. The conclusion is that collection plates are public promises that should be accurate, legible and defended. This contribution links a humble street object to universal service and social inclusion. The review also considers rural boxes, parcel lockers and retail counters as complements rather than replacements, and argues that plate accuracy audits are among the cheapest trust interventions available to any postal operator. Therefore postal operators should publish collection changes clearly, keep plates truthful, and consult neighbourhoods before withdrawing boxes.",
-      "keywords": [
-        "post box",
-        "collection times",
-        "postal service",
-        "last posting",
-        "public infrastructure",
-        "letter mail"
-      ],
-      "code": "7fifmfb6YqtG"
-    },
-    {
-      "slug": "qr-code-bus-stop-printed-timetable-removed",
-      "title": "A QR code at the bus stop where the printed timetable used to be",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:35:00Z",
-      "published_long": "25 December 2026, 20:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what changes when a QR code at a bus stop replaces the printed timetable that used to hang there. The method compares digital divide research, transport information studies and design theory with a declared composite stop used by school pupils, older riders and shift workers. The main result is that the code improves live information for connected riders while quietly removing the only shared, battery free source for everyone else. Evidence from the composite shows missed buses, borrowed phones and guesswork concentrating among riders with the least money and data. The conclusion is that a QR code should supplement printed times rather than substitute for them. This contribution reframes a small sign as a test of who public information is really for. The review also weighs printing costs against rider costs and finds that savings claimed by agencies often reappear as waiting time, borrowed phones and missed connections paid by the poorest travellers at the stop. Therefore transport authorities should keep a printed core timetable, add the code beside it, and audit stops for riders without smartphones.",
-      "keywords": [
-        "qr code",
-        "bus stop timetable",
-        "digital divide",
-        "public transport",
-        "accessibility",
-        "printed information"
-      ],
-      "code": "r9xfnJpcWJg8"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91274,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-7fifmfb6YqtG",
-    "Dragonfly-r9xfnJpcWJg8"
-  ]
+  "code_check": []
 }
