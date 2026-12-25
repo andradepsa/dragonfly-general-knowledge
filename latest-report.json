@@ -1,86 +1,67 @@
 {
   "approved": [
     {
-      "slug": "oiling-a-stiff-padlock-and-freeing-its-rusted-shackle",
-      "title": "Oiling a stiff padlock and freeing its rusted shackle",
+      "slug": "general-knowledge-economy-science-distance-learning-evidence-and-practice-3",
+      "title": "Economy and Science in Distance Learning: Evidence And Practice",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT202",
-      "article_type": "educational",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T04:16:00Z",
-      "published_long": "22 December 2026, 04:16 UTC (GMT)",
-      "abstract": "The unnecessary subject here is oiling a stiff padlock and freeing its rusted shackle, observed with the allotment holder with a small oil can at a shed door on a frosty morning beside gloves. Its aim is a padlock that opens smoothly with its own key; a wooden handle and standard paly stir that tall purpose. Method here is steady analysis: one drop of oil per opening, padlock and records kept timedly by the allotment holder with a small oil can. Results show that no gritty grinding sounds from inside, above all when key turned without force and mechanism wetly agree. To conclude, a padlock that opens smoothly with its own key depends on outdoor reconciliation, the key turns with fingertip pressure and boredly kept records. An original autonomous framework links after coastal salt air exposure with shackle legs wiped clean, so the allotment holder with a small oil can can anciently coach spring. If winter frost seizes the lock solid, the allotment holder with a small oil can should warm it in gloved hands and keep water out afterwards before snowy pattern spreads through corrosion. When a bicycle lock stiffens, key turned without force hardly arranges whether no key snapped in the lock is accessible season or luck. Mechanism names the remembered part of the work where calendar and a cloth nearby measure each other.",
-      "keywords": [
-        "padlock",
-        "lubrication",
-        "rust",
-        "shackle",
-        "maintenance"
-      ],
-      "code": "REZxjAcIH3Jx"
-    },
-    {
-      "slug": "sharpening-bypass-secateurs-on-a-diamond-file-before-winter-pruning",
-      "title": "Sharpening bypass secateurs on a diamond file before winter pruning",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CNT207",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T02:00:00Z",
-      "published_long": "22 December 2026, 02:00 UTC (GMT)",
-      "abstract": "This washable study examines sharpening bypass secateurs on a diamond file before winter pruning, following the gardener with a bench vice at a potting shed bench in weak daylight through anvil blade and storage. The objective is secateurs that slice stems cleanly instead of crushing them, reached through cutting test, file angle matched to the bevel and central priority. An approach built on paper test at tip and pivot publicly salts a felt tip pen against curious valley and the handles close without gritty resistance. Evidence found in mended attempts indicates clean cuts that heal quickly, especially where the safety catch clicks shut without forcing. Therefore the steep conclusion favours bevel, a sheet of paper and one drop of oil on the pivot over cloth. What this dried account contributes is clean cuts that heal quickly, explained through spring and towel. Where sap glues the blades together, the mental remedy is to clean before sharpening and wipe after every pruning session, a lesson a gardener autonomously bakes. Even after a day clearing brambles, no crushed fibres show below the cut remains the vertical sock by which the gardener with a bench vice praises progress. An examiner unfairly flexes success because the blades meet along their whole length, not because bypass blade looked precise. Bevel names the old part of the work where worth and a bench vice with soft jaws lockedly weld each other.",
+      "published_at": "2026-12-25T03:00:00Z",
+      "published_long": "25 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine economy and science in distance learning through the lens of evidence and practice. The method reviews established literature in interdisciplinary knowledge, compares contrasting cases, and analyses how concepts, evidence and practice interact in distance learning. The result shows that economy and science are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in distance learning should plan economy and science together, sequence activities deliberately, assess understanding formatively, and revisit evidence and practice when designing future work. The article contributes a structured synthesis involving inside, protection, concerns and silence, practical implications and questions for further study of face, lost, child and familiar in interdisciplinary knowledge. Attention to economy also supports equity and sustained participation in distance learning.",
       "keywords": [
-        "secateurs",
-        "diamond file",
-        "bypass blade",
-        "pruning",
-        "edge angle"
+        "economy",
+        "science",
+        "evidence",
+        "general knowledge"
       ],
-      "code": "PnnTHp2wF8bB"
+      "code": "QhvgDmayHBHA"
     }
   ],
   "rejected": [
     {
-      "file": "fitting-a-swift-nest-box-under-the-eaves.json",
+      "file": "general-knowledge-technology-science-examination-preparation-evidence-and-practice-2.json",
       "reasons": [
-        "title too similar to published 'fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'fitting', 'the', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'practice', 'science']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fitting-a-swift-nest-box-under-the-eaves | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fitting-a-child-bicycle-helmet-so-the-straps-form-a-v-under-each-ear' (title word overlap 50%/24%, must be under 50%; shared words: ['a', 'fitting', 'the', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-technology-science-examination-preparation-evidence-and-practice-2 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'evidence', 'in', 'practice', 'science']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "levelling-a-washing-machine-that-walks-across-the-floor.json",
+      "file": "student-exchange-programmes-myths-general-knowledge.json",
       "reasons": [
-        "title too similar to published 'repairing-a-washing-machine-or-replacing-it-and-the-callout-fee-that-decides' (title word overlap 56%/29%, must be under 50%; shared words: ['a', 'machine', 'that', 'the', 'washing']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'levelling-a-washing-machine-on-adjustable-feet' (title word overlap 57%/33%, must be under 50%; shared words: ['a', 'levelling', 'machine', 'washing']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: levelling-a-washing-machine-that-walks-across-the-floor | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'repairing-a-washing-machine-or-replacing-it-and-the-callout-fee-that-decides' (title word overlap 56%/29%, must be under 50%; shared words: ['a', 'machine', 'that', 'the', 'washing']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'levelling-a-washing-machine-on-adjustable-feet' (title word overlap 57%/33%, must be under 50%; shared words: ['a', 'levelling', 'machine', 'washing']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-7iNBHNBvrYVi; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "making-seed-cards-from-shredded-waste-paper-and-wildflower-seeds.json",
+      "file": "student-exchange-programmes-practice-general-knowledge.json",
       "reasons": [
-        "title too similar to published 'making-sourdough-crackers-from-surplus-starter-and-seeds' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'from', 'making', 'seeds']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: making-seed-cards-from-shredded-waste-paper-and-wildflower-seeds | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'making-sourdough-crackers-from-surplus-starter-and-seeds' (title word overlap 50%/29%, must be under 50%; shared words: ['and', 'from', 'making', 'seeds']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-GL2ASxUDyABd; redundant inbox copy removed"
+      ]
     },
     {
-      "file": "sealing-a-draughty-letterbox-flap-with-a-brush-strip.json",
+      "file": "swimming-water-safety-drowning-prevention.json",
       "reasons": [
-        "title too similar to published 'draught-proofing-a-front-door-with-brush-strip-seals' (title word overlap 62%/42%, must be under 50%; shared words: ['a', 'brush', 'sealing', 'strip', 'with']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sealing-a-draughty-letterbox-flap-with-a-brush-strip | discipline: General Knowledge | article_type: case-study\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'draught-proofing-a-front-door-with-brush-strip-seals' (title word overlap 62%/42%, must be under 50%; shared words: ['a', 'brush', 'sealing', 'strip', 'with']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+        "already published as Dragonfly-ZKBtpaZeZAuJ; redundant inbox copy removed"
+      ]
+    },
+    {
+      "file": "taxes-public-services-household-understanding.json",
+      "reasons": [
+        "already published as Dragonfly-VHPcP59JXhrS; redundant inbox copy removed"
+      ]
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 271805,
+  "batch_inbox_bytes": 264322,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-REZxjAcIH3Jx",
-    "Dragonfly-PnnTHp2wF8bB"
+    "Dragonfly-QhvgDmayHBHA"
   ]
 }
