@@ -1,58 +1,36 @@
 {
   "approved": [
     {
-      "slug": "navigation-apps-sending-drivers-quiet-side-street",
-      "title": "Navigation apps sending every driver down the same quiet side street",
+      "slug": "rain-probability-forecasts-open-air-market-vendors",
+      "title": "Rain probability in weather forecasts read by open air market vendors",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
+      "bncc": "EM13CNT303",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what happens when navigation apps send every driver down the same quiet side street to escape congestion. The method compares transport research, routing theory and urban studies with a declared neighbourhood scenario of app guided diversion. The result is that individually fastest routes can collectively overload streets never designed for through traffic, shifting delay, noise and danger onto residents. Evidence from congestion studies shows that selfish routing can worsen total travel time and that street hierarchy exists to prevent exactly this spillover. The conclusion is that navigation apps should route with street capacity, resident impact and network effects in view, so a quiet side street remains a place to live rather than becoming an unpaid relief road for the whole city each rush hour. Street hierarchy, routing caps, modal filters and person based accounting can protect residents, bus passengers and school children without denying drivers honest, reliable guidance through the city network.",
+      "abstract": "The objective of this review is to examine how open air market vendors read rain probability in weather forecasts before deciding what stock to bring. The method compares forecast verification research, uncertainty communication studies and decision theory with a declared market morning scenario. The result is that a percentage such as 40 percent rain is often read as area, duration or confidence, while vendors need it as a risk to perishable stock and footfall. Evidence from communication studies shows that frequencies, time windows and consequence framing improve decisions more than a bare percentage. The conclusion is that forecasts serve vendors best when probability arrives with its time window, its spatial meaning and its likely impact on trade, so a 40 percent chance becomes a planning tool rather than a riddle at dawn. Definition, timing, intensity and consequence belong beside the percentage on every forecast screen that informal traders use to protect perishable stock and daily income.",
       "keywords": [
-        "navigation apps",
-        "traffic routing",
-        "side street",
-        "congestion",
-        "urban mobility",
-        "algorithmic governance"
+        "rain probability",
+        "weather forecast",
+        "market vendors",
+        "uncertainty communication",
+        "decision making",
+        "forecast verification"
       ],
-      "code": "G2ISN0YCWjxk"
-    },
-    {
-      "slug": "old-photograph-main-street-same-corner-today-comparison",
-      "title": "An old photograph of the main street held against the same corner today",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine what an old photograph of the main street can prove when it is held against the same corner today. The method compares repeat photography, visual source criticism and urban history, using a declared alignment protocol for viewpoint, season, framing and caption evidence. The result is that the paired images reliably show changes in buildings, signs, road surfaces and street furniture, but they explain causes poorly on their own. Evidence from photography studies shows that framing selects some changes and hides others outside the edges. The conclusion is that the old photograph and the same corner today form a strong question machine, provided the comparison records alignment, dates, captions and missing views before it claims that the main street has simply improved or declined over time in any simple direction at all. Alignment, season, framing and caption provenance decide how far the comparison can travel.",
-      "keywords": [
-        "main street photograph",
-        "repeat photography",
-        "urban change",
-        "visual evidence",
-        "local history",
-        "same corner"
-      ],
-      "code": "AnPEl1T1XLQU"
+      "code": "J9bH49J96P1H"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 90768,
+  "batch_inbox_bytes": 47457,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-G2ISN0YCWjxk",
-    "Dragonfly-AnPEl1T1XLQU"
+    "Dragonfly-J9bH49J96P1H"
   ]
 }
