@@ -1,56 +1,27 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "beekeepers-lend-spare-hives-to-neighbours-after-winter-colony-losses",
-      "title": "Beekeepers lend spare hives to neighbours after winter colony losses",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:05:00Z",
-      "published_long": "25 December 2026, 23:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how beekeepers lend spare hives to neighbours after winter colony losses, and what that routine reveals about resilient pollination and neighbourly recovery. The method reviews research on pollinator ecology, commons governance and reciprocity, then applies a declared protocol to composite cases, records and illustrative ranges in gardens, orchards and small apiaries in one district. The result is that beekeepers lending spare hives after winter losses restart colonies in time for blossom and smooth uneven risk. Evidence also shows that reciprocity works when loan terms, inspection and repayment are explicit and kind. The conclusion is that districts should form small hive pools with written loan and cleaning rules. Therefore no bees or frames should move without joint inspection and a quarantine plan. This contribution offers a new framework linking lending spare hives after winter colony losses, timing, trust and colonies surviving, hives lent and crops pollinated in one account. It is an original advance because it follows beekeepers through ordinary repetition until larger questions of fairness and access become visible.",
-      "keywords": [
-        "beekeepers",
-        "hive lending",
-        "pollinators",
-        "reciprocity",
-        "colony losses"
+      "file": "translation-of-books-future-general-knowledge.json",
+      "reasons": [
+        "title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'translation-of-books-myths-general-knowledge' (title word overlap 60%/41%, must be under 50%; shared words: ['a', 'and', 'books', 'of', 'spending', 'titles', 'translated', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "jID3VRDXHFGA"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: translation-of-books-future-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'translation-of-books-myths-general-knowledge' (title word overlap 60%/41%, must be under 50%; shared words: ['a', 'and', 'books', 'of', 'spending', 'titles', 'translated', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "lighthouse-keepers-log-fog-horns-and-passing-ships-in-bound-notebooks",
-      "title": "Lighthouse keepers log fog horns and passing ships in bound notebooks",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:05:00Z",
-      "published_long": "25 December 2026, 23:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how lighthouse keepers log fog horns and passing ships in bound notebooks, and what that routine reveals about reliable maritime memory and safer navigation. The method reviews research on history of information, maritime safety and source criticism, then applies a declared protocol to composite cases, records and illustrative ranges in a rock lighthouse and its lamp room, fog signal and log desk. The result is that lighthouse keepers logging fog horns and passing ships created a safety system and an accidental archive in one notebook. Evidence also shows that log entries enforce routine, hand over knowledge and let distant inspectors audit an isolated station. The conclusion is that maritime archives should digitise logs with images, margins, provenance and method metadata. Therefore automated stations should retain human inspection, local reporting and rescue assessment. This contribution offers a new framework linking logging fog horns and passing ships in bound notebooks, timing, trust and log completeness, weather records and incidents reconstructed in one account. It is an original advance because it follows lighthouse keepers through ordinary repetition until larger questions of fairness and access become visible.",
-      "keywords": [
-        "lighthouse keepers",
-        "logbooks",
-        "fog horns",
-        "maritime history",
-        "historical sources"
-      ],
-      "code": "Z9wQcVQykbp1"
+      "file": "translation-of-books-history-general-knowledge.json",
+      "reasons": [
+        "already published as Dragonfly-mhdd4e4nQpsl; redundant inbox copy removed"
+      ]
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95844,
+  "batch_inbox_bytes": 86807,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-jID3VRDXHFGA",
-    "Dragonfly-Z9wQcVQykbp1"
-  ]
+  "code_check": []
 }
