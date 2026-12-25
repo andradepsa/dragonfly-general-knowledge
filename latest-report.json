@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "postage-stamp-perforations-tearing-straight-edge",
-      "title": "Postage stamp perforations and the art of tearing a straight edge",
+      "slug": "thermometer-sun-shade-readings-same-afternoon",
+      "title": "Two thermometers in sun and shade giving different readings on one afternoon",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CNT303",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:47:00Z",
-      "published_long": "25 December 2026, 21:47 UTC (GMT)",
-      "abstract": "The objective of this review is to examine postage stamp perforations and the art of tearing a straight edge and what it reveals about everyday life. The method reviews postal history, paper technology and design literacy, then applies a declared protocol to a composite sheet of stamps torn at a post office counter. The result is that perforation holes turn tearing into design, so a row of absences protects the portrait, the postage value and the collector premium. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that small holes deserve serious reading, because they record printing technology, postal speed and care in every straight edge. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine two thermometers in sun and shade giving different readings on one afternoon and what it reveals about everyday life. The method reviews meteorology, measurement practice and science communication, then applies a declared protocol to a composite schoolyard with paired thermometers in sun and shade. The result is that the sunny thermometer measures its own heating, so shade, shielding and ventilation decide whether a reading describes air or instrument. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that temperature should always travel with its placement, because sun and shade readings answer different questions. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
       "keywords": [
-        "postage stamp",
-        "perforation",
-        "paper",
-        "postal history",
-        "design"
+        "thermometer",
+        "shade temperature",
+        "radiation",
+        "measurement",
+        "weather"
       ],
-      "code": "jEWKR9mfmP9M"
-    },
-    {
-      "slug": "shoe-size-conversion-charts-feet-centimetres",
-      "title": "Shoe size conversion charts and feet measured in centimetres",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:54:00Z",
-      "published_long": "25 December 2026, 21:54 UTC (GMT)",
-      "abstract": "The objective of this review is to examine shoe size conversion charts and feet measured in centimetres and what it reveals about everyday life. The method reviews ergonomics, measurement standards and everyday numeracy, then applies a declared protocol to a composite shoe shop wall chart converting sizes between countries. The result is that conversion charts translate labels while hiding width, allowance and swelling, so centimetres of actual foot remain the only honest common currency. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that shoe labels should state measured foot length and width, letting conversion charts retire from guesswork. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
-      "keywords": [
-        "shoe size",
-        "conversion chart",
-        "foot length",
-        "standards",
-        "ergonomics"
-      ],
-      "code": "11veDWczXdQT"
+      "code": "qItBuqBTBNLC"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 93127,
+  "batch_inbox_bytes": 46515,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-jEWKR9mfmP9M",
-    "Dragonfly-11veDWczXdQT"
+    "Dragonfly-qItBuqBTBNLC"
   ]
 }
