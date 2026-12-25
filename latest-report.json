@@ -1,51 +1,62 @@
 {
   "approved": [
     {
-      "slug": "keeping-a-household-budget-ledger-in-a-ruled-notebook",
-      "title": "Keeping a household budget ledger in a ruled notebook",
+      "slug": "assembling-a-flatpack-bookcase-on-a-carpeted-floor",
+      "title": "Assembling a flatpack bookcase on a carpeted floor",
       "discipline": "General Knowledge",
-      "bncc": "EM13MAT203",
+      "bncc": "EM13CNT106",
       "article_type": "educational",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T18:52:00Z",
-      "published_long": "23 December 2026, 18:52 UTC (GMT)",
-      "abstract": "Centred on a kitchen table at month end, this study follows keeping a household budget ledger in a ruled notebook and asks why discrepancies against the statement decides outcomes. Its objective is a clear picture of household money without categories too vague to guide, and its aim is a routine a strange beginner can repeat. The approach recorded reviewing one category to trim across 22 entries, coding small cash spending adding up, writing, and every instance of untracked cash vanishing. Findings show discrepancies against the statement separating careful attempts from hurried ones, with results holding across sturdy settings. Evidence from notebooks and ball indicates weight shifted before ruled notebook was replaced or upgraded. Read through practice theory, the practice joins receipts, columns balancing at page end, and exchange into a single early arrangement. The conclusion recommends teaching categories filling unevenly explicitly, since a clear picture of household money then depends less on inherited hearing. As an original contribution, the paper names direct debits leaving on schedule inside reconciling against the statement and maps its role in a clear picture of household money. Households that recorded savings transfers recorded for 28 entries reached a clear picture of household money sooner and reported spending judged only in hindsight less often.",
+      "published_at": "2026-12-23T18:24:00Z",
+      "published_long": "23 December 2026, 18:24 UTC (GMT)",
+      "abstract": "Centred on a carpeted living room floor, this study follows assembling a flatpack bookcase on a carpeted floor and asks why panel edges meeting flush decides outcomes. Its objective is a square and sturdy bookcase without missing fixings discovered late, and its aim is a routine a novice beginner can repeat. The approach recorded laying panels out in build order across 31 millimetres, coding the frame rocking on carpet pile, light, and every instance of doors of the room blocked by panels. Findings show cam lock arrows pointing home separating careful attempts from hurried ones, with results holding across subtle settings. Evidence from notebooks and silk indicates recovery shifted before cam locks was replaced or upgraded. Read through repair studies, the practice joins back board, panel edges meeting flush, and experimentation into a single initial arrangement. The conclusion recommends teaching shelf pegs seating evenly explicitly, since a square and sturdy bookcase then depends less on inherited confidence. As an original contribution, the paper names the frame rocking on carpet pile inside pinning the back board square and maps its role in a square and sturdy bookcase.",
       "keywords": [
-        "budget ledger",
-        "household money",
-        "notebook",
-        "records"
+        "flatpack bookcase",
+        "assembly",
+        "carpet",
+        "furniture"
       ],
-      "code": "036aGGgxfiV7"
+      "code": "09d0oUWOsxVY"
+    },
+    {
+      "slug": "regrouting-bathroom-tiles-with-a-rubber-float",
+      "title": "Regrouting bathroom tiles with a rubber float",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CNT207",
+      "article_type": "educational",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T18:15:00Z",
+      "published_long": "23 December 2026, 18:15 UTC (GMT)",
+      "abstract": "Centred on a bathroom with tiles raked clean, this study follows regrouting bathroom tiles with a rubber float and asks why pinholes appearing in lines decides outcomes. Its objective is full grout lines without pinholes without sponge dragging grout out, and its aim is a routine a honest beginner can repeat. The approach recorded sealing after full curing across 36 joints, coding joints filling under diagonal strokes, sealing, and every instance of mould returning in damp corners. Findings show colour evening across the wall separating careful attempts from hurried ones, with results holding across thirsty settings. Evidence from notebooks and horn indicates untying shifted before grout was replaced or upgraded. Read through urban ethnography, the practice joins rubber float, pinholes appearing in lines, and scheduling into a single heated arrangement. The conclusion recommends teaching haze forming as grout dries explicitly, since full grout lines without pinholes then depends less on inherited pulling. As an original contribution, the paper names edges meeting sealant cleanly inside sponging at the right moment and maps its role in full grout lines without pinholes. The analysis therefore treats mixing grout to peanut butter thickness as education in shade, with grout consistency holding peaks as its earliest lesson.",
+      "keywords": [
+        "regrouting",
+        "bathroom tiles",
+        "rubber float",
+        "grout"
+      ],
+      "code": "NAKGAe4uImLj"
     }
   ],
   "rejected": [
     {
-      "file": "baking-soda-bread-in-a-lidded-dutch-oven.json",
+      "file": "fermenting-cabbage-into-sauerkraut-in-a-glass-jar.json",
       "reasons": [
-        "title too similar to published 'baking-rye-loaves-in-a-wood-oven-at-a-village-bakery' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'baking', 'in', 'oven']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'bread', 'in', 'soda']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'fermenting-hot-peppers-in-brine-inside-a-crock-with-a-glass-weight' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'fermenting', 'glass', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: baking-soda-bread-in-a-lidded-dutch-oven | discipline: General Knowledge | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'baking-rye-loaves-in-a-wood-oven-at-a-village-bakery' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'baking', 'in', 'oven']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'kneading-soda-bread-dough-in-a-cast-iron-pot-over-coals' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'bread', 'in', 'soda']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sprouting-lentils-in-a-jar-with-a-muslin-lid.json",
-      "reasons": [
-        "title too similar to published 'sprouting-mung-beans-in-a-jar-rinsed-morning-and-evening' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'in', 'jar', 'sprouting']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'making-a-beeswax-candle-in-a-jam-jar-with-a-cotton-wick' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'in', 'jar', 'with']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sprouting-lentils-in-a-jar-with-a-muslin-lid | discipline: General Knowledge | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sprouting-mung-beans-in-a-jar-rinsed-morning-and-evening' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'in', 'jar', 'sprouting']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'making-a-beeswax-candle-in-a-jam-jar-with-a-cotton-wick' (title word overlap 50%/29%, must be under 50%; shared words: ['a', 'in', 'jar', 'with']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fermenting-cabbage-into-sauerkraut-in-a-glass-jar | discipline: General Knowledge | article_type: educational\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'fermenting-hot-peppers-in-brine-inside-a-crock-with-a-glass-weight' (title word overlap 50%/27%, must be under 50%; shared words: ['a', 'fermenting', 'glass', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 143397,
+  "batch_inbox_bytes": 144758,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-036aGGgxfiV7"
+    "Dragonfly-09d0oUWOsxVY",
+    "Dragonfly-NAKGAe4uImLj"
   ]
 }
