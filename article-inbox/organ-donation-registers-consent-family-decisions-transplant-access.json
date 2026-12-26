@@ -1,0 +1,236 @@
+{
+  "abstract": "Objective: this review examines organ donation registers, consent defaults, and family decisions as one conversion chain, asking how recorded willingness becomes transplant access. Method: the study reviews empirical research on defaults, systematic reviews, documented national models, and ethical guidance, applying leak and indicator tests to recorded choice, donor identification, family conversation, recovery and allocation, and public trust. Results: evidence shows that defaults shape recorded choice, but hospital organisation, routine referral, trained coordinators, and skilled family approach determine how much willingness becomes transplantation; a recorded wish chiefly helps by telling families what their relative wanted. Conclusion: consent systems should be judged by conversion across every link, with easy entry and exit, mandated referral, funded coordination, published paired indicators, and protection of voluntariness and equity. The contribution is a new framework for evaluating opt-in, opt-out, and prompted-choice reforms without mistaking registration counts for transplants delivered to waiting patients in real hospitals under time pressure and grief.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Everyday institutions",
+    "Health systems",
+    "Ethics and policy"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the framework, reviewed the sources, and wrote the manuscript.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources are cited in the reference list; illustrative calculations state their assumptions in the text.",
+    "ethics": "No human participants or animals were involved; the study reviews published research and documented practice.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Conversion\\ rate = Actual\\ donors / Medically\\ suitable\\ potential\\ donors",
+    "Organs\\ transplanted = Donors \\times Organs\\ recovered\\ per\\ donor \\times Utilisation\\ share"
+  ],
+  "keywords": [
+    "organ donation registers",
+    "consent defaults",
+    "family decisions",
+    "transplant access",
+    "donor coordination",
+    "public trust"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:44:00Z",
+  "references": [
+    {
+      "authors": "Johnson, E. J. and Goldstein, D.",
+      "database": "science",
+      "doi": "10.1126/science.1091721",
+      "source": "Science",
+      "title": "Do defaults save lives?",
+      "year": 2003
+    },
+    {
+      "authors": "Abadie, A. and Gay, S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhealeco.2006.05.003",
+      "source": "Journal of Health Economics",
+      "title": "The impact of presumed consent legislation on cadaveric organ donation: a cross-country study",
+      "year": 2006
+    },
+    {
+      "authors": "Rithalia, A., McDaid, C., Suekarran, S., Myers, L. and Sowden, A.",
+      "database": "pubmed",
+      "doi": "10.1136/bmj.a3162",
+      "source": "BMJ",
+      "title": "Impact of presumed consent for organ donation on donation rates: a systematic review",
+      "year": 2009
+    },
+    {
+      "authors": "Sheehy, E., Conrad, S. L., Brigham, L. E. et al.",
+      "database": "pubmed",
+      "doi": "10.1056/NEJMsa021271",
+      "source": "New England Journal of Medicine",
+      "title": "Estimating the number of potential organ donors in the United States",
+      "year": 2003
+    },
+    {
+      "authors": "Matesanz, R., Dominguez-Gil, B., Coll, E., de la Rosa, G. and Marazuela, R.",
+      "database": "wiley",
+      "doi": "10.1111/ajt.14104",
+      "source": "American Journal of Transplantation",
+      "title": "How Spain reached 40 deceased organ donors per million population",
+      "year": 2017
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "title": "WHO guiding principles on human cell, tissue and organ transplantation",
+      "url": "https://www.who.int/publications/i/item/WHO-HTC-EHT-CPR-2010.01",
+      "year": 2010
+    },
+    {
+      "authors": "Irving, M. J., Tong, A., Jan, S. et al.",
+      "database": "oxford academic",
+      "doi": "10.1093/ndt/gfr683",
+      "source": "Nephrology Dialysis Transplantation",
+      "title": "Factors that influence the decision to be an organ donor: a systematic review of the qualitative literature",
+      "year": 2012
+    },
+    {
+      "authors": "Thaler, R. H. and Sunstein, C. R.",
+      "database": "yale university press",
+      "source": "Yale University Press",
+      "title": "Nudge: improving decisions about health, wealth, and happiness",
+      "url": "https://yalebooks.yale.edu/book/9780300122237/nudge/",
+      "year": 2008
+    },
+    {
+      "authors": "Noyes, J., McLaughlin, L., Morgan, K. et al.",
+      "database": "pubmed",
+      "doi": "10.1136/bmjopen-2018-025159",
+      "source": "BMJ Open",
+      "title": "Short-term impact of introducing a soft opt-out organ donation system in Wales: before and after study",
+      "year": 2019
+    },
+    {
+      "authors": "Organ Procurement and Transplantation Network",
+      "database": "hrsa",
+      "source": "OPTN",
+      "title": "National data: waiting list and transplant statistics",
+      "url": "https://optn.transplant.hrsa.gov/data/",
+      "year": 2024
+    },
+    {
+      "authors": "Fabre, J., Murphy, P. and Matesanz, R.",
+      "database": "pubmed",
+      "doi": "10.1136/bmj.c4978",
+      "source": "BMJ",
+      "title": "Presumed consent is unnecessary",
+      "year": 2010
+    },
+    {
+      "authors": "Arshad, A., Anderson, B. and Sharif, A.",
+      "database": "elsevier",
+      "doi": "10.1016/j.kint.2019.01.036",
+      "source": "Kidney International",
+      "title": "Comparison of organ donation and transplantation rates between opt-out and opt-in systems",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A donor register is a quiet piece of infrastructure with an urgent purpose. In ordinary times it is a database entry made in minutes, perhaps while renewing a driving licence or completing an online form. In a hospital at night, after a catastrophic brain injury, that entry can shape a conversation with a grieving family and determine whether organs reach people waiting for transplantation. Few administrative records carry such a gap between the calm moment of registration and the crisis moment of use [1].\n\nThis review examines organ donation registers, consent defaults, and family decisions as one system. The central question is not simply whether opt-in or opt-out produces more registrations. It is whether the whole chain converts public willingness into actual transplants without violating trust. That chain includes how choices are recorded, how potential donors are identified in intensive care, how families are approached, how organs are allocated, and how the public judges fairness afterwards [2].\n\nDefaults matter because many people never record a choice. Johnson and Goldstein showed that consent rates differ dramatically between opt-in and opt-out countries, and argued that defaults influence decisions through inertia, implied endorsement, and loss aversion [1]. Yet a default is not a transplant. Abadie and Gay found that presumed-consent legislation was associated with higher cadaveric donation rates, while also noting that legislation operates inside wider institutional settings [2]. The register entry is the beginning of the chain, not its result.\n\nSystematic evidence urges caution about single-cause stories. Rithalia and colleagues reviewed presumed consent and found higher donation rates in opt-out countries, but warned that other factors, such as transplant coordination and intensive-care practice, could explain part of the difference [3]. That warning structures this review. A country can change its default in a parliamentary vote. It cannot vote into existence the coordinators, referral habits, family conversations, and public confidence that turn a legal rule into organs.\n\nThe potential donor pool is smaller and more specific than public debate often assumes. Sheehy and colleagues estimated the number of potential organ donors in the United States by reviewing deaths in hospitals, showing that only a fraction of deaths meet medical criteria for donation after brain death [4]. Every missed referral from that small pool therefore matters. A register full of willing names cannot compensate for a potential donor who is never identified or never referred to a coordination team.\n\nSpain is frequently invoked because its deceased donation rate has long been among the highest in the world. Matesanz and colleagues describe a model built on transplant coordinators in hospitals, routine donor detection, professional training, and sustained public communication, operating under a presumed-consent law that in practice still involves families [5]. The Spanish experience suggests that organisation, not the legal default alone, does much of the work. Copying the statute without the organisation copies the label and misses the mechanism.\n\nEthical guardrails frame the whole system. The World Health Organization guiding principles insist on voluntary donation, prohibition of organ sales, equitable allocation, and protection of vulnerable people [6]. Those principles matter for register design. A default that people do not understand, a register that is hard to leave, or allocation perceived as favouring the wealthy can damage the trust on which donation depends. Efficiency gained by eroding trust is borrowed against future donors.\n\nFamily decisions sit at the emotional centre. Even where the deceased recorded a wish, families are usually involved, and their refusal can stop donation in practice. Research on what influences the decision to donate shows that knowledge of the deceased person's wishes, quality of communication, and trust in the process all matter [7]. A register therefore speaks twice: once as a legal record, and once as a message that helps a family answer the question of what their relative would have wanted.\n\nThe contribution of this review is a new framework that judges consent systems by conversion across five links: recorded choice, donor identification, family conversation, organ recovery and allocation, and public trust. Each link can leak. Reform that strengthens one link while ignoring the others will disappoint, however impressive its registration statistics look in the first year.\n\nPublic debate often begins with a waiting list and a simple moral arithmetic: many people need organs, many people say they would donate, so the system should connect the two. The arithmetic is right and the inference is incomplete. Between approval and transplantation stand intensive-care beds, brain-death testing, family grief, surgical teams, transport, and allocation rules. Each step is necessary, each can fail, and none is visible in a registration total. A serious reform programme therefore starts by mapping the whole path an organ travels, from a citizen's recorded wish to a recipient's recovery.\n\nThe register also has a biography. People register young, move house, change names, develop illnesses, join or leave faith communities, and revise their views after family experiences of transplantation or loss. A record made at eighteen may be consulted at seventy. Systems should therefore make updating as easy as joining, prompt occasional reconfirmation without nagging, and treat the most recent recorded wish as authoritative. Stale records create bedside doubt exactly where clarity is most needed.\n\nChildren and adults who lack capacity raise distinct questions that adult registers do not settle. Parents may be asked about donation after a child's death, and the decision carries a particular weight of protection and meaning. Adults with advance statements may have recorded wishes before losing capacity. In both cases the principles are the same: known wishes guide, families are supported rather than pressured, and the clinical team caring for the patient is visibly separate from the team that would recover organs.\n\nWaiting patients are the unseen party in every consent debate. They do not attend family conversations and must never be presented to a grieving family as a claim on a body. Yet their existence is why the system exists, and their outcomes are the final test of reform. Holding both truths, family dignity and recipient need, without letting either erase the other, is the ethical discipline of donation policy. Registers, defaults, and coordinators are instruments in service of that discipline, not ends in themselves.\n\nGeography quietly shapes access as well. Transplant centres cluster in large cities, retrieval teams travel long distances, and rural hospitals may see a potential donor only rarely. Rarity breeds unfamiliarity, and unfamiliarity breeds missed referral. Regional coordinator networks, telemedicine support for brain-death testing, and rehearsed transport plans are how a national register becomes a national service rather than a metropolitan one with rural gaps."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Choice architecture provides the first theoretical lens. Thaler and Sunstein argue that the way options are presented, including which option is the default, predictably shapes what people choose, even when every option remains available [8]. Organ donation is their classic example because the stakes are high, the decision is often postponed, and many people hold a mild preference they never record. A default can honour that latent preference or override a silent objection, which is why the ethics of defaults cannot be settled by consent rates alone.\n\nLibertarian paternalism, the philosophy behind nudging, claims that steering is legitimate when choices remain free and exit is easy. Applied to donation, that claim imposes design duties: the opt-out must be genuinely simple, widely publicised, and available through channels people actually use. A register that is easy to join and hard to leave fails the theory's own test. So does a default introduced quietly, because citizens cannot exercise a choice they do not know exists [8].\n\nA second lens is the theory of planned behaviour and related accounts of intention. People may approve of donation in surveys yet never register, because registration requires a prompt, a moment of attention, and confidence that the wish will be respected. Prompts at licence renewal, general-practice registration, or voting enrolment convert approval into record. The register then functions as a commitment device, sparing families the burden of guessing under grief [7].\n\nInstitutional theory supplies a third lens. Hospitals are organisations with routines, hierarchies, and competing urgencies. A potential donor in intensive care is also a patient whose family needs care, a bed that managers need, and a complex referral that busy clinicians may postpone. Matesanz and colleagues show that dedicated coordinators change those routines by making donor detection someone's named responsibility [5]. Without an owner, the chain depends on memory and goodwill at the busiest moment.\n\nTrust theory connects the hospital to the public. Donation asks families to accept brain-death determination, organ recovery, and allocation to strangers, all while grieving. Each step requires confidence that doctors act for the patient first and that organs go where need and rules dictate [6]. A single scandal, such as organs retained without consent or allocation favouritism, can depress registration for years. Trust is therefore a stock that policy can spend or replenish, not a background condition.\n\nEquity theory adds a distributional question. Waiting lists, blood groups, body size, sensitisation, and geography affect who receives organs, and some groups wait longer through no fault of their own. Allocation rules try to balance urgency, compatibility, waiting time, and expected benefit. The register side has an equity dimension too: if some communities distrust the system and opt out or never register, their members may still need transplants while contributing fewer organs, a tension that policy must handle without coercion [6].\n\nFinally, the concept of the gift shapes public meaning. Donation is framed as generosity, not obligation, and families often find meaning in helping others after a death. Gift language can motivate registration and comfort families. It can also obscure the organisational labour and public investment that make the gift usable. Theory should hold both truths: donation is a gift that only a well-run system can receive.\n\nBehavioural theory also explains why information campaigns alone disappoint. Approval of donation is already high in many surveys, so the binding constraint is rarely persuasion. It is attention at the right moment, confidence that the wish will be honoured, and a family conversation that many people postpone because it feels morbid. Campaigns that prompt a recorded choice and a conversation at home attack the real constraints. Campaigns that only raise approval measure success where the system was never blocked [1][7].\n\nGrief theory informs the family link. Families do not decide in a calm seminar; they decide while absorbing catastrophic news, often sleep-deprived and surrounded by machines. Decision quality under grief depends on pacing, repetition of key facts, written summaries, and the presence of trusted people. A request process designed around those needs is not manipulation. It is the difference between a family that later feels it chose well and a family that feels processed, whatever it decided.\n\nOrganisational sociology adds the concept of decoupling, where formal policy and bedside practice drift apart. A hospital may endorse routine referral while night staff, unsure of criteria or fearing family distress, quietly do not refer. Auditing potential donors who were not referred, with feedback to units, closes that gap. The Spanish model's coordinator network can be read as an anti-decoupling device: named people whose job is to make formal policy happen in particular cases [5].\n\nEthical theory distinguishes consent, authorisation, and non-objection. Consent implies an informed affirmative act. Authorisation can be given by family where the deceased was silent. Non-objection, the basis of opt-out, treats silence as permission under stated conditions. Each standard distributes moral risk differently. Naming which standard a system actually uses, rather than borrowing the prestige of consent for a non-objection regime, keeps public debate honest and law aligned with practice [6].\n\nSystems theory ties the lenses together. A conversion chain with feedback behaves differently from a list of independent policies. Trust affects registration, registration affects family consent, consent affects transplant numbers, and transplant stories affect trust. Intervening at one point can therefore amplify or cancel itself elsewhere. Evaluation that measures only the intervened link will misread the system, which is why this review insists on paired indicators across all five links.\n\nProfessional identity matters too. Intensive-care clinicians are trained and rewarded for saving the patient in front of them. Donation asks them, after death is determined, to protect organs for unknown recipients and to support a family through an unfamiliar process. Framing that work as part of excellent end-of-life care, rather than as an external demand from transplant centres, aligns it with professional values. Coordinators succeed partly because they carry that framing into the unit."
+    },
+    {
+      "title": "Approach",
+      "text": "This review synthesises empirical studies of consent defaults, systematic reviews, documented national models, and ethical guidance. Sources were selected to cover each link of the conversion chain rather than to argue for one default in isolation. Classic default research establishes that presentation shapes recorded choice [1][8]. Comparative studies test whether legislation is associated with donation outcomes [2][3]. Hospital-level research explains identification, referral, and coordination [4][5].\n\nThe method is a structured narrative synthesis. For each link, the review asks three questions. What must happen for the chain to continue? Where does it typically leak? What indicator would reveal the leak honestly? Registration counts, for example, measure only the first link. Donors per million population measure further along the chain but hide family refusal, missed referral, and organs recovered yet not transplanted. Paired indicators are therefore proposed throughout.\n\nEvidence quality varies. Cross-country comparisons of opt-in and opt-out systems are vulnerable to confounding, because countries differ in intensive-care capacity, road deaths, religion, and coordination investment [3]. Before-and-after studies of a single country's reform, such as the evaluation of soft opt-out in Wales, control some confounders but face short follow-up and secular trends [9]. The review weighs convergent findings more heavily than any single estimate.\n\nAllocation and waiting-list data provide the demand side of the picture. The Organ Procurement and Transplantation Network in the United States publishes waiting-list and transplant statistics that show how supply changes translate, or fail to translate, into shorter waits for particular organs [10]. Similar registries elsewhere allow the same check. A reform that raises donation but leaves waiting times unchanged may still be worthwhile, yet its public promise should be stated accurately.\n\nIllustrative arithmetic is used to show scale, with assumptions stated. It demonstrates why small percentage leaks at several links compound into large losses, without claiming to estimate any particular country's performance. Composite hospital scenes illustrate mechanisms and are not reports of identifiable families or clinicians.\n\nThe scope is deceased donation from adults, including donation after brain death and, where relevant, after circulatory death. Living donation, xenotransplantation, and organ trafficking are discussed only where they affect trust in the deceased-donation system. That boundary keeps attention on registers, defaults, and family decisions, which is where most citizens meet the system.\n\nThree comparisons recur in the discussion. The first compares defaults while holding organisation constant, which isolates the legal rule. The second compares organisation while holding the default constant, which isolates coordination and referral. The third compares family experience across systems, which tests whether efficiency gains are bought with distress. A reform that wins only the first comparison has not yet earned adoption.\n\nIndicators were chosen to resist gaming. Registration totals can be inflated by campaigns that never reach hospital practice. Donors per million can rise because road deaths rise, which is not a policy triumph. Consent rates can improve if staff approach only families judged likely to agree. Paired indicators, audited denominators, and published refusal reasons make such gaming visible. Measurement design is therefore treated as part of consent-system design, not as reporting decoration.\n\nLimitations mirror those of the field. Much evidence is observational, definitions differ between countries, and family-experience research is thinner than registry research. The review therefore avoids precise effect sizes for defaults and instead identifies mechanisms supported by several designs. Where a claim rests on one country's experience, that setting is named so readers can judge transferability to their own hospitals and laws.\n\nA note on language is necessary. This review uses donor for a deceased person whose organs are recovered, potential donor for a patient who meets medical criteria, and recorded choice for any registered yes, no, or qualified preference. Family consent is used even in opt-out settings where the legal standard is non-objection, because families are involved in practice. Precise terms prevent legal categories from hiding bedside reality.\n\nRecommendations are assigned to owners for the same reason indicators are paired. Legislatures own the default and its safeguards. Health ministries own funding for coordinators and intensive-care capacity. Hospitals own referral routines and family approach. Register operators own data quality, access control, and updating. A reform plan that does not name these owners will discover, a year later, that everyone supported it and nobody was responsible for the leaking link.\n\nThe synthesis also treats absence of evidence carefully. Where family-experience data are missing for a reform, the review does not assume families were content. Where referral denominators are unaudited, it does not assume identification was complete. Silence in the data is reported as a measurement gap, because consent systems have historically been judged by the numbers easiest to collect rather than the outcomes hardest to earn."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Recorded choice is the first link, and its design is more subtle than a binary register suggests. People may wish to donate some organs and not others, to exclude research use, or to appoint a representative to decide. A register that records only yes or no forces nuance into silence. A register that records detailed preferences must ensure those details reach the hospital team in time and in a form they can use at night. Usability at the bedside is part of consent quality.\n\nPrompted choice offers a middle path between defaults. At defined moments, such as licence renewal or health-service registration, citizens are required to answer yes or no, with neither preselected. Prompting respects active decision while attacking inertia, the main enemy identified by default research [1]. Its weakness is administrative: prompts must reach people who rarely renew licences or register with services, or the recorded population will skew toward the already engaged.\n\nOpt-out systems shift the burden of action to objectors. Their ethical acceptability depends on awareness, easy exit, and family involvement, the features that make a system soft rather than hard. The Welsh soft opt-out evaluation found early evidence of changed consent patterns while emphasising that family involvement remained central [9]. Critics such as Fabre, Murphy, and Matesanz argue that presumed consent is unnecessary where coordination and family approach are done well, and warn against attributing organisational success to the statute [11].\n\nThat debate is best settled by conversion data rather than slogans. If a country introduces opt-out and family refusal falls, referral rises, and donors per million increase beyond trend, the reform is working through some mechanism. If registrations change on paper while hospital practice is untouched, little will follow. Rithalia and colleagues' caution about confounding applies to reformers and critics alike [3].\n\nDonor identification is the second link and often the leakiest. Potential donors are concentrated in intensive-care and emergency settings, and clinicians must recognise catastrophic brain injury, complete brain-death testing, and refer early. Sheehy and colleagues' estimate of the potential pool shows why each missed case is costly: the denominator is small, so a handful of missed referrals can equal a large share of achievable donation [4]. Routine referral triggers, such as notification of every ventilated patient with a devastating brain injury, remove reliance on individual memory.\n\nCoordinators convert referral into process. In the Spanish model, hospital-based coordinators detect potential donors, support families, organise logistics, and audit missed cases [5]. The role is clinical, communicative, and managerial at once. Countries that fund coordinators as a named profession, with training and career structure, treat donation as core hospital business. Countries that add coordination to an already full nursing or medical job treat it as goodwill, and results reflect that choice.\n\nFamily conversation is the third link and the most human. Families are asked to absorb a death, understand brain death, and consider donation, sometimes within hours. Research on decision factors shows that knowing the deceased person's wishes strongly supports consent, which is the register's most valuable function at the bedside [7]. A recorded yes does not end the conversation, but it changes its question from guessing to honouring.\n\nHow the request is made matters as much as whether it is made. Decoupling the news of death from the donation request, using trained requesters, allowing time and privacy, and answering questions about bodily appearance, funeral timing, and religious concerns all affect consent. Families who feel rushed or suspect that treatment was influenced by organ value may refuse and carry distrust into their community. The conversation is therefore both an ethical duty and a practical investment.\n\nRefusal should be recorded with reasons, respectfully and without pressure to reconsider. Aggregated reasons teach the system where it fails: misunderstanding of brain death, religious objection, distrust of allocation, distress at timing, or a known wish of the deceased that the register missed. Each reason implies a different remedy. Treating all refusals as ignorance wastes the information families provide at great personal cost.\n\nOrgan recovery and allocation form the fourth link. Once consent is given, organs must be assessed, matched, transported, and transplanted within tight time windows. Allocation rules then decide among waiting patients by compatibility, urgency, and fairness criteria. Waiting-list statistics show that extra donors do not shorten every queue equally, because blood group and organ type constrain matching [10]. Honest public communication should promise more transplants and fair rules, not the end of waiting.\n\nMarginal organs test the system's judgement. Older donors, donors after circulatory death, and organs with some damage can still save lives, but outcomes vary and recipients must consent to risk. Expanding criteria increases supply while raising the importance of assessment technology and honest outcome reporting. A register reform that increases consent will partly deliver marginal organs, so transplant centres need capacity to evaluate them rather than discard by habit.\n\nPublic trust is the fifth link and the one that feeds back into all others. Registration campaigns, school education, faith-community engagement, and transparent reporting of donation and allocation sustain willingness. WHO principles on voluntariness and equity give that communication a moral spine [6]. Campaigns that only celebrate recipients while ignoring donor families miss the people whose generosity the system most needs to honour.\n\nDistrust has specific addresses. Communities with experience of medical exploitation, discrimination, or poor end-of-life care may hear donation appeals differently. Engagement must start with listening, involve trusted local voices, and answer concrete fears about treatment priority and bodily respect. A national default change imposed without that groundwork can be read as the state claiming bodies, however benign the intention. Fabre and colleagues' warning about presumed consent is partly a warning about that reading [11].\n\nData systems bind the links together. The register must be queryable by authorised hospital staff at any hour, with audit trails that prevent misuse. Referral, approach, consent, recovery, and transplantation should share definitions so that leaks can be located. Recent comparative research on opt-out and opt-in systems still struggles with inconsistent definitions, which limits what policy can learn [12]. Standard measures are unglamorous and decisive.\n\nA worked illustration shows compounding leaks. Suppose one hundred medically suitable potential donors arise in a region in a year. If eighty are referred, seventy families are approached, fifty consent, and forty-five proceed to recovery, the system converts forty-five percent of its potential. Improving consent from fifty to sixty of those approached helps, but so does raising referral from eighty to ninety-five. The arithmetic is illustrative; the lesson is that the cheapest gain may sit at a link nobody is campaigning about.\n\nWorkforce and intensive-care capacity set hard limits. Brain-death testing, donor maintenance, operating theatres, and retrieval teams require staff and beds. A consent reform that succeeds will increase demand on exactly those resources. Planning must therefore fund the hospital side alongside any register change, or families will consent to donations that logistics then waste, an outcome corrosive to trust.\n\nThe strongest systems share a pattern. They make choice easy to record and easy to change, refer every potential donor by routine, employ trained coordinators and requesters, honour families with time and information, allocate by published rules, and report every link's performance. The default, opt-in or opt-out, sits inside that pattern rather than substituting for it.\n\nFaith and cultural engagement deserves more than a leaflet. Many traditions contain internal resources that support donation, alongside concerns about bodily integrity, timing of burial, and determination of death. Faith leaders who understand the clinical process can answer questions that officials cannot, and hospitals that accommodate ritual needs, such as presence at withdrawal of treatment or rapid release for burial, earn trust that campaigns cannot buy. Engagement must be reciprocal: services should learn what families need, not only teach what the system wants.\n\nSchool and workplace programmes work on a longer horizon. Young people who discuss donation before any crisis form views that later prompts can record, and families who have heard those views consent with less anguish. Education should present donation as a choice, including the choice to refuse, because a programme perceived as recruitment will provoke the resistance it seeks to dissolve. The aim is a population for whom the question is familiar, not a population drilled to answer yes.\n\nDigital registers create new possibilities and new risks. A phone-based record can be updated in minutes, shown to family, and checked by authorised clinicians through secure access. It can also be breached, sold, or quietly linked to insurance and employment decisions if law does not forbid it. Purpose limitation, access logging, and a ban on non-clinical use are therefore consent infrastructure. Citizens who suspect their record will travel beyond the hospital will protect themselves by not recording a wish at all.\n\nLiving donation interacts with the deceased system through trust and capacity. A strong living-donor programme for kidneys can relieve waiting lists, but it must never become pressure on relatives to undergo surgery because deceased donation is poorly organised. Conversely, visible success and safety in living donation can normalise transplantation in a community. The two systems share surgeons, beds, and reputation, so planning them separately invites quiet competition for the same resources.\n\nInternational organ sharing raises the same fairness questions at larger scale. Small countries cannot match every rare blood group or highly sensitised patient alone, so cross-border exchange saves lives that national allocation would miss. Exchange requires compatible consent law, transport logistics, and trust that organs flow both ways over time. Published balance data protect that trust, especially when a country's citizens fear their donations leave while their own waiting list grows.\n\nPayment and incentives require a bright line. Reimbursing funeral costs or offering tokens of gratitude is debated in some settings, while organ purchase is prohibited by WHO principles and by law in most countries [6]. The distinction protects poor families from pressure and protects the system's legitimacy. Even well-meant incentives should be tested against a simple question: would this payment change the decision of a family in poverty more than a family in comfort? If yes, it is not gratitude but inducement.\n\nAudit closes the loop between policy and practice. Every potential donor who was not referred, every family not approached, and every consented donation that did not proceed should be reviewed for a reason that can be classified and counted. Audit must be blameless toward individuals and ruthless toward systems, or staff will hide the cases reviewers most need to see. Published audit summaries then let the public verify that willingness is not being wasted quietly.\n\nMedia coverage can help or harm within a single news cycle. Recipient stories motivate registration, while a story about a family feeling pressured can undo a campaign. Services should prepare spokespeople, correct errors quickly, and never use a family's grief for publicity without clear consent. Long-term trust is built by boring transparency between crises, so that when a difficult story arrives, the public already knows how the system normally behaves."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Organ donation registers succeed when they are part of a conversion chain, not when they merely accumulate names. Recorded choice must be informed and reversible, potential donors must be identified by routine, families must be approached with skill and time, organs must be recovered and allocated fairly, and public trust must be replenished by transparency. A leak at any link wastes willingness recorded at the first.\n\nThree conclusions follow. First, defaults influence recorded choice, but organisation determines how much of that choice becomes transplantation. Second, the register's greatest bedside value is telling a family what their relative wanted, which eases consent more reliably than legal presumption alone. Third, trust is a productive asset: systems that protect voluntariness, equity, and family dignity earn the future donors that coercive shortcuts put at risk.\n\nPractical priorities are clear. Prompt choice at routine administrative moments and make exit as easy as entry. Mandate routine referral of potential donors and fund hospital coordinators as a profession. Train and support the staff who speak with families, and record refusal reasons to learn from them. Publish paired indicators for every link, from referral rate to family consent to organs transplanted per donor. Plan intensive-care and retrieval capacity before launching consent reform.\n\nFuture research should compare reforms using standard definitions, follow family experience over time, and measure trust in communities most sceptical of the system. Those studies would show which mechanisms truly convert willingness into transplants. Until then, the honest measure of a consent system is not how many names it holds, but how reliably a recorded wish, a family's generosity, and a waiting patient's need are brought together with dignity.\n\nFor policymakers, the sequence of reform matters as much as its content. Fix referral, coordination, family approach, and data first, because those links convert existing willingness. Then choose the default that fits the country's legal tradition and public mood, with awareness and exit designed to the standard the theory demands. Reversing the sequence produces a celebrated law and an unchanged hospital, followed by cynicism when donation does not rise.\n\nFor hospitals, the message is that donation is core work, not an occasional favour to the transplant service. Routine referral triggers, coordinator posts, requester training, and audit of missed cases belong in quality systems beside infection control and falls prevention. A potential donor missed through disorganisation is a quality failure with a named victim: the patient who kept waiting.\n\nFor citizens, the practical ask is small and specific. Record a choice, whichever it is, through the official register. Tell family members what was recorded and why. Update the record after major life changes. Those three acts do more for a future family conversation than any general approval expressed in a survey.\n\nA register, in the end, is a message sent from a calm moment to a crisis. Systems honour that message when they make it easy to send, easy to change, certain to be found, and safe to trust. That is the standard by which opt-in, opt-out, and prompted choice should all be judged.\n\nThe final test is simple to state and demanding to meet. A citizen records a choice in minutes. Years later, in a hospital at night, that choice is found, honoured, and explained to a family with compassion. Organs reach waiting patients by fair rules, and the public can inspect the numbers that prove it. Any consent system that delivers that sequence deserves support, whatever its default is called.\n\nNone of these steps requires a country to copy another country's statute. They require it to know its own chain, measure its own leaks, and fund the unglamorous links where willingness is currently lost. That is achievable in opt-in, opt-out, and prompted-choice systems alike, and it is where the next transplants most reliably hide.\n\nJudged by that standard, the best consent system is not the one with the boldest statute. It is the one whose chain leaks least, whose families feel respected, whose waiting patients receive organs by rules they can inspect, and whose citizens keep recording choices because experience has taught them the record will be honoured in practice, at night, under pressure, and across every hospital in the country."
+    }
+  ],
+  "slug": "organ-donation-registers-consent-family-decisions-transplant-access",
+  "tables": [
+    {
+      "caption": "Table 1. Five links of the donation conversion chain and their leaks",
+      "rows": [
+        [
+          "Link",
+          "What must happen",
+          "Typical leak",
+          "Honest indicator"
+        ],
+        [
+          "Recorded choice",
+          "Wish known, current, and reversible",
+          "Inertia, hard exit, stale records",
+          "Recorded choices by age and community"
+        ],
+        [
+          "Identification",
+          "Potential donor referred by routine",
+          "Missed referral in intensive care",
+          "Referrals per potential donor"
+        ],
+        [
+          "Family conversation",
+          "Trained approach with time and privacy",
+          "Rushed or decoupled badly",
+          "Consent rate and refusal reasons"
+        ],
+        [
+          "Recovery and allocation",
+          "Organs assessed, matched, transplanted",
+          "Logistics and marginal-organ discard",
+          "Organs transplanted per donor"
+        ],
+        [
+          "Public trust",
+          "Voluntariness and equity protected",
+          "Scandal or perceived coercion",
+          "Registration and opt-out trends"
+        ]
+      ],
+      "source": "Author synthesis of the cited consent, coordination, and family-decision research"
+    },
+    {
+      "caption": "Table 2. Consent designs and what they demand",
+      "rows": [
+        [
+          "Design",
+          "Main strength",
+          "Main risk",
+          "Design duty"
+        ],
+        [
+          "Opt-in",
+          "Clear affirmative consent",
+          "Inertia leaves wishes unrecorded",
+          "Frequent prompts to register"
+        ],
+        [
+          "Prompted choice",
+          "Active decision without default",
+          "Misses people outside admin moments",
+          "Reach beyond licence renewal"
+        ],
+        [
+          "Soft opt-out",
+          "Captures latent willingness",
+          "Silent objection overridden",
+          "Awareness, easy exit, family role"
+        ],
+        [
+          "Hard opt-out",
+          "Maximum legal availability",
+          "Trust damage and backlash",
+          "Rarely justified in practice"
+        ]
+      ],
+      "source": "Author synthesis of the cited default and policy research"
+    }
+  ],
+  "title": "The register at midnight: organ donation registers, consent, family decisions and transplant access"
+}
