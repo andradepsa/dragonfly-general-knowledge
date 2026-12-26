@@ -1,12 +1,103 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "electric-kettle-fill-volume-overfilling-reboiling-household-energy",
+      "title": "Electric kettles, fill volume and reboiling: household energy in everyday use",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: This review explains how electric kettle fill volume, target temperature, and reboiling determine household energy use in everyday routines. Method: Monitored usage evidence, household behaviour research, safety standards, and transparent worked calculations were combined into a practical accounting framework. Results: Heating an unnecessary half litre of water to boiling costs about fifty watt-hours before losses, and four such boils a day waste roughly eighty kilowatt-hours a year. Lower target temperatures and fewer forgotten reboils add smaller but dependable savings, while clear cup markings and feedback make efficient filling easier. Evidence also shows that shorter boils trim coincident peak demand, because a high-power kettle then draws electricity for less time. Conclusion: Therefore, measuring water for the cup, choosing the lowest suitable temperature, pouring promptly, and maintaining the kettle form a fair no-cost routine. The contribution is a new framework linking the litre in the jug to the kilowatt-hour on the bill, separating power from energy and physical saving from money saving.",
+      "keywords": [
+        "electric kettle",
+        "fill volume",
+        "overfilling",
+        "household energy",
+        "reboiling"
+      ],
+      "code": "jOoNln9DeVhQ"
+    },
+    {
+      "slug": "escalator-capacity-step-occupancy-entry-headway-standing-safety",
+      "title": "Escalators: step occupancy, entry headway, standing rules and passenger safety",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: This review explains how step occupancy, entry headway, walking behaviour, and safety rules determine real escalator capacity in stations and public buildings. Method: Field capacity studies, pedestrian modelling, injury epidemiology, human-factors research, safety standards, and worked calculations were combined into a practical framework. Results: Practical throughput falls far below theoretical capacity, because passengers board singly, keep personal space, and hesitate at landings. Standing on both sides raises throughput under congestion, while higher speed gains little capacity and adds fall risk. Evidence also shows that falls at boarding and alighting dominate injuries, especially among older adults. Conclusion: Therefore, clear landings, demand-responsive standing guidance, held handrails, and rigorous maintenance give operators a dependable peak-hour routine. The contribution is a new framework discounting theoretical capacity by effective occupancy and entry headway, separating machine supply from human boarding. Width, maintenance, and visible lift alternatives complete the account, because an escalator-only route is never an accessible route for every passenger in daily public life.",
+      "keywords": [
+        "escalator capacity",
+        "step occupancy",
+        "entry headway",
+        "standing rules",
+        "passenger safety"
+      ],
+      "code": "roQUmFAWA2tZ"
+    },
+    {
+      "slug": "household-dishwasher-eco-programme-load-fullness-water-energy-hygiene",
+      "title": "Household dishwashers: eco programmes, load fullness, water, energy and hygiene",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T19:40:00Z",
+      "published_long": "26 December 2026, 19:40 UTC (GMT)",
+      "abstract": "Objective: This review explains how programme choice, load fullness, pre-rinsing, detergent dose, and maintenance determine household dishwasher water and energy use. Method: Consumer behaviour studies, life-cycle assessment, hygiene testing, ecodesign regulation, and worked calculations per place setting were combined into a practical framework. Results: A quarter-full eco cycle triples cost per place setting, while the eco programme saves roughly thirty percent against a normal programme. Pre-rinsing for two minutes can use more water than the machine itself, and short cool cycles show weaker hygiene performance in laboratory testing. Evidence also shows that correct water softening, filter cleaning, and careful loading protect cleaning performance without hotter programmes. Conclusion: Therefore, scraping plates, loading fully, choosing eco by default, and maintaining the machine give households a dependable weekly dishwashing routine. The contribution is a new framework pricing dishwashing per setting actually washed, separating machine potential from household practice. Full load, scraped plates, and a maintained machine keep the original bargain intact for ordinary households every week.",
+      "keywords": [
+        "household dishwasher",
+        "eco programme",
+        "load fullness",
+        "water use",
+        "dishwasher hygiene"
+      ],
+      "code": "jYmCWtOhUuSm"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "general-knowledge-climate-education-community-workshops-evidence-and-practice-270.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-climate-education-community-workshops-evidence-and-practice-270 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-health-education-vocational-training-evidence-and-practice-271.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-health-education-vocational-training-evidence-and-practice-271 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-rights-housing-science-fairs-evidence-and-practice-268.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' title 'Economy and Science in Distance Learning: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'practice', 'science']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-rights-housing-science-fairs-evidence-and-practice-268 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' title 'Economy and Science in Distance Learning: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'practice', 'science']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-economy-science-distance-learning-evidence-and-practice-3' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 271738,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-jOoNln9DeVhQ",
+    "Dragonfly-roQUmFAWA2tZ",
+    "Dragonfly-jYmCWtOhUuSm"
+  ]
 }
