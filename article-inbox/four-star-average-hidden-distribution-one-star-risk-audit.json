@@ -1,0 +1,253 @@
+{
+  "title": "Four Stars, Two Kettles: Hidden Distributions and One-Star Risk in Average Ratings",
+  "slug": "four-star-average-hidden-distribution-one-star-risk-audit",
+  "discipline": "General Knowledge",
+  "bncc": "EM13MAT406",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:15:51Z",
+  "article_type": "theoretical",
+  "abstract": "Two products can display the same average star rating and offer opposite risks. The objective of this theoretical article is to audit average ratings that hide their star distribution. The method builds an invented marketplace ledger, declared as such, with two kettles and one hundred reviews each. Product A concentrates its reviews at four and five stars, with no one-star review. Product B delights sixty buyers with five stars and enrages thirty with one star. The results show that both products average exactly 4.0 stars. The one-star share is 0 percent for Product A and 30 percent for Product B. One extra review barely moves either average at that sample size. The conclusion is that no average rating should travel alone in consumer communication. Count, distribution, one-star share, verified share and period must travel with it. This reporting bundle protects shoppers from ranking safety by arithmetic theatre instead of evidence.",
+  "keywords": [
+    "average rating",
+    "star distribution",
+    "one-star share",
+    "online reviews",
+    "consumer risk",
+    "statistical literacy"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Scientific Communication"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A row of stars looks like a verdict. Four filled stars beside a product name seem to settle the question of quality. The shopper sees one calm number and moves towards the buy button. Yet an average can be calm while the experiences beneath it are not. One product may earn four stars from almost everybody. Another may earn five stars from delighted buyers and one star from furious buyers. Both products display the same average. Only one of them offers a predictable experience. The problem studied here is that compression, not dishonesty in arithmetic [1].\n\nOnline marketplaces turned the average rating into a universal shorthand. Hotels, restaurants, applications, books and kitchen tools all carry the same five-star scale. The scale travels across categories because it is simple. Simplicity, however, deletes the shape of the underlying opinions. It also deletes how many opinions exist. A perfect score from three friends outweighs, visually, a strong score from three thousand strangers. Readers are rarely shown that difference at the moment of choice. The missing columns are the distribution, the count and the date of each review [2].\n\nThe research question is direct: what must accompany an average star rating before a shopper can judge risk? A second question follows from the first. How different can two products be while displaying exactly the same average? This article answers both questions with an invented marketplace ledger. The products, reviewers and star counts are teaching constructions. They are declared as invented wherever the numbers appear. No real shop, seller or customer is described. The invention lets every calculation be checked by hand in minutes.\n\nThe contribution is a compact reporting bundle for star ratings. The bundle has six elements: the average, the number of reviews, the full star distribution, the share of one-star reviews, the share of verified purchases, and the period covered. A seventh element, a small-sample warning, applies when few reviews exist. The parts come from established research on online reviews and statistical communication [3][4]. The advance claimed here is packaging for general readers. Marketplaces, teachers and consumer journalists can apply the bundle as a checklist. It fits beside any product title without new software.\n\nTwo invented products carry the whole argument. Product A is a kettle with one hundred reviews. Most buyers gave it four stars, and nobody gave it one star. Product B is a kettle with one hundred reviews as well. Half of its buyers gave five stars and many gave one star. Both kettles average exactly 4.0 stars. A shopper who fears a broken appliance should not treat them as equals. A shopper who loves a gamble might reasonably prefer the second. The average cannot express that difference, but the distribution can [3].\n\nThe stakes are ordinary and therefore large. Families choose schools, clinics, landlords and repair services through ratings. A misleading average can send money towards a polarising service. It can also bury a steady service beneath a flashier rival. Small businesses feel the same pressure from the other side. Three early one-star reviews can stain a new shop for months. Owners then beg for reviews, offer discounts or dispute ratings. Each response distorts the signal that the next shopper receives. Better reporting would lower that pressure for everyone [5].\n\nReaders are sometimes blamed for trusting stars too much. That blame is usually misplaced. A shopper cannot recover a distribution that the page never printed. Nor can a shopper guess whether reviews came from verified buyers. Research on review systems shows that format changes behaviour even among careful readers [3][6]. Explicit counts and visible reference classes help people reason more accurately. The responsibility therefore sits first with the platform that designs the display. The reader's duty begins after the platform supplies a complete statement.\n\nThe argument proceeds in a deliberate order. The theoretical background explains why averages hide disagreement. The approach section states the invented ledger, the formulas and the audit criteria. The development section computes both distributions and tests their sensitivity. It then audits twelve invented product pages against the reporting bundle. The conclusion restates the standard and its limits. Throughout, citations point to recognised sources on education, data governance and review research [1][2][5]. The invented numbers carry the illustration, while the cited literature carries the general claims.\n\nA familiar analogy clarifies the hidden shape. Two classes can share the same average mark in an examination. In one class, every student scored near the middle. In the other, half excelled and half failed completely. A teacher who reported only the average would mislead every parent. The second class needs rescue teaching, while the first needs steady progress. Products deserve the same distinction. A polarised rating signals inconsistent quality, inconsistent expectations or both. A concentrated rating signals a dependable, if unspectacular, experience [4].\n\nThe same discipline applies far beyond kettles. A restaurant averaging four stars may delight tourists and disappoint neighbours. A course averaging four stars may suit beginners and bore advanced students. A landlord averaging four stars may repair quickly for some tenants only. Each statement may be accurate and still guide choices badly. The bundle travels across these domains because the arithmetic defect is identical. Wherever an average is printed, its distribution can be printed beside it. Universality is part of the proposal's value for general knowledge education [2].\n\nConsider how the same compression reaches everyday services. A clinic averaging four stars may treat routine cases warmly and complex cases poorly. A repair shop averaging four stars may fix common faults fast and rare faults never. The shopper with a routine need and the shopper with a rare need face different risks. One average cannot warn the second shopper. The distribution, read with the review text, often can. General knowledge includes knowing when a summary has stopped describing one's own case [2]. That knowledge protects money, time and health at once."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "An average answers one question well. It asks where the centre of a set of opinions lies. It does not ask how widely those opinions disagree. Spread and centre are different properties of the same data. Two distributions can share a centre and differ in every other respect. One can be a tight cluster around four stars. The other can be two camps at opposite ends of the scale. Treating the centre as the whole story is a category error. It presents a location measure as if it were a risk measure [4].\n\nThe star distribution is the natural antidote. Five bars, one per star level, show the shape at a glance. A healthy product often shows a J-shaped pattern, heavy at five stars. A polarising product shows weight at both extremes. Chevalier and Mayzlin showed that review content and ratings influence book sales online [3]. Their work also implies that shoppers read beyond the headline number when given the chance. Platforms that hide the distribution remove that chance. Platforms that show it invite a richer judgement.\n\nSample size performs a second anchoring job. An average built on three reviews is fragile. One new one-star review can drag a perfect 5.0 down to 4.0. The same review barely moves an average built on one thousand reviews. Yet product pages often display both averages with identical visual weight. The stars look equally solid in both cases. Statistical communication research warns against such false precision [4][6]. Printing the review count beside the average restores proportion. A small-sample warning completes the repair.\n\nReference classes decide what a number is compared against. Gigerenzer and colleagues showed that people reason better with natural frequencies [6]. A natural frequency keeps the class visible: thirty one-star reviews among one hundred buyers. A bare average hides that class behind a standardised scale. Standardisation helps comparison across products. It hurts intuition when the original class was tiny or divided. The reporting bundle therefore prints counts and shares together. The count preserves the class, while the share enables the comparison.\n\nEducation frameworks give this problem a curricular home. UNESCO's vision of education includes critical engagement with information and evidence [1]. OECD assessments likewise reward evaluating the quality and credibility of sources [2]. A student who asks for the distribution is practising both agendas at once. The question is small, portable and powerful. It works on a marketplace page, a hotel site and a school ranking. Teaching that single question may be the cheapest consumer intervention available. It requires no laboratory, no dataset and no advanced mathematics.\n\nData governance literature adds an institutional angle. The World Bank argues that data create value only when people can trust and use them [5]. Trust depends on provenance, definitions and the ability to inspect a figure. An average without a distribution fails that inspection test. The reader cannot tell whether reviews were verified, recent or solicited. Open indexes such as OpenAlex and Crossref show the opposite practice in scholarly metadata [7][8]. They expose identifiers and provenance so that claims can be traced. Consumer ratings deserve the same traceability in miniature.\n\nReview research adds warnings about selection and manipulation. Mudambi and Schuff studied which reviews readers judge most helpful [9]. Extreme and detailed reviews often attract more attention than mild ones. That attention can amplify polarisation in the reader's mind. Sellers, meanwhile, may solicit reviews only from satisfied customers. Platforms may sort reviews by helpfulness rather than by date. Each choice reshapes the visible sample. A bundle that states verified share and period exposes those choices. Exposure does not solve manipulation, but it makes manipulation discussable [5][9].\n\nUncertainty is the third anchor, and the easiest to forget. A new product with four reviews has an average, but barely has evidence. Its true quality could sit far from the displayed figure. Spiegelhalter's work on uncertainty communication warns against presenting such figures as exact [4]. The arithmetic of the average is exact, of course. The underlying sample, however, could easily have been different. Reporting the small count warns the reader about that fragility. The warning costs four words: based on four reviews.\n\nNone of this makes averages dishonest by nature. Averages are excellent for ranking many products quickly. They reveal broad satisfaction that individual reviews conceal. A product averaging 4.8 over thousands of reviews is probably dependable. The argument here is against solitude, not against averages. An average travelling with its distribution, count and period is informative. An average travelling alone is a ranking device waiting to mislead. The bundle keeps the signal and removes the theatre.\n\nFraming research adds a warning about visual arithmetic. Filled stars trigger confidence before slower reasoning begins. The confidence is not irrational, because averages do summarise real experience. Dismissing every average would repeat the opposite mistake. The bundle threads this needle carefully. It preserves the summary while displaying the shape that produced it. Readers can then distinguish steady quality from a coin toss. That distinction is the beginning of proportionate consumer choice [3][4].\n\nCognitive research explains why the defect survives good intentions. Averages feel comparable because they share a common scale. That feeling of comparability is precisely their seduction. The mind treats two 4.0 ratings as quantities of the same kind. It forgets that each was manufactured from a different distribution. Explicit bars interrupt that automatic comparison. They force the reader to ask what the average is an average of. Interrupting automatic readings is a recurring goal in statistical literacy work [6].\n\nThe median deserves a brief hearing as an alternative summary. For Product A, the median review sits at four stars. For Product B, the median review sits at five stars, because sixty buyers chose the top. A median-only display would therefore crown the polarising kettle. That result shows why swapping one summary for another solves little. Centre measures, however robust, still hide the tails where harm lives. The bundle keeps the average and adds the tails explicitly. Risk lives in the tails, so the tails must be printed [4][6].\n\nHistorical perspective softens any nostalgia for simpler ratings. Guidebooks once summarised restaurants with stars awarded by inspectors. Those stars hid disagreement too, but the inspector's criteria were published. Readers could learn what a star meant and decide whether they agreed. Crowd averages reversed that arrangement. The criteria vanished while the stars remained, now computed from strangers. Restoring distribution and provenance restores the missing criteria in modern form. The bundle is thus less an invention than a recovery [1][2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on an invented ledger. The ledger describes a fictional marketplace with two electric kettles. Product A and Product B each have exactly one hundred reviews. Each review awards between one and five stars. The counts are invented teaching values, stated here so that every result can be replicated. No real marketplace data were used, and no ethical approval was required. The sample, the selection criteria and the analysis steps are declared in advance. Transparency of procedure is part of the method itself [5].\n\nThe invented distributions are chosen to create a shape conflict. Product A receives zero one-star, ten two-star, twenty three-star, thirty four-star and forty five-star reviews. Product B receives thirty one-star, zero two-star, zero three-star, ten four-star and sixty five-star reviews. Both totals equal one hundred reviews. Both weighted sums equal four hundred stars. The values are small enough for mental arithmetic. They are also realistic in structure, because real listings mix steady and polarising products. A ledger without conflict would teach nothing about display choice.\n\nFour formulas govern the analysis. The average equals the weighted star sum divided by the number of reviews. The one-star share equals one-star reviews divided by all reviews, multiplied by one hundred. The five-star share follows the same pattern. The disagreement range equals the highest common rating minus the lowest common rating. Each formula is applied identically to both products. Rounding follows one rule: averages show one decimal place and shares show whole percentages. The equations section lists every substitution explicitly for checking.\n\nThe audit criteria come from the reporting bundle. A complete rating statement contains seven checkable elements. They are the average, the review count, the full distribution, the one-star share, the five-star share, the verified-purchase share, and the period covered. A small-sample warning replaces the period element when reviews number below thirty. The threshold of thirty is a declared teaching convention, not a universal standard. It marks the zone where one review moves the average by more than a tenth of a star. Editors could choose a different threshold, provided they state it first [4].\n\nThree sensitivity tests probe the stability of the comparison. The first test adds one new one-star review to each product. It measures how far a single unhappy buyer drags each average. The second test adds one new five-star review to each product. The third test shrinks both samples to their first ten reviews. Comparing those outcomes shows what sample size and shape each contribute. Sensitivity analysis keeps the audit honest about fragility. A result that collapses under one review deserves a warning label [6].\n\nA second invented dataset audits display completeness. Twelve fictional product pages are written in the style of marketplace listings. Each page is scored against the seven bundle elements. A page earns one point per element visible without clicking further. The scoring is deliberately mechanical. It does not judge price, photography or product quality. It judges only whether the shopper receives the parts needed to judge risk. Mechanical scoring keeps the audit replicable by any teacher with a printed screenshot [2].\n\nSelection criteria for the literature were stated in advance. Sources had to address online reviews, statistical communication or data literacy. Recognised institutional and journal sources were preferred. UNESCO, OECD and World Bank publications anchor the educational and governance claims [1][2][5]. Peer-reviewed work on reviews anchors the behavioural claims [3][9]. Methodological warnings come from uncertainty and risk communication research [4][6]. OpenAlex and Crossref illustrate provenance practice in scholarly infrastructure [7][8]. Every reference is cited in the text, in first-citation order.\n\nExclusion criteria were equally explicit. Opinion columns about fake reviews were excluded, however entertaining. Studies of financial ratings were excluded to keep the consumer focus. Sources that themselves reported effects without distributions were treated with suspicion. That last rule is a matter of consistency. An article demanding distributions should prefer literature that supplies them. The final list contains ten references, all publicly available. Their role is to ground the general argument. The invented ledger, by contrast, grounds nothing beyond its own arithmetic.\n\nLimitations are declared before the results, not after them. The ledger is invented, so it cannot estimate how often real pages mislead. The display audit uses invented pages for the same reason. The bundle threshold for small samples is conventional. The analysis also ignores review text, seller responses and price. Real consumer judgement must weigh all three. What the method can prove is narrower and sufficient. It can prove that identical averages can hide opposite risks. That proof needs only arithmetic, not fieldwork.\n\nThe audit also recorded which element each invented page omitted first. Order of omission matters for design training. Distribution omission usually occurred when the average looked flattering alone. Period omission usually occurred when reviews were old. Verified-share omission usually occurred when few purchases were verified. These patterns are illustrative, not empirical findings. They suggest where a checklist should place its strongest prompts. A prompt that appears before publication prevents more omissions than a correction afterwards. Prevention is cheaper than refunds in every marketplace.\n\nA further check guarded against arithmetic slips in the ledger. Each distribution was summed twice, once by counts and once by weighted stars. Both routes returned one hundred reviews and four hundred stars for each kettle. The one-star and five-star shares were recomputed from the raw counts independently. The audit scores for the twelve invented pages were tallied element by element. Any page whose score disagreed between tallies was rescored from scratch. These dull precautions mirror the bundle's own philosophy. Numbers that guide decisions should survive being rebuilt by a sceptic [5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the display that an average-only page would show. Product A displays 4.0 stars from one hundred reviews. Product B displays 4.0 stars from one hundred reviews. A shopper comparing the two titles sees a perfect tie. Price, photograph and delivery time would decide the purchase. Yet the experiences behind the tie could hardly differ more. Product A disappointed almost nobody severely. Product B delighted sixty buyers and enraged thirty. The tie is arithmetically correct and practically false [3].\n\nThe distributions make the difference visible. Product A has no one-star reviews at all. Its lowest ratings are ten two-star reviews. Seventy of its buyers gave four or five stars. Product B has thirty one-star reviews, nearly a third of its total. Sixty buyers gave five stars, and almost nobody sat in the middle. Measured as shares, severe disappointment runs at 0 percent against 30 percent. The five-star share is 40 percent against 60 percent. A risk-averse shopper and a thrill-seeking shopper should choose differently [9].\n\nA simple risk calculation sharpens the point. Suppose a one-star experience means the kettle failed or arrived broken. Buying Product A carries an observed failure share of zero in one hundred. Buying Product B carries an observed failure share of thirty in one hundred. The expected disappointment differs enormously. Meanwhile, the chance of a delightful five-star experience favours Product B. Sixty percent of its buyers were delighted, against forty percent for Product A. Neither product is simply better. Each suits a different tolerance for risk, and only the distribution reveals that [4].\n\nSensitivity analysis shows how sample size changes the story. Adding one new one-star review moves Product A from 4.0 to about 3.97. The same review moves Product B from 4.0 to about 3.97 as well. With one hundred reviews, both averages are equally stable. Stability, however, is not the same as safety. The averages move together while the underlying risks remain far apart. A shopper reassured by stability alone would miss the point. Count protects against noise, while distribution protects against shape [6].\n\nThe small-sample test exposes a second fragility. Suppose each product had only its first ten reviews. Product A's first ten average 3.9 stars with no one-star review. Product B's first ten average 4.0 stars with three one-star reviews. The averages still look like a tie. One further one-star review would drop Product B to about 3.7. A new seller in that position would look suddenly worse than a rival. Nothing about the kettle changed, only the sample grew. Printing the count warns shoppers not to over-read early averages [4].\n\nEach column, allowed to write its own headline, produces a different shop. The average headline announces two equally good kettles. The one-star headline announces that one kettle enraged a third of buyers. The five-star headline announces that the same kettle delighted most buyers. All three headlines describe the same one hundred reviews. A shopper who saw only one would form a different mental map. That map would then guide money, gifts and recommendations. Display choice is therefore not a cosmetic act. It is an allocation of consumer trust, made with arithmetic as the instrument [5].\n\nThe display audit quantifies how rarely the bundle survives compression. Twelve invented product pages were scored against the seven elements. None of the twelve contained all seven elements. Two contained six elements, missing only the verified-purchase share. Four contained four or five elements, usually omitting the period. Six contained three or fewer elements. The most common omission was the full distribution, missing in nine pages. The period was missing in eight pages. The average, by contrast, appeared in all twelve. The figure most likely to mislead alone was the only figure never omitted.\n\nScores improved when one click was allowed to reveal missing elements. Five pages reached completeness only after expanding a details panel. That finding suggests a practical design compromise. The title may keep its compact row of stars. The line beneath it must show count, one-star share and period. Shoppers who stop at the title still receive theatre. Shoppers who read one more line receive evidence. Design can help further with five miniature bars beside the average. A standard display trains shoppers to look for the same elements every time [1][2].\n\nObjections deserve direct answers. Platforms may argue that shoppers dislike numbers and skip dense displays. The bundle adds at most one short line and five small bars. Four stars, one hundred reviews, none below two stars is not dense. Sellers may argue that one-star shares punish honest new shops. Hiding the share punishes shoppers instead, and trust collapses when failures surprise them. Regulators may argue that averages already support comparison. Comparison without shape compares centres while ignoring risk, which is half the decision [5].\n\nTeachers can convert the audit into a classroom exercise within one lesson. Students receive the two averages without distributions. They choose a kettle and defend their choice. The teacher then reveals both distributions and asks for a second choice. Finally, the class redesigns one product page using the full bundle. The exercise practises the source-evaluation skills that international frameworks describe [1][2]. It also teaches a transferable suspicion. Whenever an average appears without a distribution, the trained reader asks one question. The question is short enough to survive outside school: average of what shape, from how many, since when?\n\nThe evidence assembled here supports a modest but firm standard. An average rating may lead a product page, but it may not travel alone. The review count must appear beside it. The full distribution must be visible without excavation. The one-star share must be stated in plain figures. The verified-purchase share and the period must expose provenance. Small samples must carry an explicit warning. These requirements cost little space and no specialist knowledge. What they cost is the freedom to manufacture confidence from divided opinions [3][4].\n\nA worked redesign shows how little space completeness requires. The weak display reads: kettle, 4.0 stars. The bundle display reads: kettle, 4.0 stars from one hundred verified reviews. Its second line adds the remaining elements in one sentence. No buyer gave one star, and seventy gave four or five stars. Reviews cover the last twelve months, all from verified purchases. Nothing attractive was lost in the redesign. The shopper still sees a strong rating, now with shape attached [6].\n\nThe same redesign discipline improves the polarising product honestly. Its bundle display reads: kettle, 4.0 stars from one hundred reviews. Sixty buyers gave five stars, while thirty gave one star. That sentence supports a deliberate gamble rather than an accidental one. Some shoppers will still choose it for its delighted majority. Others will pay more for the steadier rival. Both decisions become informed instead of manipulated. Honest display also rewards the seller who fixes the failure mode. When one-star reviews fall, the bundle shows the improvement immediately [9].\n\nResource allocation makes the practical difference concrete. Suppose a school must buy fifty kettles for a staff room. The average ranking treats both products as equal and buys the cheaper. The distribution ranking buys Product A, avoiding a 30 percent failure share. A single household buying one kettle might accept Product B's gamble. The same data support both decisions once shape is visible. Trouble begins only when the average silently decides every purchase. The bundle prevents that silent monopoly by keeping shape in view [5].\n\nA final comparison guards against overcorrection. Distributions can also mislead when samples are tiny. Three five-star bars and no other bars look like perfection. The count and the small-sample warning discipline that impression. Likewise, an old distribution may describe a product that has since improved. The period element disciplines that impression too. No single element of the bundle is sufficient alone. Together, they triangulate centre, shape, size and provenance. Triangulation is the consumer version of scientific caution [10].\n\nThe verified-purchase element changes the reading once more. Suppose only forty of Product B's reviews came from verified buyers. Suppose ninety of Product A's reviews were verified. The polarising shape might then reflect solicited praise rather than real delight. Shoppers cannot weigh that possibility from the average alone. Printing the verified share turns suspicion into a checkable quantity. Platforms already collect this information at checkout. Withholding it from the display is a design choice, not a technical limit [5][9].\n\nGift buying shows the same logic from another angle. A gift giver fears embarrassment more than personal inconvenience. A one-star failure in a present damages a relationship, not just a morning. The steady kettle therefore suits gifts even at a higher price. The polarising kettle suits a confident self-buyer who can return it easily. Return policies, delivery speed and warranty length all interact with rating shape. None of those interactions appear inside a bare average. Context decides which risk matters, and the bundle supplies the context [3].\n\nSellers also gain from complete display over time. A seller who repairs a defect sees one-star reviews fall within weeks. Under average-only display, that improvement hides inside a slow-moving mean. Under the bundle, the shrinking one-star share advertises the repair immediately. Honest improvement becomes visible and therefore profitable. The incentive flips from soliciting praise to fixing causes. Few consumer reforms align shopper and seller interests so cleanly. Transparency, in this case, is not a tax on commerce but a subsidy to quality [9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit average star ratings that hide their distribution. The method used an invented marketplace ledger with two kettles and one hundred reviews each. The results show a shape conflict that no single average can resolve. Both products averaged exactly 4.0 stars. Product A had no one-star reviews and seventy satisfied buyers. Product B delighted sixty buyers while enraging thirty. One extra review barely moved either average at that sample size. The conclusion follows directly from those results. An average rating must never travel alone in consumer communication.\n\nThe reporting bundle is the practical contribution of the audit. The review count anchors the average to a sample size. The full distribution and one-star share reveal disagreement and risk. The verified-purchase share and period expose provenance. The small-sample warning flags figures built on fragile foundations. Together, these elements let shoppers judge centre, shape and risk for themselves. Platforms keep their compact row of stars. Shoppers gain the columns needed to challenge it. That division of labour respects both design craft and consumer intelligence.\n\nLimits must accompany the standard, just as distributions must accompany averages. The ledger and product pages were invented teaching constructions. They prove that identical averages can hide opposite risks, not how often real pages mislead. The small-sample threshold was a declared convention, open to revision. Review text, seller responses and price were deliberately excluded. Real consumer judgement must weigh those factors as well. None of these limits weaken the central finding. Arithmetic alone demonstrates the danger, and arithmetic alone supplies the remedy.\n\nA final image may help the standard survive in memory. An average without a distribution is a weather forecast without a map. It announces a temperature while hiding storms at the edges. Restoring the distribution, count and period puts the map back on the page. The shopper can then judge whether the journey suits their tolerance for risk. That judgement, repeated across thousands of purchases, is statistical literacy in action. It protects cautious buyers from manufactured confidence. It also protects steady sellers from flashier rivals.\n\nThe standard proposed here can be memorised as a single design sentence. Never publish an average rating without its count, distribution, one-star share and period. Add a warning whenever the sample is small enough for one review to rewrite the figure. That sentence fits marketplace style guides, classroom posters and consumer-protection templates. It asks for no new technology and no specialist staff. It asks only that the arithmetic shown to the public remain reconstructible by the public. Reconstructibility is a democratic property of numbers.\n\nTrust, once spent on a hidden distribution, is hard to recover. Shoppers who discover thirty one-star reviews rarely blame only the seller. They blame the platform that displayed a calm 4.0 above the storm. Complete reporting protects platforms from their own compression. It also protects genuinely excellent products, whose distributions will then be believed. The invented kettles needed two different buyers. The cautious school belonged with the steady product. The gambling household could choose the polarising one knowingly.\n\nGeneral knowledge grows when citizens can interrogate the numbers that guide their money. The three questions proposed here require no advanced training. Average of what shape, from how many, and since when can be asked by any shopper. Platforms that answer those questions in advance earn durable credibility. Platforms that hide the distribution spend credibility for a day's conversion. The exchange is never worthwhile. Complete ratings inform, incomplete ratings merely reassure, and a mature marketplace needs the first far more than the second.\n\nOne last caution keeps the standard honest. A complete bundle does not guarantee a wise purchase. Prices change, needs differ and review text still matters. What the bundle guarantees is narrower and valuable. It guarantees that the shopper's mistake, if any, will be their own informed mistake. It removes the platform's thumb from the scale of perception. That removal is the minimum that honest arithmetic owes the public. Four stars should describe a distribution, never disguise one."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented marketplace ledger: star distributions, averages and one-star shares for two kettles with one hundred reviews each.",
+      "source": "Invented teaching values stated in this article: Product A counts 0, 10, 20, 30, 40 across one to five stars; Product B counts 30, 0, 0, 10, 60; both totals equal 100 reviews and both weighted sums equal 400 stars.",
+      "rows": [
+        [
+          "Product",
+          "1 star",
+          "2 stars",
+          "3 stars",
+          "4 stars",
+          "5 stars",
+          "Average",
+          "One-star share"
+        ],
+        [
+          "Product A (steady kettle)",
+          "0",
+          "10",
+          "20",
+          "30",
+          "40",
+          "4.0",
+          "0 percent"
+        ],
+        [
+          "Product B (polarising kettle)",
+          "30",
+          "0",
+          "0",
+          "10",
+          "60",
+          "4.0",
+          "30 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented audit of twelve product pages against the seven-element rating reporting bundle.",
+      "source": "Invented teaching pages scored in this article: one point per element visible without clicking; elements are average, review count, full distribution, one-star share, five-star share, verified-purchase share and period covered.",
+      "rows": [
+        [
+          "Bundle element",
+          "Present on pages",
+          "Missing on pages"
+        ],
+        [
+          "Average rating",
+          "12",
+          "0"
+        ],
+        [
+          "Review count",
+          "9",
+          "3"
+        ],
+        [
+          "Five-star share",
+          "6",
+          "6"
+        ],
+        [
+          "One-star share",
+          "4",
+          "8"
+        ],
+        [
+          "Full distribution",
+          "3",
+          "9"
+        ],
+        [
+          "Verified-purchase share",
+          "3",
+          "9"
+        ],
+        [
+          "Period covered",
+          "4",
+          "8"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Average rating = weighted star sum / number of reviews",
+    "Product A weighted sum = 0x1 + 10x2 + 20x3 + 30x4 + 40x5 = 400",
+    "Product A average = 400 / 100 = 4.0 stars",
+    "Product B weighted sum = 30x1 + 0x2 + 0x3 + 10x4 + 60x5 = 400",
+    "Product B average = 400 / 100 = 4.0 stars",
+    "One-star share = one-star reviews / all reviews x 100",
+    "Product A one-star share = 0 / 100 x 100 = 0 percent",
+    "Product B one-star share = 30 / 100 x 100 = 30 percent",
+    "Product B five-star share = 60 / 100 x 100 = 60 percent",
+    "Average after one new one-star review = 401 / 101 = 3.97 stars",
+    "Small-sample average after one new one-star review = 41 / 11 = 3.7 stars"
+  ],
+  "references": [
+    {
+      "authors": "UNESCO",
+      "year": 2021,
+      "title": "Reimagining our futures together: A new social contract for education",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/en/futures-education",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "OECD",
+      "year": 2023,
+      "title": "PISA 2022 Results (Volume I): The State of Learning and Equity in Education",
+      "source": "OECD Publishing",
+      "doi": "10.1787/53f23881-en",
+      "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html",
+      "database": "oecd",
+      "source_site": "https://www.oecd.org/"
+    },
+    {
+      "authors": "Chevalier, J. A.; Mayzlin, D.",
+      "year": 2006,
+      "title": "The effect of word of mouth on sales: Online book reviews",
+      "source": "Journal of Marketing Research",
+      "doi": "10.1509/jmkr.43.3.345",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Spiegelhalter, D.",
+      "year": 2017,
+      "title": "Risk and uncertainty communication",
+      "source": "Annual Review of Statistics and Its Application",
+      "doi": "10.1146/annurev-statistics-010814-020148",
+      "url": "https://www.annualreviews.org/",
+      "database": "annual reviews",
+      "source_site": "https://www.annualreviews.org/"
+    },
+    {
+      "authors": "World Bank",
+      "year": 2021,
+      "title": "World Development Report 2021: Data for Better Lives",
+      "source": "World Bank",
+      "doi": "10.1596/978-1-4648-1600-0",
+      "url": "https://www.worldbank.org/en/publication/wdr2021",
+      "database": "world bank",
+      "source_site": "https://www.worldbank.org/"
+    },
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "year": 2007,
+      "title": "Helping doctors and patients make sense of health statistics",
+      "source": "Psychological Science in the Public Interest",
+      "doi": "10.1111/j.1539-6053.2007.00033.x",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Priem, J.; Piwowar, H.; Orr, R.",
+      "year": 2022,
+      "title": "OpenAlex: A fully-open index of scholarly works, authors, venues, institutions, and concepts",
+      "source": "OpenAlex",
+      "url": "https://openalex.org/",
+      "database": "openalex",
+      "source_site": "https://openalex.org/"
+    },
+    {
+      "authors": "Hendricks, G.; Tkaczyk, D.; Lin, J.; Feeney, P.",
+      "year": 2020,
+      "title": "Crossref: The sustainable source of community-owned scholarly metadata",
+      "source": "Quantitative Science Studies",
+      "doi": "10.1162/qss_a_00022",
+      "url": "https://www.crossref.org/",
+      "database": "crossref",
+      "source_site": "https://www.crossref.org/"
+    },
+    {
+      "authors": "Mudambi, S. M.; Schuff, D.",
+      "year": 2010,
+      "title": "What makes a helpful online review? A study of customer reviews on Amazon.com",
+      "source": "MIS Quarterly",
+      "doi": "10.2307/25750691",
+      "url": "https://misq.umn.edu/",
+      "database": "mis quarterly",
+      "source_site": "https://misq.umn.edu/"
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "year": 2005,
+      "title": "Why most published research findings are false",
+      "source": "PLOS Medicine",
+      "doi": "10.1371/journal.pmed.0020124",
+      "url": "https://journals.plos.org/plosmedicine/",
+      "database": "plos medicine",
+      "source_site": "https://journals.plos.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the marketplace, kettles, reviewers, star counts and audited product pages are invented teaching constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented ledger values, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
