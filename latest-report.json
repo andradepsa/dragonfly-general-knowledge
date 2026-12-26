@@ -1,103 +1,21 @@
 {
-  "approved": [
-    {
-      "slug": "public-defibrillators-aed-placement-registration-readiness-chain",
-      "title": "The cabinet is not the rescue: public defibrillators, registration, readiness and the chain of survival",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:19:16Z",
-      "published_long": "26 December 2026, 13:19 UTC (GMT)",
-      "abstract": "Objective: to explain why a public-access defibrillator on a wall saves lives only as part of a chain that includes recognition of cardiac arrest, an emergency call, chest compressions, a maintained device, a known location, and a bystander willing to fetch and use it. Method: this review follows that chain from collapse to shock, comparing resuscitation guidelines and outcome studies with the practical work of placement, registration, signage, battery and pad checks, and dispatcher guidance. Results: the evidence shows that early defibrillation strongly improves survival when the rhythm is shockable, but devices that are locked away, unregistered, expired, or unknown to dispatchers contribute little. Conclusion: communities should therefore count ready devices in the right places at the right hours, not cabinets purchased, and should audit readiness, access, and awareness as carefully as they celebrate installation. The contribution is a practical framework that extends the chain of survival into placement, registration, guardianship, and audit, so that a cabinet on a wall becomes a ready device a dispatcher can send a caller to with confidence in any hour.",
-      "keywords": [
-        "public-access defibrillation",
-        "automated external defibrillator",
-        "cardiac arrest",
-        "bystander response",
-        "AED registry",
-        "chain of survival"
-      ],
-      "code": "XACO6HZ0OSEP"
-    },
-    {
-      "slug": "public-playground-inspection-surfacing-maintenance-child-safety",
-      "title": "Climb, fall, try again: playground inspection, surfacing and maintenance",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:11:23Z",
-      "published_long": "26 December 2026, 13:11 UTC (GMT)",
-      "abstract": "Objective: to explain how inspection and maintenance keep public playgrounds challenging without leaving hidden hazards for children to discover. Method: this review synthesises injury studies on surfacing and equipment height, playground handbooks and standards, and maintenance practice, following falls, entrapment, moving parts, layout, vandalism, access, budgets, and closure decisions. Results: the evidence shows that hard surfaces and greater height increase injury severity, that maintained granitic sand outperformed wood fibre for arm fractures in a school trial, and that loose fill, rubber, fixings, and gates each fail in predictable ways that routine inspection can catch. Conclusion: playgrounds need a written inspection rhythm, measured surfacing depth, competent inspectors, honest records, prompt repair, decisive closure of serious hazards, and maintenance funding treated as part of design. The contribution is a stewardship model that extends surface science into seasons, budgets, and accountability, so manageable risk remains while concealed danger is removed from the places where children climb, swing, slide, and land every day.",
-      "keywords": [
-        "playground safety",
-        "impact surfacing",
-        "fall height",
-        "playground inspection",
-        "maintenance",
-        "child injury prevention"
-      ],
-      "code": "m81xwSdQoMQo"
-    },
-    {
-      "slug": "seed-libraries-lending-return-germination-local-varieties",
-      "title": "Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T13:19:06Z",
-      "published_long": "26 December 2026, 13:19 UTC (GMT)",
-      "abstract": "Objective: to explain how a seed library, which lends packets of seed and asks borrowers to return seed from mature plants, can preserve local varieties without becoming an unreliable drawer of old envelopes. Method: this review follows a packet through cataloguing, lending, growing, selection, harvest, drying, germination testing, and return, comparing community practice with genebank discipline and commons governance. Results: the evidence shows that the library metaphor works only when return is treated as skilled work rather than repayment of an identical object, because seed multiplies, crosses, ages, and adapts. Clear labels, isolation distances, grow-out records, viability checks, and modest expectations about return rates protect both gardeners and the collection. Conclusion: a seed library is therefore best understood as a living, distributed archive whose value lies in circulation with records, not in hoarding, and whose success should be measured by viable, well-documented varieties still being grown locally after several seasons. Borrowed in spring and returned as a new generation, seed in such libraries can keep local varieties alive when records travel with every packet. The contribution is a practical framework that extends commons governance into everyday seed saving.",
-      "keywords": [
-        "seed library",
-        "seed saving",
-        "local varieties",
-        "germination testing",
-        "agrobiodiversity",
-        "commons governance"
-      ],
-      "code": "s0X6nxMi04Wc"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "horn-worker-presses-cattle-horn-into-lantern-panes.json",
+      "file": "lost-and-found-offices-in-airports-umbrellas-passports-and-human-forgetfulness.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: horn-worker-presses-cattle-horn-into-lantern-panes | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "librarians-as-information-navigators-catalogues-queries-and-digital-help.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: librarians-as-information-navigators-catalogues-queries-and-digital-help | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "school-dismissal-avenue-gridlock-staggered-exit-lane-blockage-audit.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: school-dismissal-avenue-gridlock-staggered-exit-lane-blockage-audit | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lost-and-found-offices-in-airports-umbrellas-passports-and-human-forgetfulness | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 265258,
+  "batch_inbox_bytes": 49756,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-XACO6HZ0OSEP",
-    "Dragonfly-m81xwSdQoMQo",
-    "Dragonfly-s0X6nxMi04Wc"
-  ]
+  "code_check": []
 }
