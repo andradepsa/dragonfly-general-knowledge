@@ -1,44 +1,44 @@
 {
   "approved": [
     {
-      "slug": "voluntary-blood-donation-screening-testing-inventory-trust",
-      "title": "From a rolled-up sleeve to a stranger: voluntary blood donation, screening, testing and trust",
+      "slug": "false-colour-microscope-caption-colour-vision-greyscale-redundant-encoding-audit",
+      "title": "When Purple Means Nothing: Auditing False-Colour Microscope Captions for Colour-Vision and Greyscale Readers",
       "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
+      "bncc": "EM13CNT303",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T12:45:00Z",
-      "published_long": "26 December 2026, 12:45 UTC (GMT)",
-      "abstract": "Objective: to explain how voluntary blood donation becomes a safe, timely transfusion for a stranger, and why that chain depends on donor care as much as on laboratory testing. Method: this review follows one donation through recruitment, eligibility screening, collection, infectious-disease testing, component processing, storage, inventory, hospital ordering, and transfusion. It compares whole blood, red cells, platelets, and plasma because each component has a different shelf life and shortage pattern. Results: the evidence shows that safety is layered rather than absolute. Donor selection, confidential questionnaires, screening tests, confirmatory testing, traceability, and haemovigilance each remove a different risk. Supply is equally layered, depending on regular voluntary donors, appointment systems, blood-group balance, and hospitals that avoid waste. Conclusion: therefore a blood service should be managed as a relationship with donors and patients, not as a warehouse of red bags. Its contribution is a practical framework linking altruism, eligibility, testing, inventory, and trust, so readers can understand why an unpaid donation, carefully screened and promptly used, remains one of medicine's most civic technologies.",
+      "published_at": "2026-12-26T13:02:20Z",
+      "published_long": "26 December 2026, 13:02 UTC (GMT)",
+      "abstract": "A purple nucleus in a microscope image may carry no purple meaning at all. The objective of this theoretical article is to audit false-colour microscope captions for colour-vision and greyscale readers. The method scores twenty-four invented teaching panels under five checks covering disclosure, mapping legends, redundant encoding, luminance order and greyscale survival. Four caption designs are compared, from hue names alone to disclosure with labels, contours and an ordered palette. The results show a wide separation between designs that merely name colours and designs that also carry structure without hue. Hue-only captions defend 7 of 30 points, whereas the fully redundant design defends 28 of 30 points. Disclosure alone improves honesty without securing identification, ranking or matching tasks. A mapping legend helps typical vision yet leaves simulated deficiency and monochrome printing exposed. The conclusion is that a caption should state that colour was added, say what each hue encodes, and repeat that message through labels, contours or brightness. This contribution offers an original caption audit that teachers, editors and science communicators can apply before publication. It treats accessibility as part of evidence, not decoration added after the image already looks finished.",
       "keywords": [
-        "blood donation",
-        "transfusion safety",
-        "donor screening",
-        "blood components",
-        "inventory",
-        "haemovigilance"
+        "false-colour microscope caption",
+        "colour-vision deficiency",
+        "greyscale survival",
+        "redundant encoding",
+        "science communication audit",
+        "accessible figures"
       ],
-      "code": "5RQK3ORkVmqG"
+      "code": "bnHzvrBUEn2a"
     }
   ],
   "rejected": [
     {
-      "file": "wildfire-prevention-practice-general-knowledge.json",
+      "file": "wind-turbines-on-land-future-general-knowledge.json",
       "reasons": [
-        "title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
+        "title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wildfire-prevention-practice-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wind-turbines-on-land-future-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/30%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85016,
+  "batch_inbox_bytes": 86382,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-5RQK3ORkVmqG"
+    "Dragonfly-bnHzvrBUEn2a"
   ]
 }
