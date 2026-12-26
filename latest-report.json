@@ -1,71 +1,35 @@
 {
   "approved": [
     {
-      "slug": "parish-monument-lists-founders-while-omitting-enslaved-builders-names-entirely",
-      "title": "Parish monument lists founders while omitting enslaved builders names entirely",
+      "slug": "market-inspectors-test-scales-with-a-certified-kilogram-weight-weekly",
+      "title": "Market inspectors test scales with a certified kilogram weight weekly",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:37:00Z",
-      "published_long": "25 December 2026, 23:37 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a parish monument lists founders while omitting enslaved builders names entirely, and what that routine reveals about memory that names everyone who built. The method reviews research on history, memory studies and heritage education, then applies a declared protocol to composite cases, records and illustrative ranges in a parish square and its stone monument. The result is that the stone tells who paid, while archives reveal who built. Evidence also shows that baptism, burial and account books recover builders the monument erased. The conclusion is that parishes should add builders names beside founders in public. Therefore heritage teaching should read monuments against archives, not alone. This contribution offers a new framework linking monuments that omit enslaved builders, timing, trust and names recorded, sources recovered and school visits changed in one account. It is an original advance because it follows local historians through ordinary repetition until larger questions of fairness and access become visible.",
+      "published_at": "2026-12-25T23:39:00Z",
+      "published_long": "25 December 2026, 23:39 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how market inspectors test scales with a certified kilogram weight weekly, and what that routine reveals about honest measure in everyday trade. The method reviews research on metrology, consumer protection and sociology of quantification, then applies a declared protocol to composite cases, records and illustrative ranges in a weekly street market and its inspection round. The result is that one certified kilogram makes fairness visible to the whole market. Evidence also shows that public testing deters cheating more than private fines alone. The conclusion is that municipalities should test scales openly and publish results. Therefore vendors should welcome inspection as protection against suspicion. This contribution offers a new framework linking testing market scales with certified weights, timing, trust and scales corrected, short-weight complaints and vendor compliance in one account. It is an original advance because it follows market inspectors through ordinary repetition until larger questions of fairness and access become visible.",
       "keywords": [
-        "monuments",
-        "enslaved builders",
-        "public memory",
-        "parish history",
-        "historical sources"
+        "market inspection",
+        "certified weights",
+        "consumer protection",
+        "measurement",
+        "trust"
       ],
-      "code": "N5N9MEN7pAmz"
-    },
-    {
-      "slug": "plumbers-teach-tenants-to-read-water-meters-after-bills-suddenly-double",
-      "title": "Plumbers teach tenants to read water meters after bills suddenly double",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:35:00Z",
-      "published_long": "25 December 2026, 23:35 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how plumbers teach tenants to read water meters after bills suddenly double, and what that routine reveals about bills that households can challenge. The method reviews research on science communication, housing studies and infrastructure sociology, then applies a declared protocol to composite cases, records and illustrative ranges in a housing block stairwell and its meter cupboard. The result is that a photographed dial turns a shocking bill into a testable claim. Evidence also shows that tenants who log readings separate leaks, errors and genuine use. The conclusion is that utilities should teach meter reading before demanding payment. Therefore landlords should fund leak checks when bills jump without explanation. This contribution offers a new framework linking teaching tenants to read water meters, timing, trust and leaks found, bills corrected and meter readings logged in one account. It is an original advance because it follows plumbers through ordinary repetition until larger questions of fairness and access become visible.",
-      "keywords": [
-        "water meters",
-        "tenant education",
-        "utility bills",
-        "leak detection",
-        "household evidence"
-      ],
-      "code": "m0gwOD11taeo"
+      "code": "jV2nGvQSZxEl"
     }
   ],
-  "rejected": [
-    {
-      "file": "translation-of-books-mechanisms-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'translation-of-books-history-general-knowledge' (title word overlap 67%/43%, must be under 50%; shared words: ['a', 'and', 'books', 'fees', 'low', 'making', 'of', 'spending', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'translation-of-books-myths-general-knowledge' (title word overlap 69%/48%, must be under 50%; shared words: ['a', 'across', 'and', 'books', 'languages', 'literature', 'of', 'rendering', 'spending', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: translation-of-books-mechanisms-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'translation-of-books-history-general-knowledge' (title word overlap 67%/43%, must be under 50%; shared words: ['a', 'and', 'books', 'fees', 'low', 'making', 'of', 'spending', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'translation-of-books-myths-general-knowledge' (title word overlap 69%/48%, must be under 50%; shared words: ['a', 'across', 'and', 'books', 'languages', 'literature', 'of', 'rendering', 'spending', 'translation', 'translator']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "translation-of-books-myths-general-knowledge.json",
-      "reasons": [
-        "already published as Dragonfly-sa9a1f642mV2; redundant inbox copy removed"
-      ]
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 180006,
+  "batch_inbox_bytes": 47922,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-N5N9MEN7pAmz",
-    "Dragonfly-m0gwOD11taeo"
+    "Dragonfly-jV2nGvQSZxEl"
   ]
 }
