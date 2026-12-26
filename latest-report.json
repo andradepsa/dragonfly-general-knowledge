@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "a-museum-label-explains-why-a-cracked-teapot-was-mended-with-visible-wire",
-      "title": "A museum label explains why a cracked teapot was mended with visible wire",
+      "slug": "a-printed-bus-map-folds-along-creases-that-hide-the-newest-housing-estate",
+      "title": "A printed bus map folds along creases that hide the newest housing estate",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:21:00Z",
-      "published_long": "26 December 2026, 02:21 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a museum label explains why a cracked teapot was mended with visible wire and to explain what that ordinary scene reveals about museum interpretation, repair culture and how labels teach visitors to see objects. The method reviews research on museum studies, material culture and visual literacy, then applies a declared protocol to composite cases drawn from small museums where everyday repaired objects sit beside polished treasures in glass cases. The result is that a specific label converts a cracked teapot from a defective exhibit into evidence of skill, thrift and attachment, provided it admits what is not known. The conclusion is that museums should label repair honestly, naming technique and uncertainty, because mended objects teach material literacy that pristine treasures cannot. The analysis follows visitors reading the label before moving on, school pupils describing repair as skill rather than damage and donors offering repaired everyday objects without embarrassment across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the museum label beside the teapot as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether honest repair labels naming technique, mender and uncertainty improves life for museum visitors, school groups and local donors, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "published_at": "2026-12-26T02:25:00Z",
+      "published_long": "26 December 2026, 02:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a printed bus map folds along creases that hide the newest housing estate and to explain what that ordinary scene reveals about map design, urban growth and who becomes visible in public information. The method reviews research on cartography, transport studies and visual literacy, then applies a declared protocol to composite cases drawn from growing towns where printed bus maps lag behind new housing on the edge of town. The result is that fold creases and stale editions quietly erase new residents from the town picture, while dated editions and insets restore them cheaply. The conclusion is that transport authorities should date every printed map, audit coverage against new housing and add insets for growing estates. The analysis follows new estate stops appearing on the current map edition, residents finding their stop without local help and map reprints following housing completion within a year across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the folded printed bus map as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether dated map editions audited yearly against new housing improves life for new estate residents, bus passengers and visitors, not by whether the practice merely looks charming, efficient or traditional from outside.",
       "keywords": [
-        "museum label",
-        "wire mended teapot",
-        "repair culture",
-        "material culture",
-        "object interpretation"
+        "printed bus map",
+        "fold creases",
+        "housing estate",
+        "map design",
+        "urban growth"
       ],
-      "code": "9Vhjiswx7ce6"
+      "code": "XedJqWEBKHe6"
+    },
+    {
+      "slug": "a-railway-timetable-poster-uses-colour-bands-to-show-which-trains-carry-bicycles",
+      "title": "A railway timetable poster uses colour bands to show which trains carry bicycles",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:23:00Z",
+      "published_long": "26 December 2026, 02:23 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a railway timetable poster uses colour bands to show which trains carry bicycles and to explain what that ordinary scene reveals about visual information design, cycling access and reading public timetables. The method reviews research on information design, transport studies and visual literacy, then applies a declared protocol to composite cases drawn from small stations where one printed poster must answer questions for commuters, cyclists and visitors. The result is that colour bands speed up timetable reading for most cyclists, but only symbol and word redundancy makes the poster fair for every passenger. The conclusion is that railway posters should pair colour with symbols and words, and be reprinted when rules change, because a wrong poster is worse than none. The analysis follows cyclists choosing trains that accept bicycles without asking staff, passengers with colour vision deficiency still reading the bands and poster information matching the trains that actually arrive across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the colour banded timetable poster as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether colour bands always paired with bicycle symbols and plain words improves life for cyclists, commuters and occasional rail passengers, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "railway timetable poster",
+        "colour bands",
+        "bicycle carriage",
+        "information design",
+        "visual literacy"
+      ],
+      "code": "aRqkAiWgx0qh"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49465,
+  "batch_inbox_bytes": 99156,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-9Vhjiswx7ce6"
+    "Dragonfly-XedJqWEBKHe6",
+    "Dragonfly-aRqkAiWgx0qh"
   ]
 }
