@@ -1,0 +1,282 @@
+{
+  "title": "Recorded Lessons at National Scale: Caption Errors, Correction Queues and the Feedback Bottleneck",
+  "slug": "recorded-lesson-caption-error-correction-queue-nationwide-class-audit",
+  "discipline": "General Knowledge",
+  "bncc": "EM13CHS401",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:45:35Z",
+  "article_type": "theoretical",
+  "abstract": "Recorded lessons can reach a nationwide class, yet national scale does not guarantee learning. The objective of this theoretical article is to test what actually limits recorded lessons at national scale. Candidates include weak motivation, caption errors, slow feedback, correction queues and expensive mobile data. The method builds an invented course, declared as such, with forty recorded lessons and twelve thousand learners. Caption errors, correction minutes, weekly questions and answer capacity are counted in one transparent ledger. The results show a clear feedback bottleneck rather than a simple reach problem. Automatic captions misread three hundred technical terms, and full correction costs about fourteen hours. Learners send three hundred sixty questions weekly, while one teacher can answer only one hundred. The unanswered queue therefore grows by two hundred sixty questions every week. A technical glossary, a living FAQ and six peer moderators reverse both queues. Caption correction falls to about nine hours, and weekly answer capacity rises above remaining demand. The conclusion is that recorded lessons need correction and feedback systems, not only recording equipment. This contribution reframes national scale as a queue management problem for teachers and learners.",
+  "keywords": [
+    "recorded lessons",
+    "caption errors",
+    "correction queue",
+    "feedback bottleneck",
+    "nationwide class",
+    "teacher workload"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Technological Transformations"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A teacher records a lesson at a kitchen table after dinner. The camera is a phone balanced on books. The slides are clear, the examples are careful, and the voice is warm. By morning, learners in distant towns have watched the lesson. Some watch on buses, some in school libraries, and some beside sleeping children. The class is suddenly nationwide, although the teacher never left home.\n\nThat reach feels like a solved problem, and celebration is understandable. A recorded lesson can cross distance, timetable clashes and local shortages of specialist teachers. It can be paused, replayed and shared with a learner who missed school. Yet enrolment counts and view counts describe exposure, not understanding. A learner can open every video and still carry the same misconception to the final quiz.\n\nThe problem studied here is the gap between national reach and actual learning support. The central question is precise: which mechanism limits a recorded course first? Is the binding constraint learner motivation, caption quality, feedback speed, teacher time or mobile data cost? Each candidate suggests a different remedy and a different budget. Guessing wrong wastes the scarcest resource, which is teacher attention.\n\nEarly evidence on massive open courses warns against equating registration with education. Enrolments in such courses skewed toward already educated learners [1]. Access and usage patterns also differed sharply between groups with different resources [2]. Those findings do not condemn recorded teaching. They show that scale changes who arrives, who persists and who quietly disappears. A nationwide class therefore needs support systems designed for unequal conditions.\n\nCaptions illustrate the hidden work behind a simple video. Automatic captions help many learners, including deaf learners and learners studying in noisy rooms. They also mishear technical vocabulary in ways that ordinary words rarely suffer. A wrong everyday word is often repaired by context. A wrong technical term can teach the wrong concept with complete confidence. The error then travels to every town the lesson reaches.\n\nQuestions create a second hidden queue. In a physical classroom, confusion is visible in faces and raised hands. In a recorded course, confusion arrives as messages, comments and repeated quiz failures. One teacher facing thousands of learners cannot answer every message personally. Silence then becomes part of the course design, whether anyone chose it or not. Learners interpret that silence as indifference or as proof that they do not belong.\n\nThis article treats those queues as testable mechanisms rather than background complaints. It invents one nationwide course and declares every value openly. The course has forty recorded lessons of twenty minutes each. Twelve thousand learners enrol from many regions. The teacher works alone at first, with automatic captions and a public comment space. Rival explanations then face the same arithmetic.\n\nThe contribution is a new framework for judging recorded lessons at national scale. Instead of asking only how many learners arrived, the framework counts correction queues and feedback queues. It asks how many caption errors reach learners before repair. It asks how long a sincere question waits for an answer. Those measures expose bottlenecks that view counts conceal. They also point to remedies cheaper than recording the whole course again.\n\nA final caution frames the whole argument. Nothing here argues against teachers recording lessons for distant learners. The argument is that recording is the beginning of the work, not its end. National scale multiplies both generosity and error. A clear explanation helps thousands at once, and a caption mistake misleads thousands at once. Systems for correction and feedback decide which multiplication dominates.\n\nConsider two learners watching the same lesson on the same night. One has a laptop, fibre internet, printed notes and a quiet bedroom. The other shares a phone with siblings and buys data in small amounts. Both count equally in the enrolment total. Their real courses differ in replay cost, caption legibility and waiting time for help. National scale hides that difference behind one cheerful headline number.\n\nTeachers feel the other side of the same multiplication. A classroom question once helped thirty learners who heard the answer together. A recorded course question helps mainly the learner who asked it. Unless answers are published and organised, the teacher repeats the same explanation privately. Repetition consumes evenings while the public course looks unchanged. Invisible labour grows precisely because recording made distribution look effortless.\n\nPlatforms often report the easiest numbers to collect. Views, likes, enrolments and average watch time fill dashboards. Caption accuracy for technical terms rarely appears there. Median question waiting time rarely appears either. What dashboards omit, managers tend to underfund. A queue ledger corrects that bias by counting burdens learners actually feel.\n\nThe subject matter changes details without removing the mechanism. Mathematics captions must survive symbols, fractions and named theorems. Biology captions must survive species names and process vocabulary. History captions must survive dates, places and personal names. Every discipline has words that automatic systems hear badly. Every discipline also generates repeated questions at predictable difficult points.\n\nLocal facilitators can soften these problems in schools and libraries. A facilitator gathers learners, downloads lessons once and leads discussion. That person also notices confusion before it becomes a message queue. Such roles deserve recognition in course budgets. Without them, the recorded teacher carries every function alone. With them, national content meets local presence.\n\nReaders should watch for a recurring distinction throughout the article. Distribution asks whether a lesson can reach learners. Support asks whether learners can recover when understanding breaks. Correction asks whether known errors keep teaching after discovery. Many celebrations of scale mention only distribution. The ledger insists on all three questions together.\n\nNone of this requires doubting the teacher or the learners. The teacher in the model works hard and explains clearly. Learners ask sincere questions and replay difficult segments. Failure emerges from arithmetic, not from bad faith. Arrivals exceed service capacity week after week. Recognising that pattern protects everyone from unfair blame."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research on open online courses separates access, participation and completion. Completion rates in massive courses remained low even as enrolments grew [3]. That pattern challenges any simple story in which free access automatically produces learning. Learners need reasons to return, guidance when stuck and evidence that effort is noticed. Recorded content supplies only one of those ingredients. The rest must be organised around the recordings.\n\nThe community of inquiry model names three presences that support online learning. Teaching presence designs, facilitates and directs the learning process [4]. Social presence lets learners feel recognised by real people. Cognitive presence carries inquiry from puzzlement toward integration and resolution. A lone recorded lesson can carry part of teaching presence. It cannot, by itself, notice a confused learner or repair a broken explanation.\n\nTransactional distance theory adds a related warning about dialogue and structure. Distance in education is psychological and communicational, not merely geographical [5]. Highly structured materials with little dialogue can increase that distance. Learner autonomy then has to carry more of the burden. Beginners usually have the least autonomy to spare. Feedback channels therefore matter most for the learners least able to compensate alone.\n\nMultimedia learning research explains why lesson design still matters at scale. Learners process words and pictures through limited channels [6]. Signalling, segmenting and coherent visuals reduce wasted mental effort. A twenty-minute lesson with clear segments respects those limits better than an hour of dense talking. Good design lowers avoidable confusion before questions are asked. It cannot answer the confusion that remains, and some confusion always remains.\n\nCaptions belong to design, accessibility and accuracy at the same time. Captions benefit many viewers beyond the deaf audience they first served [7]. They support learners in noisy homes, learners with hearing loss and learners reading a second language. That benefit depends on the captions saying what the teacher said. Technical terms, names, numbers and negations carry disproportionate meaning. A caption system can be ninety-six percent accurate and still damage the hardest sentences.\n\nSelf-regulated learning research explains part of the persistence gap. Learners who plan, monitor and adjust their study tend to achieve more online [8]. Those strategies can be taught, prompted and scaffolded. Checklists, worked examples and self-tests help learners judge their own understanding. Motivation is therefore not a fixed trait that learners either bring or lack. Course design can strengthen regulation, although it cannot replace answers to genuine questions.\n\nCourse design features also shape performance in online classes. Interaction, clear organisation and instructor presence influence student outcomes [9]. That evidence undermines the idea that content quality alone decides results. A polished video inside a silent course still leaves learners alone with errors. Conversely, modest recordings inside a responsive course can support steady progress. The unit of analysis should be the whole course system, not the video file.\n\nEquity evidence widens the frame beyond pedagogy. International reviews warn that technology in education can widen gaps when access is unequal [10]. Device quality, data prices, electricity and quiet space all filter participation. A learner with a shared phone and prepaid data experiences a different course. Download size and offline options are therefore educational decisions. They decide who can replay a difficult segment without paying again.\n\nDigital education policy makes a similar point about capacity, not only connectivity. Systems need teacher skills, support roles and governance around digital tools [11]. A single heroic teacher is not a system. Moderators, caption editors, librarians and local facilitators distribute the work. Their absence shows up as queues that one person cannot clear. Counting those queues makes invisible labour visible to planners.\n\nQueue thinking ties these theories into one testable claim. Every support promise creates arrivals, service capacity and waiting time. Caption correction is a service with a backlog of errors. Question answering is a service with a backlog of learners. When arrivals exceed capacity, waiting grows without any single dramatic failure. The course then fails slowly, politely and at national scale. That slow failure is exactly what a ledger can reveal.\n\nFeedback timing matters as much as feedback existence. An answer arriving after the assessment has different value from one arriving before practice. Delayed help forces learners to practise errors or stop progressing. Either response lowers confidence and completion. Queue length therefore translates directly into learning loss. Waiting time belongs beside content quality in any serious evaluation.\n\nTrust also depends on visible correction practices. Learners forgive an error that is acknowledged and repaired quickly. They distrust a course where wrong captions remain month after month. Public errata signal that accuracy matters more than pride. That signal encourages learners to report problems instead of leaving silently. Correction culture becomes part of teaching presence [4].\n\nAccessibility law and ethics reinforce the same conclusion. Captions are not decoration added when time remains. For deaf learners, captions are the lesson dialogue itself. Errors in technical terms deny equal access to core content. Hearing learners can cross-check audio against text. Deaf learners cannot perform that repair work, and should not have to.\n\nLanguage diversity adds another layer in a nationwide class. Learners may study in a second or third language at home. Captions help them connect sound, spelling and meaning. Misheard technical terms break that connection at the hardest point. A glossary with definitions beside each lesson supports vocabulary growth. It also gives caption software the exact spellings to prefer.\n\nPeer learning theory explains why moderators can help safely. Learners often explain routine steps in fresher language than teachers. Recent learners remember which step confused them last week. Their answers can feel approachable and concrete. Teacher oversight keeps those answers accurate and kind. The combination distributes labour without surrendering responsibility [9].\n\nEconomies of scale cut both ways in recorded education. Recording costs spread across thousands of learners beautifully. Support costs grow with every additional learner who asks questions. Budgets built only on recording costs therefore fail at success. The more learners arrive, the larger the unfunded queue becomes. Planning must price support per learner, not only production per lesson.\n\nHelp-seeking behaviour completes the theoretical picture. Learners ask questions when they expect a useful and timely reply. Long silence teaches them to stop asking altogether. Falling message volume can therefore signal surrender, not mastery. Course teams should read quiet forums with suspicion. Healthy courses make asking easy, safe and visibly worthwhile [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The procedure follows six explicit steps from definition to sensitivity analysis. Step one defines the sample course, lesson count and learner count. Step two states caption data, question data and capacity data. Step three applies queue arithmetic without discretionary adjustment. Step four compares remedies against criteria fixed in advance. Step five checks fragile assumptions, and step six reports limits honestly.\n\nSource selection favoured recognised research on online learning and captions. Inclusion criteria required a clear link to one mechanism in the ledger. Exclusion criteria removed promotional claims without evidence or method. The review of sources informs parameter choices and interpretation [3]. It does not supply the invented counts. Those counts remain teaching values that any real course can replace with field data.\n\nThe sample course is deliberately ordinary rather than extreme. Forty lessons of twenty minutes give eight hundred minutes of teaching. Speech averages one hundred forty words per minute. Captions therefore contain about one hundred twelve thousand words. Each lesson mentions thirty technical terms, giving twelve hundred technical mentions. Twelve thousand learners enrol, and seventy percent start the first lesson.\n\nCaption assumptions separate ordinary words from technical vocabulary. Automatic captions err on four percent of all words in this model. That rate produces about four thousand four hundred eighty wrong words. Technical terms fare worse, with twenty-five percent misread. The model therefore counts three hundred technical caption errors. Each lesson carries about seven or eight such errors on average.\n\nCorrection capacity is measured in teacher minutes, not good intentions. Reviewing captions at double speed takes four hundred minutes. Fixing each technical error takes one and a half minutes. Three hundred fixes therefore need four hundred fifty minutes. Full correction costs eight hundred fifty minutes, about fourteen hours. A glossary scenario later reduces technical errors before correction begins.\n\nQuestion arrivals use a weekly rhythm that teachers can recognise. Three percent of twelve thousand learners ask a question each week. That rate produces three hundred sixty questions weekly. The teacher answers twenty questions on each of five days. Weekly answer capacity is therefore one hundred questions. The comparison between arrivals and capacity drives the feedback queue.\n\nScenario comparison uses four outcome measures fixed before results. Caption burden counts technical errors reaching learners and correction hours. Feedback burden counts weekly backlog growth and waiting time. Access burden counts download size for mobile-only learners. A qualitative check asks whether remedies preserve teacher presence and learner dignity. No remedy wins by speed while abandoning accessibility or respect.\n\nRival hypotheses face discriminating predictions inside the same ledger. If motivation alone limits learning, support queues should look harmless. If captions bind first, technical errors should concentrate in key sentences. If feedback binds first, unanswered questions should accumulate every week. If data cost binds first, mobile-only learners should face heavy downloads. Each prediction can fail in public, which keeps the analysis honest.\n\nSensitivity analysis varies the fragile inputs one at a time. Question rates of one and a half, three and five percent are tested. Caption error rates and correction speeds receive the same treatment. The method is a transparent accounting model, not a field experiment. Its purpose is to compare mechanisms under declared assumptions. Real deployment would replace every invented value with observed course data.\n\nA worked caption example shows the method without algebra. One lesson contains about two thousand eight hundred caption words. Thirty technical mentions appear inside those words. At a twenty-five percent error rate, seven or eight mentions are wrong. Across forty lessons, that small per-lesson burden becomes three hundred errors. Multiplication by lessons is the first scale effect in the ledger.\n\nA worked question example follows the same bookkeeping. Monday brings about seventy-two new questions if arrivals spread evenly. The teacher answers twenty questions that day. Fifty-two questions join the waiting queue before Tuesday begins. By Friday, two hundred sixty extra questions are waiting. Readers can rebuild that table with a pencil and check every step.\n\nScenario design keeps remedies comparable and reversible. Glossary preparation happens before recording and costs little money. FAQ publication uses questions learners already asked. Moderator recruitment adds people rather than software promises. Light downloads change file size without changing teaching content. Each remedy targets one queue while leaving the lessons intact.\n\nCost thinking stays in teacher minutes because money values vary widely. Minutes travel across countries, contracts and school systems. A remedy saving five correction hours helps almost any teacher. A remedy requiring daily heroics helps almost none. Sustainability is therefore a criterion, not an afterthought. Systems that exhaust teachers eventually lose the teachers themselves.\n\nData collection for a real version of this study is straightforward. Caption files can be audited against transcripts for technical terms. Message systems can export arrival and answer timestamps. Download logs can show device types and file sizes chosen. Quiz data can locate steps generating repeated questions. Privacy protection must remove names before analysis begins.\n\nReporting follows the same transparency rule as counting. Every invented value appears in the text before results use it. Tables repeat those values so readers can audit scenarios quickly. Equations show each multiplication and subtraction step. Limitations name what the model cannot prove. That discipline lets critics improve the model instead of merely doubting it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show two queues growing for different reasons. Caption errors arrive all at once when lessons are published. Questions arrive every week while the course runs. Both queues exceed one teacher working alone. Evidence from the ledger indicates a feedback bottleneck, not a reach failure. Reach succeeded immediately, while support capacity never matched national scale.\n\nCaption results deserve attention before any discussion of motivation. Three hundred technical errors hide inside one hundred twelve thousand caption words. That is only seven or eight errors per lesson. Yet each error sits inside a definition, formula or named process. A learner copying notes from captions copies the mistake faithfully. Search inside the transcript also fails when the key term is misspelled.\n\nFull correction is possible, but it is not free. Review and repair together cost about fourteen teacher hours. That equals nearly two working days without teaching, marking or rest. Many teachers will therefore postpone correction indefinitely. Postponement is a rational response to an unfunded mandate. The system, not the teacher character, creates the caption queue.\n\nA technical glossary changes the arithmetic before correction starts. Supplying names, symbols and subject vocabulary to the caption tool cuts technical errors. In the model, the error rate falls from twenty-five to eight percent. Technical errors drop from three hundred to ninety-six. Correction time falls from eight hundred fifty to five hundred forty-four minutes. The saving is thirty-six percent, about five teacher hours.\n\nSpot checking only lesson openings performs poorly by comparison. Reviewing the first two minutes of each lesson costs forty minutes. It catches roughly thirty technical errors if errors spread evenly. About two hundred seventy errors remain for learners to meet. Opening checks still help titles, names and first definitions. They cannot substitute for glossary preparation and full technical review.\n\nThe feedback queue grows faster and harms more visibly. Three hundred sixty questions arrive weekly against capacity for one hundred answers. The backlog grows by two hundred sixty questions every week. After four weeks, one thousand forty questions wait unanswered. A learner at the end of that queue waits about ten weeks. By then, the course has moved on and the question feels pointless.\n\nRepeated questions reveal a design opportunity inside the backlog. Many learners ask about the same caption error or the same difficult step. In the model, three hundred caption errors generate about six hundred questions. Fixing the fifty most damaging errors could prevent about three hundred sixty questions. Correction therefore reduces both misunderstanding and future message volume. Caption work and feedback work are one system, not separate chores.\n\nA living FAQ attacks repetition without silencing learners. Publishing answers to frequent questions deflects forty percent of weekly arrivals. Remaining demand falls from three hundred sixty to two hundred sixteen questions. The teacher alone still cannot answer two hundred sixteen weekly. FAQ deflection helps substantially, yet it does not close the gap. It must combine with human answering capacity.\n\nPeer moderators close the remaining gap in the combined scenario. Six trained moderators each answer thirty questions weekly. Their capacity adds one hundred eighty answers to the teacher hundred. Total capacity reaches two hundred eighty answers weekly. Remaining demand after FAQ deflection is two hundred sixteen. The queue then drains by sixty-four questions weekly instead of growing.\n\nModeration quality needs guardrails, because wrong peer answers also scale. Moderators should answer routine questions and escalate conceptual disputes. The teacher reviews a sample and publishes corrections openly. That division protects teaching presence while distributing labour [4]. It also builds social presence among learners who help each other. Recognition, training and modest payment matter for moderator sustainability.\n\nAccess results show a quieter exclusion mechanism. Eighteen percent of learners, about two thousand one hundred sixty people, rely only on mobile phones. Forty lessons at one hundred eighty megabytes each total seven point two gigabytes. Audio with slides at forty-five megabytes per lesson totals one point eight gigabytes. The lighter format cuts download burden by seventy-five percent. Replay, the great advantage of recording, becomes affordable again.\n\nCompletion numbers put the queues in perspective. Seventy percent of enrolled learners start the first lesson, about eight thousand four hundred people. Twelve percent of enrolled learners finish all forty lessons, about one thousand four hundred forty. That is roughly seventeen percent of those who started. Such funnels resemble patterns reported in open online courses [3]. Blaming motivation alone ignores the support queues those learners met.\n\nSensitivity results show where the combined remedy breaks. At a one and a half percent question rate, even solo teaching nearly copes. At three percent, the combined remedy drains the queue. At five percent, six hundred questions arrive weekly and demand after deflection is three hundred sixty. Capacity of two hundred eighty then falls short by eighty weekly. Larger courses need moderator numbers that grow with enrolment.\n\nThe finding pattern is consistent across every sensitivity run. Evidence from caption scenarios shows glossary preparation saving hours. Evidence from question scenarios shows FAQ deflection plus moderators reversing backlog growth. Results indicate structural capacity limits, not teacher laziness or learner apathy. Small parameter errors cannot rescue a solo teacher at national scale. Support staffing must scale with the audience that recording creates.\n\nCaption errors also damage search and revision habits. Learners search transcripts for the term they half remember. A misspelled technical word returns no useful result. Revision then feels harder than the subject itself. Glossary preparation protects search as well as reading [7]. Small spelling decisions carry long consequences across forty lessons.\n\nNegations and numbers deserve special audit attention. A caption dropping the word not reverses an instruction completely. A misheard number changes a date, dose, distance or result. Such errors may be rare inside the four percent average. Their teaching damage exceeds their frequency. Correction checklists should search negations and numerals explicitly.\n\nQuestion quality improves when learners see answered examples. A public FAQ teaches learners how to describe where they got stuck. Better questions need shorter answers and fewer follow-up messages. Moderators can link to the exact lesson segment and timestamp. That practice turns private confusion into shared course improvement [6]. Every answered question then teaches beyond its asker.\n\nTeacher time released by moderators should return to teaching. The teacher can record short repair videos for stubborn misconceptions. Those videos enter the FAQ and prevent future repetition. Live sessions can address patterns rather than individual tickets. Assessment feedback can become richer and more personal. Automation and delegation serve pedagogy when saved time is protected.\n\nModerator selection should favour clarity, patience and subject confidence. Former learners who completed the course understand its difficult points. Local facilitators understand language and context in their communities. Training should cover escalation, privacy and respectful tone. Public recognition helps moderators stay through busy weeks. Unpaid invisible labour would merely move the queue problem elsewhere.\n\nLight formats also help learners with older devices. Audio with slides loads faster and stores more easily. Transcripts allow study where video cannot play at all. Printable summaries support revision away from screens. These formats widen access without lowering intellectual ambition [10]. Equity improves when several routes lead to the same concepts.\n\nAssessment design interacts with every queue in the ledger. Frequent low-stakes quizzes reveal confusion early and cheaply. Worked solutions answer common errors before messages accumulate. Learners who self-check need fewer emergency questions [8]. Assessment therefore belongs inside support planning, not after it. Good quizzes are feedback infrastructure wearing another name.\n\nRegional language support may matter in the next course version. Glossaries can include translations for technical vocabulary. Moderators from different regions can explain local examples. Caption review can include speakers of major learner languages. Nationwide reach then respects the nation it claims to serve [11]. Scale becomes inclusion rather than mere distribution."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to discover what limits recorded lessons at national scale. The method counted caption errors, correction minutes, weekly questions and answer capacity. Rival explanations faced the same invented ledger. Reach succeeded, while correction queues and feedback queues grew. The feedback bottleneck emerged as the decisive mechanism. Caption errors amplified that bottleneck by generating avoidable questions.\n\nThe results give teachers a practical order of operations. Prepare a technical glossary before recording, so captions start cleaner. Correct technical caption errors before promoting the course nationally. Publish a living FAQ from real learner questions every week. Recruit and train peer moderators before the backlog becomes demoralising. Offer light downloads for mobile-only learners from the first lesson.\n\nThe conclusion follows directly from those results. Recorded lessons need correction and feedback systems, not only recording equipment. A nationwide class multiplies clarity and error with equal efficiency. Glossary preparation, caption correction, FAQ deflection and moderator capacity decide the balance. National scale is therefore a queue management problem. Teachers deserve systems sized for the audience they are asked to serve.\n\nLearners also gain a clearer language for judging online courses. Instead of asking only whether videos exist, they can ask about support. How accurate are captions for technical terms? How long does a question wait for an answer? Who moderates discussion, and how are errors corrected publicly? Those questions reveal course quality faster than enrolment banners. They also protect learners from blaming themselves for system failures.\n\nPolicy makers should read the ledger as a staffing warning. Funding recording equipment without caption correction repeats the solo teacher trap. International evidence already warns that technology can widen educational gaps [10]. Budgets should include caption editors, moderators and accessible formats. Those roles look unglamorous beside a launch announcement. They determine whether national reach becomes national learning.\n\nLimitations remain clear and should guide the next study. The course, learners, error rates and question rates are invented teaching values. Real courses need observed caption audits and message logs. Behaviour will adapt once FAQ and moderators appear. Subject matter will change technical vocabulary and question patterns. None of those caveats restores the solo teacher model at scale.\n\nFuture work could compare real courses with different support staffing. Researchers could measure caption error rates before and after glossary preparation. They could track question waiting time against completion and quiz gains. They could interview mobile-only learners about download choices. Such evidence would replace invented values with field measurements. The queue framework tells researchers exactly which numbers to collect.\n\nA final image captures the choice facing recorded teaching. In the baseline, a teacher records alone while captions misname key terms. Questions pile up faster than one person can answer. In the combined scenario, glossary, correction, FAQ and moderators share the load. The lessons remain recorded, and the class remains nationwide. What changes is that support finally matches scale.\n\nSchool leaders can start without waiting for a large grant. A glossary template costs one planning meeting. Caption correction can prioritise technical terms, negations and numbers. A FAQ page can grow from questions already sitting unanswered. Moderator recruitment can begin with successful former learners. Each step is modest alone and powerful in combination.\n\nTeachers recording alone deserve honesty about workload limits. Twelve thousand learners cannot receive personal answers from one inbox. Pretending otherwise sets teachers up for guilt and burnout. Clear support design protects both learners and teacher health. Boundaries stated kindly are part of professional course design. Sustainable pace keeps good teachers teaching year after year.\n\nLearners in distant towns deserve more than a video link. They deserve accurate captions, answered questions and affordable downloads. Those supports decide whether opportunity is real or rhetorical. National scale should raise the floor for everyone. It should not average away the learners with least resources. Queue measures keep those learners visible in planning.\n\nThe wider lesson concerns how citizens judge educational technology. Headline reach feels satisfying because the number is large. Ledgers feel slower because they demand counting queues and minutes. Yet counting revealed support capacity as the binding constraint. Hypothesis testing turned celebration into design work. That transformation is the article contribution to general knowledge.\n\nRecorded lessons remain a generous and powerful idea. One careful teacher can now teach learners never met in person. The task is to surround that generosity with systems. Glossary, correction, FAQ, moderators and light formats form that surround. With support matching scale, nationwide classes can keep their promise.\n\nCorrection queues and feedback queues should appear in course reports. Reporting them beside enrolment would change funding conversations. Managers would see support demand growing with success. Teachers would gain evidence when requesting moderator hours. Learners would see waiting times treated as quality measures. Transparency turns private strain into shared planning data.\n\nNational scale, handled this way, becomes a design achievement. Recorded lessons carry explanation across distance and time. Glossaries and caption correction protect accuracy. FAQ pages and moderators protect dialogue. Light downloads protect access for mobile-only learners. Together, those systems let one teacher serve a nationwide class well."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented nationwide recorded course: caption, question and access ledger by scenario.",
+      "source": "Invented teaching values stated in this article: 40 lessons, 12000 learners, 300 baseline technical caption errors, 360 questions per week, teacher capacity 100 answers per week.",
+      "rows": [
+        [
+          "Scenario",
+          "Technical caption errors",
+          "Correction minutes",
+          "Questions after deflection",
+          "Weekly answer capacity",
+          "Weekly queue change"
+        ],
+        [
+          "Solo teacher, automatic captions",
+          "300",
+          "850",
+          "360",
+          "100",
+          "+260 backlog"
+        ],
+        [
+          "Glossary before recording",
+          "96",
+          "544",
+          "360",
+          "100",
+          "+260 backlog"
+        ],
+        [
+          "Living FAQ only",
+          "300",
+          "850",
+          "216",
+          "100",
+          "+116 backlog"
+        ],
+        [
+          "Six peer moderators only",
+          "300",
+          "850",
+          "360",
+          "280",
+          "+80 backlog"
+        ],
+        [
+          "Glossary, FAQ and moderators",
+          "96",
+          "544",
+          "216",
+          "280",
+          "-64 draining"
+        ]
+      ]
+    },
+    {
+      "caption": "Rival explanations for weak learning in a nationwide recorded course, tested against the invented ledger.",
+      "source": "Hypothesis audit stated in this article, using the invented values in Table 1 and the sensitivity rates in the text.",
+      "rows": [
+        [
+          "Hypothesis",
+          "Discriminating prediction",
+          "Ledger evidence",
+          "Verdict"
+        ],
+        [
+          "Reach is enough",
+          "Enrolment success implies learning support",
+          "12000 enrolled, backlog grows 260 per week",
+          "Rejected"
+        ],
+        [
+          "Motivation alone",
+          "Support queues look harmless",
+          "1040 unanswered questions after 4 weeks",
+          "Rejected as sole cause"
+        ],
+        [
+          "Caption errors",
+          "Technical errors concentrate in key sentences",
+          "300 errors, about 7.5 per lesson",
+          "Supported, amplifier"
+        ],
+        [
+          "Feedback bottleneck",
+          "Questions accumulate faster than answers",
+          "360 arrivals versus 100 answers weekly",
+          "Supported, dominant"
+        ],
+        [
+          "Mobile data cost",
+          "Mobile-only learners face heavy downloads",
+          "7.2 GB video versus 1.8 GB light format",
+          "Supported, exclusion risk"
+        ],
+        [
+          "Combined remedy",
+          "Glossary, FAQ and moderators reverse queues",
+          "96 errors, capacity 280 versus demand 216",
+          "Supported"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Caption words = 40 lessons x 20 minutes x 140 words per minute = 112000 words",
+    "Technical mentions = 40 lessons x 30 terms = 1200 mentions",
+    "Baseline technical caption errors = 1200 x 0.25 = 300 errors",
+    "Full correction minutes = 400 review minutes + 300 x 1.5 fix minutes = 850 minutes",
+    "Glossary technical errors = 1200 x 0.08 = 96 errors",
+    "Glossary correction minutes = 400 + 96 x 1.5 = 544 minutes, a 36.0 percent saving",
+    "Weekly questions = 12000 learners x 0.03 = 360 questions",
+    "Solo backlog growth = 360 - 100 = 260 questions per week, 1040 after 4 weeks",
+    "FAQ remaining demand = 360 x 0.60 = 216 questions per week",
+    "Combined capacity = 100 teacher answers + 6 x 30 moderator answers = 280, draining 64 per week"
+  ],
+  "references": [
+    {
+      "authors": "Emanuel, E. J.",
+      "year": 2013,
+      "title": "Online education: MOOCs taken by educated few",
+      "source": "Nature",
+      "doi": "10.1038/503342a",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Hansen, J. D.; Reich, J.",
+      "year": 2015,
+      "title": "Democratizing education? Examining access and usage patterns in massive open online courses",
+      "source": "Science",
+      "doi": "10.1126/science.aab3782",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Reich, J.; Ruipérez-Valiente, J. A.",
+      "year": 2019,
+      "title": "The MOOC pivot",
+      "source": "Science",
+      "doi": "10.1126/science.aav7958",
+      "url": "https://www.science.org/",
+      "database": "science",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Garrison, D. R.; Anderson, T.; Archer, W.",
+      "year": 2000,
+      "title": "Critical inquiry in a text-based environment: Computer conferencing in higher education",
+      "source": "The Internet and Higher Education",
+      "doi": "10.1016/S1096-7516(00)00016-6",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Moore, M. G.",
+      "year": 1993,
+      "title": "Theory of transactional distance",
+      "source": "Theoretical Principles of Distance Education, Routledge",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Mayer, R. E.",
+      "year": 2021,
+      "title": "Multimedia Learning",
+      "source": "Cambridge University Press",
+      "doi": "10.1017/9781316941355",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Gernsbacher, M. A.",
+      "year": 2015,
+      "title": "Video captions benefit everyone",
+      "source": "Policy Insights from the Behavioral and Brain Sciences",
+      "doi": "10.1177/2372732215602130",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Broadbent, J.; Poon, W. L.",
+      "year": 2015,
+      "title": "Self-regulated learning strategies and academic achievement in online higher education learning environments: A systematic review",
+      "source": "The Internet and Higher Education",
+      "doi": "10.1016/j.iheduc.2015.04.007",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Jaggars, S. S.; Xu, D.",
+      "year": 2016,
+      "title": "How do online course design features influence student performance?",
+      "source": "Computers and Education",
+      "doi": "10.1016/j.compedu.2016.09.016",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "UNESCO",
+      "year": 2023,
+      "title": "Global Education Monitoring Report 2023: Technology in education: A tool on whose terms?",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/gem-report/en/technology",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "OECD",
+      "year": 2021,
+      "title": "OECD Digital Education Outlook 2021: Pushing the Frontiers with Artificial Intelligence, Blockchain and Robots",
+      "source": "OECD Publishing",
+      "doi": "10.1787/589b283f-en",
+      "url": "https://www.oecd.org/",
+      "database": "oecd",
+      "source_site": "https://www.oecd.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the teacher, course, learner counts, caption errors and question queues are invented teaching constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented course-ledger values, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
