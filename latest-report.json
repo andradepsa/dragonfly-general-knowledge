@@ -1,20 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "visa-application-systems-future-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 57%/38%, must be under 50%; shared words: ['and', 'by', 'enrolment', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "beekeepers-mark-queen-bees-with-a-coloured-dot-for-the-year",
+      "title": "Beekeepers mark queen bees with a coloured dot for the year",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:09:00Z",
+      "published_long": "26 December 2026, 03:09 UTC (GMT)",
+      "abstract": "The objective of this review is to examine beekeepers mark queen bees with a coloured dot for the year and to explain what that ordinary scene reveals about queen marking, colony record keeping and finding one bee among tens of thousands. The method reviews research on apiculture, animal husbandry and practical record keeping, then applies a declared protocol to composite cases drawn from apiaries where beekeepers open hives on calm days to inspect frames. The result is that a dot of paint turns queen age into a fact visible in seconds, while an unrecorded replacement can turn the same dot into false confidence. The conclusion is that queen marking should be taught with record cards and gentle handling, treating the dot as a record rather than a decoration. The analysis follows queens found quickly during frame inspections, queen age known without guesswork at requeening time and colonies requeened before failure rather than after collapse across generous, typical and strained conditions. This contribution is original because it treats the small paint pen used to dot the queen thorax as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether marked queens paired with written hive records and mentor training improves life for beekeepers tracking queen age and colony health.",
+      "keywords": [
+        "queen bee marking",
+        "coloured dot",
+        "apiary records",
+        "queen age",
+        "hive inspection"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: visa-application-systems-future-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 57%/38%, must be under 50%; shared words: ['and', 'by', 'enrolment', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "30TiytJrKqFM"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43554,
+  "batch_inbox_bytes": 46656,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-30TiytJrKqFM"
+  ]
 }
