@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area",
-      "title": "Radio hosts read rainfall percentages without naming the forecast area",
+      "slug": "elderly-pensioners-practise-video-calls-with-grandchildren-at-library-computers",
+      "title": "Elderly pensioners practise video calls with grandchildren at library computers",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CHS202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:14:00Z",
-      "published_long": "25 December 2026, 23:14 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how radio hosts read rainfall percentages without naming the forecast area, and what that omission does to forecasts listeners can act on. The method reviews research on risk communication, meteorology and media studies, then applies a declared protocol to composite cases, records and illustrative ranges in regional radio bulletins heard by farmers, drivers and market vendors. The result is that a percentage without a place invites listeners to hear certainty about their own street, so dry days under high numbers erode trust in every later warning. The conclusion is that bulletins should name the area, the hours and the expected amount in plain language, because a probability that cannot be located cannot guide a decision. The analysis follows listeners who can name the forecast area, decisions changed after bulletins, complaints after dry days under high percentages across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether forecasts listeners can act on improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T23:30:00Z",
+      "published_long": "25 December 2026, 23:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how elderly pensioners practise video calls with grandchildren at library computers, and what that practice reveals about confident contact across distance. The method reviews research on digital inclusion, ageing studies and library science, then applies a declared protocol to composite cases, records and illustrative ranges in a public library where pensioners book computer sessions on weekday mornings. The result is that rehearsal with patient staff and peers converts a frightening technology into a weekly ritual, provided privacy, time and large-print guidance are protected. The conclusion is that libraries should fund digital practice sessions as core services, because connection to grandchildren is infrastructure for ageing well. The analysis follows calls completed without staff rescue, pensioners returning weekly by choice, grandchildren reached on schedule across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether confident contact across distance improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "rainfall probability",
-        "radio weather",
-        "risk communication",
-        "forecast area",
-        "public understanding"
+        "older adults",
+        "video calls",
+        "public libraries",
+        "digital inclusion",
+        "grandchildren"
       ],
-      "code": "s448O5iho9L3"
+      "code": "DPUJuqfpZ3Ko"
+    },
+    {
+      "slug": "family-photograph-albums-crop-out-the-maid-standing-beside-birthday-cakes",
+      "title": "Family photograph albums crop out the maid standing beside birthday cakes",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:22:00Z",
+      "published_long": "25 December 2026, 23:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how family photograph albums crop out the maid standing beside birthday cakes, and what that cropping does to honest family memory. The method reviews research on visual studies, memory studies and the history of domestic labour, then applies a declared protocol to composite cases, records and illustrative ranges in family albums passed between generations at birthday tables. The result is that the scissors repeat in memory the exclusion the household practised in life, leaving descendants unable to name women who raised them. The conclusion is that albums should restore full frames, captions and names where they can be recovered, because a family history that crops its carers is an edited fiction. The analysis follows album pages naming domestic workers, photographs restored with full frames, descendants who can name the women cropped out across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether honest family memory improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "family albums",
+        "photography",
+        "domestic workers",
+        "memory",
+        "cropping"
+      ],
+      "code": "DcWxKBOQvXz6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48362,
+  "batch_inbox_bytes": 94159,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-s448O5iho9L3"
+    "Dragonfly-DPUJuqfpZ3Ko",
+    "Dragonfly-DcWxKBOQvXz6"
   ]
 }
