@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "a-weather-presenter-shows-rainfall-totals-without-naming-the-period-they-cover",
-      "title": "A weather presenter shows rainfall totals without naming the period they cover",
+      "slug": "a-library-book-return-box-collects-anonymous-notes-about-unfinished-novels",
+      "title": "A library book return box collects anonymous notes about unfinished novels",
       "discipline": "General Knowledge",
-      "bncc": "EM13CNT303",
+      "bncc": "EM13CHS101",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:25:00Z",
-      "published_long": "25 December 2026, 21:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a weather presenter shows rainfall totals without naming the period they cover, and why that omission turns a precise number into a misleading one. The method reviews research on science communication, data visualisation and media literacy, then applies a declared protocol to composite broadcasts, graphics and illustrative ranges. The result is that period-free totals invite audiences to compare a month of rain with a single storm, distorting flood preparation, farming decisions and trust in forecasters. The conclusion is that broadcasters should label every total with its period, place and comparison baseline, because a rainfall figure without a time window is a number wearing a uniform it has not earned. The analysis follows totals announced with a named period, viewers who correctly judge flood risk, corrections issued after ambiguous broadcasts across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether rainfall figures audiences can interpret and act on correctly improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T21:55:00Z",
+      "published_long": "25 December 2026, 21:55 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a library book return box collects anonymous notes about unfinished novels, and what those notes reveal as sources about reading that sales figures and reviews conceal. The method reviews research on book history, reading studies and source criticism, then applies a declared protocol to composite libraries, notes and illustrative ranges. The result is that anonymous abandonment notes record honest stopping points, boredom, offence and life interruption, provided librarians treat them as testimony rather than verdicts on literary worth. The conclusion is that libraries should invite, preserve and discuss such notes openly, because a culture that only records finished books misunderstands how reading actually happens. The analysis follows notes naming the page where reading stopped, reasons given for abandoning a novel, librarians using notes in recommendations across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether honest evidence about where and why readers stop reading improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "rainfall totals",
-        "science communication",
-        "data visualisation",
-        "weather forecast",
-        "media literacy"
+        "unfinished novels",
+        "reading habits",
+        "library",
+        "anonymous notes",
+        "book history"
       ],
-      "code": "bhhrTXdLKAUx"
+      "code": "mUM4Fpy5mH1A"
+    },
+    {
+      "slug": "market-stalls-near-the-station-sell-out-earlier-on-rainy-weekday-mornings",
+      "title": "Market stalls near the station sell out earlier on rainy weekday mornings",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T22:25:00Z",
+      "published_long": "25 December 2026, 22:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine why market stalls near the station sell out earlier on rainy weekday mornings, and what that pattern teaches about conclusions everyday evidence can support. The method reviews research on causal inference, everyday economics and evidence literacy, then applies a declared protocol to composite markets, stall records and illustrative ranges. The result is that rain alone explains little until stock levels, commuter routes and rival explanations are separated, because stallholders bring less on wet days and travellers shelter beside the stalls. The conclusion is that observers should compare like with like, record stock before celebrating demand, and treat a sold out sign as a question rather than an answer. The analysis follows selling out times on rainy and dry mornings, stock brought to the stall each day, commuter footfall past the market across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether conclusions about causes that everyday market evidence can support improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "causal inference",
+        "market stall",
+        "rainy morning",
+        "counterfactual",
+        "evidence"
+      ],
+      "code": "25gfuAU5DUds"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48708,
+  "batch_inbox_bytes": 94836,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bhhrTXdLKAUx"
+    "Dragonfly-mUM4Fpy5mH1A",
+    "Dragonfly-25gfuAU5DUds"
   ]
 }
