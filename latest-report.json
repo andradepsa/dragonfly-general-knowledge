@@ -1,20 +1,103 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "food-hygiene-ratings-display-inspection-consumer-trust",
+      "title": "The sticker in the window: food hygiene ratings, mandatory display and trust",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:11:23Z",
+      "published_long": "26 December 2026, 13:11 UTC (GMT)",
+      "abstract": "Objective: to explain how a food hygiene rating turns hidden kitchen practice into a public signal that customers can use and businesses must reckon with. Method: this review follows the chain from hazard control and inspection scoring to mandatory display at premises, online ordering pages, customer interpretation, re-rating, and enforcement, comparing United Kingdom display audits with grade-card evidence from Los Angeles. Results: the evidence shows that visible ratings improve inspection scores and make demand respond to hygiene, while voluntary display lets low-rated businesses hide and online listings often omit the official score. Conclusion: a rating should be mandatory in person and online, dated, drawn from official data, and paired with consistent scoring, support for small firms, prompt re-rating after verified correction, and firm action against false display, without ever promising that a single meal is guaranteed safe. The contribution is a chain test for rating design, and the article extends disclosure theory to delivery platforms, captive diners, and neighbourhood equity, where visibility, accuracy, and recency must hold together for trust to be deserved.",
+      "keywords": [
+        "food hygiene rating",
+        "restaurant inspection",
+        "mandatory display",
+        "food safety",
+        "consumer information",
+        "online ordering"
+      ],
+      "code": "zPelLacvdSyu"
+    },
+    {
+      "slug": "old-radio-panacea-home-dose-spoon-duration-warning-memory-audit",
+      "title": "One Spoonful Morning and Night: Dose, Duration and Warning Memory in an Old Radio Panacea Advertisement",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS101",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T15:58:00Z",
+      "published_long": "26 December 2026, 15:58 UTC (GMT)",
+      "abstract": "An old radio advertisement for a remedy for every ill is usually judged by its promises. The objective of this theoretical article is to audit a different part of the message. It examines what the listener is told to do at home after buying the bottle. The method codes an invented sixty-second script into thirty message elements. It then tests the dose instruction against five household spoon volumes. It also converts those volumes into daily intake and days per bottle. The result is a sharp imbalance between persuasion and safe use. Benefit claims, testimonials, authority cues, slogans and purchase prompts fill the script. Warnings, contraindications, interactions and advice to seek care are absent. A nominal five-millilitre spoon becomes a fourfold daily range across household spoons. The same bottle then lasts from twelve to forty-eight days instead of twenty-four. The conclusion is that a cure-all advertisement can fail as an instruction even before efficacy is discussed. General knowledge should therefore audit dose, duration and warning memory, not promises alone.",
+      "keywords": [
+        "radio advertising",
+        "patent medicines",
+        "dose instruction",
+        "household spoon",
+        "warning omission",
+        "media literacy"
+      ],
+      "code": "hgX1CKDVrMqU"
+    },
+    {
+      "slug": "weights-measures-inspection-scales-fuel-pumps-consumer-trust",
+      "title": "Why a kilogram can be trusted: weights and measures inspection of scales and fuel pumps",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T12:45:00Z",
+      "published_long": "26 December 2026, 12:45 UTC (GMT)",
+      "abstract": "Objective: to explain how weights and measures inspection makes an ordinary purchase trustworthy, from a kilogram of rice at a market stall to a litre of fuel at a filling station. Method: this review traces one chain of evidence through legal metrology, the International System of Units, instrument standards, field verification, tolerances, sealing, and enforcement. It compares shop scales, fuel dispensers, and prepacked goods, because each device fails in a different way and needs a different test. Results: the evidence shows that trust does not come from a single accurate instrument. It comes from traceability to national standards, type approval before sale, verification in use, maximum permissible errors, records that an inspector can audit, and sanctions that make cheating expensive. Small errors matter because they repeat across thousands of transactions. Conclusion: therefore weights and measures inspection is best understood as consumer protection built from measurement science. Its contribution is a practical framework linking calibration, tolerance, inspection frequency, and fairness, so readers can judge why a sticker on a scale or pump deserves confidence and when that confidence should be withdrawn.",
+      "keywords": [
+        "legal metrology",
+        "weights and measures",
+        "scale verification",
+        "fuel dispenser",
+        "consumer protection",
+        "traceability"
+      ],
+      "code": "g0gEr3AnDXIL"
+    }
+  ],
   "rejected": [
     {
-      "file": "brush-maker-sets-hog-bristles-into-a-wooden-stock.json",
+      "file": "digital-thermometers-in-the-ear-infrared-sensing-and-fever-checks.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: brush-maker-sets-hog-bristles-into-a-wooden-stock | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: digital-thermometers-in-the-ear-infrared-sensing-and-fever-checks | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fan-maker-mounts-paper-leaves-onto-ivory-sticks.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fan-maker-mounts-paper-leaves-onto-ivory-sticks | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "public-drinking-fountains-water-quality-flushing-testing-trust.json",
+      "reasons": [
+        "theme already published or too similar to published 'drinking-water-quality-mechanisms-general-knowledge' title 'Drinking Water Quality: testing tap water for with a utility flushing despite lead pipes in, mechanisms and consequences' (title word overlap 40%/22%, must be under 40%; shared words: ['drinking', 'flushing', 'testing', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: public-drinking-fountains-water-quality-flushing-testing-trust | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'drinking-water-quality-mechanisms-general-knowledge' title 'Drinking Water Quality: testing tap water for with a utility flushing despite lead pipes in, mechanisms and consequences' (title word overlap 40%/22%, must be under 40%; shared words: ['drinking', 'flushing', 'testing', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44659,
+  "batch_inbox_bytes": 263225,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-zPelLacvdSyu",
+    "Dragonfly-hgX1CKDVrMqU",
+    "Dragonfly-g0gEr3AnDXIL"
+  ]
 }
