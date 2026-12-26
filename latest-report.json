@@ -1,66 +1,130 @@
 {
   "approved": [
     {
-      "slug": "kitchen-sponges-bacterial-reservoir-transfer-disinfection-replacement-schedule",
-      "title": "The helpful reservoir: kitchen sponges, bacterial transfer, disinfection limits and replacement schedules",
+      "slug": "coffee-headline-relative-risk-absolute-benefit-dose-audit",
+      "title": "Twenty Percent Less, Eight in Ten Thousand: Relative Risk, Absolute Benefit and Dose in Coffee Headlines",
       "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13CNT303",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:45:00Z",
-      "published_long": "26 December 2026, 20:45 UTC (GMT)",
-      "abstract": "Objective: this article examines the kitchen sponge as a bacterial reservoir and asks how households should manage a tool judged by looks and smell while carrying invisible contamination. Method: the analysis synthesises sequencing and microscopy, viability studies, consumer surveys, transfer experiments and disinfection trials within a reservoir, transfer and renewal framework. Result: the evidence shows dense colonisation, rapid pathogen establishment, survival through drying, and transfer of thousands to hundreds of thousands of bacteria per square centimetre to steel and plastic surfaces. Heat disinfection reduces load sharply but recolonisation erodes the gain, while task separation, drying and scheduled replacement act continuously. Conclusion: therefore food-contact sponges should be separated by task, dried between uses, heat-disinfected when kept, and replaced weekly to fortnightly or after raw-meat contact. This contribution offers a new framework replacing sensory judgement with a feasible routine for households and shared kitchens. Shared housing, vulnerable eaters, product design and the tension between thrift and safety are addressed, with low-resource equivalents for every recommended action so that the routine works beyond well-equipped kitchens.",
+      "published_at": "2026-12-26T18:40:28Z",
+      "published_long": "26 December 2026, 18:40 UTC (GMT)",
+      "abstract": "A coffee headline can promise twenty percent less disease and still hide the benefit. The objective of this theoretical article is to audit that gap between relative risk and absolute benefit in coffee headlines. The method builds a declared composite sample of forty-eight invented coffee headlines with stated coding rules. Each headline is coded for eight disclosure features, including dose, baseline rate, population and follow-up time. Results show that thirty-one headlines gave a relative change without any absolute numbers beside it. Only five headlines supplied baseline, dose, population and absolute benefit together for reader repair. A twenty percent relative fall can mean eight fewer cases in ten thousand people. The same relative fall can also mean eighty fewer cases when the baseline is higher. The conclusion is that relative risk alone cannot carry a cure promise honestly. Therefore every coffee headline should print baseline, absolute benefit, dose and population in one disclosure line.",
       "keywords": [
-        "kitchen sponges",
-        "bacterial reservoir",
-        "cross-contamination",
-        "disinfection",
-        "replacement schedule",
-        "household hygiene"
+        "coffee headlines",
+        "relative risk",
+        "absolute benefit",
+        "dose disclosure",
+        "science communication",
+        "media literacy"
       ],
-      "code": "oW3F5l8KcpVz"
+      "code": "WuVm2qRnbUyr"
     },
     {
-      "slug": "microwave-reheating-cold-spots-stirring-standing-thermometer-checks",
-      "title": "Steam is not proof: microwave reheating, cold spots, stirring, standing time and thermometer checks",
+      "slug": "earbud-listening-volume-duration-weekly-sound-dose-hearing-risk",
+      "title": "How loud, how long: earbud listening volume, duration and the weekly sound dose",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:45:00Z",
-      "published_long": "26 December 2026, 20:45 UTC (GMT)",
-      "abstract": "Objective: this article examines why microwave reheating can leave cold spots inside food that looks steaming and safe, and how households can prevent that failure. Method: the analysis synthesises engineering reviews of temperature distribution, microbiological experiments on Salmonella survival, and outbreak evidence about wattage confusion and skipped standing time. Result: the evidence shows that energy delivery, temperature distribution and verification fail independently, so appearance cues such as bubbling sauce cannot certify the centre of a dish. Stirring collapses temperature gradients, covering and standing let conduction equalise heat, and probing the centre and thickest pieces reveals the minimum temperature that decides safety. Conclusion: therefore a five-move routine of spreading, covering, stirring midway, standing covered and thermometer checking converts reheating into a checkable procedure. This contribution offers a new framework separating energy, distribution and verification judgements for cooks, teachers and label designers. The article also addresses leftovers, frozen ready meals, vulnerable eaters, workplace microwaves and label design, showing how the same physical principles govern each setting and where institutions can help.",
+      "published_at": "2026-12-26T20:53:00Z",
+      "published_long": "26 December 2026, 20:53 UTC (GMT)",
+      "abstract": "Objective: this article examines how earbud listening volume and duration combine into a weekly sound dose, and why a volume slider alone cannot tell a listener whether hearing is at risk. Method: the analysis synthesises systematic reviews of unsafe listening, the joint World Health Organization and International Telecommunication Union safe listening standard, laboratory studies of preferred levels in noise, and research on cochlear injury after temporary threshold shifts. Result: evidence shows that risk follows total sound energy, so 80 decibels for 40 hours each week, 90 decibels for 4 hours, and 100 decibels for about 20 minutes represent comparable weekly doses, while background noise, poor earbud fit and long unbroken sessions quietly push ordinary listening across those limits. Conclusion: therefore listeners should manage volume, duration and fit together, using dose tracking, noise reduction and regular breaks, and this novel framework contributes a practical weekly budget that households, schools and employers can apply without specialist equipment.",
       "keywords": [
-        "microwave reheating",
-        "cold spots",
-        "food safety",
-        "stirring and standing time",
-        "food thermometer",
-        "temperature distribution"
+        "safe listening",
+        "earbuds",
+        "sound dose",
+        "hearing loss",
+        "volume and duration",
+        "noise cancelling"
       ],
-      "code": "mxr28f65FA9L"
+      "code": "qeX2551d8sHG"
+    },
+    {
+      "slug": "hand-drying-paper-towels-jet-air-dryers-washroom-contamination",
+      "title": "Dry hands, dirty air: paper towels, jet air dryers and washroom contamination",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:53:00Z",
+      "published_long": "26 December 2026, 20:53 UTC (GMT)",
+      "abstract": "Objective: this article examines whether paper towels, warm air dryers or jet air dryers best complete hand washing without spreading microbes around a washroom. Method: the analysis synthesises systematic reviews, laboratory aerosol experiments, hospital washroom field studies and research on bacteria remaining on washed hands, comparing dryness, removal, dispersal and user behaviour. Result: evidence shows that paper towels dry efficiently and disperse far fewer bacteria and virus particles than jet air dryers, while jet devices can remove bacteria from hands yet contaminate air, floors, clothing and bystanders, especially after imperfect washing. Conclusion: therefore hygiene-critical settings should prefer paper towels, ordinary washrooms should weigh contamination against waste and maintenance, and this novel framework contributes a practical decision guide for hospitals, schools, restaurants and offices. The guide distinguishes hospitals, schools, restaurants and offices, because the same dryer carries different consequences where patients, children, food handlers or healthy adults use it, and it gives managers maintenance and placement checks alongside the choice of hardware itself for everyday facility decisions.",
+      "keywords": [
+        "hand drying",
+        "paper towels",
+        "jet air dryer",
+        "washroom hygiene",
+        "bacterial dispersal",
+        "cross-contamination"
+      ],
+      "code": "gDhlmmDMNOQX"
     }
   ],
   "rejected": [
     {
-      "file": "street-addressing-house-numbering-register-findability-emergency-services.json",
+      "file": "air-quality-monitoring-tubes-in-sports-clubs-how-local-knowledge-survives-generational-change.json",
       "reasons": [
-        "repeated series theme: title starts with 'the number' like 2 already published in this discipline ['pet-microchip-registration-scanning-shelter-reunification', 'resin-identification-codes-plastic-recycling-confusion-sorting']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: street-addressing-house-numbering-register-findability-emergency-services | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. repeated series theme: title starts with 'the number' like 2 already published in this discipline ['pet-microchip-registration-scanning-shelter-reunification', 'resin-identification-codes-plastic-recycling-confusion-sorting']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: air-quality-monitoring-tubes-in-sports-clubs-how-local-knowledge-survives-generational-change | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "contact-lens-storage-case-biofilm-tap-water-drying-replacement.json",
+      "reasons": [
+        "theme already published or too similar to published 'cooling-a-small-burn-under-cool-tap-water' title 'Cooling a small burn under cool tap water' (title word overlap 43%/19%, must be under 40%; shared words: ['small', 'tap', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: contact-lens-storage-case-biofilm-tap-water-drying-replacement | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'cooling-a-small-burn-under-cool-tap-water' title 'Cooling a small burn under cool tap water' (title word overlap 43%/19%, must be under 40%; shared words: ['small', 'tap', 'water']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "hand-washing-stations-in-inner-city-tower-blocks-how-small-routines-reduce-everyday-risk.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: hand-washing-stations-in-inner-city-tower-blocks-how-small-routines-reduce-everyday-risk | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sandpit-hygiene-in-historic-old-towns-when-sharing-tools-builds-or-strains-trust.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sandpit-hygiene-in-historic-old-towns-when-sharing-tools-builds-or-strains-trust | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "shade-planting-in-historic-old-towns-how-repair-culture-extends-object-lifespans.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: shade-planting-in-historic-old-towns-how-repair-culture-extends-object-lifespans | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "solar-cooking-in-university-campuses-how-noise-rules-negotiate-neighbourly-tolerance.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: solar-cooking-in-university-campuses-how-noise-rules-negotiate-neighbourly-tolerance | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "verge-wildflower-planting-in-tourist-hostels-when-queues-become-fairer-through-visibility.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: verge-wildflower-planting-in-tourist-hostels-when-queues-become-fairer-through-visibility | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 124682,
+  "batch_inbox_bytes": 434494,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-oW3F5l8KcpVz",
-    "Dragonfly-mxr28f65FA9L"
+    "Dragonfly-WuVm2qRnbUyr",
+    "Dragonfly-qeX2551d8sHG",
+    "Dragonfly-gDhlmmDMNOQX"
   ]
 }
