@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-library-book-return-box-collects-anonymous-notes-about-unfinished-novels",
-      "title": "A library book return box collects anonymous notes about unfinished novels",
+      "slug": "a-retired-watchmaker-repairs-mechanical-clocks-booked-through-a-neighbourhood-messaging-group",
+      "title": "A retired watchmaker repairs mechanical clocks booked through a neighbourhood messaging group",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:55:00Z",
-      "published_long": "25 December 2026, 21:55 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a library book return box collects anonymous notes about unfinished novels, and what those notes reveal as sources about reading that sales figures and reviews conceal. The method reviews research on book history, reading studies and source criticism, then applies a declared protocol to composite libraries, notes and illustrative ranges. The result is that anonymous abandonment notes record honest stopping points, boredom, offence and life interruption, provided librarians treat them as testimony rather than verdicts on literary worth. The conclusion is that libraries should invite, preserve and discuss such notes openly, because a culture that only records finished books misunderstands how reading actually happens. The analysis follows notes naming the page where reading stopped, reasons given for abandoning a novel, librarians using notes in recommendations across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether honest evidence about where and why readers stop reading improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T22:55:00Z",
+      "published_long": "25 December 2026, 22:55 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a retired watchmaker repairs mechanical clocks booked through a neighbourhood messaging group, and what that arrangement reveals about craft after formal retirement. The method reviews research on craft studies, sociology of ageing and digital everyday life, then applies a declared protocol to composite neighbourhoods, repair records and illustrative ranges. The result is that messaging groups can reconnect scarce manual skill with local need, provided pricing, pacing and succession are negotiated openly rather than left to gratitude. The conclusion is that municipalities and platforms should support such repair networks with space, insurance and apprentice pathways, because a neighbourhood that can mend its clocks can also mend its relationship with time. The analysis follows clocks returned to working order, neighbours who learn basic clock care, repairs completed without platform fees across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether craft skill remaining useful and recognised after formal retirement improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "unfinished novels",
-        "reading habits",
-        "library",
-        "anonymous notes",
-        "book history"
+        "watchmaker",
+        "mechanical clocks",
+        "craft skill",
+        "retirement",
+        "messaging group"
       ],
-      "code": "mUM4Fpy5mH1A"
-    },
-    {
-      "slug": "market-stalls-near-the-station-sell-out-earlier-on-rainy-weekday-mornings",
-      "title": "Market stalls near the station sell out earlier on rainy weekday mornings",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:25:00Z",
-      "published_long": "25 December 2026, 22:25 UTC (GMT)",
-      "abstract": "The objective of this review is to examine why market stalls near the station sell out earlier on rainy weekday mornings, and what that pattern teaches about conclusions everyday evidence can support. The method reviews research on causal inference, everyday economics and evidence literacy, then applies a declared protocol to composite markets, stall records and illustrative ranges. The result is that rain alone explains little until stock levels, commuter routes and rival explanations are separated, because stallholders bring less on wet days and travellers shelter beside the stalls. The conclusion is that observers should compare like with like, record stock before celebrating demand, and treat a sold out sign as a question rather than an answer. The analysis follows selling out times on rainy and dry mornings, stock brought to the stall each day, commuter footfall past the market across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether conclusions about causes that everyday market evidence can support improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "causal inference",
-        "market stall",
-        "rainy morning",
-        "counterfactual",
-        "evidence"
-      ],
-      "code": "25gfuAU5DUds"
+      "code": "qdQ61F37Pat8"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94836,
+  "batch_inbox_bytes": 47796,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mUM4Fpy5mH1A",
-    "Dragonfly-25gfuAU5DUds"
+    "Dragonfly-qdQ61F37Pat8"
   ]
 }
