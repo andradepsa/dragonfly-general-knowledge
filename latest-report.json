@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "vaccines-herd-immunity-public-health",
-      "title": "Vaccines and Herd Immunity: Individual Protection and Community Defence",
+      "slug": "video-calls-remote-work-communication",
+      "title": "Video Calls and Remote Work: Presence, Fatigue and Distributed Collaboration",
       "discipline": "General Knowledge",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T12:34:00Z",
-      "published_long": "20 December 2026, 12:34 UTC (GMT)",
-      "abstract": "The objective of this article is to examine vaccination and population immunity through evidence that ordinary readers can inspect and use. It asks how vaccines and herd immunity interact with school records in settings where time, money and attention are limited. The method is a structured review and analysis of published studies, official statistics and carefully chosen everyday examples. Sources were selected for transparent design, named populations and conclusions that stay close to their data on immunisation. The results show that outcomes improve when newborn babies receive regular feedback and when antibodies is measured rather than assumed. Evidence also indicates that slogans about vaccines mislead whenever vaccination clinics and local constraints are ignored. Findings differ by setting, yet the same pattern recurs: small consistent adjustments outperform dramatic gestures that fade quickly. The conclusion is that vaccination and population immunity rewards measurement, honest uncertainty and revision without drama. Therefore the article contributes a practical framework linking vaccines, herd immunity, immunisation and public health to decisions in daily life. Throughout, the discussion keeps community defence individual protection in view as connected parts of one practical problem.",
+      "published_at": "2026-12-21T09:13:00Z",
+      "published_long": "21 December 2026, 09:13 UTC (GMT)",
+      "abstract": "The objective of this article is to examine video mediated work and distributed collaboration through evidence that ordinary readers can inspect and use. It asks how video calls and remote work interact with calendar invitations in settings where time, money and attention are limited. The method is a structured review and analysis of published studies, official statistics and carefully chosen everyday examples. Sources were selected for transparent design, named populations and conclusions that stay close to their data on collaboration. The results show that outcomes improve when video grids receive regular feedback and when meeting fatigue is measured rather than assumed. Evidence also indicates that slogans about video calls mislead whenever time zones and local constraints are ignored. Findings differ by setting, yet the same pattern recurs: small consistent adjustments outperform dramatic gestures that fade quickly. The conclusion is that video mediated work and distributed collaboration rewards measurement, honest uncertainty and revision without drama. Therefore the article contributes a practical framework linking video calls, remote work, collaboration and distributed teams to decisions in daily life.",
       "keywords": [
-        "vaccines",
-        "herd immunity",
-        "immunisation",
-        "antibodies",
-        "public health"
+        "video calls",
+        "remote work",
+        "collaboration",
+        "meeting fatigue",
+        "distributed teams"
       ],
-      "code": "Px75GlDao7s3"
+      "code": "NiqiSdI5n164"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 41493,
+  "batch_inbox_bytes": 41449,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Px75GlDao7s3"
+    "Dragonfly-NiqiSdI5n164"
   ]
 }
