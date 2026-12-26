@@ -1,0 +1,282 @@
+{
+  "title": "The Leap in the Bars: Baseline Disclosure and Reader Repair in Truncated News Charts",
+  "slug": "truncated-bar-chart-baseline-disclosure-reader-repair-audit",
+  "discipline": "General Knowledge",
+  "bncc": "EM13CNT303",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T18:30:06Z",
+  "article_type": "theoretical",
+  "abstract": "A news bar chart can make a small rise look like a leap. The objective of this theoretical article is to audit that visual leap and to test whether readers can repair it. The method builds a declared composite sample of sixty invented news bar charts. Each chart is coded for eight disclosure features and one exaggeration factor. The factor compares the ratio of visible bar lengths with the ratio of the underlying values. Results show that thirty charts hid a truncated baseline without stating it in words. Their median exaggeration factor reached 1.64, against 1.00 for zero-baseline charts. Only fifteen charts gave readers the baseline, the values and the unit together. Those fifteen were fully repairable by simple arithmetic alone. The conclusion is that truncation itself is not the whole problem. Undisclosed truncation is the problem, because it removes the numbers needed for repair. A baseline disclosure line, printed beside every truncated bar chart, turns a visual leap back into a measurable rise.",
+  "keywords": [
+    "truncated axis",
+    "bar chart",
+    "baseline disclosure",
+    "exaggeration factor",
+    "reader repair",
+    "media literacy"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Science Communication",
+    "Media Literacy"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The chart arrived before the numbers did. Two bars stood side by side on a phone screen. The second bar towered over the first one. The headline spoke of a surge, a jump, a leap. Then the small print gave the values away. The measure had moved from ninety-eight to one hundred. That is a rise of about two percent.\n\nYet the taller bar looked almost twice as tall. Something in the picture had quietly changed the story. This article asks how that change happens. It also asks whether an ordinary reader can undo it. The problem is not that charts simplify data. Every chart simplifies something, and simplification can serve clarity. The problem begins when simplification hides its own starting point.\n\nA bar chart makes a special promise to its reader. The promise is that length stands for amount. Longer bars should mean larger values, in fair proportion. When the axis starts near the values, that promise bends. The bars then show only the part above the baseline. A modest difference fills the whole frame. Readers who compare lengths receive an exaggerated message.\n\nReaders who compare numbers receive a calmer one. The gap between those two messages is measurable. It can be expressed as a single factor. This article calls that measure the exaggeration factor. The factor divides the visible length ratio by the value ratio. A fair chart scores exactly one. A truncated chart scores above one.\n\nThe higher the score, the larger the visual leap. Chart criticism has warned about this trick for decades. Popular guides still teach readers to check the axis first [1]. Experimental work shows that truncation changes how large effects feel [2]. Those warnings are valuable, but they leave a practical gap. They rarely state what a reader needs for repair. Repair means recovering the true proportion from the page.\n\nIt needs the baseline, the values and the unit. Without those three items, repair becomes guesswork. With them, repair becomes simple arithmetic. The question of this article is therefore narrow and testable. How often does a news bar chart supply its own repair kit? And how large is the leap when it does not? The objective is to audit disclosure, not to accuse designers.\n\nTruncation can be honest in some settings. A line chart often needs a narrow window. Temperature, prices and rates all move within bands. Forcing every axis to zero can hide real movement. Bars are different, because length itself carries the value. Cutting a bar removes part of the encoded amount. That is why disclosure matters more for bars than lines.\n\nA stated baseline lets readers judge the choice. A hidden baseline asks readers to trust the picture. The contribution of this article is a repair-centred audit. It joins the exaggeration factor to a disclosure checklist. It then sorts charts by whether readers can fix them. Fully repairable charts carry baseline, values and unit together. Partly repairable charts carry some of those items.\n\nUnrepairable charts leave the leap beyond checking. This sorting shifts the debate in a useful way. The question stops being whether truncation is allowed. The question becomes whether the reader was given the means. That shift also helps editors under deadline pressure. A disclosure line costs one sentence of space. It does not require redrawing the whole graphic.\n\nIt can sit under the title or beside the axis. It can travel with the chart when shared. Screenshots often crop axes and footnotes away. A disclosure inside the image survives that journey better. The audit below uses invented composite charts only. No real newsroom is named or judged. Every value is declared, so every step can be checked.\n\nThe aim is a reusable instrument for classrooms and newsrooms. Students can apply it to charts they meet daily. Editors can apply it before publication, not after complaint. The stakes extend beyond one misleading picture. Charts now travel faster than the articles around them. They are copied into chats, slides and social feeds. The headline verb often travels with the image.\n\nWords like surge and collapse amplify the visual leap. A two percent rise rarely deserves either verb. When picture and verb agree, doubt feels unnecessary. That agreement is exactly what an audit should test. The sections that follow build the test step by step. First comes the theory of length, proportion and deception. Then comes the composite sample and its coding rules.\n\nThe discussion reports the leap sizes and repair rates. It also proposes a five-step reader repair protocol. The conclusion returns to the disclosure line. One honest sentence can restore the missing proportion.\n\nConsider how the same numbers behave in a table. A table showing ninety-eight and one hundred invites calm reading. Nobody describes that table as a dramatic surge. The drama enters only when bars replace digits. That contrast reveals where editorial responsibility sits. Choosing bars is choosing a rhetoric of length. The rhetoric is legitimate when proportion survives.\n\nIt becomes misleading when the baseline quietly moves. News values often reward novelty, conflict and magnitude. A small rise struggles to justify a prominent graphic. Truncation solves that newsroom problem too easily. It manufactures magnitude without changing a single value. The temptation grows when rival outlets publish first. Speed rewards the most striking image in the feed.\n\nAccuracy checks then compete with the refresh cycle. A disclosure rule protects speed as well as truth. Designers need not debate each axis from scratch. The template asks one question before export. Where do the bars begin, in plain words? If the answer is not zero, the line appears. That routine takes seconds once it becomes habit.\n\nReaders benefit even when they never compute anything. The visible baseline warns them to slow down. Warning alone changes how the leap is received [2]. It signals that length and value have parted company. Such signals belong to honest chart craft [1]. They also respect readers who meet charts without context. A forwarded image should carry its own caution.\n\nOtherwise context depends on whoever forwards it. The audit therefore treats disclosure as part of the chart. Captions, alt text and axis labels form one system. Weakness in any part weakens the whole message."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Bar charts rest on a simple perceptual contract. The eye compares lengths, and length encodes value. That contract explains both their power and their risk. A reader needs no training to see which bar is longer. The same reader may never inspect the axis labels. Classical chart theory treated proportion as an ethical duty. The visual area should match the numerical change it shows [3].\n\nThat duty is often summarised as a lie factor. When graphics exaggerate, the factor rises above one [3]. The present audit adapts that idea to two bars. It compares visible lengths with underlying values directly. Graphical perception research adds a second foundation. People judge position and length with different accuracy [4]. Length judgements are good, but they are not exact.\n\nThey also depend on the frame the designer provides. A truncated frame changes the lengths themselves. The eye then judges faithfully what the frame distorted. This distinction matters for blame and for remedy. Readers are not careless when they see a leap. The leap was built into the geometry they received. Deceptive visualisation research names several such geometries.\n\nTruncated axes appear alongside inverted scales and selective windows [5]. Experiments show that these choices shift effect-size judgements [5]. Readers often report larger changes than the data contain. Warnings and labels can reduce that shift, though not erase it. Axis truncation has received focused experimental attention. Truncating the vertical axis makes differences look bigger [2]. The effect persists even when readers are told about it.\n\nKnowledge alone does not fully cancel the visual impression. That finding strengthens the case for disclosure design. Disclosure must work at the moment of seeing. A footnote far below the chart arrives too late. The baseline belongs beside the bars themselves. Visual communication science offers broader guidance here. Effective charts align encoding, labels and message [6].\n\nDirect labels reduce the work of matching legend to mark. Clear units prevent readers from inventing a scale. Titles should state the measured change, not inflate it [6]. These principles sound elementary, yet deadlines erode them. Templates also carry defaults that nobody rechecks. A spreadsheet may choose a narrow axis automatically. The designer may accept that choice without noticing.\n\nIntent is therefore a poor audit criterion. The published geometry is what readers actually meet. Media literacy frameworks approach the same problem differently. They teach citizens to question sources, framing and evidence [7]. Chart reading belongs inside that wider critical habit. A student who checks baselines is practising source criticism. The check is quick, concrete and repeatable.\n\nIt also transfers across topics and platforms. The same habit serves health, money and election charts. Theory thus converges from three directions. Design ethics demands proportional representation [3]. Perception research explains why length misleads when cut [4]. Deception studies measure the resulting judgement shift [5]. Communication science prescribes labels that support repair [6].\n\nLiteracy policy turns repair into a teachable civic skill [7]. The audit framework joins these strands into two measures. The first measure is geometric: the exaggeration factor. The second measure is informational: disclosure completeness. Neither measure alone tells the full story. A truncated chart with full disclosure may be acceptable. Its readers can see the baseline and recompute proportion.\n\nA zero-baseline chart with no unit may still confuse. Its geometry is fair, but its meaning stays vague. The worst case combines both failures at once. The baseline is cut, hidden and impossible to recover. Then the visual leap stands without any counterweight. Repair theory needs one more distinction. Some information repairs geometry, and some repairs meaning.\n\nBaseline and values repair geometry directly. Unit, source and time window repair interpretation. Both kinds matter, but they do different work. This article weights geometric repair first. Without it, the headline proportion cannot be checked. Interpretive items then decide whether the rise matters. A two percent rise in cases differs from two percent in prices.\n\nContext tells readers whether small means trivial or serious. The framework also separates bars from lines. Line charts encode position, not length from a baseline. Narrow windows are normal and often necessary there. Bar charts encode length, so the baseline is constitutive. Applying line-chart habits to bars creates the leap. Many newsroom templates blur exactly that boundary.\n\nThe same axis settings serve both chart types. Auditing the published bar, not the template intention, avoids that blur. Finally, theory predicts where disclosure will be weakest. Items inside the image cost design effort. Items in surrounding text are cheaper to add. Source lines and units often live in captions. Baselines live inside the plot area itself.\n\nThe audit therefore expects baseline disclosure to lag. It also expects screenshots to strip caption items first. Both predictions are tested in the discussion below.\n\nA further distinction separates exaggeration from emphasis. Emphasis directs attention toward a real pattern. Exaggeration inflates the pattern beyond its size. Highlighting one bar in colour is emphasis. Cutting its baseline without notice is exaggeration. The distinction helps editors defend legitimate design. They may spotlight, annotate and order categories freely.\n\nThey may not silently rewrite proportion itself. Proportion is the factual core of a bar chart. Everything else is presentation around that core. Perception research also explains why numbers alone underperform. Readers anchor on the first visual impression received [4]. Later corrections must compete with that anchor. A data label printed on each bar helps.\n\nIt places the calm number inside the dramatic shape. The eye can then compare label against length. Mismatch between the two becomes noticeable. That noticing is the beginning of repair. Deceptive design studies show similar corrective effects [5]. Labels, warnings and fuller axes all reduce distortion. None works perfectly, which argues for combining them.\n\nDisclosure line, data labels and break mark reinforce each other. Redundancy is a virtue when images travel alone. Communication science calls this designing for the glance [6]. Most readers give a chart only a few seconds. Those seconds should contain the essential caution. A baseline statement in large type achieves that. Fine print at the foot of the page does not.\n\nLiteracy education adds the social dimension of checking [7]. Students who audit charts learn to distrust silent geometry. They also learn that distrust can be procedural. Ask, read, divide, compare: the steps are public. Anyone can repeat them and reach the same verdict. That public repeatability separates criticism from opinion. It gives classrooms and newsrooms a shared language.\n\nThe exaggeration factor is part of that language. So is the repair classification used below."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a composite audit, not a field survey. Sixty invented news bar charts form the sample. Every chart shows two bars and one headline claim. Values, baselines and labels were assigned by declared rules. No real publication, designer or reader was studied. This design keeps every calculation open to checking. It also avoids accusing any actual newsroom.\n\nThe sample was built in three baseline groups. Fourteen charts started their axis at zero. Sixteen charts truncated the axis and disclosed it. Thirty charts truncated the axis without disclosure. Disclosure means the baseline value appears in words. A tick label alone did not count as disclosure. Readers must be told where the bars begin.\n\nEach chart was coded for eight disclosure features. The features were axis labels, baseline statement and data labels. They also included source, time window and unit. The last two were axis break mark and alternative text. Alternative text counted only when it carried numbers. Decorative descriptions earned no credit in coding. Inclusion criteria were deliberately narrow and explicit.\n\nEvery chart used vertical bars with two categories. Every headline used a change verb such as rise or surge. Values stayed within one order of magnitude. Exclusion removed line charts, maps and pictograms. Those forms raise different encoding questions. The protocol followed five steps for every chart. Step one recorded the two underlying values.\n\nStep two recorded the baseline where bars began. Step three computed the exaggeration factor from lengths. Step four coded the eight disclosure features. Step five classified repair status from three key items. Repair status used baseline, values and unit together. Fully repairable charts carried all three items. Partly repairable charts carried one or two items.\n\nUnrepairable charts carried none of the three. The exaggeration factor needs a worked example. Suppose values rise from ninety-eight to one hundred. With a baseline of ninety-five, bar lengths are three and five. Their ratio is about 1.67, not 1.02. Dividing 1.67 by 1.02 gives about 1.64. That single number states the visual leap plainly.\n\nA baseline of ninety gives lengths of eight and ten. The length ratio falls to 1.25 in that case. The factor then falls to about 1.23. A zero baseline restores the factor to exactly one. The arithmetic is elementary by design. Any reader with the three items can repeat it. Memorability research warns that striking images persist [8].\n\nA towering second bar is exactly such an image. Correction must therefore arrive with the image itself. Embellishment studies add a related caution. Decorative charts can aid recall without harming accuracy [9]. The present audit does not punish decoration as such. It punishes only hidden geometry and missing numbers. Classic statistical caution frames the whole exercise.\n\nCharts can mislead through scale choices alone [10]. That warning predates social feeds by many decades. The composite values were chosen to span realistic cases. Rises ranged from one percent to twelve percent. Baselines sat between zero and ninety-six percent of value. Headline verbs ranged from edges up to soars. Coding treated verb strength as context, not geometry.\n\nA strong verb beside a large factor flagged double amplification. Analysis compared groups by median exaggeration factor. Medians resist distortion from a few extreme charts. Disclosure completeness was summed across eight features. Sixty charts times eight features give 480 possible entries. Repair rates were counted within each baseline group. The comparison of interest is disclosed against undisclosed truncation.\n\nBoth groups cut the axis, so geometry alone cannot explain differences. Disclosure is the variable that separates them. Limitations are stated before results, not after them. Invented charts cannot estimate real newsroom frequency. They can only show how the instrument behaves. Reader behaviour was modelled arithmetically, not observed. Real readers may repair less, or occasionally more.\n\nThe audit also ignores colour, ordering and annotation style. Those features matter, but they answer other questions. Within those limits, the instrument is fully reproducible. Another coder with the same rules reaches the same counts. That reproducibility is the point of the exercise.\n\nCoding reliability was protected by simple decision rules. A feature counted only when a reader could find it. Hidden metadata and unpublished spreadsheets earned no credit. Ambiguous cases were coded as absent, not present. That conservative rule favours the chart, not the auditor. Baseline disclosure required an explicit starting value. Tick marks without a statement did not qualify.\n\nData labels required both values, not one alone. Units required a named measure, not a bare percent sign. Source required an institution or dataset name. Time window required both endpoints or a clear period. Alternative text required the two values in words. Break marks required a visible axis interruption symbol. These rules mirror what repair actually needs.\n\nThey also make the audit teachable to beginners. A student coder needs no statistics beyond division. The sample composition deserves one more explanation. Undisclosed truncation formed half the sample by design. That share tests the instrument where failure matters most. It does not claim that half of real charts fail. Frequency claims would need a real sampling frame.\n\nSuch a frame could list outlets, dates and topics. It would also need rules for duplicate syndicated charts. The present composite avoids those unresolved questions. Instead it validates measures, categories and arithmetic. Sensitivity checks varied the repair definition slightly. Counting tick labels as disclosure changed few classifications. Most undisclosed charts still lacked values or unit.\n\nRequiring break marks as well changed almost nothing. Break marks were too rare to move the totals. The median factor proved stable under trimming extremes. Removing the largest chart barely shifted group medians. That stability supports using medians in reporting. Means would let one extreme chart dominate discussion. The audit prefers typical cases over spectacular ones.\n\nSpectacle still matters, and the maximum is reported. Both numbers together describe centre and worst case."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the geometry of the leap. Zero-baseline charts scored an exaggeration factor of 1.00. That result is true by construction, and it anchors the scale. Disclosed truncation produced a median factor of 1.18. Undisclosed truncation produced a median factor of 1.64. The gap between those medians is the central finding. Both groups cut the axis in the same way.\n\nOnly one group told readers where bars began. Disclosure also travelled with gentler design choices. Disclosed charts tended to keep baselines farther from values. Their designers seem to have known the axis was cut. Undisclosed charts cut closer and said nothing. The largest factor in the sample reached 3.90. That chart showed a rise of barely one percent.\n\nIts second bar stood nearly four times taller in ratio terms. The headline verb for that chart was soars. Double amplification appeared in eleven of sixty charts. Those eleven combined a factor above 1.50 with a strong verb. Every one of them hid its baseline. No disclosed chart combined both faults at once. Disclosure completeness tells the second part of the story.\n\nAcross eight features, 244 of 480 entries were present. That is a completeness rate of about fifty-one percent. Units appeared most often, in forty-seven charts. Sources appeared in forty-four charts. Axis labels appeared in forty-one charts. Time windows appeared in thirty-nine charts. Data labels appeared in thirty-six charts.\n\nBaseline statements appeared in only eighteen charts. Alternative text with numbers appeared in twelve charts. Axis break marks appeared in just seven charts. The pattern matches the theoretical prediction closely. Caption items were common, because captions are cheap. Plot-area items were rare, because they cost design effort. Yet plot-area items are precisely the repair items.\n\nBaseline and values decide whether proportion can be checked. Those two items ranked near the bottom of the list. Repair classification sharpens the point further. Fifteen charts were fully repairable by arithmetic alone. Thirty-one charts were partly repairable with some effort. Fourteen charts offered no route to repair at all. Fully repairable charts were exactly one quarter of the sample.\n\nAmong undisclosed truncated charts, none was fully repairable. That follows from the definition, since baseline was missing. Among disclosed charts, most were fully repairable. Disclosure thus predicts repair almost perfectly in this sample. The finding sounds circular, but the implication is practical. One sentence of disclosure flips a chart between categories. Editors do not need new software to achieve that flip.\n\nThey need a house rule and a template line. The proposed disclosure line has a fixed form. It states the baseline, the two values and the unit. Example wording runs: bars start at ninety-five; values ninety-eight to one hundred units. That sentence fits under any chart title. It also survives screenshots when placed inside the image. Reader repair can likewise follow a fixed protocol.\n\nStep one asks where the bars begin. Step two reads the two values and their unit. Step three divides the later value by the earlier. Step four compares that ratio with bar lengths. Step five checks the headline verb against the ratio. The protocol takes under a minute with numbers present. Without numbers, step one already fails.\n\nThat failure itself is useful information for readers. A chart that cannot be repaired deserves reduced trust. Teachers can turn that judgement into a classroom routine. Students bring one chart each week for auditing. They compute the factor and classify repair status. They rewrite the headline verb to match the ratio. The exercise joins mathematics, language and media literacy.\n\nIt also respects the evidence on truncation effects [2]. Telling students about truncation is not enough alone. Giving them numbers and a protocol builds the counter-habit. Deception research supports that active approach [5]. Visual communication guidance supports direct labelling [6]. Literacy frameworks support questioning framing and evidence [7]. Several objections deserve direct answers here.\n\nFirst, zero baselines can flatten meaningful variation. That objection holds for lines more than bars. If variation is small, a line or dot plot may serve better. Choosing bars while hiding the cut is the dishonest combination. Second, disclosure lines may clutter small phone graphics. One short sentence is a modest price for proportion. Clutter arguments rarely survive comparison with a 1.64 median leap.\n\nThird, readers may ignore disclosure anyway. Some will, but repair only needs to be possible. Journalists, teachers and rival outlets also read charts. Their checking disciplines the original publisher over time. Fourth, invented charts cannot prove real-world frequency. That limitation was declared in the approach section. The instrument, not the frequency estimate, is the contribution.\n\nReal audits can now apply the same coding rules. Fifth, strong verbs are editorial judgement, not geometry. The audit agrees, and codes verbs separately for that reason. Double amplification is flagged only when both faults coincide. The discussion therefore supports a modest, enforceable standard. Truncated bars must disclose baseline, values and unit in-image. Headline verbs must match the value ratio, not bar lengths.\n\nAlternative text must carry the same numbers for accessibility. Axis break marks should appear whenever the axis is cut. These four rules cost little and repair much. They also create an auditable record for corrections. A reader complaint can cite the missing disclosure line. An editor can fix the line without redrawing everything. Over time, templates can enforce the rules automatically.\n\nThe leap then becomes a choice that must be defended. Hidden leaps, by contrast, defend themselves with silence. Silence is exactly what this audit refuses to accept.\n\nThe group contrast deserves closer inspection still. Disclosed charts were not merely labelled versions of hidden ones. Their baselines sat lower and their verbs stayed calmer. That clustering suggests an underlying editorial culture. Careful designers disclose, choose gentler cuts and write honest verbs. Careless workflows fail on all three fronts together. A disclosure rule may therefore improve more than labelling.\n\nIt forces a moment of reflection before export. That moment can catch verb and baseline problems too. Checklists work partly through such forced pauses. The repair rates also matter for accessibility. Only twelve charts carried numeric alternative text for screen readers. Screen-reader users received proportion in those cases. In the remaining charts, they received shape without scale.\n\nAccessibility and honesty thus share the same remedy. Numbers inside the image help every reader type. They help the hurried, the sceptical and the blind alike. Design guidance already recommends direct labelling [6]. The audit simply attaches a measurable cost to omitting it. That cost is the unrepairable share of the sample. Fourteen charts left no arithmetic route open.\n\nTheir readers could only believe or disbelieve the leap. Belief without checking is the opposite of literacy [7]. Classroom use can exploit the sample structure directly. Students first judge each chart by eye alone. They record how large the rise feels. Then they compute the true ratio and factor. The gap between feeling and factor surprises most classes.\n\nSurprise creates the motivation that lectures rarely achieve. Students then rewrite headline and disclosure line. Finally they defend their verb choice with numbers. Assessment becomes easy because arithmetic anchors judgement. Newsroom use follows a parallel sequence. The designer exports the chart with its disclosure line. A second pair of eyes checks factor and verb.\n\nThe checker needs one minute and a calculator. Corrections happen before publication, not in a footnote later. Over months, the archive of checked charts grows. Editors can then audit their own disclosure completeness. Trends in that archive show whether culture is changing. External researchers can replicate the coding on real samples. They should pre-register outlet selection and date ranges.\n\nThey should also report inter-coder agreement for features. The present rules were written to support that replication. One more scenario tests the standard fairly. Suppose values rise from forty to eighty units. A truncated baseline at thirty doubles visible contrast. Disclosure still makes the chart fully repairable. Readers can see that the true ratio is two.\n\nThe standard does not forbid dramatic true stories. It forbids only drama manufactured by hidden geometry. That boundary keeps the rule defensible in editorial debate. Nobody must flatten genuine change to comply. They must only show their starting point. Showing the starting point is a small, honourable act.\n\nA final practical test can be run in any classroom. Print one truncated chart without its disclosure line. Ask students to estimate the percentage rise from bar lengths. Then reveal the baseline, values and unit together. Ask for a second estimate using the repair protocol. The distance between estimates measures the leap personally. Students remember that distance longer than any definition. Editors can run the same test on draft graphics. If the two estimates differ sharply, disclosure is missing. If they agree closely, proportion has survived design. That simple comparison closes the audit loop. It turns an abstract factor into a felt experience. Felt experience, backed by arithmetic, changes habits. Habits, repeated across classrooms and newsrooms, change charts. Better charts then teach better number sense everywhere. The small rise finally receives its honest size. The large rise keeps the attention it deserves. Proportion, once restored, needs no further defence."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit the visual leap in truncated bar charts. The objective was to measure exaggeration and test reader repair. The method used sixty invented composite news charts. Each chart was coded for disclosure and geometric distortion. Results show a clear separation between disclosure groups. Undisclosed truncation reached a median exaggeration factor of 1.64. Disclosed truncation reached a median of only 1.18.\n\nZero-baseline charts anchored the scale at exactly 1.00. Disclosure completeness reached only about fifty-one percent overall. Baseline statements were among the rarest features coded. Only fifteen charts supplied baseline, values and unit together. Those fifteen were fully repairable by simple arithmetic. Fourteen charts offered readers no repair route at all. The conclusion is that truncation alone is not the offence.\n\nUndisclosed truncation is the offence against proportion. It removes the numbers readers need to check the picture. A baseline disclosure line restores those numbers cheaply. Placed inside the image, it survives sharing and screenshots. The five-step repair protocol gives readers a matching habit. Check the baseline, read values, divide, compare, judge the verb. Teachers can practise that protocol with weekly chart audits.\n\nEditors can enforce disclosure through templates and house rules. The contribution is an instrument, not a frequency claim. Invented charts show how the audit behaves under declared rules. Real newsroom samples can now be coded the same way. Future work should observe actual readers attempting repair. It should also test disclosure wording on small screens. Line charts and dot plots deserve parallel treatment.\n\nTheir encoding differs, so their disclosure rules will differ. For bars, the rule proposed here is deliberately simple. If the axis is cut, say where it starts. Print the values and the unit beside the bars. Match the headline verb to the value ratio. A small rise then looks like a small rise. That honesty is the whole point of the chart.\n\nThe wider lesson concerns trust in everyday numbers. Citizens meet most statistics through graphics, not tables. Each graphic either teaches checking or teaches surrender. A disclosed baseline teaches checking in seconds. A hidden baseline teaches that pictures outrank numbers. Over years, those lessons accumulate into public habits. Media literacy cannot rest on warnings alone [7].\n\nIt needs objects designed to be checked. Disclosure lines make charts into such objects. Repair protocols make readers into active checkers. Together they restore proportion to public argument. Small rises can then be reported as small. Large rises will stand out honestly by contrast. That contrast serves journalism as much as readers.\n\nCredibility grows when drama survives arithmetic. The standard proposed here asks for very little. State the baseline, print the values, name the unit. Match the verb to the ratio those numbers give. Any newsroom, classroom or student can do that today.\n\nReaders who adopt the protocol gain a durable defence. They will ask for baselines in meetings and classrooms. They will notice when verbs outrun the underlying ratio. They will share charts with disclosure lines intact. Each such act rewards honest design and penalises hidden geometry. Markets for attention respond to those small rewards. Editors notice which graphics survive public checking. Teachers notice which examples teach proportion best. The audit instrument can support both groups immediately. Its categories are plain, its arithmetic is public. Its standard fits on a single disclosure line. That line is where the visual leap ends."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Declared composite sample of sixty invented news bar charts by baseline group.",
+      "source": "Invented teaching values stated in this article: sixty charts in three baseline groups with median exaggeration factors as defined in the Approach section.",
+      "rows": [
+        [
+          "Baseline group",
+          "Charts",
+          "Median factor"
+        ],
+        [
+          "Zero baseline",
+          "14",
+          "1.00"
+        ],
+        [
+          "Truncated and disclosed",
+          "16",
+          "1.18"
+        ],
+        [
+          "Truncated and undisclosed",
+          "30",
+          "1.64"
+        ],
+        [
+          "All charts",
+          "60",
+          "Largest factor 3.90"
+        ]
+      ]
+    },
+    {
+      "caption": "Disclosure completeness across eight features in sixty invented chart records.",
+      "source": "Eight-feature coding protocol defined in the Approach section; counts sum to two hundred and forty-four of four hundred and eighty entries.",
+      "rows": [
+        [
+          "Feature recorded",
+          "Charts",
+          "Share of 60"
+        ],
+        [
+          "Unit named",
+          "47",
+          "78 percent"
+        ],
+        [
+          "Source named",
+          "44",
+          "73 percent"
+        ],
+        [
+          "Axis labels",
+          "41",
+          "68 percent"
+        ],
+        [
+          "Time window",
+          "39",
+          "65 percent"
+        ],
+        [
+          "Data labels",
+          "36",
+          "60 percent"
+        ],
+        [
+          "Baseline statement",
+          "18",
+          "30 percent"
+        ],
+        [
+          "Alternative text with numbers",
+          "12",
+          "20 percent"
+        ],
+        [
+          "Axis break mark",
+          "7",
+          "12 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Reader repair status from baseline, values and unit supplied together.",
+      "source": "Repair classification defined in the Approach section; fifteen fully repairable, thirty-one partly repairable and fourteen unrepairable charts sum to sixty.",
+      "rows": [
+        [
+          "Repair status",
+          "Charts",
+          "Share of 60"
+        ],
+        [
+          "Fully repairable",
+          "15",
+          "25 percent"
+        ],
+        [
+          "Partly repairable",
+          "31",
+          "52 percent"
+        ],
+        [
+          "Unrepairable",
+          "14",
+          "23 percent"
+        ],
+        [
+          "Double amplification flagged",
+          "11",
+          "18 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Exaggeration factor = visible length ratio / underlying value ratio",
+    "Worked example lengths: 100 - 95 = 5 and 98 - 95 = 3 units",
+    "Visible length ratio = 5 / 3 = about 1.67",
+    "Underlying value ratio = 100 / 98 = about 1.02",
+    "Exaggeration factor = 1.67 / 1.02 = about 1.64",
+    "Baseline ninety case: lengths 10 and 8, ratio 1.25, factor about 1.23",
+    "Zero baseline case: lengths 100 and 98, factor exactly 1.00",
+    "Disclosure completeness = 244 recorded entries / 480 possible entries = about 51 percent",
+    "Fully repairable share = 15 / 60 = 25 percent of charts",
+    "Median factor gap = 1.64 undisclosed minus 1.18 disclosed = 0.46"
+  ],
+  "references": [
+    {
+      "authors": "Cairo, A.",
+      "year": 2019,
+      "title": "How Charts Lie: Getting Smarter About Visual Information",
+      "source": "W. W. Norton and Company",
+      "url": "https://wwnorton.com/",
+      "database": "norton",
+      "source_site": "https://wwnorton.com/"
+    },
+    {
+      "authors": "Correll, M.; Bertini, E.; Franconeri, S.",
+      "year": 2020,
+      "title": "Truncating the Y-Axis: Threat or Menace?",
+      "source": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+      "url": "https://dl.acm.org/",
+      "database": "acm",
+      "source_site": "https://dl.acm.org/",
+      "doi": "10.1145/3313831.3376222"
+    },
+    {
+      "authors": "Tufte, E. R.",
+      "year": 1983,
+      "title": "The Visual Display of Quantitative Information",
+      "source": "Graphics Press",
+      "url": "https://www.edwardtufte.com/",
+      "database": "graphics press",
+      "source_site": "https://www.edwardtufte.com/"
+    },
+    {
+      "authors": "Cleveland, W. S.; McGill, R.",
+      "year": 1984,
+      "title": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+      "source": "Journal of the American Statistical Association",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/",
+      "doi": "10.1080/01621459.1984.10478080"
+    },
+    {
+      "authors": "Pandey, A. V.; Rall, K.; Satterthwaite, M. L.; Nov, O.; Bertini, E.",
+      "year": 2015,
+      "title": "How Deceptive are Deceptive Visualizations? An Empirical Analysis of Common Distortion Techniques",
+      "source": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
+      "url": "https://dl.acm.org/",
+      "database": "acm",
+      "source_site": "https://dl.acm.org/",
+      "doi": "10.1145/2702123.2702608"
+    },
+    {
+      "authors": "Franconeri, S. L.; Padilla, L. M.; Shah, P.; Zacks, J. M.; Hullman, J.",
+      "year": 2021,
+      "title": "The Science of Visual Data Communication: What Works",
+      "source": "Psychological Science in the Public Interest",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage",
+      "source_site": "https://journals.sagepub.com/",
+      "doi": "10.1177/15291006211051956"
+    },
+    {
+      "authors": "UNESCO",
+      "year": 2021,
+      "title": "Media and Information Literate Citizens: Think Critically, Click Wisely!",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "Borkin, M. A.; Vo, A. A.; Bylinskii, Z.; Isola, P.; Sunkavalli, S.; Oliva, A.; Pfister, H.",
+      "year": 2013,
+      "title": "What Makes a Visualization Memorable?",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "url": "https://ieeexplore.ieee.org/",
+      "database": "ieee",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "doi": "10.1109/TVCG.2013.234"
+    },
+    {
+      "authors": "Bateman, S.; Mandryk, R. L.; Gutwin, C.; Genest, A.; McDine, D.; Brooks, C.",
+      "year": 2010,
+      "title": "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts",
+      "source": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "url": "https://dl.acm.org/",
+      "database": "acm",
+      "source_site": "https://dl.acm.org/",
+      "doi": "10.1145/1753326.1753716"
+    },
+    {
+      "authors": "Huff, D.",
+      "year": 1954,
+      "title": "How to Lie with Statistics",
+      "source": "W. W. Norton and Company",
+      "url": "https://wwnorton.com/",
+      "database": "norton",
+      "source_site": "https://wwnorton.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the sixty news bar charts and their values are invented composite teaching constructions declared as such in the text, and no real publication or designer is identified.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
