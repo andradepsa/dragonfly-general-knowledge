@@ -1,0 +1,304 @@
+{
+  "title": "Fifteen Blocked Minutes: School Dismissal, Double Parking and the Avenue Queue",
+  "slug": "school-dismissal-avenue-gridlock-staggered-exit-lane-blockage-audit",
+  "discipline": "General Knowledge",
+  "bncc": "EM13CHS103",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:37:20Z",
+  "article_type": "theoretical",
+  "abstract": "At school dismissal, an avenue can gridlock even when its daily traffic looks ordinary. The objective of this theoretical article is to test which mechanism creates that queue. Candidates include too many pickup cars, one shared dismissal minute, double parking, a crossing guard and heavy through traffic. The method builds an invented avenue, declared as such, with nine hundred students and three hundred pickup cars. Demand and capacity are counted in five-minute bins, and rival hypotheses face the same ledger. The results show fifteen blocked minutes doing most of the damage. Double parking halves capacity while demand peaks, leaving two hundred and ten queued vehicles and four thousand vehicle-minutes of delay. Removing the blockage cuts delay by 78.8 percent, while staggering dismissal alone cuts it by only 30.0 percent. Combining staggered dismissal with a clear lane removes the modelled end-of-bin queue entirely. The conclusion is that fifteen blocked minutes, not dismissal itself, turn a busy avenue queue into gridlock. Protecting one lane and spreading the exit peak beats blaming families, guards or through drivers.",
+  "keywords": [
+    "school dismissal",
+    "double parking",
+    "avenue queue",
+    "staggered exit",
+    "lane blockage",
+    "hypothesis testing"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Hypotheses and Evidence"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At five minutes past five, the avenue beside the school stopped being an avenue. Cars filled both lanes from the gate to the upstream junction. Buses waited behind family cars. A delivery rider threaded the narrow gap beside the kerb. Children crossed between bumpers while drivers watched the gate, not the road. By half past five, the street still had not recovered. Neighbours called it dismissal gridlock, as if the bell itself had parked there.\n\nThe scene is familiar in many cities, and it invites quick blame. Parents are accused of laziness. The crossing guard is accused of stopping traffic too often. Through drivers are accused of choosing the wrong street. The school is accused of releasing everyone at once. Each accusation contains a fragment of truth. None of them, alone, explains why a queue forms, grows and then refuses to drain.\n\nThis article treats that disagreement as a problem of hypotheses and evidence. The question is precise: which mechanism turns a busy dismissal into a forty-minute jam? A useful answer must separate demand from capacity. It must also separate a short peak from a blocked lane. Without that separation, policy becomes theatre. A ban, a poster or a new timetable may look decisive while leaving the binding constraint untouched.\n\nThe built environment shapes both travel choices and crash risk around schools [1]. Distance, street layout and school location influence whether children walk at all [2]. Those findings matter, yet they do not settle the local queue question. A street can have too many cars and still flow. It can also have moderate demand and fail completely. The difference often sits in a few minutes of lost capacity.\n\nTo make the mechanisms visible, the article invents one avenue and declares every value. The school has nine hundred students. Three hundred cars arrive for pickup. Through traffic adds eight vehicles per minute. The avenue offers two lanes in the dismissal direction. Nothing here describes a real school, a real street or real families. Invention is a virtue in this setting because the arithmetic can be checked line by line.\n\nThe contribution is a discriminating ledger rather than another opinion about parents. Each rival explanation must predict a queue size, a delay total and a clearing time. The ledger then shows which predictions survive. This is a novel use of a simple bin model for a familiar street argument. It also extends hypothesis testing from the classroom into an everyday civic dispute.\n\nThree findings preview the argument. First, total demand exceeds total half-hour capacity only modestly. Second, the timing of capacity loss matters more than its daily average. Third, staggering dismissal helps, but it cannot rescue a lane that remains blocked. The strongest remedy pairs a spread exit with a protected loading lane. Safety and flow, often presented as enemies, point in the same direction here.\n\nA queue also redistributes time unfairly. A bus carrying forty passengers waits behind cars carrying one child each. A nurse finishing a shift loses the same minutes as a driver who arrived early. Residents cannot reach their own driveways. Emergency vehicles face a wall of stationary metal. Counting vehicles alone understates the human cost. Counting people, minutes and blocked junctions gives a fairer picture of dismissal failure.\n\nChildren experience the queue differently from adults. Exhaust pipes sit near their breathing height. Horns and sudden movements make the crossing feel chaotic. Friends disappear between vans and sport utility vehicles. A child who might walk independently next year asks to be driven instead. Congestion therefore teaches a lesson about the street. It teaches that cars own the space and walking is a risk to avoid.\n\nThe avenue in this article has ordinary features. A signalised junction sits downstream. A bus stop stands opposite the school gate. Side streets join at two points. Shops depend on passing trade and short loading stops. None of these features is exotic. Their interaction during fifteen minutes creates the puzzle. Ordinary streets fail in ordinary ways, which is why the diagnosis travels well.\n\nReaders should watch for a recurring distinction. Demand asks how many vehicles want the street. Capacity asks how many the street can discharge safely. Timing asks whether those two curves collide. Many arguments mention only the first quantity. The ledger insists on all three. That insistence converts a shouting match about behaviour into a testable claim about minutes, lanes and queues."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "School travel begins long before the dismissal bell. Families weigh distance, weather, work schedules, sibling locations and perceived danger. Research on mode choice shows that distance and school siting strongly shape walking [2]. Parental escort decisions add another layer, because an adult trip may chain school, work and shopping [3]. A pickup car at the gate may therefore represent a whole household itinerary. Counting it as a simple preference for driving misses that chain.\n\nPerceived safety can create a feedback loop. Heavy traffic near the gate makes walking feel dangerous. More families then drive, which adds more turning, stopping and searching movements. Those movements make the gate area feel still more dangerous. Breaking the loop requires more than exhortation. Street design must make the safe choice also the easy choice, especially for children crossing between vehicles.\n\nUrban design research links street form with safety for pedestrians, cyclists and motorists together [4]. Narrower conflict zones, clear sight lines and protected crossings reduce exposure. Double parking does the opposite. It hides children behind tall vehicle bodies. It forces cyclists into the remaining lane. It also turns a moving lane into a waiting room with doors opening into traffic.\n\nA newer conceptual framework connects built environment, exposure, speed and crash outcomes [5]. That framework warns against single-cause stories. A queue is not only an engineering object. It changes where children cross, how fast drivers accelerate when gaps appear, and how long buses sit in fumes. Delay and danger rise together when the street loses its order. Any remedy that speeds cars by endangering children has failed the real test.\n\nSimulation studies of school travel model escort choices agent by agent [6]. Such models can capture household heterogeneity that a bin ledger cannot. Their weakness is opacity for a neighbourhood meeting. Residents cannot easily audit thousands of simulated decisions. A transparent queue ledger has the opposite profile. It is crude about behaviour, but every number can be challenged in public. For a first diagnosis, that auditability is valuable.\n\nGlobal road-safety reporting treats speed, street design and vulnerable users as system problems [7]. Children near schools are not small adults in traffic. Their height limits sight lines over parked cars. Their judgement of gaps is still developing. A crossing guard is therefore not an obstacle to traffic flow. The guard is a safety device whose small capacity cost must be measured honestly, not blamed by anecdote.\n\nInternational road-safety comparisons likewise stress system design over individual blame [8]. That perspective fits dismissal congestion. If hundreds of families must collect children at one minute, at one gate, on one avenue, the system has scheduled a peak. If the only loading space is a moving lane, the system has also scheduled a blockage. Individual courtesy cannot repeal that arithmetic. Design and timetabling must change the conditions families face.\n\nTraffic engineering supplies the queue mechanics. A bottleneck discharges at its capacity while a queue waits upstream [9]. When arrivals exceed discharge, the queue grows by the difference. When arrivals fall below discharge, the queue drains by the difference. This simple conservation rule is unforgiving. Good intentions do not discharge vehicles. Only green time, open lanes and safe gaps do.\n\nCapacity is not a fixed property of asphalt. Signal timing, turning conflicts, bus stops, parking manoeuvres and crossing phases all consume it. Highway capacity methods therefore adjust ideal flow for local conditions [10]. In the present ledger, two open lanes discharge twenty vehicles per minute. One blocked lane discharges ten, not because drivers become worse people. Merging, hesitation and door openings consume the surviving space.\n\nPeak spreading is the classic answer to a scheduled surge. Staggering start or dismissal times moves some demand away from the sharpest minutes. The idea works when capacity remains available in the receiving minutes. It fails when a blockage spans the whole peak. Moving arrivals from a blocked minute to another blocked minute merely changes who waits. That distinction is the theoretical heart of this article.\n\nMode shift is the other classic answer. Walking, cycling, buses and carpooling reduce pickup cars. Those shifts bring health and safety benefits beyond congestion. Yet a twenty percent reduction in cars may still leave demand above blocked capacity. The queue then shrinks but persists. Policy should pursue mode shift for its own merits. It should not promise that mode shift alone will clear a street whose lane is occupied.\n\nHypothesis discipline ties these strands together. Each explanation implies a different intervention and a different measurable result. If synchrony dominates, staggering should nearly clear the street. If blockage dominates, protecting the lane should outperform staggering. If the guard dominates, removing guard stops should recover most delay. If through traffic dominates, diverting it should matter most. The ledger tests those predictions on identical demand.\n\nQueue spillback adds a network effect beyond the school frontage. When the tail crosses an upstream junction, side-street drivers cannot enter or leave. Their waiting then blocks other routes. A bus delayed at dismissal may miss its next trip connection. Small local losses cascade through timetables. Network thinking therefore values preventing spillback, not merely shaving average delay. Keeping the queue under six hundred metres protects the surrounding grid.\n\nKerbside space is a scarce resource with competing claims. Buses need boarding length. Shops need deliveries. Disabled drivers need close, level access. Children need a waiting area away from moving traffic. Cyclists need a continuous path. A loading bay allocates that scarcity explicitly. Double parking allocates it by boldness. The first approach can be debated and adjusted. The second rewards whoever blocks the lane earliest.\n\nBehavioural adaptation complicates every intervention. If the avenue clears, some through drivers may return. If dismissal staggers, some families may arrive earlier anyway. If enforcement appears, double parking may move to a side street. These responses do not invalidate the ledger. They define what monitoring must watch after implementation. A remedy should be judged by observed queues and crossings, not by its opening-day photograph."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an invented five-minute bin ledger, stated completely before any result. The school enrols nine hundred students. Forty percent travel home by car, giving three hundred and sixty car-borne students. Each pickup car carries one point two students on average. Division gives three hundred pickup cars. The remaining students walk, cycle, ride buses or stay for activities. Those modes matter for safety, but they add no pickup cars to the avenue.\n\nThrough traffic contributes eight vehicles per minute throughout the study window. That flow equals forty vehicles in each five-minute bin. It represents buses, workers, deliveries and residents passing the school. The window runs from five o'clock to half past five. Six bins cover the dismissal peak. Extra bins are added only to record when an existing queue finally clears.\n\nPickup arrivals follow a sharp bell-shaped pattern. Thirty cars arrive in the first bin, before most children emerge. Ninety arrive in each of the next two bins. Sixty arrive in the fourth bin. Twenty arrive in the fifth bin, and ten arrive in the sixth. The sum is three hundred cars. Adding through traffic gives bin demand of seventy, one hundred thirty, one hundred thirty, one hundred, sixty and fifty vehicles.\n\nCapacity depends on whether both lanes remain open. With both lanes open, discharge is twenty vehicles per minute. Each five-minute bin can therefore serve one hundred vehicles. With one lane blocked by double-parked pickup cars, discharge falls to ten per minute. A blocked bin serves only fifty vehicles. The blockage lasts fifteen minutes, from five minutes past five until twenty past five. That timing coincides with the arrival peak.\n\nThe queue rule is deliberately elementary. End-of-bin queue equals the previous queue plus demand minus capacity. The result cannot fall below zero. Delay is approximated by multiplying each end-of-bin queue by five minutes. This discrete approximation is declared, not hidden. It understates some within-bin waiting and overstates other parts. Its virtue is comparability across scenarios using identical rules.\n\nFive scenarios test the rival hypotheses. The baseline keeps one dismissal time and fifteen blocked minutes. The second scenario staggers dismissal into three groups ten minutes apart. The third protects the lane with a loading bay and enforcement. The fourth combines staggering with lane protection. The fifth reduces pickup cars by twenty percent while leaving the blockage in place. Each scenario keeps through traffic unchanged unless stated otherwise.\n\nStaggering changes the pickup arrival pattern, not the car total. Pickup arrivals become thirty, fifty, fifty, sixty, sixty and fifty cars. Bin demand becomes seventy, ninety, ninety, one hundred, one hundred and ninety vehicles. The same three hundred cars still come. They simply arrive across a wider window. Any improvement therefore comes from timing alone. That purity is exactly what a hypothesis test requires.\n\nLane protection changes capacity, not demand. A marked loading bay, a second gate exit and firm no-stopping enforcement keep both lanes moving. Children board from the kerb, never from the traffic lane. The crossing guard remains on duty. This scenario therefore does not buy flow by sacrificing the crossing. It buys flow by removing parked cars from a moving lane.\n\nSensitivity checks probe the fragile assumptions. One check lowers open-lane capacity to eighteen vehicles per minute. That reduction mimics heavier guard stops and turning friction. Another raises capacity to twenty-two per minute. A third lets the blocked lane discharge twelve per minute instead of ten. Further checks raise pickup demand by ten percent and through traffic by twenty-five percent. A conclusion that survives these changes deserves more trust.\n\nThe criteria for verdicts are set in advance. A dominant mechanism should explain most delay and most queue length. A secondary mechanism may matter without dominating. A rejected mechanism should leave the queue largely intact when removed. Clearing time also counts, because neighbours experience duration, not just totals. Safety is a constraint throughout, never a variable traded for speed.\n\nSeveral limitations are explicit. The ledger ignores signal platoons within each bin. It treats all vehicles as equal, although buses occupy more space. It assumes drivers join the queue rather than diverting or circling. It also assumes the loading bay can absorb boarding without spilling back. These simplifications suit a diagnostic model. They would not suit final engineering design for a real avenue.\n\nThe procedure follows five explicit steps. Step one defines the sample street, school size and study window. Step two states demand data and capacity data for every bin. Step three applies the queue rule without discretionary adjustment. Step four compares scenarios against criteria fixed in advance. Step five runs sensitivity analysis on the fragile inputs. This protocol keeps the analysis reproducible from the numbers printed here.\n\nSource selection favours studies of school travel, street safety and traffic capacity. Inclusion criteria required a clear link to one mechanism in the ledger. Exclusion criteria removed opinion pieces without evidence. The review of sources informs parameter choices, such as escort behaviour [3]. It does not supply the invented counts. Those counts remain teaching values, open to replacement by field data from any real avenue.\n\nA worked bin shows the method without algebra. At 17:05 the queue is 0 vehicles. During the next 5 minutes, 130 vehicles demand passage. The blocked avenue discharges 50 vehicles. Subtraction leaves 80 vehicles queued at 17:10. Every later bin repeats that bookkeeping. Readers who distrust the conclusions can rebuild the table with a pencil. Transparency is the point of the exercise.\n\nScenario comparison uses four outcome measures. Maximum queue captures spillback risk. Total delay captures wasted time. Clearing time captures neighbourhood duration. A qualitative safety check records whether children board from kerb or lane. No scenario wins by delay while failing the safety check. That ordering reflects the values stated in the theoretical background. Flow is a means, never the purpose of a school street."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline ledger produces a queue that outlives the dismissal peak. In the first bin, demand of seventy meets capacity of one hundred. No queue remains at five minutes past five. Then the blockage begins exactly as arrivals surge. Demand reaches one hundred thirty vehicles in the second bin. Capacity falls to fifty. Eighty vehicles remain queued when that bin ends. The street has crossed from busy to failing in five minutes.\n\nThe third bin repeats the insult. Another one hundred thirty vehicles arrive or wait to move. Only fifty discharge through the surviving lane. The queue grows from eighty to one hundred sixty vehicles. In the fourth bin, demand eases to one hundred vehicles. Capacity remains fifty because the lane is still blocked. The queue reaches its maximum of two hundred ten vehicles at twenty past five. Dismissal has ended, yet the avenue is at its worst.\n\nRecovery is slow because the stored queue must drain through ordinary capacity. When the lane reopens, each bin serves one hundred vehicles. Demand falls to sixty, then fifty vehicles. The queue still holds one hundred seventy vehicles at twenty-five past five. It holds one hundred twenty at half past five. Two further bins, with only through traffic arriving, are needed to clear it. The avenue recovers at twenty to six, forty minutes after the bell.\n\nDelay totals four thousand vehicle-minutes under the declared approximation. The maximum queue stretches about six hundred thirty metres. That estimate assumes two queued lanes and six metres per vehicle. The study segment is six hundred metres long. The queue therefore spills thirty metres beyond the upstream junction. Spillback then blocks side streets and traps buses. A local loading failure becomes a neighbourhood circulation failure.\n\nTotal demand alone does not explain this outcome. Six bins bring five hundred forty vehicles to the avenue. Baseline capacity across those bins is four hundred fifty vehicles. The shortfall is ninety vehicles, serious but not catastrophic. Timing converts that shortfall into a two-hundred-ten-vehicle queue. Capacity disappears during the three bins when demand is highest. A daily average would hide the injury completely. The peak minutes carry the whole story.\n\nStaggering dismissal helps, but it does not heal the street. Spread arrivals reduce the maximum queue from two hundred ten to one hundred thirty vehicles. Delay falls from four thousand to two thousand eight hundred vehicle-minutes. That is a thirty percent improvement, worth having. Yet the queue still holds one hundred twenty vehicles at half past five. It still needs until twenty to six to clear. Families experience a shorter queue for the same long duration.\n\nThe reason is visible in the blocked bins. Even after staggering, demand reaches ninety or one hundred vehicles per bin. Blocked capacity remains fifty vehicles per bin. Each blocked bin therefore stores forty or fifty more vehicles. Spreading arrivals cannot defeat a capacity ceiling that sits below ordinary through traffic plus modest pickup flow. Timetable reform alone asks the wrong lever to do the heavy lifting.\n\nProtecting the lane produces a different street. With both lanes open, capacity stays at one hundred vehicles per bin. The queue reaches thirty vehicles after the second bin. It peaks at sixty vehicles and holds that level through the fourth bin. By twenty-five past five, only twenty vehicles remain. At half past five, the queue is gone. The same bell, the same families and the same guard produce a manageable peak.\n\nDelay under lane protection is eight hundred fifty vehicle-minutes. Compared with the baseline, that is a reduction of seventy-eight point eight percent. Maximum queue falls by seventy-one point four percent, from two hundred ten to sixty vehicles. Queue length shrinks from about six hundred thirty metres to about one hundred eighty metres. The upstream junction stays clear. Buses and side streets keep moving. One protected lane outperforms every other single intervention tested.\n\nCombining both reforms removes the modelled end-of-bin queue entirely. Staggered demand never exceeds ninety vehicles in the early bins. It reaches one hundred vehicles in the fourth and fifth bins. Open-lane capacity matches that demand bin by bin. No queue remains at any bin boundary. This does not mean zero real waiting. Signal platoons and boarding pauses still cause short stops. It means the avenue absorbs dismissal without storing a growing queue.\n\nThe crossing guard hypothesis fails as the dominant explanation. Suppose guard stops and turning friction cut open-lane capacity to eighteen vehicles per minute. Capacity becomes ninety vehicles per bin. The queue then peaks at ninety vehicles. Delay reaches one thousand four hundred fifty vehicle-minutes. Clearing takes until the bin after half past five. That outcome is worse than full capacity, yet far better than the blocked baseline. The guard costs something. The guard does not cause gridlock.\n\nThat distinction matters ethically as well as arithmetically. Removing the guard might recover a few hundred vehicle-minutes in this ledger. It would expose children to faster, less predictable traffic. Global safety guidance rejects that trade [7]. A better response coordinates guard phases with signal green time. Children cross in platoons while vehicles already wait. Safety then uses red time instead of stealing green time.\n\nMode shift also helps without dominating. Cutting pickup cars by twenty percent removes sixty cars. Pickup arrivals fall to two hundred forty across the window. With the blockage intact, the queue still peaks at one hundred sixty-two vehicles. Delay remains two thousand six hundred ninety vehicle-minutes. Clearing still extends beyond half past five. Walking and buses deserve promotion for health and independence. They cannot, at this scale, compensate for a closed lane.\n\nThrough traffic is a contributor, not the villain. Raising it by twenty-five percent adds ten vehicles to each bin. Under blockage, the queue peaks at two hundred forty vehicles. Delay rises to five thousand two hundred fifty vehicle-minutes. With the lane protected, the same heavier through flow peaks at ninety vehicles. Delay is one thousand four hundred fifty vehicle-minutes. Through drivers amplify a failure. They do not create the failure by themselves.\n\nSensitivity checks strengthen the verdict. If the blocked lane discharges twelve vehicles per minute instead of ten, delay still reaches three thousand two hundred fifty vehicle-minutes. The queue peaks at one hundred eighty vehicles. If open-lane capacity rises to twenty-two per minute, delay falls to four hundred fifty vehicle-minutes. The ranking never flips. Blockage remains the binding constraint across plausible capacity values. That robustness is what a hypothesis test should deliver.\n\nDemand growth tells the same story. Ten percent more pickup cars means three hundred thirty arrivals. Under blockage, the queue peaks at two hundred thirty-four vehicles. Delay reaches four thousand seven hundred ninety vehicle-minutes. With the lane protected, the peak is eighty-four vehicles. Delay is one thousand two hundred thirty-five vehicle-minutes, and clearing finishes by half past five. Growth hurts both streets. Only the blocked street collapses.\n\nThe safety reading reinforces the flow reading. Double parking hides children behind vehicle bodies [4]. It forces cyclists around stopped cars into moving traffic. It invites drivers to watch the gate instead of the crossing. Lane protection removes those conflicts while cutting delay. Few street interventions offer that alignment. The loading bay is therefore not a concession to cars. Properly designed, it is a child-safety device that also restores capacity.\n\nDesign details decide whether lane protection works in practice. The bay must sit where children actually exit, not where paint is convenient. Boarding must happen from the kerb side only. A second exit can split demand between two frontages. Enforcement must focus on the fifteen critical minutes, not all day. Bus stops need protection from pickup queues. Each detail defends the same principle: waiting cars must not occupy moving space.\n\nStaggering still earns its place in the combined remedy. It lowers the peak that the loading bay must absorb. It gives siblings and activity groups predictable collection windows. It also protects the street on rainy days, when walking falls and car arrivals surge. Alone, staggering disappointed. Paired with a clear lane, it provides resilience. Good policy often works as a pair, not as a slogan.\n\nEquity considerations should shape implementation. Some families drive because of disability, distance or unsafe routes. Others drive because work begins minutes after dismissal. Punishing those families without alternatives breeds evasion. A loading bay, staggered windows and safe walking routes help different households differently. International comparisons favour such system packages over blame [8]. The ledger identifies the binding constraint. Fair design decides how the remedy is shared.\n\nEvidence from a real street would refine every parameter here. Observers should count arrivals by minute, not by impression. They should record when each lane blocks and reopens. Queue length, bus delay and near-miss events belong in the same dataset. Simulation could then test household responses [6]. The invented ledger tells observers what to measure. It does not replace measurement where real children cross.\n\nThe result pattern is consistent across every sensitivity run. Evidence from the 18-vehicle capacity case shows a peak queue of 90. Evidence from the 12-vehicle blocked case shows a peak queue of 180. The finding survives a 10 percent demand rise and a 25 percent through-traffic rise. Results like these indicate a structural constraint, not a knife-edge assumption. Small parameter errors cannot rescue the blocked lane.\n\nPerson-delay sharpens the finding further. Suppose each queued car carries 1.3 people on average. Four thousand vehicle-minutes then represent about 5200 person-minutes. Lane protection reduces that burden to about 1105 person-minutes. The saving approaches 4095 person-minutes in one dismissal. Across 200 school days, the invented saving reaches about 819000 person-minutes. Even allowing generous error, the annual stake is large.\n\nBus passengers deserve separate counting in a fuller study. One delayed bus can carry 40 people, matching 30 cars. If 6 buses cross during dismissal, their passengers rival the pickup crowd. Protecting the lane therefore protects public transport reliability. It also protects the families who already chose the bus. A policy framed as helping drivers may chiefly help everyone else. That reframing can build a broader coalition for change.\n\nImplementation can begin as a reversible trial. Paint, planters and temporary signs can create the loading bay within weeks. Staff can observe queues for 10 dismissals before and after. Counts should record lane-blockage minutes, maximum queue and clearing time. Near-miss reports and child crossing behaviour belong beside traffic numbers. A trial that fails can be removed. A trial that succeeds earns permanent kerb work.\n\nRainy-day resilience tests the combined remedy hardest. Wet weather typically pushes some walkers into cars. A 15 percent pickup surge would add 45 cars to the window. Staggering spreads those extra arrivals across bins. The protected lane keeps discharge at 100 vehicles per bin. The queue may appear briefly, yet it should not store across bins. Designing for the wet Tuesday, not the sunny Friday, is prudent practice."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to discover why school dismissal turns a busy avenue into gridlock. The method counted pickup cars, through traffic, capacity and queue growth in five-minute bins. Rival hypotheses faced identical demand. That discipline separated a visible crowd from a binding constraint. Fifteen blocked minutes emerged as the decisive mechanism. Double parking halved capacity exactly when arrivals peaked.\n\nThe results are stark enough to guide action. Baseline delay reached four thousand vehicle-minutes, with two hundred ten queued vehicles. Staggering dismissal alone cut delay by thirty percent, yet clearing still took forty minutes. Protecting the lane cut delay by seventy-eight point eight percent. Combining staggered dismissal with a clear lane removed the modelled queue. The avenue queue was therefore a capacity-timing failure, not a mystery of parental behaviour.\n\nThe conclusion follows directly from those results. Keep waiting cars out of the moving lane during dismissal. Spread the exit peak so the loading bay can breathe. Keep the crossing guard, and coordinate crossing phases with signal time. Promote walking and buses without pretending they excuse a blocked lane. Fifteen protected minutes can return the avenue to children, buses and neighbours alike.\n\nThree practical priorities follow for any school facing this pattern. First, measure the fifteen minutes when failure actually happens. Counts taken at midday will miss the mechanism entirely. Second, defend one moving lane with loading space, gate design and focused enforcement. Third, stagger dismissal so demand arrives across a wider window. Each step is modest alone. Together they change the arithmetic that families and drivers face.\n\nThe wider lesson concerns how citizens argue about streets. Blame feels satisfying because it names a culprit. Ledgers feel slower because they demand counting. Yet counting revealed that the guard, parents and through drivers were secondary. A short blockage at the wrong moment did the damage. Hypothesis testing turned a moral dispute into an engineering and timetabling problem. That transformation is the article's main contribution to general knowledge.\n\nLimitations remain clear. The avenue, school and counts are invented teaching values. Real design needs field counts, signal timings and child-safety observation. Behaviour will adapt once the street changes. Weather, roadworks and special events will test the remedy. None of those caveats restores the blocked lane. They argue for a monitored trial, honest reporting and adjustment. Evidence should govern the second version as firmly as the first.\n\nA final image captures the choice. In the baseline, children weave between stationary cars while the queue spills past the junction. In the combined scenario, groups leave at intervals, board from the kerb and cross with the guard. Buses pass. The avenue remains busy, because dismissal is busy. Busy is acceptable. Gridlock is a design outcome, and design outcomes can be changed.\n\nSchool leaders can start without waiting for a capital budget. A dismissal timetable costs coordination, not concrete. A loading bay may begin with paint and supervision. Enforcement can concentrate on the quarter hour that matters. Walking routes need lighting, crossings and adult presence at known danger points. These measures respect family constraints while refusing to surrender the lane. Small, timed interventions beat grand promises that ignore the peak.\n\nNeighbours also gain a clearer language for meetings with officials. Instead of trading anecdotes about rude drivers, residents can ask for bin counts. They can ask how many minutes the lane stayed blocked. They can ask when the queue cleared and whether buses kept schedule. Such questions force evidence into the room. They also give officials a fair chance to respond with measurements rather than reassurance.\n\nThe avenue queue thus becomes a lesson in civic reasoning. A problem that looked like character revealed itself as timing and capacity. Fifteen blocked minutes outweighed hundreds of individual choices. Protecting those minutes, and spreading dismissal around them, restored movement without sacrificing child safety. That is a hopeful result. Streets are designed systems, and designed systems can be redesigned when evidence identifies the binding constraint."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented five-minute dismissal ledger: demand, capacity and end-of-bin queue by scenario.",
+      "source": "Invented teaching values stated in this article: 300 pickup cars, through traffic 40 vehicles per bin, open-lane capacity 100 vehicles per bin, blocked capacity 50 vehicles per bin in bins 2 to 4.",
+      "rows": [
+        [
+          "Bin",
+          "Baseline demand",
+          "Baseline capacity",
+          "Baseline queue",
+          "Stagger-only queue",
+          "Lane-protected queue",
+          "Combined queue"
+        ],
+        [
+          "17:00-17:05",
+          "70",
+          "100",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "17:05-17:10",
+          "130",
+          "50",
+          "80",
+          "40",
+          "30",
+          "0"
+        ],
+        [
+          "17:10-17:15",
+          "130",
+          "50",
+          "160",
+          "80",
+          "60",
+          "0"
+        ],
+        [
+          "17:15-17:20",
+          "100",
+          "50",
+          "210",
+          "130",
+          "60",
+          "0"
+        ],
+        [
+          "17:20-17:25",
+          "60",
+          "100",
+          "170",
+          "130",
+          "20",
+          "0"
+        ],
+        [
+          "17:25-17:30",
+          "50",
+          "100",
+          "120",
+          "120",
+          "0",
+          "0"
+        ],
+        [
+          "17:30-17:35",
+          "40",
+          "100",
+          "60",
+          "60",
+          "0",
+          "0"
+        ],
+        [
+          "17:35-17:40",
+          "40",
+          "100",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "caption": "Rival hypotheses for dismissal gridlock, tested against the invented ledger.",
+      "source": "Hypothesis audit stated in this article, using the invented bin values in Table 1; delay is the declared end-of-bin approximation.",
+      "rows": [
+        [
+          "Hypothesis",
+          "Discriminating prediction",
+          "Ledger evidence",
+          "Verdict"
+        ],
+        [
+          "Lane blockage",
+          "Protecting the lane removes most delay",
+          "Delay 4000 to 850 vehicle-minutes, -78.8%",
+          "Supported, dominant"
+        ],
+        [
+          "Synchronised dismissal",
+          "Staggering alone nearly clears the avenue",
+          "Delay 4000 to 2800, clearing still 17:40",
+          "Real but secondary"
+        ],
+        [
+          "Crossing guard",
+          "Guard stops explain most of the queue",
+          "Capacity 18/min gives delay 1450, peak queue 90",
+          "Rejected as dominant"
+        ],
+        [
+          "Too many pickup cars",
+          "20% fewer cars clears the street",
+          "Delay still 2690, peak queue 162",
+          "Rejected as sole cause"
+        ],
+        [
+          "Through traffic",
+          "Heavier through flow creates collapse alone",
+          "+25% through flow, protected lane: peak queue 90",
+          "Amplifier, not cause"
+        ],
+        [
+          "Combined remedy",
+          "Stagger plus clear lane absorbs the peak",
+          "No end-of-bin queue in any bin",
+          "Supported"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Pickup cars = 900 students x 0.40 car share / 1.2 students per car = 300 cars",
+    "Bin demand = pickup arrivals + 40 through vehicles; baseline bins 70, 130, 130, 100, 60, 50",
+    "End-of-bin queue = max(0, previous queue + demand - capacity)",
+    "Baseline peak queue = 160 + 100 - 50 = 210 vehicles at 17:20",
+    "Baseline delay = (0 + 80 + 160 + 210 + 170 + 120 + 60 + 0) x 5 = 4000 vehicle-minutes",
+    "Lane-protected delay = (0 + 30 + 60 + 60 + 20 + 0) x 5 = 850 vehicle-minutes",
+    "Delay reduction from lane protection = (4000 - 850) / 4000 = 78.8 percent",
+    "Stagger-only delay = (0 + 40 + 80 + 130 + 130 + 120 + 60 + 0) x 5 = 2800 vehicle-minutes",
+    "Queue length at peak = 210 vehicles / 2 lanes x 6 metres = 630 metres, beyond the 600 metre segment",
+    "Mode-shift delay = (0 + 62 + 124 + 162 + 118 + 66 + 6 + 0) x 5 = 2690 vehicle-minutes"
+  ],
+  "references": [
+    {
+      "authors": "Ewing, R.; Dumbaugh, E.",
+      "year": 2009,
+      "title": "The built environment and traffic safety: A review of empirical evidence",
+      "source": "Journal of Planning Literature",
+      "doi": "10.1177/0885412209335553",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "McDonald, N. C.",
+      "year": 2008,
+      "title": "Children's mode choice for the school trip: The role of distance and school location in walking to school",
+      "source": "Transportation",
+      "doi": "10.1007/s11116-007-9135-7",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Yarlagadda, A. K.; Srinivasan, S.",
+      "year": 2008,
+      "title": "Modeling children's school travel mode and parental escort decisions",
+      "source": "Transportation",
+      "doi": "10.1007/s11116-007-9144-6",
+      "url": "https://link.springer.com/",
+      "database": "springer",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Dumbaugh, E.; Li, W.",
+      "year": 2011,
+      "title": "Designing for the safety of pedestrians, cyclists, and motorists in urban environments",
+      "source": "Journal of the American Planning Association",
+      "doi": "10.1080/01944363.2011.536101",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Saha, D.; Dumbaugh, E.; Merlin, L. A.",
+      "year": 2020,
+      "title": "A conceptual framework to understand the role of built environment on traffic safety",
+      "source": "Journal of Safety Research",
+      "doi": "10.1016/j.jsr.2020.07.004",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Jing, P.; You, J.; Chen, L.",
+      "year": 2018,
+      "title": "Agent-based simulation of children's school travel mode with parental escort decisions",
+      "source": "Information",
+      "doi": "10.3390/info9030050",
+      "url": "https://www.mdpi.com/",
+      "database": "mdpi",
+      "source_site": "https://www.mdpi.com/"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2023,
+      "title": "Global status report on road safety 2023",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/publications/i/item/9789240086456",
+      "database": "who",
+      "source_site": "https://www.who.int/"
+    },
+    {
+      "authors": "OECD; International Transport Forum",
+      "year": 2020,
+      "title": "Road Safety Annual Report 2020",
+      "source": "OECD Publishing",
+      "doi": "10.1787/f3e48023-en",
+      "url": "https://www.oecd.org/",
+      "database": "oecd",
+      "source_site": "https://www.oecd.org/"
+    },
+    {
+      "authors": "Mannering, F. L.; Washburn, S. S.",
+      "year": 2020,
+      "title": "Principles of Highway Engineering and Traffic Analysis",
+      "source": "Wiley",
+      "url": "https://www.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Transportation Research Board",
+      "year": 2022,
+      "title": "Highway Capacity Manual, Seventh Edition",
+      "source": "National Academies Press",
+      "url": "https://nap.nationalacademies.org/",
+      "database": "national academies",
+      "source_site": "https://nap.nationalacademies.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the school, avenue, student counts, car counts and queues are invented teaching constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented dismissal-ledger values, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
