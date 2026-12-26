@@ -1,20 +1,98 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "unemployment-insurance-practice-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'electoral-registration-practice-general-knowledge' (title word overlap 54%/37%, must be under 50%; shared words: ['and', 'decisions', 'in', 'safeguards', 'that', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "a-bakery-scale-with-brass-weights-still-settles-arguments-over-bread-loaves",
+      "title": "A bakery scale with brass weights still settles arguments over bread loaves",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:35:00Z",
+      "published_long": "26 December 2026, 01:35 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a bakery scale with brass weights still settles arguments over bread loaves and to explain what that ordinary scene reveals about measurement, trust and the history of fair trade in everyday objects. The method reviews research on history of measurement, consumer trust and material culture, then applies a declared protocol to composite cases drawn from neighbourhood bakeries where loaves are weighed before customers who watch the beam settle. The result is that visible brass weights settle bread disputes because customers can watch measurement happen, test the standard and appeal to a shared object. The conclusion is that bakeries should weigh loaves in public view with verified weights, since visible measurement is a cheap technology of trust. The analysis follows loaves weighed in sight of customers, weights checked against official standards and disputes settled without accusing the baker across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the brass weight as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether public weighing with verified weights in neighbourhood bakeries improves life for bakery customers and bakers, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "bakery scale",
+        "brass weights",
+        "bread loaves",
+        "measurement trust",
+        "fair trade history"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: unemployment-insurance-practice-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'electoral-registration-practice-general-knowledge' (title word overlap 54%/37%, must be under 50%; shared words: ['and', 'decisions', 'in', 'safeguards', 'that', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "a43cANikMX5Z"
+    },
+    {
+      "slug": "a-seed-packet-illustration-promises-tomatoes-larger-than-any-garden-harvest",
+      "title": "A seed packet illustration promises tomatoes larger than any garden harvest",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:25:00Z",
+      "published_long": "26 December 2026, 01:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a seed packet illustration promises tomatoes larger than any garden harvest and to explain what that ordinary scene reveals about advertising images, gardening knowledge and honest expectations. The method reviews research on consumer studies, visual communication and horticultural history, then applies a declared protocol to composite cases drawn from garden shops, allotments and kitchen windowsills where seed packets are compared each spring. The result is that heroic tomato illustrations sell hope in spring and manufacture disappointment in autumn, while scale cues and yield ranges preserve trust. The conclusion is that seed packets should show fruit at honest scale with expected yield ranges, because repeat trust is worth more than one spring sale. The analysis follows packet images showing realistic fruit size, gardeners understanding sowing dates from packet text and disappointed growers returning to buy seed again across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the seed packet as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether honest scale illustrations and yield ranges on seed packets improves life for home gardeners and allotment holders, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "seed packets",
+        "tomato illustration",
+        "gardening expectations",
+        "visual advertising",
+        "consumer trust"
+      ],
+      "code": "STiKhysHqusb"
+    },
+    {
+      "slug": "a-village-noticeboard-layers-lost-dog-posters-over-harvest-festival-announcements",
+      "title": "A village noticeboard layers lost dog posters over harvest festival announcements",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:55:00Z",
+      "published_long": "26 December 2026, 01:55 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a village noticeboard layers lost dog posters over harvest festival announcements and to explain what that ordinary scene reveals about public information, community memory and the politics of shared surfaces. The method reviews research on media studies, community information and material culture, then applies a declared protocol to composite cases drawn from village squares and shop walls where one noticeboard carries every public announcement. The result is that layered noticeboards still serve residents without phones when space is divided, clearing is predictable and current notices stay visible. The conclusion is that villages should govern noticeboards with dated sections and weekly clearing, treating shared surfaces as public information infrastructure. The analysis follows current notices visible without digging through layers, lost pet posters reaching residents without phones and old announcements removed on a known schedule across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the village noticeboard as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether dated noticeboard sections with predictable weekly clearing improves life for village residents seeking local information, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "village noticeboard",
+        "lost dog posters",
+        "public information",
+        "community memory",
+        "shared surfaces"
+      ],
+      "code": "wQGjXnPym565"
+    },
+    {
+      "slug": "a-weather-vane-shaped-like-a-rooster-turns-above-a-village-school-roof",
+      "title": "A weather vane shaped like a rooster turns above a village school roof",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:45:00Z",
+      "published_long": "26 December 2026, 01:45 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a weather vane shaped like a rooster turns above a village school roof and to explain what that ordinary scene reveals about folk instruments, wind knowledge and symbols above everyday buildings. The method reviews research on history of meteorology, folk knowledge and material culture, then applies a declared protocol to composite cases drawn from village schools and farms where a rooftop vane is read alongside forecasts and laundry lines. The result is that a rooster weather vane remains useful as a teaching instrument and local wind check when it turns freely and children learn to read it. The conclusion is that schools should maintain their weather vanes and teach compass reading from them, linking folk instruments to modern meteorology. The analysis follows children naming wind direction from the vane, vanes maintained so they turn freely and residents combining vane readings with forecasts across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the rooster weather vane as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether maintained school weather vanes with compass teaching improves life for schoolchildren, farmers and village residents, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "weather vane",
+        "rooster symbol",
+        "wind direction",
+        "school roof",
+        "folk meteorology"
+      ],
+      "code": "sGJ0ANtmPUZU"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43718,
+  "batch_inbox_bytes": 196237,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-a43cANikMX5Z",
+    "Dragonfly-STiKhysHqusb",
+    "Dragonfly-wQGjXnPym565",
+    "Dragonfly-sGJ0ANtmPUZU"
+  ]
 }
