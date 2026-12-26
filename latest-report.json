@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "elderly-pensioners-practise-video-calls-with-grandchildren-at-library-computers",
-      "title": "Elderly pensioners practise video calls with grandchildren at library computers",
+      "slug": "street-vendors-blame-a-new-footbridge-for-falling-sales-near-the-crossing",
+      "title": "Street vendors blame a new footbridge for falling sales near the crossing",
       "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
+      "bncc": "EM13CHS103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:30:00Z",
-      "published_long": "25 December 2026, 23:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how elderly pensioners practise video calls with grandchildren at library computers, and what that practice reveals about confident contact across distance. The method reviews research on digital inclusion, ageing studies and library science, then applies a declared protocol to composite cases, records and illustrative ranges in a public library where pensioners book computer sessions on weekday mornings. The result is that rehearsal with patient staff and peers converts a frightening technology into a weekly ritual, provided privacy, time and large-print guidance are protected. The conclusion is that libraries should fund digital practice sessions as core services, because connection to grandchildren is infrastructure for ageing well. The analysis follows calls completed without staff rescue, pensioners returning weekly by choice, grandchildren reached on schedule across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether confident contact across distance improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T23:38:00Z",
+      "published_long": "25 December 2026, 23:38 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how street vendors blame a new footbridge for falling sales near the crossing, and what that blame reveals about evidence before blame or dismissal. The method reviews research on urban studies, the informal economy and causal inference, then applies a declared protocol to composite cases, records and illustrative ranges in a market crossing where a footbridge replaced a ground-level zebra crossing. The result is that diverted pedestrian flow genuinely harms some pitches while weather, roadworks and seasonality explain other losses, so vendor testimony and counts must be combined. The conclusion is that cities should measure footfall before and after such projects, compensate demonstrable losses and design bridges with ground-level commerce in mind. The analysis follows daily takings before and after the bridge, pedestrian counts at ground level, sales at comparable crossings without bridges across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether evidence before blame or dismissal improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "older adults",
-        "video calls",
-        "public libraries",
-        "digital inclusion",
-        "grandchildren"
+        "street vendors",
+        "footbridge",
+        "causal inference",
+        "informal economy",
+        "pedestrian flow"
       ],
-      "code": "DPUJuqfpZ3Ko"
-    },
-    {
-      "slug": "family-photograph-albums-crop-out-the-maid-standing-beside-birthday-cakes",
-      "title": "Family photograph albums crop out the maid standing beside birthday cakes",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS101",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:22:00Z",
-      "published_long": "25 December 2026, 23:22 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how family photograph albums crop out the maid standing beside birthday cakes, and what that cropping does to honest family memory. The method reviews research on visual studies, memory studies and the history of domestic labour, then applies a declared protocol to composite cases, records and illustrative ranges in family albums passed between generations at birthday tables. The result is that the scissors repeat in memory the exclusion the household practised in life, leaving descendants unable to name women who raised them. The conclusion is that albums should restore full frames, captions and names where they can be recovered, because a family history that crops its carers is an edited fiction. The analysis follows album pages naming domestic workers, photographs restored with full frames, descendants who can name the women cropped out across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether honest family memory improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "family albums",
-        "photography",
-        "domestic workers",
-        "memory",
-        "cropping"
-      ],
-      "code": "DcWxKBOQvXz6"
+      "code": "ttXrZNzatxSn"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94159,
+  "batch_inbox_bytes": 46995,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-DPUJuqfpZ3Ko",
-    "Dragonfly-DcWxKBOQvXz6"
+    "Dragonfly-ttXrZNzatxSn"
   ]
 }
