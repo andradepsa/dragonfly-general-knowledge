@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "a-headline-promises-a-miracle-diet-while-the-article-reports-a-small-pilot-study",
-      "title": "A headline promises a miracle diet while the article reports a small pilot study",
+      "slug": "neighbours-test-whether-new-streetlights-reduced-thefts-or-only-changed-reporting",
+      "title": "Neighbours test whether new streetlights reduced thefts or only changed reporting",
       "discipline": "General Knowledge",
-      "bncc": "",
+      "bncc": "EM13CHS103",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:55:00Z",
-      "published_long": "26 December 2026, 00:55 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a headline promises a miracle diet while the article reports a small pilot study, and how readers can detect that gap. The method reviews research on media literacy, science communication and textual analysis, then applies a declared protocol to composite headline and article pairs. The result is that overclaiming follows predictable moves: shrinking sample warnings, upgrading verbs and deleting time limits. The conclusion is that newsrooms should bind headlines to study design, because a promise the text cannot keep teaches readers to distrust both. The analysis follows headlines matching study size and design, readers recalling limits after reading, corrections issued when headlines overclaim across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether headlines that promise only what the reported evidence can carry improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-26T01:05:00Z",
+      "published_long": "26 December 2026, 01:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how neighbours test whether new streetlights reduced thefts or only changed reporting, and what that test teaches about evidence. The method reviews research on urban safety, reporting bias and applied statistics, then applies a declared protocol to composite street cases. The result is that lighting effects appear only when definitions stay constant, neighbouring streets are compared and reporting behaviour is measured separately. The conclusion is that cities should publish incident and reporting data together, because a brighter street deserves a clearer count. The analysis follows thefts counted with consistent definitions, reporting rates tracked beside incidents, neighbouring streets compared over the same months across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether street safety claims that separate real change from changed reporting improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "headline",
-        "miracle diet",
-        "pilot study",
-        "media literacy",
-        "science communication"
+        "streetlights",
+        "theft reports",
+        "evidence",
+        "urban safety",
+        "reporting bias"
       ],
-      "code": "Cf8EBftiLJBS"
-    },
-    {
-      "slug": "a-school-secretary-prints-vaccination-cards-for-parents-without-home-internet-access",
-      "title": "A school secretary prints vaccination cards for parents without home internet access",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:45:00Z",
-      "published_long": "26 December 2026, 00:45 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a school secretary prints vaccination cards for parents without home internet access, and what that small act reveals about digital public services. The method reviews research on public health communication, digital inclusion and school administration, then applies a declared protocol to composite school office cases. The result is that printing works when the secretary is authorised, equipped and trusted, turning an online record into paper a family can carry. The conclusion is that digital services need staffed paper bridges at schools and clinics, because a record nobody can retrieve protects nobody. The analysis follows cards printed before enrolment deadlines, children enrolled without document delays, parents retrieving records unaided later across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether documented vaccination status that no family loses to a login screen improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "vaccination cards",
-        "school secretary",
-        "digital inclusion",
-        "public health",
-        "enrolment"
-      ],
-      "code": "ABOeLJk5e1bv"
+      "code": "WXUNMPRPHzZx"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95533,
+  "batch_inbox_bytes": 47864,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Cf8EBftiLJBS",
-    "Dragonfly-ABOeLJk5e1bv"
+    "Dragonfly-WXUNMPRPHzZx"
   ]
 }
