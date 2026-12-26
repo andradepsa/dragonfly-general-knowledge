@@ -1,0 +1,269 @@
+{
+  "title": "Twelve Patients, One Headline: Confidence Intervals and Fragility in a Small-Sample Remedy Claim",
+  "slug": "twelve-patient-remedy-headline-confidence-interval-fragility-audit",
+  "discipline": "General Knowledge",
+  "bncc": "EM13CNT303",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T17:22:53Z",
+  "article_type": "theoretical",
+  "abstract": "A remedy tested on twelve people can produce a headline that sounds like a verdict. The objective of this theoretical article is to audit how a small-sample percentage becomes a definitive claim. The method builds an invented trial ledger, declared as such, with twelve people in each of two groups. Nine people improve with the remedy and five improve in the comparison group. The results show headline rates of 75.0 percent and 41.7 percent, a difference of 33.3 percentage points. Wilson intervals nevertheless run from 46.8 to 91.1 percent and from 19.3 to 68.0 percent. Each single person moves a group rate by 8.3 percentage points. Multiplying both groups by ten keeps every percentage unchanged and narrows both intervals sharply. An invented audit of twelve headlines also finds sample size, control counts and intervals usually missing. The conclusion is that no small-sample percentage should travel without its counts and uncertainty. Numerators, denominators, comparison rates, intervals, duration and harms must accompany the claim. This reporting bundle separates a promising pilot signal from proof of a definitive solution.",
+  "keywords": [
+    "small sample",
+    "confidence interval",
+    "fragility",
+    "science communication",
+    "health statistics",
+    "headline audit"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Scientific Communication"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A headline announces that a new remedy works for 75 percent of patients. The sentence is short, confident and easy to repeat. It also hides almost everything a reader needs. How many patients were studied? How many improved without the remedy? How long were they followed? What harms appeared along the way? The problem is not that 75 percent is false. In the invented case examined here, that figure is arithmetically exact. The problem is that exact arithmetic can still carry a misleading message. A percentage compresses people into a rate. Compression removes the size of the group behind the rate. It also removes the comparison group that gives the rate meaning.\n\nThis article asks a precise question about that compression. What must travel with a small-sample percentage before a definitive claim is honest? The question matters far beyond one remedy or one newsroom. Science communication shapes what families buy, request and refuse. It shapes what schools teach about evidence. It also shapes how much trust later corrections can recover. UNESCO treats knowledge as a shared public good rather than a private trophy [1]. That view places a duty on whoever translates research for the public. Translation must preserve uncertainty instead of polishing it away. OECD assessment work likewise asks readers to interpret data in context [2].\n\nA number without context invites the reader to invent the missing context. Usually the invented context is more dramatic than the study itself. Twelve patients become an imagined crowd. A short follow-up becomes permanent recovery. A pilot signal becomes a settled solution. The gap between study and headline is therefore an educational gap. It is also a consumer protection gap. A person in pain reads hope differently from a statistician. Hope deserves respect, and respect begins with honest scale.\n\nThis article develops a new framework for that honesty. The framework is called the counts-and-interval bundle. It requires nine elements beside any small-sample health percentage. Those elements are numerator, denominator, comparison rate and interval. They also include duration, harms, review status and funding. The ninth element is the fragility count explained later. A fragility count states how many changed outcomes erase the headline gap. Together these elements let a reader rebuild the study in miniature. Nothing in the bundle requires advanced mathematics from the reader.\n\nCounts are ordinary whole numbers. Intervals can be read as a plausible range. Duration and harms are plain facts about the trial. The contribution of this article is the combination, not any single element. Statisticians already recommend most of these elements separately. Newsroom practice, however, often treats them as optional decoration. The bundle turns decoration into a publication gate. If an element is missing, the claim must become weaker. A weaker claim is not a failure of communication.\n\nIt is communication matched to the evidence actually available. The invented ledger below makes the mismatch measurable. Nine of twelve people improve with the remedy. Five of twelve improve in the comparison group. The headline selects only the first fraction. It converts nine twelfths into 75 percent. It then adds a verb such as works or cures. That verb performs the largest exaggeration in the sentence. Works suggests a general property of the remedy.\n\nThe study only observed twelve particular people. Their improvement may reflect the remedy, time, attention or chance. The comparison group exists to separate those explanations. Yet five improvers in that group rarely reach the headline. Silence about them doubles the apparent drama. This article therefore audits three layers of the claim. The first layer is arithmetic accuracy. The second layer is statistical uncertainty. The third layer is editorial completeness.\n\nA claim can pass the first layer and fail the other two. That distinction is the heart of general knowledge here. Citizens do not need to run trials themselves. They do need tools for inspecting claims made about trials. Such tools belong in classrooms, newsrooms and family conversations. They also belong on product pages and social media cards. The same percentage can appear in all those places. Each appearance strips away another layer of context. By the third repost, even the word preliminary may vanish.\n\nThe bundle is designed to survive that journey. It fits inside one honest sentence or one small graphic. It also gives editors a checklist before publication. The following sections build the argument step by step. Theoretical background explains why small samples mislead. The approach defines the invented ledger and the audit rules. Development and discussion compute the intervals and fragility. The conclusion states the reporting rule that follows. Throughout, invented values are declared as invented.\n\nNo real remedy, patient or headline is being judged. The target is a reusable habit of reading. That habit begins with a simple refusal. Refuse any percentage that arrives without its people. Consider how the claim travels after publication. A relative forwards the headline to a family group. A seller quotes it beside a price and a payment button. A short video reads it aloud over hopeful music. At each step the number stays and the caution thins.\n\nNobody in that chain needs to intend deception. Each person simply passes on the most portable part. Portability is exactly what the bundle must redesign. Counts and intervals must become as portable as the percentage. A claim designed for travel should carry its own brakes. Otherwise speed will always defeat nuance. General knowledge includes knowing when a number is underdressed. That judgement can be taught, practised and checked. It does not require distrust of science or journalists.\n\nIt requires loyalty to the size of the evidence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Small samples mislead through a mechanism that is easy to state. Each observation carries a large share of the total. With twelve people, one person is 8.3 percent of the group. A single recovery, dropout or recording error moves the rate visibly. Button and colleagues showed that low statistical power undermines reliability [3]. Their analysis concerned neuroscience, but the arithmetic is general. Underpowered studies produce unstable estimates. They also exaggerate effects that happen to cross a threshold. This exaggeration is sometimes called the winner's curse.\n\nA small study must get lucky to look impressive. The luck is then reported as if it were the true effect. Later larger studies often find a smaller benefit. Readers experience that shrinkage as contradiction or betrayal. In reality, the first estimate was simply noisy. Ioannidis warned that many published findings fail to hold up [4]. Small samples, flexible analyses and selective reporting all contribute. A headline adds another layer of selection. Editors select the most dramatic number from the paper.\n\nPlatforms then select the most dramatic version of the headline. Each selection step favours the upper end of uncertainty. The American Statistical Association statement on p-values urges similar caution [5]. A single threshold cannot certify that an effect is real. Nor can it measure the size or importance of an effect. Intervals communicate size and uncertainty together. They show which values remain compatible with the data. A wide interval is not a defect in the analysis. It is the analysis honestly reporting limited information.\n\nReporting guidelines exist precisely to protect that honesty. The CONSORT statement lists items that trial reports should include [6]. Numbers analysed, outcomes, harms and flow of participants all matter. A news report cannot reproduce a full trial paper. It can still carry the items that change interpretation. Sample size and comparison rate change interpretation most. Harms and duration come close behind. Spiegelhalter argues that risk communication must respect the audience [7]. Respect means showing denominators and time frames.\n\nIt also means avoiding relative changes without absolute ones. Gigerenzer and colleagues make the same point for health statistics [8]. Natural frequencies help people reason more accurately than percentages alone. Nine of twelve is a natural frequency. Seventy-five percent is the same fact in compressed form. The frequency keeps the small group visible. The percentage lets the group disappear. This difference explains the first bundle rule. Every percentage must be paired with its count.\n\nThe second rule concerns the comparison group. Improvement without treatment is common in many conditions. Symptoms fluctuate, and people seek help at their worst. Regression to the mean then mimics a treatment effect. Placebo responses and extra attention add further improvement. None of this makes the remedy useless. It means the remedy must beat a moving baseline. Five improvers among twelve comparison patients set that baseline. The relevant benefit is the difference, not the treated rate alone.\n\nHeadlines that omit the baseline credit the remedy with everything. They credit it with time, hope and natural recovery too. The third rule concerns uncertainty around the difference. Two uncertain rates produce an even more uncertain difference. An interval for the difference can include zero. Zero means the data remain compatible with no benefit. That statement is weaker than saying there is no benefit. Absence of proof and proof of absence are different claims. Confusing them misleads in the opposite direction.\n\nA pilot study can justify a larger trial without justifying a purchase. Keeping those two decisions separate is essential. Funders may reasonably bet on a promising signal. Patients should not be told the bet has already won. The fourth rule concerns time. Improvement after one week is not improvement after one year. A remedy can help briefly and then fade. It can also help slowly while early results look flat. Duration therefore belongs beside every rate.\n\nThe fifth rule concerns harms. A benefit rate without a harm rate is half a ledger. Even mild harms matter when benefit remains uncertain. Serious harms matter at any level of certainty. Trial reports must state harms explicitly under CONSORT [6]. News reports should not quietly drop that section. The sixth rule concerns review status. A preprint, a conference abstract and a peer-reviewed paper differ. None guarantees truth, but they carry different checks.\n\nReaders deserve to know which stage produced the claim. The seventh rule concerns funding and conflicts. Sponsorship does not invalidate a result by itself. It does change how carefully methods should be inspected. Transparency lets readers apply that care. The eighth rule is the interval itself. Intervals discipline adjectives such as dramatic and definitive. A range from 47 to 91 percent is not definitive. It is compatible with moderate and with spectacular benefit.\n\nHonest language must span that whole range. The ninth rule, fragility, translates uncertainty into people. It asks how many outcomes must change to erase the gap. People understand one person changing outcome. They understand it better than a standard error. Fragility therefore bridges statistics and storytelling. It gives journalists a concrete sentence. One different outcome would have cut the gap by a quarter. That sentence warns without requiring any formula.\n\nTogether, these rules form a theory of honest compression. Compression is unavoidable in headlines. Dishonest compression is not. The bundle keeps the compressed claim reversible. A reader can expand it back into counts, ranges and conditions. Reversibility is the test this article proposes. If expansion is impossible, the claim has taken too much. Education systems already value this kind of data literacy [2]. Knowledge treated as a common good must remain inspectable [1].\n\nThe approach section now turns theory into an audit. A further concept is the base rate of improvement. Many symptoms improve with time, rest and attention. Without that base rate, any remedy looks powerful. With it, the question becomes comparative and sober. How much better than ordinary recovery, and for how long? That question is less thrilling and more useful. It also protects patients from paying for natural recovery. Another concept is outcome definition. Improved can mean a small score change or full recovery.\n\nHeadlines rarely state which definition was used. A lenient definition inflates both group rates. It can also inflate the difference between them. The bundle therefore treats definition as part of counts. Nine improved under a stated rule is inspectable. Seventy-five percent worked is not. Precision about words matters as much as precision about numbers. Verbs, definitions and denominators form one claim together."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses an invented ledger and an invented headline audit. Both constructions are declared here and in every table. No patient was recruited and no remedy was tested. The ledger contains two groups of twelve people each. In the remedy group, nine people meet the improvement definition. Three people do not meet that definition. In the comparison group, five people improve. Seven people do not improve. Follow-up lasts four weeks in the invented design.\n\nTwo remedy users report mild nausea during week one. No serious harm is recorded in either group. These details exist to test reporting, not to imply safety. A sample of twelve cannot rule out uncommon harms. That limitation is part of the lesson. The headline under audit reads as follows. New remedy works for 75 percent of patients. The audit first checks the arithmetic. Nine divided by twelve equals 0.75 exactly.\n\nThe percentage is therefore correct as a description. The audit then computes the comparison rate. Five divided by twelve equals approximately 0.417. The absolute difference is 33.3 percentage points. The relative ratio is 1.80, or eighty percent higher. Both summaries describe the same four-person gap. Their emotional impact differs sharply. Eighty percent higher sounds like a breakthrough. Four extra improvers among twelve sounds like a pilot.\n\nHonest reporting needs the second framing available. Next, the audit computes Wilson score intervals. Wilson intervals behave better than simple approximations in small samples. The method is standard and reproducible from the counts. For nine of twelve, the interval is 46.8 to 91.1 percent. For five of twelve, it is 19.3 to 68.0 percent. The widths are 44.3 and 48.7 percentage points. Each width exceeds the headline difference itself. That comparison is the centre of the audit.\n\nA rough normal interval for the difference is also computed. It runs from minus 3.8 to plus 70.5 percentage points. The negative end means no benefit remains compatible. The positive end means a large benefit also remains compatible. Both statements must be held together. Selecting only one end would repeat the headline error. Fragility is computed by flipping remedy outcomes one at a time. Each flip moves the remedy rate by 8.3 percentage points. One flip gives eight of twelve, or 66.7 percent.\n\nThe gap falls from 33.3 to 25.0 percentage points. Two flips give 58.3 percent and a 16.7 point gap. Four flips produce a tie at five of twelve. The fragility count to a tie is therefore four people. Fragility to a weaker headline is only one person. That distinction matters for editorial language. A claim can survive as a signal while dying as a certainty. The audit then scales the ledger by ten. Ninety of one hundred twenty improve with the remedy.\n\nFifty of one hundred twenty improve in the comparison group. Every percentage and the difference stay identical. Only the intervals and fragility change. Wilson widths shrink to 15.3 and 17.4 percentage points. The difference interval becomes 21.6 to 45.1 percentage points. Zero no longer sits inside that range. The same headline would then rest on firmer ground. This contrast isolates what sample size actually buys. It buys precision, not a different point estimate.\n\nFinally, twelve invented headlines are scored against the bundle. Each headline receives one point per visible element. Elements must appear without clicking through to another page. The nine elements match the theory section. They are percentage, counts, comparison rate and interval. Duration, harms, review status and funding are also scored. Fragility completes the list of nine. Scoring is deliberately strict about visibility. Buried information does not help a scrolling reader.\n\nWorld Bank work on data for better lives stresses usable information [9]. Usability includes placement, not only existence. Chalmers and Glasziou warn against avoidable waste in research [10]. Waste also occurs when good data are reported unusably. Altman and Bland separate absence of evidence from evidence of absence [11]. That separation governs how audit results are phrased. Missing elements show incomplete reporting, not a useless remedy. The method is transparent and fully replicable from stated counts. Any reader can recompute every number in this article.\n\nThat replicability is intentional. An audit of hidden denominators must hide nothing itself. Limitations are equally explicit. Invented headlines cannot estimate real newsroom behaviour. Wilson intervals assume independent outcomes within groups. The normal difference interval is approximate at this size. Fragility counts depend on the chosen tie definition. None of these limits affects the central comparison. Widths, flips and missing elements all point the same way.\n\nThe development section now examines each result in turn. Two sensitivity checks complete the approach. First, the improvement definition is tightened in imagination. If two remedy improvers fall below a stricter threshold, the rate drops. Seven of twelve is 58.3 percent. The gap over the comparison group halves. No patient changed; only the ruler changed. Second, two comparison improvers are imagined as dropouts. Removing them from the denominator raises that rate.\n\nThree of ten is 30.0 percent, while keeping all twelve gives 25.0 percent. That arithmetic shows why flow counts matter. Different handling of missing people moves both rates. The audit therefore records enrolled, analysed and missing separately. These checks are not alternative results. They show how many editorial choices hide inside one percentage."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that correct arithmetic can still mislead. Nine of twelve is exactly 75 percent. No rounding trick or invented digit is involved. The misleading step is the verb and the missing context. Works for 75 percent of patients generalises beyond twelve people. It also implies that the other group would not improve. Yet five of twelve comparison patients did improve. The remedy group produced four extra improvers. Four people is the entire observed advantage.\n\nA headline built on four people should sound provisional. Instead, percentage language makes it sound population-wide. This is why natural frequencies matter [8]. Nine of twelve keeps the room small and visible. Seventy-five percent lets the reader imagine thousands. Editors choose between those imaginings with every headline. Choosing the larger imagining without data is a decision. It should be defended as a decision, not treated as neutral. The second result concerns interval width.\n\nThe remedy interval spans 46.8 to 91.1 percent. That range includes values below one half. It also includes values above nine tenths. A definitive solution cannot hide inside such a range. The comparison interval spans 19.3 to 68.0 percent. The two intervals overlap across a broad region. Overlap alone is not a formal test of difference. The difference interval gives the clearer picture. It runs from minus 3.8 to plus 70.5 percentage points.\n\nData compatible with slight harm cannot prove a cure. Data compatible with huge benefit cannot prove uselessness either. Both exaggerations fail the same audit. Advocates and sceptics must accept the whole interval. That symmetry protects the bundle from partisan use. It restrains hype and dismissal with one rule. The third result is fragility in human units. One changed outcome cuts the gap by a quarter. The headline rate falls from 75.0 to 66.7 percent.\n\nNothing about the remedy itself would have changed. Only one person's week would have gone differently. A claim that one person can dent is not definitive. It may still be interesting and worth following. Interest and certainty are different editorial products. Selling interest as certainty borrows trust from the future. When larger trials shrink the effect, trust is repaid with interest. Button and colleagues describe why small-study effects shrink [3]. The winner's curse means early drama is expected to fade.\n\nNewsrooms that ignore this pattern manufacture disappointment. Readers then blame science for changing its mind. Science did not change; the estimate became precise. Reporting the interval from the start prevents that story. The fourth result comes from scaling the ledger. Ten times more people leave every percentage untouched. The headline could remain word for word identical. Yet the evidence underneath becomes far stronger. Interval widths fall by roughly two thirds.\n\nThe difference interval excludes zero by a wide margin. Fragility rises from four flips to forty flips. This contrast exposes what percentages cannot show. Identical percentages can carry opposite evidential weight. Therefore percentage alone can never certify a claim. Denominator size is not a technical footnote. It is part of the claim's meaning. Removing it changes the claim while keeping its words. That is the precise sense in which headlines mislead here.\n\nThe fifth result concerns relative and absolute framing. The relative ratio is 1.80 in both ledgers. Eighty percent higher improvement sounds transformative. The absolute difference is 33.3 percentage points. Four extra improvers per twelve treated sounds modest. Both statements are true descriptions of one table. Choosing only the relative version inflates perceived importance. Spiegelhalter's risk communication work warns against such framing [7]. Gigerenzer and colleagues recommend frequencies for the same reason [8].\n\nA bundle-compliant report gives absolute counts first. Relative ratios may follow as secondary description. Order matters because first numbers anchor judgement. The sixth result is the headline audit itself. All twelve invented headlines show a percentage. Only three show the sample size. Only two mention the comparison group. Only two give absolute counts. None shows an interval.\n\nFour state the follow-up duration. One mentions harms. Five state the review status. Two disclose funding. None reports fragility. The pattern is systematic, not accidental. Percentages are treated as the story. Everything that qualifies the percentage is treated as clutter. Yet the qualifiers are where the truth of scale lives.\n\nA reader given only the percentage cannot rebuild the study. Reversibility fails completely in most invented cases. The bundle would repair each failure at low cost. One extra sentence can carry counts and comparison. A short parenthesis can carry the interval. Duration and harms fit in the same paragraph. Review status and funding fit in a byline box. Fragility fits in one vivid clause. None of this requires dumbing down or slowing down much.\n\nIt requires deciding that accuracy includes scale. CONSORT already demands these items in trial reports [6]. The bundle simply refuses to drop them during translation. Translation loss is a choice, not a law of media. The seventh result concerns harms and duration together. Two cases of mild nausea appear in the invented ledger. With twelve users, the harm rate is 16.7 percent. Its interval would also be extremely wide. Absence of serious harm proves very little at this size.\n\nA harm affecting one in fifty users could easily stay hidden. Twelve users would usually show zero such events. Reporting no serious harms without the denominator misleads again. Duration creates the mirror problem for benefit. Four weeks of improvement may not persist. Symptoms can return after the observation window closes. A definitive claim silently extends four weeks into forever. The bundle blocks that extension by printing the duration. Readers can then ask the right follow-up question.\n\nWhat happened at six months, and who was still counted? Dropouts belong in that question as well. If unhappy users leave, the remaining rate flatters the remedy. Counts analysed must therefore accompany counts enrolled. CONSORT flow diagrams exist to expose exactly this [6]. Headlines rarely mention who disappeared from the denominator. The bundle makes disappearance visible. The eighth result is educational. Students can recompute this entire audit by hand. Division gives the rates.\n\nSubtraction gives the difference. Flipping outcomes gives fragility. Interval formulas can be supplied by a calculator or teacher. The exercise teaches statistics through a claim students actually meet. It also teaches media literacy with the same numbers. OECD data literacy goals support exactly this integration [2]. UNESCO's knowledge commons view supports open inspection [1]. A classroom version needs no real medical controversy. Invented remedies avoid stigma and brand loyalty.\n\nStudents can argue about language without defending a product. They can rewrite the headline three ways. The first version maximises drama. The second version satisfies the bundle. The third version tries to stay vivid and honest. Comparing versions reveals that honesty need not be dull. Nine of twelve improved, against five of twelve without it. That sentence is concrete, human and still interesting. Adding the interval keeps the mystery alive honestly.\n\nThe true benefit could be large, small or absent. Curiosity survives; false certainty does not. The ninth result concerns incentives. Researchers gain attention from dramatic early claims. Journals and platforms gain clicks from the same drama. Companies gain sales before larger trials report. Readers bear the cost when estimates shrink. Ioannidis identified structural reasons findings fail [4]. Headline inflation is one such structural pressure.\n\nThe bundle changes incentives at the point of publication. A missing element forces weaker language automatically. Weaker language reduces the reward for tiny dramatic studies. Stronger studies earn stronger verbs by supplying precision. That gradient rewards better evidence instead of louder claims. Chalmers and Glasziou call for reducing research waste [10]. Reporting waste deserves a place in that agenda. Data collected from volunteers should not be squandered by compression. Participants gave time and accepted risk.\n\nTheir contribution deserves faithful translation. The tenth result is a boundary condition. Small studies are not worthless. Pilots test feasibility, dosing and measurement. Rare conditions may never recruit large samples. Early signals can justify urgent larger trials. The bundle does not ban small-sample reporting. It bans definitive language that the sample cannot support. Altman and Bland's distinction protects this boundary [11].\n\nNo proof of benefit is not proof of no benefit. Equally, a promising signal is not proof of benefit. Both errors borrow certainty that the data lack. Honest language lives between them. Promising, preliminary and unproven are accurate adjectives here. Definitive, proven and solution are not. Editors already police adjectives in other domains. A suspect is not called a criminal before trial. A forecast is not called a fact before weather arrives.\n\nHealth percentages deserve the same discipline. The p-value statement reinforces that discipline [5]. Thresholds and percentages alike cannot certify truth. Intervals, counts and context must do the work. World Bank data work shows information must be usable [9]. Usable health information includes its own limits. A limit printed beside a claim increases its value. It tells the reader how far the claim can travel. Claims that travel beyond their evidence eventually crash.\n\nThe bundle is a seatbelt for that journey. It does not stop the journey or slow it much. It keeps a promising pilot from being sold as arrival. The sensitivity checks deepen the same lesson. Tightening the improvement definition can halve the gap. Handling dropouts differently can move the comparison rate. Neither change requires new patients or new biology. Both are decisions about counting. A headline that hides counting decisions hides part of the result.\n\nReaders cannot judge what they cannot see. The bundle makes counting decisions visible in plain language. Who was counted, under what rule, and who went missing? Those three questions fit in any newsroom style guide. They also fit in a classroom poster. A poster version of the bundle would list nine prompts. Percentage, counts, comparison, interval and duration lead the list. Harms, review status, funding and fragility complete it. Students could score real headlines against the poster weekly. Scores would improve reading without requiring a statistics course.\n\nEditors could use the same poster before publication. A low score would trigger weaker verbs automatically. That automation is the practical heart of the proposal. It replaces individual vigilance with a shared gate. Gates are how other safety cultures handle predictable error. Aviation checklists and surgical checklists work this way. Headline checklists can work this way too. The cost is minutes; the benefit is calibrated trust."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion follows directly from the computed ledger. Nine of twelve is 75 percent, and that arithmetic is exact. Exactness does not make the headline definitive. The interval from 46.8 to 91.1 percent forbids that adjective. The comparison rate of five of twelve forbids silent credit. A single different outcome shrinks that gap by one quarter. Four changed outcomes erase the gap entirely. Scaling to one hundred twenty per group changes everything. Percentages stay identical while precision transforms.\n\nTherefore the denominator and interval are part of the claim. Removing them changes the meaning while keeping the words. The counts-and-interval bundle repairs that removal. Numerator, denominator and comparison rate come first. Interval, duration and harms come with them. Review status, funding and fragility complete the set. A missing element must weaken the verb. Promising may remain when definitive must go. This rule restrains hype without banning pilot research.\n\nIt also restrains dismissal of genuinely promising signals. Absence of proof is not proof of absence [11]. Small samples exaggerate and shrink for known reasons [3]. Reporting standards already demand the missing items [6]. Risk communication research explains why counts persuade honestly [7]. Natural frequencies help readers reason with those counts [8]. Data literacy education can teach the habit early [2]. Knowledge as a common good must stay inspectable [1]. The contribution of this article is a reversible headline test.\n\nExpand the claim back into people, ranges and conditions. If expansion is impossible, the claim took too much. Twelve patients can open a question worth pursuing. They cannot close it with a percentage. Print the people beside the percent, every time. A final word concerns tone. Calibrated language is not cold language. Nine of twelve people improved is a human sentence. It invites curiosity about the three who did not.\n\nIt invites respect for the five who improved without help. It keeps hope attached to real people at real scale. False certainty, by contrast, eventually humiliates hope. Larger trials arrive, estimates shrink, and readers feel fooled. They were not fooled by science changing its mind. They were misled by a headline that outran twelve people. Preventing that outcome is a modest, achievable reform. It needs no new law and no expensive technology. It needs editors, teachers and readers sharing one checklist.\n\nThe checklist fits on an index card. Its nine elements travel with every small-sample percentage. When an element is missing, the verb gets weaker. When all are present, stronger language is earned. That gradient rewards better studies and honest reporting alike. It also gives pilot researchers a fair hearing. Their signal can be celebrated as a signal. Their participants can be honoured without exaggeration. Their next trial can be funded on promise, not pretence.\n\nGeneral knowledge grows when claims keep their true size. A percentage with its people beside it teaches that lesson. Print the counts, the comparison and the interval. Then let the headline be as vivid as the evidence allows. Readers can apply the test in under a minute. Find the percentage and ask for its numerator. Find the denominator and ask who was excluded. Find the comparison group and its rate. Find the interval and read both ends aloud.\n\nFind the duration, the harms and the review status. Ask who funded the work and how fragile it is. If answers are missing, downgrade the verb yourself. Treat definitive as preliminary until the bundle appears. That small act of reading protects money, health and trust. It also rewards reporters who already do this work well. Their headlines may look quieter beside louder rivals. Quiet accuracy is the sound of evidence at true size."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented trial ledger: improvement counts, rates and Wilson intervals for twelve people per group, and the same rates scaled to one hundred twenty per group.",
+      "source": "Invented teaching values stated in this article: remedy 9 of 12 and comparison 5 of 12 improve over four weeks; scaled ledger multiplies every count by ten; Wilson intervals computed from those counts.",
+      "rows": [
+        [
+          "Ledger",
+          "Remedy improved",
+          "Comparison improved",
+          "Difference",
+          "Remedy Wilson interval",
+          "Comparison Wilson interval"
+        ],
+        [
+          "12 per group",
+          "9 of 12 (75.0 percent)",
+          "5 of 12 (41.7 percent)",
+          "33.3 percentage points",
+          "46.8 to 91.1 percent",
+          "19.3 to 68.0 percent"
+        ],
+        [
+          "120 per group",
+          "90 of 120 (75.0 percent)",
+          "50 of 120 (41.7 percent)",
+          "33.3 percentage points",
+          "66.6 to 81.9 percent",
+          "33.2 to 50.6 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Invented audit of twelve small-sample headlines against the nine-element counts-and-interval bundle.",
+      "source": "Invented teaching headlines scored in this article: one point per element visible without clicking; elements are percentage, counts, comparison rate, interval, duration, harms, review status, funding and fragility.",
+      "rows": [
+        [
+          "Bundle element",
+          "Present on headlines",
+          "Missing on headlines"
+        ],
+        [
+          "Percentage",
+          "12",
+          "0"
+        ],
+        [
+          "Sample size counts",
+          "3",
+          "9"
+        ],
+        [
+          "Comparison rate",
+          "2",
+          "10"
+        ],
+        [
+          "Interval",
+          "0",
+          "12"
+        ],
+        [
+          "Follow-up duration",
+          "4",
+          "8"
+        ],
+        [
+          "Harms",
+          "1",
+          "11"
+        ],
+        [
+          "Review status",
+          "5",
+          "7"
+        ],
+        [
+          "Funding",
+          "2",
+          "10"
+        ],
+        [
+          "Fragility",
+          "0",
+          "12"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Remedy rate = 9 / 12 = 0.750 = 75.0 percent",
+    "Comparison rate = 5 / 12 = 0.417 = 41.7 percent",
+    "Absolute difference = 75.0 - 41.7 = 33.3 percentage points",
+    "Relative ratio = 0.750 / 0.417 = 1.80",
+    "One person in twelve = 1 / 12 x 100 = 8.3 percentage points",
+    "Remedy Wilson interval width = 91.1 - 46.8 = 44.3 percentage points",
+    "Comparison Wilson interval width = 68.0 - 19.3 = 48.7 percentage points",
+    "Approximate difference interval = 33.3 plus or minus 37.1 = -3.8 to 70.5 percentage points",
+    "After one flipped remedy outcome = 8 / 12 = 66.7 percent",
+    "Gap after one flip = 66.7 - 41.7 = 25.0 percentage points",
+    "Scaled remedy Wilson width = 81.9 - 66.6 = 15.3 percentage points",
+    "Scaled difference interval = 21.6 to 45.1 percentage points"
+  ],
+  "references": [
+    {
+      "authors": "UNESCO",
+      "year": 2021,
+      "title": "Reimagining our futures together: A new social contract for education",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/en/futures-education",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/"
+    },
+    {
+      "authors": "OECD",
+      "year": 2023,
+      "title": "PISA 2022 Results (Volume I): The State of Learning and Equity in Education",
+      "source": "OECD Publishing",
+      "doi": "10.1787/53f23881-en",
+      "url": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i_53f23881-en.html",
+      "database": "oecd",
+      "source_site": "https://www.oecd.org/"
+    },
+    {
+      "authors": "Button, K. S.; Ioannidis, J. P. A.; Mokrysz, C.; Nosek, B. A.; Flint, J.; Robinson, E. S. J.; Munafo, M. R.",
+      "year": 2013,
+      "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+      "source": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn3475",
+      "url": "https://www.nature.com/",
+      "database": "nature",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "year": 2005,
+      "title": "Why most published research findings are false",
+      "source": "PLOS Medicine",
+      "doi": "10.1371/journal.pmed.0020124",
+      "url": "https://journals.plos.org/plosmedicine/",
+      "database": "plos medicine",
+      "source_site": "https://journals.plos.org/"
+    },
+    {
+      "authors": "Wasserstein, R. L.; Lazar, N. A.",
+      "year": 2016,
+      "title": "The ASA statement on p-values: context, process, and purpose",
+      "source": "The American Statistician",
+      "doi": "10.1080/00031305.2016.1154108",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Schulz, K. F.; Altman, D. G.; Moher, D.",
+      "year": 2010,
+      "title": "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials",
+      "source": "BMJ",
+      "doi": "10.1136/bmj.c332",
+      "url": "https://www.bmj.com/",
+      "database": "bmj",
+      "source_site": "https://www.bmj.com/"
+    },
+    {
+      "authors": "Spiegelhalter, D.",
+      "year": 2017,
+      "title": "Risk and uncertainty communication",
+      "source": "Annual Review of Statistics and Its Application",
+      "doi": "10.1146/annurev-statistics-010814-020148",
+      "url": "https://www.annualreviews.org/",
+      "database": "annual reviews",
+      "source_site": "https://www.annualreviews.org/"
+    },
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "year": 2007,
+      "title": "Helping doctors and patients make sense of health statistics",
+      "source": "Psychological Science in the Public Interest",
+      "doi": "10.1111/j.1539-6053.2007.00033.x",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "World Bank",
+      "year": 2021,
+      "title": "World Development Report 2021: Data for Better Lives",
+      "source": "World Bank",
+      "doi": "10.1596/978-1-4648-1600-0",
+      "url": "https://www.worldbank.org/en/publication/wdr2021",
+      "database": "world bank",
+      "source_site": "https://www.worldbank.org/"
+    },
+    {
+      "authors": "Chalmers, I.; Glasziou, P.",
+      "year": 2009,
+      "title": "Avoidable waste in the production and reporting of research evidence",
+      "source": "The Lancet",
+      "doi": "10.1016/S0140-6736(09)60329-9",
+      "url": "https://www.thelancet.com/",
+      "database": "lancet",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "Altman, D. G.; Bland, J. M.",
+      "year": 1995,
+      "title": "Statistics notes: absence of evidence is not evidence of absence",
+      "source": "BMJ",
+      "doi": "10.1136/bmj.311.7003.485",
+      "url": "https://www.bmj.com/",
+      "database": "bmj",
+      "source_site": "https://www.bmj.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the remedy, patients, trial ledger and audited headlines are invented teaching constructions declared as such in the text, and no medical recommendation is made.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented ledger values, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
