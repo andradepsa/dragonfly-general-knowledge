@@ -1,12 +1,66 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "deposit-return-schemes-bottle-deposits-container-recycling",
+      "title": "The deposit on the bottle: deposit-return schemes, container recycling and litter",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:31:00Z",
+      "published_long": "26 December 2026, 16:31 UTC (GMT)",
+      "abstract": "Objective: this review examines deposit-return schemes as everyday infrastructure, asking how a refundable deposit on a bottle or can changes container recycling, litter, material quality, retail logistics, and household behaviour. Method: the study reviews economic theory, empirical evaluations of bottle laws, household recycling research, and plastic pollution policy analysis, comparing deposit levels, return networks, producer responsibility, and interaction with kerbside collection. Results: the evidence shows three linked conversions. A deposit converts a discarded container into an asset worth carrying back, raising return rates where the refund is salient and redemption is convenient. Returned containers convert into cleaner, better sorted material streams than mixed kerbside collection usually achieves, improving recycling quality and food-grade reuse potential. Schemes also convert litter into income for informal collectors, while creating retail handling costs, fraud risks, and distributional effects that design must manage. Conclusion: deposit-return schemes are among the most reliable instruments for container recovery, provided the deposit is meaningful, return points are dense, and producers finance the system transparently. Therefore evaluation should track return rate, material quality, litter reduction, convenience, and cost per container together, rather than celebrating tonnage alone.",
+      "keywords": [
+        "deposit-return schemes",
+        "bottle deposits",
+        "container recycling",
+        "litter reduction",
+        "producer responsibility",
+        "circular economy"
+      ],
+      "code": "Rfr6xKhqv5q4"
+    },
+    {
+      "slug": "food-banks-referral-parcels-dignity-food-insecurity",
+      "title": "The parcel behind the referral: food banks, dignity, supply chains and food insecurity",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:30:00Z",
+      "published_long": "26 December 2026, 16:30 UTC (GMT)",
+      "abstract": "Objective: this review examines food banks as everyday infrastructure, asking how referral rules, donated supply chains, parcel contents, and dignity shape whether food insecurity actually falls. Method: the study reviews peer-reviewed research and documented practice from Canada, the United States, the United Kingdom, and the Netherlands, comparing operations, measurement, dietary quality, and user experience across referral-based and open-access models. Results: the evidence shows three linked conversions. First, need must become a referral or a visit, yet stigma, gatekeeping, distance, and opening hours filter out many food-insecure households, so parcel counts understate hunger. Second, donations and surplus food must become balanced parcels, but supply-driven stock produces variable energy, protein, fruit, and vegetables, with short-dated items concentrated at the point of greatest vulnerability. Third, parcels must become meals eaten with dignity, which depends on choice, cultural fit, cooking facilities, storage, and respectful treatment. Conclusion: food banks relieve acute shortage reliably for people who reach them, but they cannot substitute for income, housing, and benefit systems that prevent food insecurity. Therefore parcel tonnage is a weak success measure; coverage of need, parcel adequacy, choice, and dignity deserve equal standing in evaluation and public reporting.",
+      "keywords": [
+        "food banks",
+        "food insecurity",
+        "referral systems",
+        "dignity",
+        "parcel adequacy",
+        "community food aid"
+      ],
+      "code": "SZFs9pPLbnbM"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "outdoor-gyms-park-fitness-equipment-use-maintenance-inclusion.json",
+      "reasons": [
+        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: outdoor-gyms-park-fitness-equipment-use-maintenance-inclusion | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 134452,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Rfr6xKhqv5q4",
+    "Dragonfly-SZFs9pPLbnbM"
+  ]
 }
