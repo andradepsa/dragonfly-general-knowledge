@@ -1,35 +1,28 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "a-brass-padlock-on-a-community-orchard-gate-carries-keys-held-by-five-streets",
-      "title": "A brass padlock on a community orchard gate carries keys held by five streets",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:27:00Z",
-      "published_long": "26 December 2026, 02:27 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a brass padlock on a community orchard gate carries keys held by five streets and to explain what that ordinary scene reveals about commons governance, shared access and trust in neighbourhood green space. The method reviews research on commons studies, urban greening and civic education, then applies a declared protocol to composite cases drawn from community orchards on borrowed land where neighbours share fruit trees, tools and water. The result is that distributed keys turn a padlock from exclusion into shared custody, provided deputies, posted contacts and yearly review prevent quiet concentration. The conclusion is that community orchards should distribute keys by street with named deputies and posted contacts, because shared custody builds the trust that protects the trees. The analysis follows key holders reachable on every street around the orchard, gate opened for school and volunteer sessions as promised and fruit harvested and shared without serious dispute across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the brass padlock and its five street keys as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether street key holders with deputies and contacts posted on the gate improves life for orchard volunteers, nearby residents and school groups, not by whether the practice merely looks charming, efficient or traditional from outside.",
-      "keywords": [
-        "community orchard",
-        "brass padlock",
-        "shared keys",
-        "commons governance",
-        "neighbourhood trust"
+      "file": "university-scholarships-future-general-knowledge.json",
+      "reasons": [
+        "title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "mEHrzuEYKlCj"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: university-scholarships-future-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "university-scholarships-history-general-knowledge.json",
+      "reasons": [
+        "title too similar to published 'blood-donation-history-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'amid', 'and', 'change', 'origins', 'through', 'university']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'university-scholarships-mechanisms-general-knowledge' (title word overlap 64%/41%, must be under 50%; shared words: ['a', 'and', 'applications', 'bursary', 'complex', 'covering', 'deterring', 'scholarships', 'university']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: university-scholarships-history-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'blood-donation-history-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['a', 'amid', 'and', 'change', 'origins', 'through', 'university']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'university-scholarships-mechanisms-general-knowledge' (title word overlap 64%/41%, must be under 50%; shared words: ['a', 'and', 'applications', 'bursary', 'complex', 'covering', 'deterring', 'scholarships', 'university']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49691,
+  "batch_inbox_bytes": 88678,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-mEHrzuEYKlCj"
-  ]
+  "code_check": []
 }
