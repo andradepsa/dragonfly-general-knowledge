@@ -1,35 +1,19 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "a-retired-watchmaker-repairs-mechanical-clocks-booked-through-a-neighbourhood-messaging-group",
-      "title": "A retired watchmaker repairs mechanical clocks booked through a neighbourhood messaging group",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:55:00Z",
-      "published_long": "25 December 2026, 22:55 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how a retired watchmaker repairs mechanical clocks booked through a neighbourhood messaging group, and what that arrangement reveals about craft after formal retirement. The method reviews research on craft studies, sociology of ageing and digital everyday life, then applies a declared protocol to composite neighbourhoods, repair records and illustrative ranges. The result is that messaging groups can reconnect scarce manual skill with local need, provided pricing, pacing and succession are negotiated openly rather than left to gratitude. The conclusion is that municipalities and platforms should support such repair networks with space, insurance and apprentice pathways, because a neighbourhood that can mend its clocks can also mend its relationship with time. The analysis follows clocks returned to working order, neighbours who learn basic clock care, repairs completed without platform fees across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether craft skill remaining useful and recognised after formal retirement improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "watchmaker",
-        "mechanical clocks",
-        "craft skill",
-        "retirement",
-        "messaging group"
-      ],
-      "code": "qdQ61F37Pat8"
+      "file": "ultra-processed-foods-diet-quality.json",
+      "reasons": [
+        "already published as Dragonfly-uedpTqDd0Wcr; redundant inbox copy removed"
+      ]
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47796,
+  "batch_inbox_bytes": 42213,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-qdQ61F37Pat8"
-  ]
+  "code_check": []
 }
