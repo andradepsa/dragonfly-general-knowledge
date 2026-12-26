@@ -1,35 +1,27 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "bakery-queues-shorten-after-a-second-till-opens-only-on-pension-days",
-      "title": "Bakery queues shorten after a second till opens only on pension days",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS103",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:58:00Z",
-      "published_long": "25 December 2026, 23:58 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how bakery queues shorten after a second till opens only on pension days, and what that shortening teaches about conclusions about causes that everyday evidence can support. The method reviews research on causal inference, everyday economics and evidence literacy, then applies a declared protocol to composite cases, records and illustrative ranges in neighbourhood bakeries where pension days reshape the morning queue. The result is that the obvious cause survives only after rival explanations, weather, staffing and changed shopping hours are separated, which is precisely the discipline causal thinking requires. The conclusion is that schools, journalists and managers should teach counterfactual comparison through such ordinary scenes, because a queue is a laboratory anyone can inspect. The analysis follows queue minutes compared across similar mornings, pension and non-pension days kept separate, rival explanations checked before claiming success across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether conclusions about causes that everyday evidence can support improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "causal inference",
-        "bakery queue",
-        "pension day",
-        "counterfactual",
-        "evidence"
+      "file": "tsunami-warning-systems-myths-general-knowledge.json",
+      "reasons": [
+        "title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper"
       ],
-      "code": "9spOiqBtKdZc"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-myths-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "tsunami-warning-systems-practice-general-knowledge.json",
+      "reasons": [
+        "title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-practice-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47781,
+  "batch_inbox_bytes": 84519,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-9spOiqBtKdZc"
-  ]
+  "code_check": []
 }
