@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "cartwrights-heat-iron-tyres-to-fit-them-onto-wooden-wagon-wheels",
-      "title": "Cartwrights heat iron tyres to fit them onto wooden wagon wheels",
+      "slug": "lighthouse-keepers-polish-a-fresnel-lens-with-soft-linen-cloths-at-dusk",
+      "title": "Lighthouse keepers polish a Fresnel lens with soft linen cloths at dusk",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T07:00:00Z",
       "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine cartwrights heat iron tyres to fit them onto wooden wagon wheels and to explain what that ordinary scene reveals about wheelwright craft, thermal expansion and the iron tyre that holds a wooden wheel together. The method reviews research on wheelwright craft, materials knowledge and agricultural heritage, then applies a declared protocol to composite cases drawn from wheelwright workshops and farmyards with a tyre heating fire and a quenching trough. The result is that thermal expansion lets a heated tyre slip over the rim and shrink into a clamp, while a misjudged measurement either scorches the wood or leaves the wheel to shake itself apart. The conclusion is that tyre fitting should be taught as measured thermal craft, treating expansion judgement and even quenching as the core skills of the wheelwright. The analysis follows tyres fitted tight without scorching the wooden felloes, wheels running true without wobble after fitting and loose tyres refitted before they damage the rim across generous, typical and strained conditions. This contribution is original because it treats the iron tyre ring heated until it expands beyond the wooden rim as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether measured tyre fitting with gauges, trained teams and quenching discipline improves life for cartwrights and wheelwrights building and repairing wooden wheels.",
+      "abstract": "The objective of this review is to examine lighthouse keepers polish a fresnel lens with soft linen cloths at dusk and to explain what that ordinary scene reveals about Fresnel lens optics, lamp room routine and keeping a light visible across dark water. The method reviews research on lighthouse keeping, optics and maritime heritage, then applies a declared protocol to composite cases drawn from lamp rooms at the top of lighthouse towers above rocky coasts and harbour entrances. The result is that linen polishing keeps a Fresnel lens throwing light to the horizon, while careless handling or skipped inspection quietly shortens the range mariners depend on. The conclusion is that lens care should be taught and logged as skilled optical work, treating the polished prism as the working heart of the lighthouse. The analysis follows lens glass kept clear of salt film and dust, lamp lit on time through the whole night and light range maintained for shipping in poor weather across generous, typical and strained conditions. This contribution is original because it treats the great Fresnel lens with its rings of glass prisms as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether trained lens care with maintenance logs and visitor rails improves life for lighthouse keepers and maintenance crews caring for coastal lights.",
       "keywords": [
-        "cartwrights",
-        "iron tyres",
-        "wooden wagon wheels",
-        "thermal expansion",
-        "wheelwright"
+        "lighthouse keepers",
+        "Fresnel lens",
+        "linen cloths",
+        "lamp room",
+        "coastal light"
       ],
-      "code": "sxsCUIaWK5NU"
+      "code": "khpsuaqUcG5S"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47850,
+  "batch_inbox_bytes": 47670,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-sxsCUIaWK5NU"
+    "Dragonfly-khpsuaqUcG5S"
   ]
 }
