@@ -1,21 +1,118 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "cell-broadcast-emergency-alerts-warning-message-comprehension-action",
+      "title": "The siren in the pocket: cell broadcast alerts, warning words and public action",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:31:07Z",
+      "published_long": "26 December 2026, 13:31 UTC (GMT)",
+      "abstract": "Objective: to explain why a phone alert in an emergency succeeds only when detection, message wording, delivery, comprehension and a feasible action form one chain. Method: this review compares public warning guidance and alert system descriptions with research on protective action and terse warning messages. Result: the evidence shows that cell broadcast can reach many phones quickly without knowing individual numbers, yet reach alone does not produce safety. People act when the message names the hazard, place, time and action, when the source is trusted, and when the advised step is possible. Conclusion: therefore alert systems should be judged by understood and acted warnings, not messages sent. This contribution offers a new framework for writing, targeting, testing and auditing emergency alerts, so the siren in the pocket becomes instruction rather than noise. The framework covers detection, wording, targeting, delivery, comprehension, feasible action and audit, with templates tested in local languages before an emergency. It also explains relay by schools, venues and community wardens, and why cancellation and explanation protect trust after false alarms.",
+      "keywords": [
+        "emergency alerts",
+        "cell broadcast",
+        "public warning",
+        "risk communication",
+        "protective action",
+        "warning messages"
+      ],
+      "code": "NZol7u2GyXzG"
+    },
+    {
+      "slug": "lost-property-offices-transit-recovery-identification-retention",
+      "title": "The umbrella in the depot: lost property, identification and reunion on public transport",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:31:07Z",
+      "published_long": "26 December 2026, 13:31 UTC (GMT)",
+      "abstract": "Objective: to explain why lost property on buses, trains and stations is reunited with its owner only when finding, recording, identification, storage and claim form one visible chain. Method: this review compares operator guidance from large transport networks with research on ownership, service design and data protection. Result: the evidence shows that the decisive losses happen at handovers, in vague descriptions, in short retention for low-value items, and in claim rules that demand proof the owner cannot easily give. A searchable register, a tag attached at the moment of finding, graded retention, and a fair test of ownership raise reunion without inviting fraud. Conclusion: therefore a lost property office should be judged by reunion rate and time to reunion, not by shelves filled. This contribution offers a new framework that treats every found object as information first and as storage second, so transport operators can audit each link. The framework is designed for networks of any size, from a capital metro to a rural bus depot, and it separates replacement value, owner value and risk value so retention and proof can be graded fairly. Keywords in practice are simple: tag early, describe well, search once, and explain disposal.",
+      "keywords": [
+        "lost property",
+        "public transport",
+        "lost and found",
+        "service design",
+        "identification",
+        "retention policy"
+      ],
+      "code": "km3q2DZLuzOT"
+    },
+    {
+      "slug": "pensioner-fingerprint-failure-payment-kiosk-assisted-proof-life-audit",
+      "title": "The Fingerprint That Fails: Pension Kiosks, Assisted Proof of Life and the Relocated Queue",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS202",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:50:59Z",
+      "published_long": "26 December 2026, 16:50 UTC (GMT)",
+      "abstract": "A pensioner who no longer queues at a bank has gained something real, yet a fingerprint reader can quietly return the queue. The objective of this theoretical article is to test when biometric payment kiosks remove waiting and when they merely relocate it. The method builds an invented town, declared as such, with 2400 pensioners collecting a monthly benefit. First-attempt fingerprint failure, retry success, assisted-desk capacity, second trips and time saved enter one transparent ledger. The results show that 234 pensioners fail a first fingerprint attempt under the stated rates. Retries resolve most cases, but 94 people still need assisted proof of life. One assisted desk serving 25 people daily cannot clear that group inside a three-day payment window. A supervised facial check resolves about four fifths of the unresolved group. Assisted demand then falls to roughly 19 people, well within one working day. The conclusion is that fingerprint failure, not the old bank queue, becomes the binding constraint. Therefore, kiosk programmes need a staffed fallback designed before launch, not improvised afterwards. This contribution offers a simple audit that any municipality can repeat with local counts.",
+      "keywords": [
+        "pension payment",
+        "fingerprint failure",
+        "biometric kiosk",
+        "proof of life",
+        "assisted fallback",
+        "digital inclusion"
+      ],
+      "code": "LjJOVfopsVko"
+    },
+    {
+      "slug": "street-addressing-house-numbers-postal-codes-register",
+      "title": "Finding the right door: street names, house numbers, postal codes and the address register",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:19:12Z",
+      "published_long": "26 December 2026, 13:19 UTC (GMT)",
+      "abstract": "Objective: to explain how street names, house numbers, and postal codes form an addressing system that lets ambulances, letters, parcels, utilities, and voters find the right door, and why that system fails when growth outruns naming and numbering. Method: this review follows an address from its creation by a local authority through postal sorting, emergency dispatch, digital geocoding, and everyday use, comparing established systems with informal settlements and new developments. Results: the evidence shows that a good address is unique, stable, locatable, and shared across agencies, while duplicate names, missing numbers, and unrecorded changes impose costs on residents and services alike. Conclusion: addressing should therefore be treated as public infrastructure, maintained like roads and water, with a single authoritative register, prompt updates, and respect for local names that carry identity as well as direction. The contribution is a practical framework that extends infrastructure thinking to names, numbers, codes, and registers, showing how prompt updates, aliases for former names, and visible signs protect residents when minutes matter most.",
+      "keywords": [
+        "street addressing",
+        "house numbering",
+        "postal codes",
+        "address register",
+        "emergency dispatch",
+        "geocoding"
+      ],
+      "code": "fvqY89y6UGQs"
+    }
+  ],
   "rejected": [
     {
-      "file": "lost-and-found-offices-in-airports-umbrellas-passports-and-human-forgetfulness.json",
+      "file": "matches-that-strike-anywhere-phosphorus-safety-and-pocket-fire.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: lost-and-found-offices-in-airports-umbrellas-passports-and-human-forgetfulness | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: matches-that-strike-anywhere-phosphorus-safety-and-pocket-fire | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "recorded-lesson-caption-error-correction-queue-nationwide-class-audit.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: recorded-lesson-caption-error-correction-queue-nationwide-class-audit | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]', '[10]', '[11]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49756,
+  "batch_inbox_bytes": 269572,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-NZol7u2GyXzG",
+    "Dragonfly-km3q2DZLuzOT",
+    "Dragonfly-LjJOVfopsVko",
+    "Dragonfly-fvqY89y6UGQs"
+  ]
 }
