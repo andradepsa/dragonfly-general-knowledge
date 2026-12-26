@@ -1,29 +1,104 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "percentage-increase-missing-baseline-absolute-change-denominator-audit.json",
-      "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text; table indicator error: percentage over 100 in column 'Percentage change': '+300 percent' (swapped indicator); fix the table values/labels)",
-        "theme already published or too similar to published 'percentage-increase-without-baseline-general-knowledge-review' title 'A percentage increase without the initial value: why baselines decide what change really means' (title word overlap 44%/24%, must be under 40%; shared words: ['baselines', 'change', 'percentage', 'what']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "bus-shelters-shade-seating-information-waiting-safety",
+      "title": "Waiting under a roof: bus shelters, shade, seating, information and safety",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:00:00Z",
+      "published_long": "26 December 2026, 16:00 UTC (GMT)",
+      "abstract": "Objective: this paper explains bus shelters as waiting infrastructure, asking what a roof, bench, light, and countdown display actually do for passengers. The method is a structured review of waiting-time perception, real-time information, thermal measurement, safety research, and stop design evidence across several climates. A new framework organises the findings into three protections: weather, body, and mind. The evidence shows that benches, shelters, and information measurably shorten perceived waiting, while shade succeeds or fails by orientation, material, trees, and hour. Fear stretches perceived time, especially for women in insecure surroundings, and unprotected stops tax poorer passengers hardest. The conclusion therefore proposes a seasonal stop audit, published coverage maps, and shelter queues ordered by boardings, vulnerability, and climate exposure. This contribution turns bus shelters, shade, seating, information, and safety into measures an agency can collect, fund, and defend in public, season after season, stop after stop, for every passenger who waits.",
+      "keywords": [
+        "bus shelters",
+        "shade",
+        "seating",
+        "waiting time",
+        "passenger information",
+        "safety"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: percentage-increase-missing-baseline-absolute-change-denominator-audit | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text; table indicator error: percentage over 100 in column 'Percentage change': '+300 percent' (swapped indicator); fix the table values/labels)\n2. theme already published or too similar to published 'percentage-increase-without-baseline-general-knowledge-review' title 'A percentage increase without the initial value: why baselines decide what change really means' (title word overlap 44%/24%, must be under 40%; shared words: ['baselines', 'change', 'percentage', 'what']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "wA0oB3H1etqu"
     },
     {
-      "file": "the-hum-of-a-refrigerator-at-night-compressors-cycles-and-household-sound.json",
+      "slug": "four-star-average-hidden-distribution-one-star-risk-audit",
+      "title": "Four Stars, Two Kettles: Hidden Distributions and One-Star Risk in Average Ratings",
+      "discipline": "General Knowledge",
+      "bncc": "EM13MAT406",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T17:15:51Z",
+      "published_long": "26 December 2026, 17:15 UTC (GMT)",
+      "abstract": "Two products can display the same average star rating and offer opposite risks. The objective of this theoretical article is to audit average ratings that hide their star distribution. The method builds an invented marketplace ledger, declared as such, with two kettles and one hundred reviews each. Product A concentrates its reviews at four and five stars, with no one-star review. Product B delights sixty buyers with five stars and enrages thirty with one star. The results show that both products average exactly 4.0 stars. The one-star share is 0 percent for Product A and 30 percent for Product B. One extra review barely moves either average at that sample size. The conclusion is that no average rating should travel alone in consumer communication. Count, distribution, one-star share, verified share and period must travel with it. This reporting bundle protects shoppers from ranking safety by arithmetic theatre instead of evidence.",
+      "keywords": [
+        "average rating",
+        "star distribution",
+        "one-star share",
+        "online reviews",
+        "consumer risk",
+        "statistical literacy"
+      ],
+      "code": "QGUkGp4IrVpL"
+    },
+    {
+      "slug": "young-street-trees-watering-survival-inventory-stewardship",
+      "title": "A tree planted is not a tree grown: watering, inventory and survival of young street trees",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T13:31:07Z",
+      "published_long": "26 December 2026, 13:31 UTC (GMT)",
+      "abstract": "Objective: to explain why newly planted street trees survive or die in their first summers, and what a city can measure before canopy promises are made. Method: this review synthesises urban forestry guidance, survival studies and health evidence on green space, then turns them into an audit for planting programmes. Result: the evidence shows that planting counts predict little, while watering in dry weeks, root space, species choice, protection from damage and a living inventory predict survival. Young trees need regular water until roots escape the planting pit, and each tree needs a record that survives staff changes. Conclusion: therefore cities should report surviving trees at three and five years, not saplings planted in a ceremony. This contribution offers a new framework linking watering rotas, inventory discipline and resident stewardship, so a street tree programme can prove canopy gained rather than holes dug. The audit separates planting, establishment and canopy gained, and it maps survival by district and species so that watering and protection follow risk rather than habit. Residents, contractors and councils share one record per tree, from pit preparation to the fifth summer.",
+      "keywords": [
+        "street trees",
+        "urban forestry",
+        "tree survival",
+        "watering",
+        "urban canopy",
+        "tree inventory"
+      ],
+      "code": "YoomDGQJH1g8"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "the-safety-pin-s-coil-walter-hunt-and-a-debt-paid-by-design.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
         "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-hum-of-a-refrigerator-at-night-compressors-cycles-and-household-sound | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-safety-pin-s-coil-walter-hunt-and-a-debt-paid-by-design | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.65, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "the-stethoscope-s-wooden-tube-listening-to-chests-without-touching.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: the-stethoscope-s-wooden-tube-listening-to-chests-without-touching | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "twelve-patient-remedy-headline-confidence-interval-fragility-audit.json",
+      "reasons": [
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: twelve-patient-remedy-headline-confidence-interval-fragility-audit | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 4/11 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91897,
+  "batch_inbox_bytes": 269704,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-wA0oB3H1etqu",
+    "Dragonfly-QGUkGp4IrVpL",
+    "Dragonfly-YoomDGQJH1g8"
+  ]
 }
