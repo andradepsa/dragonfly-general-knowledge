@@ -1,27 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "tsunami-warning-systems-myths-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "a-weather-presenter-shows-rainfall-totals-without-naming-the-period-they-cover",
+      "title": "A weather presenter shows rainfall totals without naming the period they cover",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:25:00Z",
+      "published_long": "25 December 2026, 21:25 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how a weather presenter shows rainfall totals without naming the period they cover, and why that omission turns a precise number into a misleading one. The method reviews research on science communication, data visualisation and media literacy, then applies a declared protocol to composite broadcasts, graphics and illustrative ranges. The result is that period-free totals invite audiences to compare a month of rain with a single storm, distorting flood preparation, farming decisions and trust in forecasters. The conclusion is that broadcasters should label every total with its period, place and comparison baseline, because a rainfall figure without a time window is a number wearing a uniform it has not earned. The analysis follows totals announced with a named period, viewers who correctly judge flood risk, corrections issued after ambiguous broadcasts across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether rainfall figures audiences can interpret and act on correctly improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "rainfall totals",
+        "science communication",
+        "data visualisation",
+        "weather forecast",
+        "media literacy"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-myths-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tsunami-warning-systems-practice-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-practice-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'alcohol-regulation-practice-general-knowledge' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'decisions', 'in', 'public', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "bhhrTXdLKAUx"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 84519,
+  "batch_inbox_bytes": 48708,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-bhhrTXdLKAUx"
+  ]
 }
