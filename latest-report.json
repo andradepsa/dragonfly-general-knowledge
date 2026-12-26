@@ -1,30 +1,35 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "translation-of-books-practice-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'museum-collections-practice-general-knowledge' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'culture', 'decisions', 'in', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'small-claims-courts-practice-general-knowledge' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'decisions', 'fees', 'in', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'translation-of-books-history-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'books', 'fees', 'low', 'making', 'of', 'translation']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "radio-hosts-read-rainfall-percentages-without-naming-the-forecast-area",
+      "title": "Radio hosts read rainfall percentages without naming the forecast area",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CNT303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:14:00Z",
+      "published_long": "25 December 2026, 23:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how radio hosts read rainfall percentages without naming the forecast area, and what that omission does to forecasts listeners can act on. The method reviews research on risk communication, meteorology and media studies, then applies a declared protocol to composite cases, records and illustrative ranges in regional radio bulletins heard by farmers, drivers and market vendors. The result is that a percentage without a place invites listeners to hear certainty about their own street, so dry days under high numbers erode trust in every later warning. The conclusion is that bulletins should name the area, the hours and the expected amount in plain language, because a probability that cannot be located cannot guide a decision. The analysis follows listeners who can name the forecast area, decisions changed after bulletins, complaints after dry days under high percentages across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether forecasts listeners can act on improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "rainfall probability",
+        "radio weather",
+        "risk communication",
+        "forecast area",
+        "public understanding"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: translation-of-books-practice-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'museum-collections-practice-general-knowledge' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'culture', 'decisions', 'in', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'small-claims-courts-practice-general-knowledge' (title word overlap 54%/35%, must be under 50%; shared words: ['and', 'decisions', 'fees', 'in', 'safeguards', 'today', 'under']); choose a genuinely different topic/title, do not rename a repeated paper\n3. title too similar to published 'translation-of-books-history-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'books', 'fees', 'low', 'making', 'of', 'translation']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "tsunami-warning-systems-future-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-future-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'adult-literacy-classes-future-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['and', 'by', 'equity', 'future', 'reading', 'revisited', 'risks']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 54%/33%, must be under 50%; shared words: ['a', 'and', 'drill', 'moving', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "s448O5iho9L3"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85847,
+  "batch_inbox_bytes": 48362,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-s448O5iho9L3"
+  ]
 }
