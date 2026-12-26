@@ -1,0 +1,254 @@
+{
+  "title": "Medicine by Drone over Floodwater: Auditing Cold Chain, Landing Consent and Abort Discipline",
+  "slug": "drone-medicine-cold-chain-landing-consent-sortie-audit-flood-isolation",
+  "discipline": "General Knowledge",
+  "bncc": "EM13CHS202",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T15:04:49Z",
+  "article_type": "theoretical",
+  "abstract": "A drone carrying medicine over floodwater solves distance, yet it creates three quieter problems at the landing place. The objective of this theoretical article is to audit cold chain integrity, landing consent and abort discipline in medicine drone sorties to a flood isolated community. The method builds an invented teaching model of thirty six sorties, twelve each to a schoolyard, a health post yard and a football pitch. Each sortie is checked against five criteria covering consent, temperature logger range, battery reserve, documented abort decisions and signed handover. Results show one hundred forty nine of one hundred eighty checks defended, with handover signatures weakest and abort documentation strongest. The football pitch scores lowest because market crowds weaken consent and crowd control, although its open ground looks safest from the air. Temperature excursions cluster on delayed departures rather than on the longest flights, which shifts attention from aircraft range to packing discipline. The conclusion is that a medicine drone service should be judged as a landing and custody system, not only as a flight system. Consent boards, logger alarms before takeoff, a named receiver and a respected abort rule protect patients more reliably than extra speed. Therefore community agreement and cold chain evidence belong in every public claim about drone delivery.",
+  "keywords": [
+    "medicine drone",
+    "cold chain",
+    "landing consent",
+    "abort discipline",
+    "flood isolation",
+    "handover audit"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Technology and Society"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Floodwater changes the meaning of a short journey. A road that normally takes forty minutes can vanish under brown water, fallen branches and a broken culvert. The clinic across the river may hold insulin, vaccines, antibiotics or blood products that the isolated settlement needs today. A small drone appears to answer that geography directly. It rises above the water, crosses in minutes and lands where a boat or truck cannot easily reach. Public stories usually stop at that dramatic crossing. The harder questions begin when the aircraft descends toward people, animals, roofs, wires and wet ground.\n\nThis article examines those last metres and the minutes around them. A medicine box can arrive quickly and still fail the patient. Its temperature may have drifted during a delayed departure. The crowd below may never have agreed to a landing place. A receiver may be absent, so custody passes to whoever happens to stand nearest. A pilot may continue in rising wind because the cargo feels too urgent to turn back. None of those failures appears in a photograph of a drone above floodwater. Each one can turn a celebrated delivery into waste, conflict or harm.\n\nThe catalogue theme behind this study is a drone delivering medicine to a community isolated by flooding. Earlier general reviews of that theme already exist, so this paper takes a narrower angle. It audits three linked safeguards that are often treated as background details. The first safeguard is the cold chain, meaning the documented temperature path from packing to handover. The second is landing consent, meaning prior community agreement about place, time, signals and exclusion zones. The third is abort discipline, meaning a respected rule for cancelling, diverting or returning when conditions cross agreed limits. Together they decide whether speed becomes care.\n\nResearch on medical drones supports both enthusiasm and caution. Early work showed that unmanned aircraft could move microbiology samples over long distances without obvious sample damage [1]. Modelling of vaccine transport found possible economic and operational gains where roads, fuel and vehicle schedules were unreliable [2]. A national blood delivery programme in Rwanda reported shorter delivery times and less wastage after drone delivery began [3]. Those findings matter because they move discussion beyond novelty. They also leave local landing practice partly invisible, since national averages can hide one crowded pitch or one unsigned handover.\n\nThe central claim here is deliberately modest. A drone service should be evaluated as a landing and custody system with wings, not as a flight system with a box attached. Flight performance remains necessary, because range, payload and weather limits are real. It is not sufficient, because medicine only helps when the right product reaches an authorised person in usable condition. Consent also remains necessary, because a technically open field may be a market, a football space, a grazing route or a place with contested authority. The audit proposed below makes those social and thermal conditions countable without pretending that counting replaces judgement.\n\nThree questions organise the argument. First, which safeguard fails most often when sorties are checked one by one rather than celebrated as a programme? Second, does the apparently safest landing site remain safest once crowds, consent and receivers are included? Third, where do temperature excursions actually begin, during flight or before takeoff? The invented model gives clear answers for teaching purposes. Handover signatures fail most, the football pitch performs worst, and delayed departures explain more excursions than flight distance. Those answers are not field findings, and the text labels them as constructed throughout. Their value lies in showing what a real service should record before making public claims.\n\nGeneral Knowledge is a suitable home for this problem because the evidence crosses ordinary domains. Readers need geography to understand isolation, biology to understand temperature sensitive products, mathematics to read rates, and civic reasoning to judge consent. No single school subject owns the landing pitch. A resident who moves goats away from the touchdown point contributes operational knowledge. A nurse who refuses a warm box contributes quality knowledge. A pilot who aborts contributes safety knowledge, even when spectators call the return flight a failure. The audit therefore treats local roles as part of the technology rather than decoration around it.\n\nThe article proceeds in four movements. Theoretical Background explains cold chain science, delivery evidence, consent and risk governance. Approach states the invented sortie set, criteria, scoring rules and exclusions in reproducible detail. Development and Discussion reports the arithmetic, compares the three landing sites and tests rival explanations. Conclusion returns to the objective and states what operators, clinics and communities should demand before the next flood season. The aim is practical rather than heroic. A good drone service should be boring at the landing place, documented at handover and willing to turn back."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The cold chain is a chain of custody for temperature. Many vaccines and medicines lose potency when exposed outside labelled ranges, sometimes without visible change. Guidance from the World Health Organization stresses monitoring, correct storage and decisions based on product specific stability information [4]. Reviews of vaccine quality likewise treat transport equipment, trained handlers and temperature records as one system [5]. A logger inside the box therefore does more than produce a graph after arrival. It allows a receiver to accept, quarantine or reject a product using evidence instead of hope. Without that record, a fast arrival merely delivers uncertainty sooner.\n\nTemperature risk is often imagined as heat during flight. In practice, waiting can be equally dangerous. A sealed box may sit beside a generator, in direct sun or inside a hot vehicle while paperwork, batteries or permissions are sorted out. Ice packs also have finite conditioning lives, and a box opened repeatedly for checking warms faster than a closed one. Flood operations add humidity, mud and improvised staging areas. The relevant interval consequently starts at packing, not at takeoff. Any audit that begins timing only when rotors spin will miss the period where discipline is easiest to lose.\n\nDrone delivery evidence gives a second foundation. Sample transport studies showed feasibility under controlled conditions and careful packaging [1]. Vaccine network modelling suggested that drones could reduce missed opportunities where conventional transport was slow or costly [2]. Blood delivery in Rwanda provided stronger operational evidence at national scale, including time and wastage outcomes [3]. Aerial blood delivery reviews nevertheless warn that regulation, weather, payload and integration with existing services shape real value [6]. The lesson is comparative rather than universal. Drones help most when they solve a named bottleneck inside a functioning health system.\n\nThat bottleneck must be specified honestly. If the clinic lacks a trained receiver, faster transport does not create one. If the landing site is disputed, a shorter flight does not settle authority. If temperature loggers are unavailable, speed cannot prove product quality. If batteries cannot be charged during a blackout, aircraft range on a brochure means little. Systems thinking therefore asks what happens before launch and after touchdown. It also asks who bears risk when something goes wrong. Residents under the flight path bear noise, privacy and falling object risks, while distant managers may collect the reputational benefit.\n\nConsent is the social counterpart of a temperature logger. It records agreement before pressure and urgency make refusal difficult. Community consent for a landing site should identify who can authorise use, which hours are acceptable, how people are warned and where bystanders must stand. It should also state what happens during markets, funerals, school examinations, religious gatherings or football matches. A signature from one official may not cover those competing uses. Open science and open governance principles support documented decisions that affected people can inspect and contest [7]. Education research similarly links public understanding to evidence quality rather than announcement volume [8].\n\nConsent must remain revocable in practice. A site agreed in dry season may become a relief distribution point during flooding. Children may gather because the aircraft is exciting, even after adults agree to keep distance. Animals may wander into the touchdown area at the exact moment of descent. The operator therefore needs a local spotter with authority to wave off a landing. That authority should not depend on rank, gender, age or employment by the drone company. A wave off is a successful safeguard when the ground is unsafe. Treating it as embarrassment teaches spotters to stay silent next time.\n\nAbort discipline connects technical limits with moral pressure. Wind, rain, visibility, battery reserve, crowd intrusion and communication loss can each justify cancellation or return. The difficult cases involve urgent cargo and a watching community. Decision research in other safety fields shows that precommitted thresholds protect operators from improvised bargaining under stress. Aviation practice also separates the authority to stop from the desire to complete a mission. A written abort rule should name measurable triggers, a decision maker and a communication script. It should also protect the pilot from punishment after a correct return.\n\nBattery reserve deserves special attention in flood geography. The outbound leg may enjoy a tailwind while the return faces gusts, detours or a blocked landing site. A reserve rule converts that uncertainty into a simple gate before departure and during flight. It also prevents a common accounting trick in which every arrival counts as success while near empty returns are forgotten. Payload weight, temperature and battery age affect performance, so reserve should be checked for the actual sortie. A generic claim about maximum range cannot substitute for that check.\n\nHandover is the final theoretical element. Custody transfer should confirm product identity, quantity, temperature evidence, receiver name, time and visible damage. Paper forms can fail in rain, so a photographed form, a coded message or a duplicate carbon copy may help. The method matters less than the chain it creates. If a box later proves warm or incomplete, records show where responsibility sat at each moment. If a product helps a patient, records also show which local roles made that outcome possible. Documentation is therefore both accountability and recognition.\n\nThese foundations produce a simple expectation. Open ground alone will not guarantee the best site performance. A schoolyard with a fence, a timetable and a named caretaker may outperform a larger pitch with shifting crowds. A health post yard may perform best because clinical custody is already present. Temperature excursions should cluster where departure delays consume the cold box margin. Handover should be weakest where the receiver role is informal. The model in the next section tests those expectations arithmetically, while remembering that invented numbers cannot confirm real world behaviour."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses an invented teaching model, declared openly so that no reader mistakes it for field data. The model contains thirty six medicine drone sorties to one flood isolated community. Twelve sorties land at a schoolyard, twelve at a health post yard and twelve at a football pitch. The three sites receive comparable cargo mixes across the model. Each site includes morning and afternoon flights, light and heavier boxes, and a mixture of calm and unsettled weather. This balance prevents one site from winning merely because it received only easy missions. The construction follows the comparative logic of delivery studies while shrinking the scale for classroom audit [2][3].\n\nEvery sortie receives five checks, giving one hundred eighty checks in total. The first check asks whether landing consent was confirmed for that day and time window. The second asks whether the temperature logger stayed inside the labelled range from packing to handover. The third asks whether predicted and actual battery reserve stayed at or above thirty percent. The fourth asks whether the abort rule was documented and respected, including correct returns. The fifth asks whether an authorised receiver signed or otherwise confirmed handover with time and product identity. A check is defended only when evidence exists in the model record. Missing evidence counts as not defended, even if the event probably happened.\n\nThat strict evidence rule is central to the method. Public claims often count arrivals, while auditors must count proof. A verbal assurance that a box felt cool does not equal a logger record. A chief's general permission does not equal consent for a market afternoon. A pilot's memory of sufficient charge does not equal a reserve entry. A neighbour carrying a box indoors does not equal authorised handover. The rule may appear harsh, but it mirrors cold chain guidance that decisions need records rather than impressions [4][5]. It also creates a clear improvement path, because each missing record names a fixable practice.\n\nScoring is intentionally simple. Each defended check earns one point, and each site can earn sixty points across twelve sorties. Each criterion can earn thirty six points across all sites. Percentages use defended points divided by possible points, multiplied by one hundred. No weighting is applied, because the teaching purpose is to reveal patterns before debating relative importance. A real regulator might weight temperature and crowd safety above signatures. The discussion therefore returns to weighting after presenting the unweighted arithmetic. Simplicity at the counting stage makes later judgement transparent instead of hiding it inside a formula.\n\nSeveral exclusions protect the model from false precision. Patient outcomes are not scored, because the invented records contain no diagnoses or treatment results. Cost per sortie is not scored, because prices vary by contract, subsidy and aircraft ownership. Noise, privacy and wildlife disturbance are discussed qualitatively but not converted into points. Flight distance is recorded only as short, medium or long bands for excursion analysis. Product types are grouped as temperature sensitive or robust, without inventing brand specific stability claims. These exclusions keep the audit focused on safeguards that a community can observe and demand.\n\nThe model also includes four aborted or returned sorties. Two returns follow rising wind, one follows crowd intrusion at the pitch and one follows a battery reserve warning. Those sorties can still defend the abort criterion when the decision is documented and timely. They cannot defend handover, because no authorised transfer occurs. They may defend consent, logger and reserve checks when the relevant evidence exists. This treatment avoids the perverse incentive to land unsafely merely to protect a completion rate. It also distinguishes service reliability from safeguard quality, two ideas that public reports often blur.\n\nTemperature excursions receive a secondary classification. Seven sorties have logger readings outside the labelled range at some point before handover. Four excursions last under fifteen minutes, two last between fifteen and forty five minutes and one lasts longer. The model records whether departure delay, long flight band or repeated box opening best explains each excursion. It does not declare the affected products usable or unusable. That decision would require product specific stability data and authorised pharmaceutical judgement [4]. The audit flags quarantine and expert review rather than letting a pilot or receiver guess.\n\nComparison proceeds in three steps. First, site totals show where safeguards hold together most often. Second, criterion totals show which safeguard breaks across the whole system. Third, cross reading the two views identifies local causes, such as pitch crowds weakening both consent and handover. Rival explanations are then considered, including cargo mix, weather allocation and receiver availability. Because the data are invented, statistical significance tests would be theatre rather than science. Counts, shares and transparent denominators are the honest tools here. Open documentation principles support that restraint and allow readers to rebuild every total [7].\n\nThe method has limits that should be stated before results. Invented sorties cannot estimate real failure rates in any country or programme. Equal site allocation may not match operational reality, where one site dominates. Binary checks hide severity, since a two minute excursion and a two hour excursion both lose one point. Consent quality is reduced to confirmation for a time window, although real legitimacy is richer. Battery reserve uses one threshold that may suit the model aircraft but not every platform. These limits do not invalidate the teaching audit. They define what it can show, namely how evidence discipline changes the story told by arrivals."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is one hundred forty nine defended checks out of one hundred eighty. That share equals eighty two point eight percent. The remaining thirty one checks lack sufficient evidence or record an actual safeguard failure. A programme report counting only arrivals would tell a brighter story, because thirty two of thirty six sorties reach a landing site. The audit story is less flattering and more useful. It shows that arrival reliability can coexist with weak custody, uncertain consent and thermal doubt. Patients need the second story before managers celebrate the first.\n\nSite comparison sharpens the point. The health post yard defends fifty five of sixty checks, or ninety one point seven percent. The schoolyard defends fifty one of sixty, or eighty five percent. The football pitch defends forty three of sixty, or seventy one point seven percent. The gap between health post and pitch is twelve points, equal to one full sortie worth of checks plus seven more. Open ground therefore does not win the audit. The pitch offers the clearest approach path, yet its social calendar is the least controlled. Markets, informal games and spectators repeatedly enter the landing window.\n\nThe health post yard succeeds for institutional rather than geometric reasons. A nurse or community health worker is usually present, so handover has a named receiver. The yard already has rules about queues, privacy and restricted areas. Consent can be renewed through clinic leadership and a notice board that residents actually read. Its weakness is space, because ambulance access, water collection and patient waiting areas compete for the same ground. Even there, five checks fail, mainly when clinic emergencies pull the receiver away. The lesson is not that clinics are perfect. It is that custody infrastructure travels with the site.\n\nThe schoolyard sits between the other sites for instructive reasons. A fence and gate help crowd control, and the caretaker can clear the yard before arrival. Consent is strong on ordinary school days because the timetable is known. It weakens during examinations, sports events and community meetings held after classes. Children also gather at the fence, creating noise and pressure even when they remain outside the touchdown zone. Handover depends on whether a health worker meets the aircraft or a teacher temporarily holds the box. The schoolyard can work well, but only with a calendar check and a named clinical receiver.\n\nCriterion totals reveal the system wide pattern. Abort documentation defends thirty four of thirty six checks, the strongest result. Battery reserve defends thirty three, consent defends thirty one and logger range defends twenty nine. Signed handover defends only twenty two, leaving fourteen sorties without adequate custody proof. That ordering surprises readers who expect technology to be the fragile element. In this model, the aircraft and its limits are comparatively well governed. Paperwork, receiver presence and social agreement are weaker. The most advanced component is not automatically the least reliable part of a service.\n\nHandover failure deserves close reading. Six failures occur at the football pitch, five at the schoolyard and three at the health post yard. Rain damages two paper forms, while four receivers are absent at the agreed minute. In five cases a bystander or teacher accepts the box without authority to confirm contents. In three cases the receiver signs later from memory, which the evidence rule rejects. None of these events proves that medicine was stolen or wasted. Each one breaks the chain that would prove the opposite. A service that cannot prove custody will struggle to investigate loss, recall a product or defend staff against unfair suspicion.\n\nConsent failures show a similar social pattern. Five sorties lack confirmed consent for the actual time window. Three occur at the pitch on market afternoons, one at the school during an examination and one at the health post during a relief distribution. General permission existed in every case, yet the specific window had changed. This distinction matters for legitimacy. Consent is not a trophy collected once from an authority figure. It is a renewable agreement tied to competing uses of shared space. A consent board at the site, updated daily, would have prevented most of these failures at trivial cost.\n\nTemperature results redirect attention from flight distance to departure discipline. Seven sorties record excursions outside the labelled range. Five of those seven follow departure delays longer than twenty five minutes. Only one excursion occurs on a long flight band without a notable delay. The remaining excursion follows repeated box opening during a cargo recount. This pattern matches cold chain reasoning that the interval begins at packing [4][5]. It also challenges a common procurement conversation. Buying a faster aircraft would not repair a box waiting in the sun while signatures, batteries or permissions are chased.\n\nExcursion severity still matters more than the binary score suggests. Four brief excursions might be resolved through product specific stability review. Two moderate excursions require quarantine until an authorised pharmacist or programme manager decides. One long excursion should be treated as unusable unless strong stability evidence says otherwise. The audit does not make those clinical decisions. It ensures that the decision maker receives a logger file, packing time, opening history and handover record. Without that bundle, caution may waste scarce medicine or optimism may expose a patient to a weakened product. Evidence protects both safety and supply.\n\nAbort discipline is the quiet success of the model. Four sorties return or divert, and all four decisions are documented with trigger, time and communication. Two additional sorties continue safely after a warning clears, with the reasoning recorded. Only two abort checks fail, both because the log omits the name of the person who authorised continuation. No sortie lands through a crowd to protect a schedule. That behaviour should be praised publicly, because residents learn that the operator will not trade their safety for a delivery statistic. Trust grows when a return flight is explained as protection rather than failure.\n\nBattery reserve also performs well, with thirty three defended checks. The three failures involve heavier boxes, headwind returns and one battery near the end of its service life. None ends in a crash or forced landing. The reserve rule nevertheless catches shrinking margins before they become emergencies. Managers should read those three cases as maintenance and dispatch information. Rotating batteries, reducing payload or choosing a nearer site may solve the pattern. Ignoring reserve data because every aircraft returned would waste an early warning system.\n\nRival explanations must be tested before blaming the pitch alone. Cargo mix is balanced across sites, so heavier boxes do not explain its low score. Weather allocation is also broadly balanced, although two pitch sorties face gusty afternoons. Receiver absence explains part of the handover gap, yet receiver absence itself reflects weaker site organisation. Market crowds explain consent failures, but market timing was knowable in advance. The fairest conclusion is therefore organisational. The pitch is not cursed ground; it is an unmanaged shared space being asked to behave like a controlled facility. Either manage it properly or stop calling it the safest option.\n\nWeighting the criteria would change emphasis without rescuing weak practice. If temperature and consent counted double, the pitch would fall further behind. If handover counted half, the overall score would rise while custody remained unproven. If abort documentation counted double, the programme would look stronger because its best habit would dominate. Such sensitivity checks are useful for policy debate. They also show why unweighted counts should be published first. Readers can then see exactly how a chosen weighting flatters or penalises a service. Hidden weights are a quiet way to manufacture success.\n\nCost arguments need the same honesty. Drone delivery can be economical where roads fail, vehicles are scarce or wastage is expensive [2][3]. It can also become an expensive symbol when boats, motorcycles or prepositioned stock would serve better. The audit adds low cost safeguards to that comparison. Consent boards, logger alarms, duplicate handover forms and spotter training cost little beside aircraft and batteries. A service that funds flight hardware but not those items has chosen visibility over reliability. Donors and ministries should ask for safeguard budgets in every proposal.\n\nEquity is another test that arrival counts hide. A pitch beside a market may serve traders well while exposing poorer residents to noise and risk. A schoolyard may be inaccessible to people with disabilities during muddy conditions. A health post yard may protect privacy for sensitive medicines better than a public field. Consent processes should ask who benefits, who bears nuisance and who can refuse. Open governance sources support that wider accounting of affected people [7][8]. A technically successful route that repeatedly angers its host community will eventually lose the landing place it depends on.\n\nPractical improvements follow directly from the failures. Each site needs a daily consent board naming the window, spotter, receiver and exclusion line. Packing should trigger a visible countdown, with logger alarm checks before the box leaves shade. Departure delay beyond an agreed limit should require repacking or fresh ice packs. Handover should allow a photographed form or coded phone confirmation when rain destroys paper. Abort decisions should be announced through a local script that thanks residents for clearing the ground. Battery logs should flag ageing packs before reserve failures repeat.\n\nTraining should include the people who make landing possible. Spotters need authority, hand signals and a radio or phone protocol. Receivers need quarantine rules and permission to reject a doubtful box. Teachers and market leaders need calendar coordination rather than surprise announcements. Pilots need protection from schedule pressure and praise for correct returns. Community representatives need access to monthly audit summaries in plain language. Those measures convert residents from spectators into co owners of safety. They also create local knowledge that survives staff rotation and donor cycles.\n\nThe model therefore supports a revised definition of success. A successful sortie arrives or returns safely, respects consent, preserves temperature evidence, keeps reserve margin and transfers custody to an authorised receiver. By that definition, only a subset of arrivals fully succeeds. The exact subset matters less than the habit of counting honestly. Once managers publish defended checks beside arrivals, incentives change. Teams stop hiding excursions, spotters speak earlier and receivers insist on being present. The drone remains impressive, but the system around it becomes worthy of trust.\n\nA monthly public scoreboard would make these safeguards visible without exposing patient details. It could list sorties attempted, arrivals, correct returns, logger excursions, consent failures and unsigned handovers by landing site. Each figure needs a denominator, because raw counts reward busy sites and punish quiet ones. Short notes should explain corrective action after every excursion or crowd intrusion. Residents could then see whether the pitch improved after a consent board or whether the schoolyard still struggled during examinations. Such reporting also protects honest teams, since a documented return appears as governed practice rather than hidden failure. Over several flood seasons, the scoreboard would show which investments actually changed behaviour. Extra batteries might reduce reserve warnings, while a second trained receiver might repair handover. The audit thus becomes a management loop instead of a one time judgement. That loop is where public money and community patience are either honoured or wasted."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit cold chain integrity, landing consent and abort discipline in medicine drone sorties to a flood isolated community. The method used thirty six invented sorties, three landing sites and five evidence based checks per sortie. Results show one hundred forty nine of one hundred eighty checks defended, with signed handover weakest and abort documentation strongest. The health post yard outperforms the schoolyard, while the football pitch scores lowest despite its open ground. Temperature excursions follow delayed departures more than long flights, shifting attention from aircraft speed to packing discipline. These findings are teaching results, not field measurements, and they should be read in that spirit.\n\nThe conclusion is that drone delivery should be judged as a landing and custody system. Consent boards, logger evidence, battery reserve, respected abort rules and authorised handover protect patients as surely as rotors do. A return flight can be a success, and an arrival can still be a failure. Communities deserve that fuller accounting before they host landing sites or trust urgent medicine to the sky. Operators who publish defended checks beside arrivals will learn faster and earn steadier trust. Therefore the next flood season should begin not with a faster aircraft, but with a clearer board, a named receiver and a box that leaves the shade on time.\n\nThree commitments would put the argument into practice before the next emergency. First, every landing site should publish its consent window, spotter, receiver and exclusion line on a board that residents can check. Second, every medicine box should leave shade with a running logger, a packing time and a delay limit that triggers repacking. Third, every operator should report arrivals beside correct returns, excursions, consent failures and unsigned handovers, each with a clear denominator. Those commitments cost far less than an aircraft and reveal whether the service deserves its landing places. They also give nurses authority to quarantine doubtful products and spotters authority to stop an unsafe descent. A community that can see those rules working has reason to clear the ground, protect the receiver and trust the next flight. A community shown only heroic photographs has been asked for faith instead of given evidence. The difference between those two relationships will decide whether drone delivery becomes durable public infrastructure or a memorable flood season spectacle.\n\nFuture field audits should replace the invented counts with observed records from real flood operations. They should preserve the same denominators so that sites, seasons and operators remain comparable. They should also record severity, because a brief logger excursion and a long one must not carry equal weight in clinical decisions. Consent quality should be studied through resident interviews, not only through a confirmed window on a board. Handover records should be checked against stock cards and patient registers where privacy rules allow. Battery and abort logs should be reviewed with pilots, spotters and receivers together, since each role sees a different part of the risk. That fuller evidence would test whether the patterns modelled here survive contact with mud, markets, examinations and relief queues. It would also show which safeguards improve after training and which need redesign rather than exhortation. Until such field evidence exists, the honest claim is narrower and still useful. Counting defended checks changes what a service notices, rewards and repairs. A drone programme that learns to count landing consent, cold chain proof and custody will be safer than one that counts only arrivals over floodwater. That discipline also respects the residents who clear ground, watch children, move animals and wait beside floodwater for medicine that must arrive usable, documented and in the right hands every single time. That is the standard by which the next delivery, return or refusal should be judged in public."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Defended checks by landing site across thirty six invented sorties, twelve per site and five checks per sortie.",
+      "source": "Invented teaching model stated in this article: site totals 55, 51 and 43 points out of 60 each.",
+      "rows": [
+        [
+          "Landing site",
+          "Sorties",
+          "Points defended",
+          "Share of 60"
+        ],
+        [
+          "Health post yard",
+          "12",
+          "55",
+          "91.7 percent"
+        ],
+        [
+          "Schoolyard",
+          "12",
+          "51",
+          "85.0 percent"
+        ],
+        [
+          "Football pitch",
+          "12",
+          "43",
+          "71.7 percent"
+        ],
+        [
+          "All sites",
+          "36",
+          "149 of 180",
+          "82.8 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Defended checks by safeguard criterion across thirty six invented sorties.",
+      "source": "Invented teaching model stated in this article: criterion totals 31, 29, 33, 34 and 22 points out of 36 each.",
+      "rows": [
+        [
+          "Criterion",
+          "Defended",
+          "Possible",
+          "Share"
+        ],
+        [
+          "Landing consent confirmed",
+          "31",
+          "36",
+          "86.1 percent"
+        ],
+        [
+          "Temperature logger in range",
+          "29",
+          "36",
+          "80.6 percent"
+        ],
+        [
+          "Battery reserve at least 30 percent",
+          "33",
+          "36",
+          "91.7 percent"
+        ],
+        [
+          "Abort rule documented and respected",
+          "34",
+          "36",
+          "94.4 percent"
+        ],
+        [
+          "Authorised handover confirmed",
+          "22",
+          "36",
+          "61.1 percent"
+        ]
+      ]
+    },
+    {
+      "caption": "Temperature excursions by best explanation in the invented teaching model.",
+      "source": "Invented teaching model stated in this article: seven excursions, five after departure delay, one on a long flight band and one after repeated box opening.",
+      "rows": [
+        [
+          "Best explanation",
+          "Excursions",
+          "Share of 7"
+        ],
+        [
+          "Departure delay over 25 minutes",
+          "5",
+          "71.4 percent"
+        ],
+        [
+          "Long flight band without notable delay",
+          "1",
+          "14.3 percent"
+        ],
+        [
+          "Repeated box opening",
+          "1",
+          "14.3 percent"
+        ],
+        [
+          "All excursions",
+          "7",
+          "100 percent"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Sortie total: 3 sites x 12 sorties = 36 sorties",
+    "Maximum checks: 36 sorties x 5 checks = 180 checks",
+    "Overall defended: 55 + 51 + 43 = 149 checks",
+    "Overall share: 149 checks / 180 checks = 82.8 percent",
+    "Criterion check: 31 + 29 + 33 + 34 + 22 = 149 checks",
+    "Health post share: 55 points / 60 points = 91.7 percent",
+    "Schoolyard share: 51 points / 60 points = 85.0 percent",
+    "Football pitch share: 43 points / 60 points = 71.7 percent",
+    "Site gap: 55 points - 43 points = 12 points",
+    "Handover share: 22 checks / 36 checks = 61.1 percent",
+    "Excursion delay share: 5 excursions / 7 excursions = 71.4 percent"
+  ],
+  "references": [
+    {
+      "authors": "Amukele, T.; Ness, P. M.; Tobian, A. A. R.; Boyd, J.; Street, J.",
+      "year": 2015,
+      "title": "Drone Transportation of Microbiology Samples over Long Distances",
+      "source": "Journal of Clinical Microbiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Haidari, L. A.; Brown, S. T.; Ferguson, M.; Bancroft, E.; Spiker, M.; Wilcox, A.; Ambikapathi, R.; Sampath, V.; Connor, D. L.; Lee, B. Y.",
+      "year": 2016,
+      "title": "The Economic and Operational Value of Using Drones to Transport Vaccines",
+      "source": "Vaccine",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    },
+    {
+      "authors": "Nisingizwe, M. P.; Ndishimye, P.; Swaibu, K.; Nshimiyimana, L.; Karame, P.; Dushimiyimana, J. M. V.; Musabyimana, J. P.; Tuyisenge, L.; Nsengiyumva, J. B.; Rusanganwa, V.; Hirschhorn, L. R.",
+      "year": 2022,
+      "title": "Effect of Unmanned Aerial Vehicle (Drone) Delivery on Blood Product Delivery Time and Wastage in Rwanda: A Retrospective, Longitudinal Cohort Study",
+      "source": "The Lancet Global Health",
+      "url": "https://www.thelancet.com/",
+      "database": "lancet",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "World Health Organization",
+      "year": 2006,
+      "title": "Temperature Sensitivity of Vaccines",
+      "source": "World Health Organization",
+      "url": "https://www.who.int/",
+      "database": "world health organization",
+      "source_site": "https://www.who.int/"
+    },
+    {
+      "authors": "Kartoglu, U.; Milstien, J.",
+      "year": 2014,
+      "title": "Tools and Approaches to Ensure Quality of Vaccines throughout the Cold Chain",
+      "source": "Expert Review of Vaccines",
+      "url": "https://www.tandfonline.com/",
+      "database": "taylor francis",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Ling, G.; Draghic, N.",
+      "year": 2019,
+      "title": "Aerial Drones for Blood Delivery",
+      "source": "Transfusion",
+      "url": "https://onlinelibrary.wiley.com/",
+      "database": "wiley",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "UNESCO",
+      "year": 2021,
+      "title": "UNESCO Recommendation on Open Science",
+      "source": "UNESCO",
+      "url": "https://www.unesco.org/en/open-science",
+      "database": "unesco",
+      "source_site": "https://www.unesco.org/en/open-science"
+    },
+    {
+      "authors": "OECD",
+      "year": 2023,
+      "title": "PISA 2022 Results (Volume I): The State of Learning and Equity in Education",
+      "source": "OECD Publishing",
+      "url": "https://www.oecd.org/",
+      "database": "oecd",
+      "source_site": "https://www.oecd.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the thirty six sorties and scores are invented teaching constructions declared as such in the text, and no real community, clinic, operator or patient was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented sortie set, scoring criteria, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
