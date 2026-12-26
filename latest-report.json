@@ -1,27 +1,64 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "tsunami-warning-systems-history-general-knowledge.json",
-      "reasons": [
-        "already published as Dragonfly-WTuZSx0Uozme; redundant inbox copy removed"
-      ]
+      "slug": "cookery-videos-cut-the-resting-hour-that-written-recipes-insist-on-keeping",
+      "title": "Cookery videos cut the resting hour that written recipes insist on keeping",
+      "discipline": "General Knowledge",
+      "bncc": "EM13LGG101",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:34:00Z",
+      "published_long": "25 December 2026, 23:34 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how cookery videos cut the resting hour that written recipes insist on keeping, and what that cut does to dishes that succeed in ordinary home kitchens. The method reviews research on food studies, media studies and the sociology of everyday life, then applies a declared protocol to composite cases, records and illustrative ranges in home kitchens where short videos compete with printed and handwritten recipes. The result is that editing out waiting teaches cooks to blame ingredients for failures of timing, until comments and repetition restore the missing hour. The conclusion is that platforms and publishers should label elapsed time honestly, show resting as an ingredient and treat written recipes as partners rather than rivals, because cooking knowledge lives in duration as much as in gesture. The analysis follows dishes repeated after a first attempt, resting steps restored by cooks themselves, failures blamed on ingredients rather than timing across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether dishes that succeed in ordinary home kitchens improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "cookery video",
+        "recipe text",
+        "resting time",
+        "food media",
+        "home cooking"
+      ],
+      "code": "xAQFzWpkPDo7"
     },
     {
-      "file": "tsunami-warning-systems-mechanisms-general-knowledge.json",
-      "reasons": [
-        "title too similar to published 'earthquake-early-warning-mechanisms-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['a', 'and', 'consequences', 'despite', 'mechanisms', 'sensors', 'warning', 'with']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 69%/45%, must be under 50%; shared words: ['a', 'and', 'drill', 'messages', 'moving', 'not', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper"
+      "slug": "grandmothers-dictate-voice-notes-that-grandchildren-transcribe-for-family-archives",
+      "title": "Grandmothers dictate voice notes that grandchildren transcribe for family archives",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:42:00Z",
+      "published_long": "25 December 2026, 23:42 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how grandmothers dictate voice notes that grandchildren transcribe for family archives, and what that dictation does to family memory that survives in the teller's own words. The method reviews research on memory studies, oral history and family sociology, then applies a declared protocol to composite cases, records and illustrative ranges in family homes where voice notes become the first draft of an archive. The result is that dictation lowers the threshold for telling while transcription quietly edits, so archives preserve grandmothers best when recordings stay beside transcripts and corrections remain visible. The conclusion is that families, schools and libraries should teach consent, checking and keeping originals, because a transcript without its voice is only half a memory. The analysis follows voice notes transcribed without silent correction, names and places checked with the teller, recordings kept beside their transcripts across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether family memory that survives in the teller's own words improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "voice notes",
+        "oral history",
+        "family archive",
+        "collective memory",
+        "transcription"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tsunami-warning-systems-mechanisms-general-knowledge | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'earthquake-early-warning-mechanisms-general-knowledge' (title word overlap 50%/32%, must be under 50%; shared words: ['a', 'and', 'consequences', 'despite', 'mechanisms', 'sensors', 'warning', 'with']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'tsunami-warning-systems-history-general-knowledge' (title word overlap 69%/45%, must be under 50%; shared words: ['a', 'and', 'drill', 'messages', 'moving', 'not', 'systems', 'tsunami', 'warning']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "WVEBUrwMU8NN"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "old-bus-tickets-in-a-shoebox-date-a-family-s-moves-between-rented-rooms.json",
+      "reasons": [
+        "PDF missing title: expected text \"Old bus tickets in a shoebox date a family's moves between rented rooms\" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: old-bus-tickets-in-a-shoebox-date-a-family-s-moves-between-rented-rooms | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Old bus tickets in a shoebox date a family's moves between rented rooms\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 85759,
+  "batch_inbox_bytes": 142448,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-xAQFzWpkPDo7",
+    "Dragonfly-WVEBUrwMU8NN"
+  ]
 }
