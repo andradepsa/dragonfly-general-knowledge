@@ -1,22 +1,109 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "automated-parcel-lockers-collection-distance-dwell-time-last-mile-delivery",
+      "title": "The locker is not the delivery: parcel lockers, collection distance and dwell time",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:36:00Z",
+      "published_long": "26 December 2026, 20:36 UTC (GMT)",
+      "abstract": "Objective: this review examines automated parcel lockers as everyday delivery infrastructure, asking when a bank of steel compartments genuinely improves last-mile delivery and when it merely moves effort from courier to customer. Method: the analysis compares systematic reviews, adoption surveys, network models and cost studies, separating three conversions that are often confused: a failed doorstep attempt becoming a successful locker deposit, a deposited parcel becoming a collected parcel, and a collected parcel becoming a net saving in vehicle travel. Result: the evidence shows that lockers reliably cut failed first attempts and consolidate courier stops, yet collection distance, compartment size mix, dwell time, returns handling and the customer's own trip decide whether those operational gains survive as social and environmental gains. Convenience, reliability and privacy security raise intention to use, mainly through perceived value and lower transaction costs. Conclusion: therefore a locker network should be judged by completed collections per compartment-day, walking share of collection trips, overflow and expiry rates, and access for people without cars or smartphones, not by installed units alone. This contribution offers a new framework for that judgement and extends locker research beyond courier cost.",
+      "keywords": [
+        "automated parcel lockers",
+        "last-mile delivery",
+        "collection distance",
+        "dwell time",
+        "failed delivery",
+        "inclusive access"
+      ],
+      "code": "VC2LU1HsZo7R"
+    },
+    {
+      "slug": "desire-lines-worn-shortcuts-pedestrian-paths-pave-redirect-restore",
+      "title": "Written in worn grass: desire lines, pedestrian shortcuts and when to pave them",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:36:00Z",
+      "published_long": "26 December 2026, 20:36 UTC (GMT)",
+      "abstract": "Objective: this review examines desire lines, the worn shortcuts pedestrians cut across grass, gravel and snow, asking what these informal paths reveal about planned routes and when authorities should pave, redirect or restore them. Method: the analysis compares campus inventories, aerial and field surveys, trail-formation models and classic accounts of public space, separating three readings of a worn line: evidence of a missing connection, evidence of a badly placed formal path, and evidence of a route that is popular yet unsafe or damaging. Result: the evidence shows that desire lines mainly record repeated choices for directness, legibility and comfort, reinforced as each passage makes the next easier, while safety at night, surface quality, gradient and destination entrances modify the shortest line. Conclusion: therefore a desire line should be treated as measured behaviour rather than disobedience, tested against accessibility, ecology, drainage and conflict before any decision to formalise it. This contribution offers a new framework for that test and extends desire-line research beyond the simple advice to pave where people walk.",
+      "keywords": [
+        "desire lines",
+        "pedestrian shortcuts",
+        "revealed paths",
+        "public space",
+        "accessibility",
+        "urban design"
+      ],
+      "code": "WVCwAWrgNHLl"
+    },
+    {
+      "slug": "three-point-seat-belt-geometry-load-paths-occupant-protection",
+      "title": "The diagonal strap: three-point seat belt geometry, load paths and occupant protection",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:27:00Z",
+      "published_long": "26 December 2026, 20:27 UTC (GMT)",
+      "abstract": "Few safety devices are as familiar, or as easily underestimated, as the diagonal strap across a car occupant's chest. The objective of this review is to explain how three-point seat belt geometry protects occupants by coupling the pelvis and torso to the vehicle's deceleration, spreading load over strong bony structures and preventing ejection or secondary impact with the interior. The approach combines the historical evidence from early Swedish crash data with later matched-pair studies, meta-analyses and a transparent energy calculation for a seventy-kilogram occupant at urban and rural speeds. Evidence shows that belt use is associated with roughly halving the risk of death or serious injury in many crash populations, with larger estimates in some matched analyses and smaller gains where belts are worn badly or not at all. The worked result is that stopping from fifty kilometres per hour over six tenths of a metre requires an average restraining force near eleven kilonewtons, a load that webbing, anchorages and the rib cage must share without slack. The conclusion is that the three-point belt remains the foundation of occupant protection, while pretensioners, load limiters, air bags, reminders and laws work best as partners to correct belt geometry rather than substitutes for wearing it.",
+      "keywords": [
+        "three-point seat belt",
+        "occupant protection",
+        "belt geometry",
+        "crash injury",
+        "load path",
+        "road safety"
+      ],
+      "code": "8OuABTK1zNl6"
+    }
+  ],
   "rejected": [
     {
-      "file": "general-knowledge-rights-education-extension-programmes-assessment-and-feedback-295.json",
+      "file": "general-knowledge-climate-work-family-learning-assessment-and-feedback-297.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
         "theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
         "abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-rights-education-extension-programmes-assessment-and-feedback-295 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-climate-work-family-learning-assessment-and-feedback-297 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-democracy-education-maker-spaces-assessment-and-feedback-294.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'democracy and' like 3 already published in this discipline ['democracy-elections-voting-systems', 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78', 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-democracy-education-maker-spaces-assessment-and-feedback-294 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n4. repeated series theme: title starts with 'democracy and' like 3 already published in this discipline ['democracy-elections-voting-systems', 'general-knowledge-democracy-citizenship-adult-education-history-and-development-78', 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-diversity-education-museums-assessment-and-feedback-296.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 80%/67%, must be under 40%; shared words: ['assessment', 'diversity', 'feedback', 'museums']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-diversity-education-museums-assessment-and-feedback-296 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' title 'Diversity and Science in Museums: Assessment And Feedback' (title word overlap 80%/67%, must be under 40%; shared words: ['assessment', 'diversity', 'feedback', 'museums']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-diversity-science-museums-assessment-and-feedback-26' (abstract similarity 0.66, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48013,
+  "batch_inbox_bytes": 265236,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-VC2LU1HsZo7R",
+    "Dragonfly-WVCwAWrgNHLl",
+    "Dragonfly-8OuABTK1zNl6"
+  ]
 }
