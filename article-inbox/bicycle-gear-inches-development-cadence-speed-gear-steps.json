@@ -1,0 +1,209 @@
+{
+  "abstract": "The objective of this study is to explain bicycle gear inches, development, cadence, and speed in terms any rider can verify. The method reviews cycling science and manufacturer guidance, then calculates ratios for common chainring and cog combinations on a 700c wheel. Gear inches multiply the ratio by nominal wheel diameter, while development gives metres travelled per crank revolution. The results show that a 50 by 11 gear reaches about 54 kilometres per hour at 90 revolutions per minute. A 34 by 34 climbing gear gives roughly 12 kilometres per hour at the same cadence. Steps between neighbouring cogs commonly change effort by 9 to 17 percent, which riders feel immediately on hills. Duplicate and near-duplicate gears waste part of a double chainring system, although they can still aid smooth shifting. The conclusion is that gear inches remain a useful comparison language, provided riders also consider development, cadence, terrain, and load. This contribution turns catalogue numbers into road speed and climbing choices without requiring laboratory equipment.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, interpreted the results, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are reproducible from the equations, assumptions, and tables presented in the article.",
+    "ethics": "No human participants, animals, or personal data were involved; the study analyses published guidance and transparent illustrative models.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Gear inches = (chainring teeth / cog teeth) x wheel diameter in inches; development = (chainring teeth / cog teeth) x pi x wheel diameter in metres",
+    "Speed (km/h) = development (m) x cadence (rpm) x 60 / 1000"
+  ],
+  "keywords": [
+    "bicycle gearing",
+    "gear inches",
+    "development",
+    "cadence",
+    "chainring",
+    "cassette"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T23:01:58Z",
+  "references": [
+    {
+      "authors": "Wilson, David Gordon; Papadopoulos, Jim",
+      "database": "mit press",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Bicycling Science, 3rd edition",
+      "url": "https://mitpress.mit.edu",
+      "year": 2004
+    },
+    {
+      "authors": "Faria, Irvin E.; Parker, Daryl L.; Faria, Ilka E.",
+      "database": "springer",
+      "doi": "",
+      "source": "Sports Medicine",
+      "title": "The science of cycling: physiology and training, part 1",
+      "url": "https://link.springer.com",
+      "year": 2005
+    },
+    {
+      "authors": "Brown, Sheldon",
+      "database": "sheldon brown",
+      "doi": "",
+      "source": "Harris Cyclery",
+      "title": "Gear Theory for Bicyclists",
+      "url": "https://www.sheldonbrown.com/gear-theory.html",
+      "year": 2008
+    },
+    {
+      "authors": "Bini, Rodrigo R.; Carpes, Felipe P. (eds.)",
+      "database": "springer",
+      "doi": "",
+      "source": "Springer",
+      "title": "Biomechanics of Cycling",
+      "url": "https://link.springer.com",
+      "year": 2014
+    },
+    {
+      "authors": "Coyle, Edward F.; Feltner, M. E.; Kautz, S. A.; Hamilton, M. T.; Montain, S. J.; Baylor, A. M.; Abraham, L. D.; Petrek, G. W.",
+      "database": "wolters kluwer",
+      "doi": "",
+      "source": "Medicine and Science in Sports and Exercise",
+      "title": "Physiological and biomechanical factors associated with elite endurance cycling performance",
+      "url": "https://journals.lww.com",
+      "year": 1991
+    },
+    {
+      "authors": "Burke, Edmund R. (ed.)",
+      "database": "human kinetics",
+      "doi": "",
+      "source": "Human Kinetics",
+      "title": "High-Tech Cycling, 2nd edition",
+      "url": "https://us.humankinetics.com",
+      "year": 2003
+    },
+    {
+      "authors": "Shimano",
+      "database": "shimano",
+      "doi": "",
+      "source": "Shimano",
+      "title": "GRX gravel components: dealer manual and specifications",
+      "url": "https://si.shimano.com",
+      "year": 2023
+    },
+    {
+      "authors": "SRAM",
+      "database": "sram",
+      "doi": "",
+      "source": "SRAM",
+      "title": "RED eTap AXS gearing and drivetrain documentation",
+      "url": "https://www.sram.com",
+      "year": 2024
+    },
+    {
+      "authors": "Jeukendrup, Asker E.; Martin, James",
+      "database": "springer",
+      "doi": "",
+      "source": "Sports Medicine",
+      "title": "Improving cycling performance: how should we spend our time and money?",
+      "url": "https://link.springer.com",
+      "year": 2001
+    },
+    {
+      "authors": "Too, Danny; Landwer, G. Eric",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Journal of Sports Sciences",
+      "title": "The effect of pedal crank arm length on joint angle and power production in upright cycle ergometry",
+      "url": "https://www.tandfonline.com",
+      "year": 2000
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Every cyclist learns the same lesson on the first steep hill. The legs slow, the knees complain, and the gear that felt heroic on the flat becomes a trap. Changing down brings relief, yet many riders cannot say how much relief each click provides. Catalogue language deepens the mystery. Chainrings are counted in teeth, cassettes are sold by their smallest and largest cogs, and marketing celebrates range without explaining steps. The problem addressed here is translation. How can ordinary riders convert teeth into speed, effort, and sensible choices for their roads?\n\nGear inches offer an old and elegant answer. The measure imagines the bicycle as an old high-wheel machine whose front wheel diameter equals the effective gear. A 70-inch gear behaves, in distance per pedal turn, like a wheel 70 inches across driven directly by the cranks [1]. The image is obsolete, but the comparison remains sharp. Bigger numbers mean more distance per revolution and more force demanded from the legs. Smaller numbers mean easier climbing and a lower speed at the same cadence. One number therefore ranks gears across different bicycles.\n\nDevelopment answers the same question in metric units. It states how many metres the bicycle travels during one complete turn of the cranks. Riders who think in kilometres per hour may find development easier to use. Multiply development by cadence and a simple conversion gives road speed. Gear inches and development are not rivals. They are two dialects for one relationship among chainring, cog, and wheel size. Learning both prevents the common error of comparing a mountain bike and a road bike by cog size alone.\n\nCadence completes the picture. Cadence is pedal revolutions per minute, and riders differ widely in the rhythm they sustain comfortably. Research on cycling physiology shows that efficiency, fatigue, and power interact with pedalling rate and load [2]. A gear that suits a strong rider spinning at 95 revolutions per minute may punish a loaded tourist turning 65. Gear choice is therefore personal as well as mechanical. The right question is not which gear is fastest in abstraction. It is which gear lets this rider hold a sustainable rhythm on this gradient with this load.\n\nThis article makes an original contribution by joining catalogue arithmetic to road decisions. It calculates representative road, gravel, and climbing gears on one stated wheel size. It examines the percentage steps between cogs, because steps shape comfort more than headline range. It also counts duplicate gears in double-chainring systems, where two combinations can produce nearly identical ratios. The aim is practical literacy. After reading, a rider should be able to inspect any drivetrain, predict speed at a chosen cadence, and judge whether its lowest gear is low enough.\n\nScope limits should be explicit. The calculations assume a nominal 700c wheel with an effective diameter near 0.70 metres. Tyre width, pressure, and load change the true rolling circumference slightly. Aerodynamic drag, gradient, wind, and rider power decide whether a speed can be sustained. Gearing only decides the relationship between leg speed and road speed. That boundary is a strength of the analysis. By isolating the transmission, the article shows exactly what changing teeth can and cannot fix when a hill defeats the rider.\n\nThree questions organise the work. First, how do gear inches and development follow from teeth and wheel size? Second, what speeds do common gears produce at realistic cadences? Third, how large are the steps and duplications hidden inside modern wide-range cassettes? Each question has a numeric answer and a human interpretation. Numbers without interpretation become trivia. Interpretation without numbers becomes folklore. Cycling advice suffers from both, which is why a transparent calculation serves general readers well.\n\nShops unintentionally hide the information riders need most. A bicycle is advertised as having twenty-two speeds, yet nobody rides a count of combinations. Riders ride ratios, steps, and a lowest gear that decides whether the final hill is ridden or walked. Two bicycles with equal speed counts can climb very differently. One may offer a genuinely low gear and coarse steps. The other may offer fine steps that never go low enough. Translating teeth into gear inches exposes that difference before money changes hands.\n\nTerrain turns the translation into a safety issue as well. A rider who runs out of gears on a steep, narrow road may weave at walking pace or stop in traffic. Loaded touring, child seats, and trailers all raise the force required at a given speed. Electric assistance reduces the penalty, but unassisted riders still face it daily. Choosing a low enough gear is therefore part of journey planning, like lights and brakes. It deserves the same seriousness, rather than treatment as a matter of toughness.\n\nHistory explains the imperial unit in a metric sport. Gear inches descend from the high-wheel era, when pedals drove the large front wheel directly. Chain drive and smaller wheels arrived, but riders kept comparing new machines with the familiar wheel diameter. The unit survived because it works, not because cyclists resist metric measurement. Development now serves metric thinkers with equal clarity. Knowing both lets riders read British, American, and European advice without confusion. Fluency in two dialects beats loyalty to either.\n\nChildren and new riders benefit most from plain gear literacy. A beginner told to shift before the hill steepens needs to know which lever makes pedalling easier and by how much. Percentage steps give that instruction meaning. One click might ease the gear by nine percent, another by seventeen. Anticipating the change prevents the panic shift under full load that clatters and stalls. Teaching gears as numbers, not superstition, builds confidence faster. The bicycle becomes understandable, and understandable machines get ridden more.\n\nWeather, luggage, and ageing change the calculation across a lifetime. The gear that suited a young rider on an unloaded bicycle may punish the same rider carrying shopping up a wet hill decades later. Nothing about that change is failure. Bodies, loads, and journeys evolve, and transmissions are adjustable precisely so that cycling can evolve with them. Gear literacy gives riders permission to adapt equipment without shame. The strongest choice is the one that keeps the bicycle in daily use."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The bicycle transmission is a lever system disguised as a chain. The chainring pulls the chain, the cog turns the rear wheel, and the ratio of their teeth sets the multiplication [1]. A 50-tooth chainring driving an 11-tooth cog turns the wheel about 4.55 times per crank revolution. A 34-tooth ring driving a 34-tooth cog turns it exactly once. Ratio alone, however, ignores wheel diameter. The same ratio on a small folding-bike wheel travels less distance than on a large road wheel. Gear inches correct that omission by including diameter.\n\nFormally, gear inches equal the tooth ratio multiplied by wheel diameter in inches. Development equals the ratio multiplied by wheel circumference in metres. Speed follows by multiplying development by cadence and converting minutes to hours. These three equations form the theoretical spine of the article. They assume no chain slip and a stated effective wheel size. Real tyres compress under load, so measured rollout can differ by a small percentage. For comparing gears, the nominal value is sufficient. For calibrating a speedometer, measured rollout is better.\n\nGain ratio adds crank length to the comparison. Sheldon Brown proposed it because longer cranks give more leverage for the same gear [3]. Gain ratio divides wheel radius by crank length, then multiplies by the tooth ratio. Two bicycles with equal gear inches but different crank lengths demand slightly different pedal force. Most riders need not calculate gain ratio daily. Its value is conceptual: it reminds us that legs push pedals, not abstract ratios. Fit and crank length belong in any serious discussion of climbing comfort.\n\nPhysiology sets the cadence window within which gearing must work. Faria and colleagues summarise how oxygen cost, muscle recruitment, and fatigue vary with power and pedalling rate [2]. Very low cadence at high force loads joints and fast-twitch fibres. Very high cadence wastes energy moving the legs and can bounce the rider in the saddle. Between those extremes lies a broad personal optimum. Gears exist to keep the rider inside that optimum as speed and gradient change. A wider range widens the territory where comfortable cadence remains possible.\n\nBiomechanics adds joint angles and force direction to the story. Bini and Carpes collect evidence on how saddle position, crank length, and pedalling technique alter knee and hip loads [4]. A lower gear reduces required pedal force at a given speed, which can protect sore knees. It does not correct a poor bike fit. Riders who mash huge gears with a low saddle invite pain that no cassette can cure. Theory therefore separates three remedies: fit the bicycle, choose the cadence, then select gears that make that cadence available.\n\nElite performance research shows why professionals still spin fast on climbs. Coyle and colleagues linked endurance performance to sustainable power and muscular characteristics [5]. Even strong riders protect their legs by using low gears on steep gradients. The amateur lesson is liberating. Needing a 34 by 34 gear is not weakness; it is arithmetic. Gradient demands power, power at low cadence demands force, and force is what legs and knees ration most carefully. Gearing lets the rider trade leg speed for force within physiological limits.\n\nGear steps matter because cadence comfort has width, not a single point. If neighbouring cogs differ by 9 percent, shifting changes cadence by about 9 percent at constant speed. A 17 percent step feels like a jump into a different rhythm. Burke's training literature treats such jumps as a real cost during steady efforts [6]. Wide-range cassettes gain low gears by accepting larger steps, especially at the large-cog end. Riders must decide where smoothness matters most. Racers prize tight steps at speed; tourists prize a bailout gear for the final ramp.\n\nManufacturers now sell systems built around these trade-offs. Shimano gravel groups pair smaller chainrings with wide cassettes for loaded climbing [7]. SRAM electronic groups emphasise range and sequential shifting across one or two rings [8]. Single-chainring systems simplify the front of the bicycle and remove duplicate ratios. Double-chainring systems keep tighter steps and a higher top gear. Neither architecture is universally superior. Theory predicts the compromise each design makes, and the calculations below put numbers on those compromises for representative combinations.\n\nRange is often quoted as a percentage, which can mislead. A drivetrain spanning 22 to 108 gear inches has enormous range, yet its steps may be coarse. A racing drivetrain spanning 39 to 123 gear inches has less range and finer steps. Percentages hide where the gears sit. Two systems with equal range can place their lowest gear very differently. Riders should therefore inspect three numbers: the lowest gear for climbing, the highest for descending or tailwinds, and the step pattern in between. Headline range alone cannot choose a drivetrain.\n\nChainline constrains which ratios should actually be used. Extreme combinations angle the chain sharply, increasing wear and noise. The largest ring with the largest cog and the smallest ring with the smallest cog are best avoided. Manufacturers design systems expecting riders to use the middle of the cassette from either ring [7][8]. Usable range is therefore narrower than theoretical range. Honest gear analysis discounts the extremes. A drivetrain should be judged by the ratios available without punishing the chain.\n\nWheel size interacts with gearing in ways marketing separates. Smaller wheels accelerate readily and suit folding bicycles, but they need larger ratios for the same development. Larger wheels roll over rough surfaces more easily and need smaller ratios. Gear inches and development already include this effect, which is their virtue. Comparing cog sizes across wheel sizes without the correction misleads buyers. A 20-tooth cog on a folder is not the same gear as a 20-tooth cog on a road bicycle. Diameter completes the sentence.\n\nRotational inertia adds a subtlety that steady-state equations omit. Wheels and cranks store energy, smoothing pedal pulses and carrying the bicycle through brief rises. A higher gear at low cadence produces stronger pulses and more speed variation within each revolution. Spinning a lower gear evens the effort and can improve traction on loose climbs. Gravel riders feel this on steep, slippery ramps, where a stalled pedal stroke means a foot down. Smoothness is thus a gearing outcome, not only a technique outcome.\n\nPower meters have changed how riders discuss these choices. A rider who knows sustainable power can predict climbing speed for a given gradient and mass. Gearing must then supply that speed at a comfortable cadence. The calculation reverses the usual shopping order. Instead of choosing gears and discovering the climb, the rider starts from the climb and derives the gear. General readers without power meters can use the same logic with observed speed. Note the speed on a familiar hill, then choose the gear that yields it at preferred cadence.\n\nDrivetrain efficiency varies slightly with cog size and chain tension. Larger cogs generally bend the chain less and can run marginally more efficiently than tiny cogs. The difference is small beside aerodynamic and rolling losses. Still, it adds one more reason to avoid living on the smallest cog. A slightly larger chainring paired with mid-cassette cogs can deliver the same ratio with a straighter chainline. Theory thus favours the middle of the cassette for cruising gears."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a transparent calculation study grounded in published cycling science. Sources were selected for three roles. Wilson and Papadopoulos supply the mechanical definitions and historical context [1]. Physiology and biomechanics reviews supply the cadence and force interpretation [2][4]. Manufacturer documentation supplies representative modern combinations rather than advertising claims [7][8]. This division keeps each source doing work it can support. A catalogue cannot prove a physiological claim, and a laboratory paper cannot tell us which cassette a shop sells this year.\n\nSelection criteria favoured combinations a general reader might actually buy or already own. The road example uses 50 and 34 tooth chainrings with cogs from 11 to 34 teeth. The gravel example uses a single 44 tooth ring and a low 44 by 44 comparison is avoided as unrealistic. A touring low gear of 30 by 36 represents loaded climbing. Each combination was checked for basic plausibility against current groupsets. Exotic racing rings and obsolete five-speed freewheels were excluded. The goal is a representative census of choices, not a museum inventory.\n\nWheel assumptions were fixed before calculation. The nominal diameter is 27 inches for gear inches, following the traditional approximation for a 700c road wheel. Development uses an effective diameter of 0.70 metres, giving a circumference near 2.20 metres. These two conventions differ slightly, as they do in common practice. The article reports both so readers can see the effect. Sensitivity was checked by varying diameter by one percent. Speeds moved by about one percent, which does not change any recommendation. Precision beyond that level would be false comfort.\n\nCadence scenarios were chosen from ordinary riding rather than laboratory maxima. Sixty revolutions per minute represents grinding or very steep loaded climbing. Eighty represents relaxed cruising for many adults. Ninety represents brisk trained riding, and one hundred represents fast spinning or a tailwind effort. Jeukendrup and Martin discuss how riders allocate effort across such conditions [9]. Reporting four cadences prevents a single assumed rhythm from distorting the conclusions. A reader with a different comfortable cadence can interpolate linearly, because speed scales directly with cadence at fixed gear.\n\nStep size was calculated as the percentage change in ratio between neighbouring cogs. Because ratio varies inversely with cog teeth, moving from an 11 to a 12 tooth cog changes the gear by about 9.1 percent. The same one-tooth change at the large end matters far less in percentage terms. This is why cassette design concentrates small jumps among small cogs. The analysis lists representative steps rather than every commercial cassette. Readers can apply the same division to their own bicycle in seconds. Teeth counts are printed or stamped on most chainrings and cogs.\n\nDuplicate gears were identified by comparing ratios across chainrings. Two combinations count as duplicates when their ratios differ by less than about two percent. Near-duplicates within five percent were noted separately. Cross-chaining extremes, such as the largest ring with the largest cog, were flagged rather than recommended. Too and Landwer's crank-length research informed the force discussion, not the ratio count [10]. This procedure separates usable gears from theoretical combinations. A twenty-two speed drivetrain rarely offers twenty-two distinct, sensible ratios.\n\nLimitations are important. The study does not model aerodynamic drag, rolling resistance, gradient power, or rider mass. It therefore predicts speed at a cadence, not whether the rider can sustain that speed. Chain efficiency losses of a few percent are ignored because they affect all compared gears similarly. Tyre rollout variation is treated as a small sensitivity, not measured per bicycle. These limits suit the stated objective of gear literacy. A performance prediction for a named rider on a named climb would require power data and a fuller physical model.\n\nReproducibility guided every table entry. Each value follows from teeth, diameter, and cadence through the stated equations. Rounding is to one decimal place for gear inches and speed. A reader can verify the 50 by 11 result with a pocket calculator in under a minute. That verifiability is the point. Gear advice becomes trustworthy when the rider can reproduce it, test it on a familiar hill, and adjust the assumptions. The method deliberately leaves the final judgement with the legs that must turn the pedals.\n\nRepresentative cassettes were summarised by their step patterns rather than brand loyalty. Road cassettes concentrate one-tooth jumps among small cogs. Wide-range cassettes accept larger jumps to reach a big climbing cog. Comparing patterns avoids pretending that one model defines a category. Readers can map their own cassette onto the same analysis by listing cog teeth in order. The largest percentage step usually predicts the shift that will annoy them most. That prediction can be tested on the next ride.\n\nRounding rules were fixed to avoid spurious precision. Gear inches and speeds are reported to one decimal place. Development is reported to two decimals in calculation and one in discussion where appropriate. Cadence scenarios are whole numbers that riders can read from a computer or estimate by counting. These choices match the precision of the inputs. Tyre rollout alone can shift results by more than the second decimal. Honest rounding signals that the numbers guide decisions rather than replace road testing.\n\nCross-checks guarded against arithmetic slips. Each table row was verified by two routes: ratio times diameter, and development times cadence. Speeds at 60 and 100 revolutions per minute were checked for linear scaling. Step percentages were recomputed from inverse cog ratios. Such redundancy is cheap and catches the transposed digit that ruins a recommendation. Readers replicating the work should adopt the same habit. One calculation is an assertion; two agreeing calculations begin to deserve trust.\n\nExamples were also checked against the rule that speed scales linearly with cadence. Doubling cadence doubles speed in any fixed gear, wind and gradient aside. This linearity lets readers interpolate between the four scenario cadences without further calculation. A rider comfortable at 85 revolutions per minute sits halfway between the 80 and 90 columns. The simplicity is worth stating because gear tables can look more forbidding than the arithmetic behind them. One multiplication governs the whole table.\n\nA final check compared calculated speeds with common riding experience. The cruising gear near 90 gear inches at 80 revolutions per minute yields about 35 kilometres per hour, matching brisk club riding. The climbing gear near 27 gear inches at the same cadence yields about 11 kilometres per hour, matching steep-hill reality. Agreement with experience does not prove the model, since the model is arithmetic. It does confirm that units and conversions were applied correctly, which is where gear tables usually go wrong."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The headline result is the enormous span of modern gearing. The 50 by 11 top gear equals about 122.7 gear inches and 10.0 metres of development. At 90 revolutions per minute it produces roughly 54 kilometres per hour. The 34 by 34 low gear equals 27.0 gear inches and 2.2 metres of development. At the same cadence it produces about 11.9 kilometres per hour. One bicycle therefore covers speeds differing by a factor of four and a half at equal leg speed. That span explains both the freedom and the confusion of modern drivetrains.\n\nThe table shows why cadence rescues riders when gears run out. In the 34 by 28 gear, raising cadence from 60 to 100 lifts speed from 9.6 to 16.0 kilometres per hour. Legs can vary output substantially before a shift becomes necessary. Conversely, a rider whose cadence collapses to 50 on a climb is signalling that the gear is too high. The evidence from physiology supports treating cadence collapse as a warning, not a character test [2]. Shifting earlier preserves rhythm and often preserves speed as well.\n\nClimbing gears deserve the closest scrutiny. A 34 by 34 combination at 80 revolutions per minute travels about 10.6 kilometres per hour. On a steep gradient, even that speed may demand more power than a tourist can sustain. The 30 by 36 touring gear falls to 22.5 gear inches and about 8.8 kilometres per hour at 80 revolutions per minute. That slower speed is a feature, because it lets the rider keep turning instead of walking. Walking remains honourable, but a low enough gear postpones it on loaded journeys.\n\nStep sizes revealed the hidden price of range. Moving from 11 to 12 teeth changes the gear by 9.1 percent, while 12 to 14 changes it by 16.7 percent. Large-end jumps such as 28 to 32 teeth change it by 14.3 percent. Riders feel these jumps as sudden cadence changes at constant road speed. Burke's guidance suggests trained riders notice steps above roughly ten percent during steady work [6]. Wide cassettes therefore suit variable terrain better than metronomic time trials. The finding helps riders choose where to spend their step budget.\n\nDuplicate analysis reduced the advertised gear count. In a 50 and 34 double system, several middle ratios repeat within a few percent across rings. The rider gains shifting convenience, not twenty-two unique speeds. Near-duplicates still serve a purpose, because they let the rider stay on one ring through rolling terrain. Single-ring systems remove that redundancy and simplify decisions. Their cost appears as larger steps or a lower top gear. The results support judging drivetrains by usable distinct ratios, not by multiplying rings by cogs in the shop.\n\nGravel gearing illustrated a deliberate rebalancing. A 44 tooth ring with an 11 tooth cog gives 108 gear inches, enough for about 47.5 kilometres per hour at 90 revolutions per minute. Few gravel riders need more on loose descents. The saved range can be spent at the low end for steep, rough climbs. Shimano's gravel documentation reflects exactly this priority [7]. SRAM's wide-range systems make a similar trade for adventure riding [8]. The calculation shows the trade is rational, not a marketing fashion.\n\nGain ratio added a useful correction for crank length. The 50 by 11 gear on 172.5 millimetre cranks has a gain ratio near 9.2. Shorter cranks raise the gain ratio and demand slightly more pedal force for the same gear. Too and Landwer found crank length affects joint angles and power production in controlled conditions [10]. Riders changing crank length for fit should therefore recheck their lowest gear. A fit improvement that silently raises climbing force may need one larger cog to complete it. Small numbers interact, and the body notices the sum.\n\nComparison with elite practice was reassuring for amateurs. Professionals use low gears and high cadence on mountain stages, protecting sustainable power [5][9]. Their absolute speeds differ, but the principle matches the tourist's. Nobody benefits from grinding at 50 revolutions per minute until the legs fail. The difference lies in power and training, not in exemption from arithmetic. General readers can therefore copy the professional logic at their own scale. Choose gears that preserve cadence, then let fitness decide the speed that cadence produces.\n\nThree recommendations follow for buyers. First, calculate the lowest gear in inches and compare it with the steepest regular climb and load. Second, inspect step sizes in the speed range used most often. Third, ignore headline speed counts until duplicates are removed. A rider who follows these steps can evaluate any drivetrain in a shop without a test ride up a mountain. The novel framework is simple: lowest gear for survival, steps for comfort, top gear for rare tailwinds. Most riders have the priority exactly backwards.\n\nLimitations temper the advice. A strong rider on flat terrain may happily accept a higher low gear and tighter steps. A rider with knee problems may need lower gears than the table suggests and should seek fit advice. Electric assistance changes the force equation entirely. Weather, luggage, and road surface shift the sensible choice from day to day. Gearing literacy does not remove judgement. It gives judgement accurate numbers, which is the most a transmission calculation can honestly promise.\n\nDescending exposes the top gear's limited value. Beyond roughly 50 kilometres per hour, gravity and aerodynamics dominate, and pedalling adds little. A huge top gear mainly serves tailwinds, sprints, and professional racing. Most riders would trade it for a lower climbing gear without losing real speed. The table quantifies that trade. Giving up the 50 by 11 combination still leaves about 47.5 kilometres per hour at 90 revolutions per minute in the gravel example. Few descents punish that surrender.\n\nUrban riding rewards a different part of the range. Traffic lights demand repeated acceleration from low speed, often with shopping or a child aboard. A low first gear and moderate steps matter more than any top gear. Hub gears and wide cassettes serve this pattern well, even if racers scorn their weight. The analysis supports judging city bicycles by starting ease and step comfort. Speed at 90 revolutions per minute is nearly irrelevant between junctions. Context decides which rows of the table deserve attention.\n\nWinter and rough surfaces shift the optimum downward. Mud, gravel, and headwinds raise resistance at every speed. A gear that felt easy in summer can become a grind in January. Riders who swap cassettes seasonally are applying the theory correctly. The required development falls because sustainable speed falls while comfortable cadence stays similar. Planning gears for the worst regular conditions, rather than the best day, prevents the bicycle from hibernating. Range bought for February earns its keep all year.\n\nMaintenance interacts with gear choice more than riders expect. Wide-range systems need correct chain length, derailleur capacity, and B-tension adjustment. A poorly set-up low gear that hesitates under load fails exactly when needed. Shimano and SRAM documentation specifies these limits for a reason [7][8]. Buyers should ask whether a proposed cassette exceeds the derailleur's rated capacity. The cheapest low gear is useless if the mechanism cannot reach it cleanly. Compatibility checks belong in the same conversation as ratios.\n\nAdvice to friends improves when numbers replace pride. Telling a new rider to get stronger ignores load, terrain, knees, and confidence. Calculating their lowest gear and comparing it with their steepest hill respects the actual problem. Often one larger cassette transforms their riding more than a season of exhortation. The results support that generosity. Gearing is adjustable in an afternoon, while fitness changes over months. Kind equipment choices keep people riding long enough for fitness to follow.\n\nGroup riding reveals step quality socially. In a paceline, speed changes are dictated by others, and a coarse step forces a rider to surge or stall. Tight steps let cadence absorb small pace changes gracefully. This is why racing cassettes cluster one-tooth jumps where the bunch rides fastest. Solo tourists face no such constraint and can spend steps on range. The same cassette can therefore be correct for one rider and irritating for another. Social context belongs in equipment choice.\n\nChildren's bicycles show the cost of ignoring low gears. Heavy frames, single speeds, and adult-sized ratios teach beginners that hills mean walking and failure. A genuinely low gear lets a child keep pedalling, steering, and enjoying the climb. The calculation is identical to the adult case, with smaller wheels included through development. Parents comparing children's bicycles should ask for the lowest gear in inches. That single number predicts hill happiness better than colour or speed count."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to make gear inches, development, cadence, and speed mutually intelligible. The method calculated representative combinations on a stated wheel at four cadences. The main result is a span from about 122.7 gear inches at the top to 27.0 or lower at the bottom. At equal cadence, those gears differ in speed by more than a factor of four. Modern drivetrains are therefore range machines first and fine instruments second. Riders should choose them in that order of importance.\n\nGear inches survive because they compare bicycles fairly. Development survives because it speaks metric road language. Cadence connects both measures to the rider's body. Together they answer the three questions that matter on a hill. How far does one pedal turn carry me? How fast is that at my rhythm? And how much force will the next click remove? A rider who can answer those questions is immune to most catalogue exaggeration. Teeth counts become decisions rather than decoration.\n\nSteps and duplicates deserve equal billing with range. A cassette that jumps 17 percent between cogs will disturb steady riding, however impressive its largest cog looks. A double system with repeated ratios offers convenience, not twenty-two distinct speeds. Single-ring simplicity and double-ring finesse are both defensible. The calculation lets each rider locate the compromise that matches terrain and temperament. There is no universal best drivetrain, only a best match between legs, roads, and load.\n\nThis contribution is a habit of verification. Count the teeth, divide, multiply by wheel size, and test the prediction against a familiar road. Adjust for crank length, luggage, and knees as needed. Share the numbers when advising a friend, instead of trading impressions about strong and weak riders. Gearing then becomes what it should always have been: a kind technology that lets human rhythm meet varied terrain. The hill remains steep, but it no longer gets to surprise the legs.\n\nChainrings and cogs will keep changing as materials and electronics evolve. The relationships among ratio, development, cadence, and speed will not. A rider who understands them can evaluate any future system, however it is marketed. Count the teeth, compute the lowest gear, inspect the steps, and test the prediction on a familiar climb. That sequence turns purchasing from gamble into experiment. It also turns every ride into feedback that refines the next choice.\n\nLoad and terrain should set the lowest gear, while preferred cadence sets the steps worth paying for. Top gear deserves the least anxiety for most riders. Duplicate ratios are convenience, not extra speed. Crank length and knee health belong in the same calculation as teeth. These principles summarise the evidence without requiring laboratory equipment or professional power. They fit on an index card, yet they resolve most gearing arguments in shops and club rooms.\n\nThe bicycle's great promise is that human rhythm can meet varied country. Gearing is the translator between legs that prefer a narrow cadence band and roads that refuse to cooperate. Gear inches and development make that translation visible and checkable. Use them before buying, before touring, and before blaming the legs. The hill will still demand its payment in effort. With the right gear, the rider chooses the currency: more turns of the pedals, less force in each one.\n\nShops and manufacturers could help by printing lowest gear and step pattern beside every drivetrain. Riders would compare bicycles the way they compare shoe sizes, with a shared measure tied to use. Until that day, the arithmetic in this article fits on a phone calculator. Chainring divided by cog, multiplied by wheel diameter, gives the language. Cadence turns the language into speed. Terrain and load decide whether the sentence makes sense for the journey ahead."
+    }
+  ],
+  "slug": "bicycle-gear-inches-development-cadence-speed-gear-steps",
+  "tables": [
+    {
+      "caption": "Representative bicycle gears on a nominal 700c wheel: ratio, gear inches, development and speed at 90 rpm",
+      "rows": [
+        [
+          "Combination",
+          "Ratio",
+          "Gear inches",
+          "Development (m)",
+          "Speed at 90 rpm (km/h)"
+        ],
+        [
+          "50 x 11",
+          "4.55",
+          "122.7",
+          "10.0",
+          "54.0"
+        ],
+        [
+          "50 x 15",
+          "3.33",
+          "90.0",
+          "7.3",
+          "39.6"
+        ],
+        [
+          "44 x 11",
+          "4.00",
+          "108.0",
+          "8.8",
+          "47.5"
+        ],
+        [
+          "34 x 20",
+          "1.70",
+          "45.9",
+          "3.7",
+          "20.2"
+        ],
+        [
+          "34 x 28",
+          "1.21",
+          "32.8",
+          "2.7",
+          "14.4"
+        ],
+        [
+          "34 x 34",
+          "1.00",
+          "27.0",
+          "2.2",
+          "11.9"
+        ],
+        [
+          "30 x 36",
+          "0.83",
+          "22.5",
+          "1.8",
+          "9.9"
+        ]
+      ],
+      "source": "Author calculation from the equations and assumptions stated in the article"
+    }
+  ],
+  "title": "Gear inches without mystery: bicycle chainrings, cogs, development, cadence and speed"
+}
