@@ -1,0 +1,273 @@
+{
+  "slug": "microscope-image-resize-scale-bar-crop-magnification-label-audit",
+  "title": "False Colour, Missing Scale Bar: Auditing a Resized Microscope Image and Its Magnification Label",
+  "abstract": "The objective of this theoretical article is to audit a resized microscope image whose false colour was not disclosed and whose scale bar was cropped out during news layout. The method reconstructs an invented composite image, 2400 pixels wide, in which a 240 pixel scale bar represents 10 micrometres and the caption claims 5000 times magnification. The image is then resized for a 600 pixel column, cropped for a phone card, and printed at two widths, with every size estimate recalculated. Results show that resizing alone preserves relative size, while cropping removes the only absolute reference and the magnification label becomes false at every display width except one. A particle measuring 2.5 micrometres from the scale bar is estimated at about 0.62 micrometres when a reader trusts the caption on a phone screen, a fourfold underestimate. Results also show that undisclosed false colour invites readers to treat assigned hues as natural colour. The conclusion is that captions should state false colour, keep the scale bar inside a protected margin, and replace magnification claims with scale bars. This original contribution offers a new framework and a practical audit protocol for editors, teachers and readers.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "discipline": "General Knowledge",
+  "classification": [
+    "General Knowledge"
+  ],
+  "language": "en",
+  "bncc": "EM13CNT303",
+  "keywords": [
+    "microscope image",
+    "false colour",
+    "scale bar",
+    "magnification label",
+    "image resizing",
+    "science communication"
+  ],
+  "published_at": "2026-12-27T02:41:11Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A microscope image can look like a window. Readers see bright shapes on a dark field. They assume the colours were there. They assume the size is known. They rarely ask how the picture reached the page. Yet between microscope and reader there is a chain of choices. Someone selected the field. Someone assigned colours to signals. Someone exported a file. Someone resized that file for a column. Someone cropped it for a phone. Someone wrote a caption. Each step can preserve the evidence. Each step can also quietly remove the clues that make the evidence readable.\n\nThis article audits one such chain. The problem is simple to state. A news image shows cells or particles in vivid colour. The caption gives a magnification, such as 5000 times. It does not say the colour is false. The scale bar that once sat in a corner is missing. It was cropped out when the image was fitted to a new shape. The reader is left with beauty, authority and no ruler. The research question is therefore direct. How large is the size error that follows, and which caption repairs prevent it?\n\nThe scene is invented. It is declared as invented throughout this article. No real laboratory, newsroom, journal or image was examined. The numbers form a composite teaching construction. Every calculation can be checked with pencil and paper. That design is deliberate. A real image would bring copyright, provenance and identification problems. A constructed image isolates the arithmetic. It also lets the audit change one variable at a time. Width changes. Height changes. The crop changes. The caption stays fixed, as captions often do.\n\nThe invented original is 2400 pixels wide and 1800 pixels high. A scale bar in the lower corner is 240 pixels long. That bar represents 10 micrometres. A round particle near the centre is 60 pixels across. Its true diameter is therefore 2.5 micrometres. The signal was recorded in greyscale. Colour was added later to separate two channels. One channel was shown in magenta. The other was shown in green. The caption, however, says only this. Cells magnified 5000 times. It never mentions false colour. It never mentions the scale bar. Then layout begins.\n\nThree hypotheses organise the audit. First, resizing alone should not distort relative size. If the whole image shrinks evenly, particle and scale bar shrink together. Their ratio stays constant. Second, cropping should be more dangerous than resizing. A crop can delete the scale bar while leaving the particle untouched. The picture still looks complete. Its ruler is gone. Third, a magnification label should fail as soon as display size changes. Magnification is a ratio between image size and object size. Change the image size and the ratio changes. A fixed number in a caption cannot survive a phone, a laptop and a printed page at once.\n\nThese hypotheses matter beyond one picture. Image handling is a known weak point in science. Guidance on digital images has long warned that adjustments must not mislead readers about what was observed [1]. Ethical guidelines for image manipulation make the same point in stronger form. Processing is legitimate when it is disclosed and applied even handedly. It becomes deceptive when it hides, invents or selectively alters features [2]. News layout is rarely malicious. A crop is often made to fit a card. A resize is often automatic. But intent does not repair information. A missing scale bar misleads in the same way whether it was removed by haste or by design.\n\nMicroscopy adds a second layer. A microscope does not produce colour and size in the way a camera photograph suggests. Fluorescence signals are collected through filters. Detectors record intensity, not natural hue. Colour is assigned during display so that channels can be distinguished. Practical guides to image acquisition warn beginners that settings, saturation and display choices shape what the final picture appears to show [3]. Quantitative microscopy likewise depends on calibration. Pixel size, detector response and optical resolution limit what can honestly be measured from an image [4]. A caption that omits those facts asks the reader to trust appearance alone.\n\nGeneral knowledge readers meet such images everywhere. They appear in health news, textbook covers, museum panels and social media cards. The image often carries the argument. A glowing cell suggests danger or breakthrough before a sentence is read. If the colour is assigned, the reader should know. If the size reference is gone, the reader cannot judge scale. If the magnification number is stale, the reader may compute a confident and wrong size. The gap addressed here is therefore practical. Editors have style rules for headlines and quotations. They seldom have a short audit for scale, colour and crop in a scientific image.\n\nThis article offers that audit. Its contribution is a new framework with three checks. Check the ruler. Check the colour. Check the number. The framework is original in its combination, although each element rests on published guidance. It is also a teaching tool. Students can apply it to any microscope image in a textbook or news feed. They need only a ruler, the caption and one question. What in this picture lets me know size and colour, and what was merely assigned by software?\n\nThe argument proceeds in order. The theoretical background explains scale bars, magnification, false colour and image integrity. The approach defines the invented image and the layout operations. Development and discussion reports the arithmetic for each display, tests the three hypotheses, and examines failure cases. The conclusion states a caption protocol that costs nothing. No new experiment is claimed. No real image is accused. The aim is narrower and more useful. It shows exactly where a familiar picture stops being evidence about size.\n\nOne further scene clarifies the stakes. A student copies the phone card into a school presentation. The caption travels with it. Classmates ask how big the particle is. The student divides by 5000 and answers with confidence. The answer is wrong by a factor of four. Nobody in the room can detect the error. The ruler that would expose it was cropped away before the student ever saw the image. Errors of this kind do not announce themselves. They borrow the authority of the original laboratory. They survive because each handler assumes a previous handler checked. A short audit breaks that chain of assumed checks. It assigns one named person to verify ruler, colour and number before release."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A scale bar is a promise drawn inside the image. It says that a stated length on the page corresponds to a stated length in the specimen. If the image is enlarged, the bar enlarges with it. If the image shrinks, the bar shrinks too. The ratio between bar and object therefore survives resizing. That is why scale bars are preferred in microscopy publishing. They travel with the picture. A magnification number, by contrast, lives outside the picture. It describes one particular display size. Print the image larger and the number is wrong. Show it on a phone and the number is wrong again. Only one physical width makes it true.\n\nMagnification itself is not false. It is incomplete without a display size. A magnification of 5000 times means the image is 5000 times the object size. For a particle of 2.5 micrometres, the image particle would be 12.5 millimetres across. That statement can be checked with a ruler on paper or screen. On most phones the particle will not measure 12.5 millimetres. It may measure 3 millimetres. The effective magnification is then about 1200 times. The caption has not been updated. It describes a display that the reader is not using. The error is not in optics. It is in publishing a ratio as if it were a property of the file.\n\nPixel size links the digital file to the specimen. In the invented original, 240 pixels represent 10 micrometres. One pixel therefore represents about 0.0417 micrometres. The 60 pixel particle represents 2.5 micrometres. Those relations hold for the original sampling. Resizing the file changes pixel counts but not specimen size. After resizing to 600 pixels wide, the scale bar is 60 pixels long. It still represents 10 micrometres. The particle is 15 pixels across. It still represents 2.5 micrometres. Anyone who keeps both bar and particle can recover the truth. Anyone who loses the bar must guess or trust the caption.\n\nResolution sets a further limit. A scale bar does not prove that fine detail was resolved. Optical resolution depends on wavelength and numerical aperture. Detector sampling must also be fine enough to record the detail. Guides to quantitative fluorescence microscopy stress calibration and the difference between detecting a signal and measuring it accurately [4]. Rigorous microscopy design likewise requires validating methods and avoiding bias in acquisition and analysis [5]. A news caption need not teach optics. It should not imply more precision than the image holds. A scale bar gives size. It does not certify that every bright edge is a real boundary.\n\nFalse colour is a display convention, not a lie by itself. Many microscope signals have no visible colour at all. Fluorescence emission is collected in a band. Software maps intensity to a chosen hue. Two channels can then be shown as green and magenta. The mapping helps the eye separate structures. Problems begin when the mapping is not disclosed. Readers naturally read colour as appearance. A red cell looks inflamed. A green particle looks toxic or alive. Those associations come from everyday life, not from the specimen. Disclosure breaks the false inference. Two words, false colour, tell the reader that hue encodes channel or intensity. The picture remains striking. Its meaning becomes honest.\n\nColour choice also affects access. Red and green channels are hard to separate for many readers with colour vision deficiency. Magenta and green, or blue and orange, are often safer pairs. Confocal microscopy reviews describe how channels, pinholes and detectors produce separate signals that are later combined for display [6]. Colocalization analysis depends on keeping those channels conceptually distinct [7]. A caption that names the channels helps every reader. It says what each colour stands for. Without that sentence, colour is decoration wearing the clothes of data.\n\nImage integrity guidance draws a clear line. Global adjustments to brightness or contrast are usually acceptable when disclosed and applied to the whole image. Selective enhancement, removal of features and undisclosed splicing are not [1]. Ethical guidelines extend the point to presentation. Authors and editors should not create a misleading impression through processing or cropping [2]. Cropping for layout sits in a grey zone. It does not alter pixels inside the retained region. It can still remove context, controls or scale. The retained region then supports a stronger impression than the original justified. Integrity therefore concerns what the reader can still verify, not only what was done to pixels.\n\nPrevalence studies show why routine checks matter. A large screening of biomedical papers found inappropriate image duplication in a measurable share of publications [8]. That finding concerned duplication, not scale bars. Its lesson is broader. Images are often trusted more than text and checked less. A caption audit is cheap precisely because most failures are mundane. Files are resized by content systems. Cards crop to fixed ratios. Captions are copied from a press release. Nobody recomputes magnification. Nobody notices the corner that held the bar.\n\nScience communication theory adds the reader side. Readers use images as evidence and as explanation at once. A vivid micrograph can raise confidence in a claim even when it adds no data about that claim. Disclosure labels work when they are adjacent to the image and written in plain words. A methods note buried three paragraphs later does less work. The caption is the right place. It travels when the image is shared. It is read by people who never open the article. If false colour and scale matter, they belong in the caption itself.\n\nCurricular alignment supports the same habit. The Brazilian national curriculum asks students to interpret science communication texts, considering data presentation and explanations [9]. A microscope image with a missing scale bar is an ideal classroom object. Students can measure, compute and repair the caption. They learn that a picture is an argument with units. They also learn that colour can be a code. Those lessons transfer to graphs, maps and medical scans. The audit below turns that principle into arithmetic.\n\nDisplay gamma and compression deserve a brief note. Screens do not render intensity in a simple linear way. Compression can blur a thin scale bar or shift its apparent edge. Those effects are usually small beside a crop. They still argue for a bold bar with clear numerals. A hairline bar with tiny text may vanish on a phone. Legibility is part of calibration. If readers cannot read the bar value, the bar cannot do its work. Editors should view the final card at final size. That single habit catches covered bars, unreadable numerals and colours that merge into the background. Standards written for journals apply with equal force to news cards [2]. The audience is larger. The checking is often weaker."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a constructed audit. It uses one invented microscope image and five display operations. The selection criteria are stated in advance. The image must contain a scale bar. It must contain a measurable particle. It must have assigned colour. Its caption must claim a magnification. Those four features mirror common news practice. They also make every error computable. No real image was sampled. No newsroom was observed. The sample is a teaching construction, and its limits are declared.\n\nThe original file is 2400 by 1800 pixels. The scale bar is 240 pixels and represents 10 micrometres. The particle diameter is 60 pixels. Its specimen diameter is 2.5 micrometres. The caption reads, cells magnified 5000 times. It omits false colour. It omits channel names. It omits the scale bar value. In the original, the bar sits 80 pixels from the bottom edge. That position is typical. It is also vulnerable. Any bottom crop deeper than 80 pixels removes it.\n\nFive operations are then applied in sequence. First, the image is resized to a 600 pixel news column. Aspect ratio is preserved. Second, it is cropped to a square phone card. The crop keeps the centre and removes the bottom strip. Third, it is printed 120 millimetres wide in a textbook. Fourth, it is printed 60 millimetres wide in a worksheet. Fifth, it is shown on a phone screen 70 millimetres wide, after the square crop. Each operation is ordinary. None requires bad intent. Together they cover the displays a reader actually uses.\n\nThe data recorded for each display are simple. Image width in pixels or millimetres. Scale bar length, if present. Particle diameter in the same units. Caption magnification. Effective magnification computed from particle size. Estimated particle size if a reader trusts the caption. Estimated particle size if a reader uses the scale bar. The procedure is identical at each step. Measure the particle. Measure the bar if it survives. Divide by the stated values. Compare with the true 2.5 micrometres.\n\nThree criteria judge each display. The ruler criterion asks whether absolute size can be recovered from the image alone. The colour criterion asks whether a reader can know that hue was assigned. The number criterion asks whether the caption magnification matches the display in hand. A display passes only if all three hold. That standard is strict by design. A picture can be beautiful and still fail. Failure identifies the repair. Restore the bar. Disclose the colour. Delete or correct the number.\n\nInclusion and exclusion rules keep the audit honest. Only size and colour disclosure are scored. Sharpness, beauty and scientific importance are excluded. Compression artefacts are excluded unless they erase the bar. The particle is assumed round and clearly bounded. Real specimens are messier. That simplification favours the caption, not the audit. If errors appear even with a clean particle, messier images will do worse. Sensitivity checks therefore vary particle size and crop depth. They test whether conclusions depend on the chosen numbers.\n\nCalculations use three relations. Specimen size equals image size divided by magnification. Specimen size also equals particle pixels divided by scale bar pixels, times the bar value. Effective magnification equals displayed particle size divided by true particle size. Units are converted explicitly. One millimetre equals 1000 micrometres. A 12.5 millimetre particle image therefore equals 12500 micrometres. Divided by 2.5 micrometres, that gives 5000 times. The arithmetic is elementary. That is the point. Editors and students can repeat it without software.\n\nSources were selected for authority and relevance. Image integrity guidance comes from journal and ethics literature [1][2]. Acquisition and quantification guidance comes from microscopy reviews [3][4][5]. Channel and colour practice comes from confocal and colocalization literature [6][7]. Prevalence context comes from a large screening study [8]. Curricular framing comes from the national curriculum document [9]. No source is used to claim that the invented image is real. Sources supply the standards. The construction supplies the numbers.\n\nLimitations are declared before results. The audit does not measure reader behaviour. It computes the error available to a reader who trusts the caption. Some readers will ignore size entirely. Others will use the bar when present. The audit also assumes the caption travels unchanged. Some outlets rewrite captions carefully. Those outlets would pass. The protocol is meant for the common case in which layout is automatic and captions are copied. Its value lies in catching that case before publication.\n\nA second sensitivity check varies the caption value. Suppose the caption claimed 2000 times instead of 5000. Phone division would give 1.55 micrometres. The underestimate would shrink but not vanish. Suppose it claimed 1000 times. Phone division would give 3.1 micrometres, now an overestimate. Only a caption near 1240 times would match the phone. That value would then fail in print and on the wall. The exercise shows there is no safe fixed number. Any chosen magnification is married to one display width. Publishing it without that width is publishing half a statement. The audit therefore treats deletion, not correction, as the default repair. Correction is reserved for fixed size print, where width is known and stated."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result supports the resizing hypothesis. In the 600 pixel column, the scale bar is 60 pixels. The particle is 15 pixels. Their ratio is unchanged. Fifteen divided by sixty, times 10 micrometres, equals 2.5 micrometres. Resizing alone did no harm. The file became smaller. The evidence stayed intact. This matters because resizing is often blamed for distortion. Even resizing is innocent. It scales ruler and object together. The danger enters later, when shape changes and corners are cut.\n\nThe square phone crop tells a different story. To make a square from a 2400 by 1800 image, the sides or the top and bottom must go. In the construction, the card keeps the central square and removes a bottom strip. The scale bar sat 80 pixels from the bottom. It is deleted. The particle remains near the centre. It looks unchanged. Nothing in the card signals a loss. The ruler criterion now fails. Absolute size cannot be recovered from the image alone. A reader can compare particles with each other. A reader cannot say whether they are 0.25, 2.5 or 25 micrometres across.\n\nThe caption then becomes the only size source. It claims 5000 times. On the phone, the image is 70 millimetres wide. The particle occupies one fortieth of the original width. In the cropped square it occupies a larger share, but its displayed diameter is about 3.1 millimetres. Effective magnification is therefore about 1240 times. A reader who measures 3.1 millimetres and divides by 5000 obtains 0.62 micrometres. If the caption were true, that would be the specimen size. The true value is 2.5 micrometres. The caption makes the particle seem four times smaller than it is. Direction matters. A stale high magnification shrinks the inferred specimen.\n\nConsider the opposite display. If the image is projected on a classroom wall, the particle may measure 100 millimetres. Dividing by the caption value gives 20 micrometres. That overestimates size eightfold. The same caption therefore errs in opposite directions on different displays. That is the strongest argument against fixed magnification labels. They are not merely inaccurate. Their error sign depends on the reader's screen. A reader who never measures may still imagine scale from the grand number. Imagination is not measurement, but captions shape it.\n\nPrint displays confirm the pattern. In the textbook, the image is 120 millimetres wide. The particle is one fortieth of that width. It measures 3 millimetres. Effective magnification is 1200 times. Caption division gives 0.6 micrometres. In the worksheet, the image is 60 millimetres wide. The particle measures 1.5 millimetres. Effective magnification is 600 times. Caption division gives 0.3 micrometres. Only a display in which the particle measures 12.5 millimetres makes the caption true. That requires an image width of 500 millimetres. Few readers meet that display. The caption describes a poster, while readers hold a phone.\n\nScale bar estimates, by contrast, stay exact wherever the bar survives. Textbook, worksheet and column all return 2.5 micrometres. The bar and particle scale together. Their ratio is display independent. This is not a subtle statistical result. It is geometry. A ruler inside the picture cannot be separated from the picture by resizing. It can only be removed by cropping or covered by overlays. Editorial protection should therefore focus on the bar's location. Keep it inside a safe margin. Or repeat it after cropping. Or burn it into a corner that cards preserve.\n\nFalse colour failure is independent of size. In every display, magenta and green appear without explanation. Readers may infer that one structure is naturally pink and the other naturally green. They may assign danger to the brighter hue. They may think colour intensity equals abundance in a simple way. None of those inferences is licensed. Hue encodes channel. Brightness encodes detected intensity under chosen settings. Guidance on acquisition warns that display settings shape apparent structure [3]. Integrity guidance requires disclosure when processing affects interpretation [1][2]. Two words in the caption would repair this failure. False colour. Four more words would help further. Magenta, nuclei. Green, membrane. The invented channels are illustrative. Real captions should name real targets.\n\nColour access compounds the problem. If the channels had been red and green, many readers could not separate them. Magenta and green are safer, but safety is not disclosure. A reader who cannot distinguish hues needs labels, arrows or separate panels. Colocalization literature treats channel separation as an analytical act, not a decorative one [7]. Confocal reviews likewise describe merged images as constructions from separate signals [6]. A merged news image should be captioned as a construction. Otherwise the merge hides the very separation that makes the science interpretable.\n\nSensitivity checks show the conclusions do not depend on one particle. If the particle were 30 pixels, its true size would be 1.25 micrometres. Caption division on the phone would give about 0.31 micrometres. The fourfold underestimate remains. If the particle were 120 pixels, true size would be 5 micrometres. Caption division would give 1.25 micrometres. Again fourfold. Error factor equals caption magnification divided by effective magnification. Particle size cancels. Crop depth matters only as a threshold. A crop shallower than the bar position preserves the ruler. A deeper crop deletes it. There is no partial credit. The bar is present or absent.\n\nOverlay graphics create a second deletion route. News cards often add a headline band at the bottom. Social platforms add icons and captions over corners. A scale bar in the lower corner is exactly where overlays land. Even without cropping, the bar can be covered. The audit therefore recommends a protected margin. Place the bar away from edges. Or place it in a caption strip below the image that layout cannot crop. Better still, state the bar value in text. Scale bar, 10 micrometres. Then even a covered bar leaves a recoverable reference, provided the particle share of width is known. Text and bar together give redundancy.\n\nWhat should editors do on Monday morning? The protocol has five steps. First, ask whether colour was assigned. If yes, write false colour in the caption. Second, name each channel in plain words. Third, confirm a scale bar is visible in every crop, including phone cards. Fourth, delete magnification numbers unless display size is fixed and stated. Fifth, keep an uncropped original linked or archived. None of these steps costs money. Each takes under a minute. Together they convert a decorative image back into evidence.\n\nTeachers can use the same protocol as an exercise. Give students the image at two sizes. Ask them to estimate particle size from the caption. Then ask them to use the scale bar. The disagreement creates the lesson. Students discover that a number can be precise and wrong. They also discover that a humble bar is more trustworthy than a grand magnification claim. That discovery aligns with curricular goals for interpreting science communication [9]. It also builds a transferable habit. Ask for the ruler. Ask what the colours encode. Ask whether the number survives resizing.\n\nObjections deserve answers. One objection says readers do not measure images. True, many do not. But captions still shape imagined scale. A claim of 5000 times invites awe. Awe without a ruler can exaggerate importance. Another objection says scale bars clutter design. A small bar in a protected margin is minor clutter. It signals credibility. A third objection says false colour is standard, so disclosure is unnecessary. Standard among specialists is not standard among readers. News images address non specialists. Disclosure is for them.\n\nA fourth objection concerns beauty. Vivid colour attracts attention. The protocol does not ban vivid colour. It labels it. Attention and honesty can coexist. Indeed, a caption that explains colour can deepen interest. Readers learn that magenta marks nuclei. They look again with understanding. The image becomes a map rather than a poster. That is better communication, not weaker design.\n\nLimits remain. The construction assumes a clear particle and a correct original bar. Real images may have wrong calibration. Then the bar itself misleads. Calibration belongs to laboratory practice [4][5]. Editors cannot recalibrate a specimen. They can ask for pixel size and bar value. They can refuse images with neither bar nor calibration. That refusal is a quality gate. It is similar to refusing a graph without axis labels. The parallel is exact. A microscope image without scale is a graph without axes, dressed in colour.\n\nThe three hypotheses therefore stand. Resizing preserved relative size. Cropping deleted the ruler. The magnification label failed at every ordinary display, underestimating size on small screens and overestimating it on walls. False colour, undisclosed, invited natural colour readings throughout. The repair is caption discipline. State the code. Protect the ruler. Retire the stale number.\n\nConsider also the thumbnail. Search results and chat previews shrink images further. At thumbnail size the scale bar may become illegible even when present. The caption, however, remains readable in surrounding text. Readers then meet the magnification claim without any usable ruler. Platforms rarely warn about this asymmetry. Text scales gracefully. Image detail does not. A caption that depends on a tiny bar should therefore repeat the bar value in words. Scale bar, 10 micrometres. That sentence survives thumbnailing. It also survives screen readers, which cannot see the bar at all. Accessibility and accuracy point in the same direction here. Alt text should state false colour, channel meanings and scale. A reader who cannot see the image deserves the same three facts as a reader who can. That requirement is not extra polish. It is the audit applied to another sense."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A resized microscope image is not automatically a distorted one. Even resizing preserves the ratio between particle and scale bar. The failures in this audit came from three ordinary acts. A crop removed the scale bar. A caption omitted false colour. A magnification number travelled across displays where it was false. Each act looked harmless. Together they left readers with vivid colour, no ruler and a confident wrong number.\n\nThe arithmetic is simple enough for any newsroom or classroom. In the invented construction, a 60 pixel particle beside a 240 pixel, 10 micrometre bar measures 2.5 micrometres. That value survives column, textbook and worksheet displays. Caption division does not survive. On a phone it shrinks the particle fourfold. On a classroom wall it inflates the particle eightfold. The sign of the error depends on the screen. No fixed magnification label can be trusted across displays.\n\nThe conclusion is a protocol, not a complaint. Write false colour when hue was assigned. Name what each colour represents. Keep the scale bar visible in every crop, inside a protected margin. State the bar value in the caption text as backup. Delete magnification claims unless display size is fixed. Archive the uncropped original. These steps cost nothing. They take minutes. They restore the reader's ability to verify size and interpret colour.\n\nThis contribution extends image integrity guidance into everyday layout. Published standards already warn against misleading processing and undisclosed adjustment [1][2]. Microscopy guidance already stresses calibration, acquisition settings and channel separation [3][4][5][6][7]. The new framework joins those standards to the crop, the card and the caption. Its novelty is practical. It audits the last metre between file and reader, where scale bars are most often lost.\n\nFuture work could test reader behaviour with real audiences. It could measure how disclosure labels change size estimates and trust. It could audit textbook and news images at scale. Those studies would need real samples and ethics review. The present theoretical audit makes a narrower claim. When the ruler is cropped out and colour is undisclosed, error is available to every careful reader. Editors should not publish that trap. Keep the bar. Label the colour. Let the image remain evidence.\n\nThree habits summarise the whole argument. First, treat every scientific image as carrying units. If the units cannot be recovered, the image is not ready. Second, treat colour as a code until told otherwise. Assigned hue must be labelled as assigned. Third, distrust any number that depends on display size. Magnification without width is an unfinished sentence. Those habits protect readers in news, textbooks and social feeds alike. They also protect authors. A laboratory that calibrated carefully deserves a layout that preserves its calibration. A photographer who assigned colour thoughtfully deserves a caption that explains the assignment. Care upstream should not be undone by haste downstream. The final test is easy to apply. Shrink the image. Crop it as a phone would. Read only the caption. If size and colour still make sense, publish. If they do not, repair the caption before anyone else has to guess.\n\nThat discipline also honours the specimen itself. A particle only a few micrometres across deserves to be reported at its true size, in its assigned colours, with its ruler intact."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Rossner, M.; Yamada, K. M.",
+      "year": 2004,
+      "title": "What's in a Picture? The Temptation of Image Manipulation",
+      "source": "Journal of Cell Biology",
+      "database": "jcb",
+      "doi": "10.1083/jcb.200406019",
+      "url": "https://rupress.org/jcb/",
+      "source_site": "https://rupress.org/"
+    },
+    {
+      "authors": "Cromey, D. W.",
+      "year": 2010,
+      "title": "Avoiding Twisted Pixels: Ethical Guidelines for the Appropriate Use and Manipulation of Scientific Digital Images",
+      "source": "Science and Engineering Ethics, Springer Nature",
+      "database": "springer",
+      "doi": "10.1007/s11948-008-9111-y",
+      "url": "https://link.springer.com/",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "North, A. J.",
+      "year": 2006,
+      "title": "Seeing Is Believing? A Beginners' Guide to Practical Pitfalls in Image Acquisition",
+      "source": "Journal of Cell Biology",
+      "database": "jcb",
+      "doi": "10.1083/jcb.200601102",
+      "url": "https://rupress.org/jcb/",
+      "source_site": "https://rupress.org/"
+    },
+    {
+      "authors": "Waters, J. C.",
+      "year": 2009,
+      "title": "Accuracy and Precision in Quantitative Fluorescence Microscopy",
+      "source": "Journal of Cell Biology",
+      "database": "jcb",
+      "doi": "10.1083/jcb.200903097",
+      "url": "https://rupress.org/jcb/",
+      "source_site": "https://rupress.org/"
+    },
+    {
+      "authors": "Jost, A. P. T.; Waters, J. C.",
+      "year": 2019,
+      "title": "Designing a Rigorous Microscopy Experiment: Validating Methods and Avoiding Bias",
+      "source": "Journal of Cell Biology",
+      "database": "jcb",
+      "doi": "10.1083/jcb.201812141",
+      "url": "https://rupress.org/jcb/",
+      "source_site": "https://rupress.org/"
+    },
+    {
+      "authors": "Elliott, A. D.",
+      "year": 2020,
+      "title": "Confocal Microscopy: Principles and Modern Practices",
+      "source": "Current Protocols in Cytometry, Wiley",
+      "database": "wiley",
+      "doi": "10.1002/cpcy.68",
+      "url": "https://onlinelibrary.wiley.com/",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Bolte, S.; Cordelières, F. P.",
+      "year": 2006,
+      "title": "A Guided Tour into Subcellular Colocalization Analysis in Light Microscopy",
+      "source": "Journal of Microscopy, Wiley",
+      "database": "wiley",
+      "doi": "10.1111/j.1365-2818.2006.01706.x",
+      "url": "https://onlinelibrary.wiley.com/",
+      "source_site": "https://onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Bik, E. M.; Casadevall, A.; Fang, F. C.",
+      "year": 2016,
+      "title": "The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications",
+      "source": "mBio",
+      "database": "mbio",
+      "doi": "10.1128/mBio.00809-16",
+      "url": "https://journals.asm.org/",
+      "source_site": "https://journals.asm.org/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "source": "MEC",
+      "database": "mec",
+      "url": "https://www.gov.br/mec/",
+      "source_site": "https://www.gov.br/mec/"
+    }
+  ],
+  "equations": [
+    "Pixel size: 10 micrometres / 240 pixels = 0.0417 micrometres per pixel",
+    "Particle size: 60 pixels x 0.0417 = 2.5 micrometres",
+    "Resized column: 15 / 60 x 10 micrometres = 2.5 micrometres",
+    "Caption true display: 2.5 micrometres x 5000 = 12500 micrometres = 12.5 millimetres",
+    "Phone particle: about 3.1 millimetres; effective magnification 3100 / 2.5 = 1240 times",
+    "Phone caption estimate: 3100 micrometres / 5000 = 0.62 micrometres",
+    "Textbook estimate: 3000 micrometres / 5000 = 0.6 micrometres",
+    "Wall estimate: 100000 micrometres / 5000 = 20 micrometres"
+  ],
+  "tables": [
+    {
+      "caption": "Invented microscope image and caption before layout.",
+      "rows": [
+        [
+          "Item",
+          "Original value",
+          "Meaning"
+        ],
+        [
+          "Image size",
+          "2400 x 1800 pixels",
+          "Exported file"
+        ],
+        [
+          "Scale bar",
+          "240 pixels",
+          "10 micrometres"
+        ],
+        [
+          "Particle",
+          "60 pixels",
+          "2.5 micrometres"
+        ],
+        [
+          "Colour",
+          "Magenta and green",
+          "Assigned, not disclosed"
+        ],
+        [
+          "Caption",
+          "Magnified 5000 times",
+          "No false colour note"
+        ]
+      ],
+      "source": "Invented composite teaching construction stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Size estimates across displays in the invented construction.",
+      "rows": [
+        [
+          "Display",
+          "Particle shown",
+          "Bar present",
+          "Caption estimate",
+          "Bar estimate"
+        ],
+        [
+          "News column 600 px",
+          "15 pixels",
+          "Yes, 60 px",
+          "Not measurable",
+          "2.5 micrometres"
+        ],
+        [
+          "Phone card 70 mm",
+          "3.1 mm",
+          "No, cropped",
+          "0.62 micrometres",
+          "Unavailable"
+        ],
+        [
+          "Textbook 120 mm",
+          "3.0 mm",
+          "Yes",
+          "0.6 micrometres",
+          "2.5 micrometres"
+        ],
+        [
+          "Worksheet 60 mm",
+          "1.5 mm",
+          "Yes",
+          "0.3 micrometres",
+          "2.5 micrometres"
+        ],
+        [
+          "Classroom wall",
+          "100 mm",
+          "Yes",
+          "20 micrometres",
+          "2.5 micrometres"
+        ]
+      ],
+      "source": "Invented composite teaching construction stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Caption audit protocol for microscope images.",
+      "rows": [
+        [
+          "Check",
+          "Question",
+          "Repair"
+        ],
+        [
+          "Ruler",
+          "Is the scale bar visible in every crop?",
+          "Protected margin or repeat bar"
+        ],
+        [
+          "Colour",
+          "Was hue assigned by software?",
+          "Write false colour, name channels"
+        ],
+        [
+          "Number",
+          "Does magnification match this display?",
+          "Delete label or state display size"
+        ],
+        [
+          "Archive",
+          "Is the uncropped original kept?",
+          "Link or archive original file"
+        ]
+      ],
+      "source": "Protocol proposed in the text from cited image integrity guidance."
+    }
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, calculations, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the microscope image, news layout, caption and counts are invented composite teaching constructions declared as such in the text, and no real laboratory, institution or newsroom was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  }
+}
