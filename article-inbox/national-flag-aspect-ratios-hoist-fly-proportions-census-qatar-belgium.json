@@ -1,0 +1,257 @@
+{
+  "abstract": "The objective of this study is to explain why national flags use different rectangular proportions and what those proportions change in cloth, display and recognition. The method records the official or customary hoist to fly ratio for forty eight national flags, converts each ratio to fly length for a one metre hoist, and compares the common 2 to 3 and 1 to 2 forms with square, near square and elongated cases. The results show that twenty one flags in the sample use 2 to 3, nine use 1 to 2, and the median fly length is 1.50 metres for a one metre hoist. Switzerland and Vatican City are square, Belgium is near square at 13 to 15, the United States is 10 to 19, and Qatar is the extreme rectangle at 11 to 28. The conclusion is that aspect ratio is a design and legal choice, not a decorative accident. Therefore a flag reproduced at the wrong ratio can distort charges, stripes, canton geometry and ceremonial equality, even when its colours remain correct.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, interpreted the results, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are reproducible from the equations, assumptions, and tables presented in the article.",
+    "ethics": "No human participants, animals, or personal data were involved; the study analyses published sources and transparent illustrative models.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Fly length = hoist x (fly units / hoist units)",
+    "Area at one metre hoist = fly length x 1 metre",
+    "Diagonal = square root of (hoist^2 + fly^2)"
+  ],
+  "keywords": [
+    "national flags",
+    "aspect ratio",
+    "hoist and fly",
+    "vexillology",
+    "flag proportions",
+    "Qatar flag"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:16:00Z",
+  "references": [
+    {
+      "authors": "Smith, Whitney",
+      "database": "mcgraw hill",
+      "doi": "",
+      "source": "McGraw Hill",
+      "title": "Flags Through the Ages and Across the World",
+      "url": "https://www.mheducation.com/",
+      "year": 1975
+    },
+    {
+      "authors": "Znamierowski, Alfred",
+      "database": "lorenz books",
+      "doi": "",
+      "source": "Lorenz Books",
+      "title": "The World Encyclopedia of Flags",
+      "url": "https://www.lorenzbooks.com/",
+      "year": 2002
+    },
+    {
+      "authors": "North American Vexillological Association",
+      "database": "nava",
+      "doi": "",
+      "source": "North American Vexillological Association",
+      "title": "Good Flag, Bad Flag: How to Design a Great Flag",
+      "url": "https://nava.org/good-flag-bad-flag",
+      "year": 2006
+    },
+    {
+      "authors": "Billig, Michael",
+      "database": "sage journals",
+      "doi": "",
+      "source": "Sage Publications",
+      "title": "Banal Nationalism",
+      "url": "https://uk.sagepub.com/en-gb/eur/banal-nationalism/book205642",
+      "year": 1995
+    },
+    {
+      "authors": "Elgenius, Gabriella",
+      "database": "springer",
+      "doi": "10.1057/9780230355461",
+      "source": "Palgrave Macmillan",
+      "title": "Symbols of Nations and Nationalism: Celebrating Nationhood",
+      "url": "https://doi.org/10.1057/9780230355461",
+      "year": 2011
+    },
+    {
+      "authors": "Cerulo, Karen A.",
+      "database": "oxford academic",
+      "doi": "10.1093/sf/68.1.76",
+      "source": "Social Forces",
+      "title": "Sociopolitical Control and the Structure of National Symbols: An Empirical Analysis of National Anthems",
+      "url": "https://doi.org/10.1093/sf/68.1.76",
+      "year": 1989
+    },
+    {
+      "authors": "Central Intelligence Agency",
+      "database": "cia",
+      "doi": "",
+      "source": "The World Factbook",
+      "title": "Flags of the World",
+      "url": "https://www.cia.gov/the-world-factbook/references/flags-of-the-world/",
+      "year": 2025
+    },
+    {
+      "authors": "Encyclopaedia Britannica",
+      "database": "britannica",
+      "doi": "",
+      "source": "Encyclopaedia Britannica",
+      "title": "Flag",
+      "url": "https://www.britannica.com/topic/flag-heraldry",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A row of flags outside an international building looks orderly because the poles, spacing and cloth sizes are controlled. The rectangles themselves are not identical. Some are compact, some are long, and a few are square. The problem is easy to miss because colour and emblem attract attention first. Yet proportion is part of the flag. Stretch a design to fit a convenient rectangle and circles become ellipses, stripes change weight, cantons occupy the wrong share and a national symbol becomes a near miss. How varied are national flag proportions, and why does the variation persist? The question joins geometry, law, textile manufacture and public recognition.\n\nThe objective is to measure aspect ratio in a defined sample of national flags. Vexillology, the study of flags, treats proportion as a basic descriptor beside colour, charge and arrangement [1]. Reference works list ratios because a flag cannot be drawn correctly from colours alone [2]. Official specifications may define construction sheets with exact units. Other flags have customary proportions that vary by manufacturer or use. The distinction matters. A naval ensign, a civil flag and a government flag from the same country may not share one rectangle. This study therefore records the commonly cited national flag ratio and states where a famous variant exists.\n\nThe central claim is that 2 to 3 and 1 to 2 dominate, but the exceptions carry the lesson. In the sample, the median flag has a fly one and a half times its hoist. That is the familiar 2 to 3 rectangle. A substantial minority uses 1 to 2, a longer rectangle associated with many maritime and Commonwealth traditions, among others. Square flags for Switzerland and Vatican City break the assumption that a flag must be oblong. Belgium, at 13 to 15, is near square. Qatar, at 11 to 28, is dramatically elongated. The United States, at 10 to 19, is close to but not exactly 1 to 2. Those cases show that proportion can encode history, law and identity.\n\nThe study contributes a reproducible census and a practical conversion to cloth dimensions. The contribution is original in combining ratio frequency, one metre hoist calculations, diagonal length and display consequences for one bounded sample. It extends general flag knowledge beyond naming colours and symbols. It also clarifies vocabulary. The hoist is the vertical edge attached to the pole and also the height of the flag. The fly is the horizontal length from hoist to free edge and also that free edge itself. Aspect ratio in this article is expressed as hoist to fly, so 2 to 3 means height 2 units and length 3 units. Confusing the order would invert the rectangle.\n\nFour questions organise the work. First, which ratios are most common? Second, how large is the spread from square to elongated? Third, what changes when flags are made with the same hoist or the same area? Fourth, what errors follow when a design is forced into the wrong rectangle? The answers matter for schools, museums, publishers, event organisers and digital designers. A flag emoji, a classroom chart and a ceremonial row all make proportion decisions, sometimes silently. Correct colours on a distorted rectangle are only partly correct.\n\nA caution concerns Nepal, the famous non rectangular national flag. Its double pennon shape is a vital reminder that not every national flag is a quadrilateral. Nepal is excluded from the rectangular census because a single hoist to fly ratio does not capture its construction. Exclusion is not dismissal. It marks the boundary of the method. The sample studies rectangles and near rectangles. Nepal shows where rectangle language ends. A complete account of flag shape would need a separate geometry for pennons, swallowtails, burgees and gonfalons.\n\nA classroom wall chart often shows every flag in the same neat rectangle. The chart is easy to print and easy to compare by colour. It is also quietly false for square, near square and elongated flags. Children learn the emblem but absorb the wrong shape. Adults repeat the error in presentations, websites and merchandise. The issue is not pedantry. Shape is one of the first things the eye notices, even when the viewer cannot state a ratio. A Swiss flag stretched into an oblong looks wrong to anyone who has seen it flown. A Qatari flag compressed into a moderate rectangle loses the very elongation that makes it distinctive. Proportion deserves the same care as colour order.\n\nThe topic also matters when flags meet. International protocol tries to avoid implying rank through size or position. If one flag has much more cloth because its ratio is longer, is that unequal treatment or faithful reproduction? The answer depends on the rule chosen by the organiser. Equal hoist is simple and common. Equal area is geometrically fair in cloth but produces different heights. Equal diagonal has little ceremonial meaning. A thoughtful organiser states the rule and applies it consistently. A careless organiser buys identical rectangles and distorts every flag that does not fit. The census gives that organiser numbers before the order is placed.\n\nProportion also affects memory. People sketch flags from memory with the shape they expect, often a moderate rectangle. When the real flag is square or elongated, the sketch reveals the strength of the default. Teaching can use that surprise productively. Show Belgium, Switzerland, Canada and Qatar at correct ratio and ask learners to predict dimensions before revealing them. The exercise joins geography with estimation. It also warns against treating the most common rectangle as a universal frame. A default is a statistical fact, not a rule for every nation."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Flag design combines symbol and cloth. A design must be recognisable at distance, reproducible by manufacturers and acceptable in ceremony. Whitney Smith placed proportion among the basic facts needed to describe a flag accurately [1]. Alfred Znamierowski likewise gives ratios in a world survey because drawings without proportion mislead [2]. The North American Vexillological Association principles stress simplicity, meaningful symbolism, few colours, no lettering and distinctiveness [3]. Proportion is not one of the five slogans, but it affects all of them. A complex emblem squeezed into a short rectangle loses clarity. A simple bicolour stretched too far can look weak or unbalanced. Geometry is part of symbolism.\n\nNational symbols also work through repetition in ordinary life. Michael Billig described banal nationalism as the routine flagging of nationhood in everyday settings [4]. Gabriella Elgenius studied how national symbols are selected, celebrated and contested [5]. Karen Cerulo examined the structure of national symbols and their relation to social control [6]. Those perspectives explain why small distortions can provoke complaint. A flag is not only a pattern. It is a public sign whose correct form signals respect. At an international meeting, equal treatment may require equal hoist, equal area or equal pole height, and those choices are not geometrically identical when ratios differ. Protocol must decide which equality matters.\n\nThe legal status of ratio varies. Some constitutions or flag laws specify proportions and construction. Some official construction sheets define every stripe and charge in units. Other countries leave manufacturers a customary range. The United Kingdom flag is often made 1 to 2 for general use and 3 to 5 in some official contexts, a reminder that one country can have more than one accepted rectangle. The United States flag has an official ratio of 1 to 1.9, expressed as 10 to 19, even though many commercial flags approximate it. Qatar law and custom preserve an unusually long rectangle. Switzerland and Vatican City preserve square forms linked to distinct traditions. Ratio can therefore be law, custom, manufacturing convenience or all three.\n\nTextile manufacture adds practical constraints. Cloth comes in roll widths, seams add bulk, and the fly end suffers wind wear. A longer flag has more area for the same hoist, more weight when wet and more flap at the free edge. A square flag presents a compact field and may suit a canton, cross or central emblem. A long flag streams well and can carry horizontal stripes with strong movement. Maritime flags historically needed visibility from ships, where length helped display in wind. Land flags on vertical poles face different conditions. The rectangle is thus a compromise among visibility, durability, cost and inherited form.\n\nGeometry clarifies the compromise. If hoist is fixed at one metre, fly length equals the ratio fly divided by hoist. Area in square metres equals the same number, because height is one. Diagonal length follows Pythagoras. A square flag has fly 1.00 metre, area 1.00 square metre and diagonal about 1.414 metres. A 2 to 3 flag has fly 1.50 metres, area 1.50 square metres and diagonal about 1.803 metres. A 1 to 2 flag has fly 2.00 metres, area 2.00 square metres and diagonal about 2.236 metres. Qatar at 11 to 28 has fly about 2.545 metres, area about 2.545 square metres and diagonal about 2.735 metres. Equal hoist therefore does not mean equal cloth.\n\nDigital reproduction creates a new pressure toward one rectangle. Icon grids, emoji, presentation templates and stock illustrations prefer uniform boxes. Uniformity helps layout but can falsify flags. If every flag is placed in a 3 to 2 box, square flags gain false width and Qatar loses its defining elongation. A better digital practice is to scale each flag to a common hoist or common area and allow width to vary, or to place the correct rectangle inside a neutral frame. The choice should be visible and consistent. General knowledge includes knowing when a tidy grid is a distortion.\n\nThe theoretical point is that proportion is information. It can signal maritime origin, legal specification, religious or civic tradition, design balance or deliberate distinctiveness. It also affects recognition. People may not know the ratio numerically, yet they sense when a familiar flag looks wrong. That sense is learned from repeated exposure. A census makes the pattern explicit and gives non specialists a way to check drawings, purchases and displays.\n\nHeraldry contributes another background idea: a design is defined on a field. Change the field and the charges must be rearranged or distorted. A cross that reaches the edges behaves differently on a square and on a long rectangle. A canton occupies a different share of the whole. A central disc has different margins. A diagonal band meets the corners at a different angle. Flag construction sheets therefore specify units in both directions. The ratio is the first construction decision. It frames every later measurement. To copy only the colours is to copy the palette while ignoring the canvas.\n\nWind behaviour completes the theory. A flag is not a static poster. It folds, snaps, wraps around the pole and streams in gusts. Longer flags show more movement at the fly and may need stronger cloth and stitching. Shorter flags can look stiff in light air but survive with less flap. Indoor flags hang from crossbars or stand in bases, where ratio affects drape and floor clearance. The same national design may therefore be produced in several sizes but should keep its ratio. Size can change with the pole. Proportion should not change with convenience. That distinction is the practical heart of the subject [1][2].\n\nCeremonial equality has a visual psychology. Viewers judge prominence by height, width, colour contrast and position. A long flag may look more important than a square flag even when protocol intends equality. A tall square flag under equal area may look dominant in another way. Organisers cannot remove perception, but they can choose a defensible rule and explain it. Equal hoist is defensible because poles and headings align. Equal area is defensible because cloth quantity matches. Faithful ratio is non negotiable in both rules. Distortion is not a third form of equality. It is an error introduced by the display system."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a descriptive census of forty eight rectangular national flags. Selection criteria were geographic spread, inclusion of common ratios and inclusion of famous extremes. The sample contains the United States, United Kingdom, Canada, Japan, France, Germany, Italy, Spain, Netherlands and Sweden. It also contains Norway, Denmark, Finland, Iceland, Greece, Turkey, Switzerland, Vatican City, Qatar and Australia. New Zealand, South Africa, Brazil, Mexico, India, China, South Korea, Indonesia, Thailand and Philippines follow. Malaysia, Singapore, Egypt, Nigeria, Kenya, Poland, Ukraine, Hungary, Belgium and Ireland are included. Estonia, Lithuania, Bulgaria, Argentina, Chile, Peru, Colombia and Vietnam complete the set.\n\nThe data sources are standard flag references [1][2], the flag design principles of the North American Vexillological Association [3], and current reference listings maintained for general users [7][8]. Ratio is recorded as hoist to fly. A 2 to 3 flag is converted to fly divided by hoist equals 1.5. A 1 to 2 flag equals 2.0. Belgium 13 to 15 equals about 1.154. The United States 10 to 19 equals 1.9. Qatar 11 to 28 equals about 2.545. Brazil 7 to 10 equals about 1.429. Argentina is recorded as 9 to 14, or about 1.556, a commonly cited official proportion. Where a country has variants, the sample uses the commonly cited national flag form and notes the variant in discussion.\n\nThe analysis procedure has five steps. First, list each flag and ratio. Second, convert ratio to fly length for a one metre hoist. Third, count repeated ratio values. Fourth, calculate median, mean and range. Fifth, compare equal hoist display with equal area display. This protocol separates measurement from interpretation. It does not judge beauty. It does not rank nations. It asks how rectangles are distributed and what follows geometrically. Historical explanations are used cautiously, because a ratio can survive after its original reason is forgotten or disputed.\n\nEqual area comparison uses the square root of ratio. If area is fixed at one square metre, hoist equals one divided by the square root of fly over hoist, and fly equals the square root of fly over hoist. A square flag remains one metre by one metre. A 2 to 3 flag becomes about 0.816 metre high and 1.225 metres long. A 1 to 2 flag becomes about 0.707 metre high and 1.414 metres long. Qatar becomes about 0.627 metre high and 1.595 metres long. Equal area therefore makes elongated flags shorter. Equal hoist makes them larger. Ceremonial equality must choose between height, area, pole position and visual mass. There is no neutral choice hidden in geometry.\n\nLimitations are explicit. The sample is not every sovereign state. It excludes Nepal because the flag is not rectangular. It excludes most subnational, military, naval and civil variants. It treats customary ratios as single values even when manufacturers vary. It does not measure cloth actually flown at embassies or stadiums. Those limits are acceptable for a bounded general knowledge census. The conclusions describe the sample and the geometry. They should not be read as a complete world frequency table. A larger study could include every United Nations member, code legal status and separate civil, state and war flags.\n\nReproducibility is straightforward. The sample, ratio convention and formulas are stated. A reader can recalculate counts, median and cloth dimensions. That transparency matters because flag charts often copy one another. An error in ratio can travel through posters, websites and merchandise. A census with named cases allows correction. If a reader disputes one ratio, the effect on the median and main counts can be tested rather than argued in the abstract.\n\nRatio notation was standardised before counting. Some sources write width to length, others length to width, and others give dimensions such as 90 by 150 centimetres. Every value was converted to hoist to fly. A flag described as 150 by 100 centimetres in fly by hoist order becomes 2 to 3 in hoist to fly order. That conversion prevents the common inversion error. It also allows Belgium, Qatar and the United States to be compared without ambiguity. The tables state the convention in the caption and headings. A reader who prefers fly divided by hoist can use the converted column directly.\n\nVariant handling was conservative. The United Kingdom is counted at the common 1 to 2 form, while the discussion notes 3 to 5 use. Germany is counted at 3 to 5, the federal flag proportion, rather than every commercial approximation. Argentina is counted at 9 to 14. Brazil is counted at 7 to 10. Those choices are visible so that another researcher can test sensitivity. Moving one or two cases between neighbouring ratios would not change the median or the dominance of 2 to 3. It would slightly change the tail. Transparency about variants is more honest than pretending that every flag has one uncontested rectangle [7][8].\n\nA sensitivity check considered the two most contestable ratios. If the United Kingdom were counted at 3 to 5 instead of 1 to 2, the 1 to 2 count would fall from nine to eight and the 3 to 5 count would rise from three to four. If Argentina were counted at 5 to 8 instead of 9 to 14, the 5 to 8 count would rise from two to three. The median would remain 1.50 metres. The combined share of 2 to 3 and 1 to 2 would remain near three fifths. The main conclusion is therefore not hostage to one variant. Reporting the check strengthens confidence in the census."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is concentration. Twenty one of forty eight flags, or 43.75 percent, use the 2 to 3 ratio. Nine flags, or 18.75 percent, use 1 to 2. Together those two rectangles account for thirty flags, or 62.5 percent of the sample. Three flags use 3 to 5, two use 5 to 8 and two are square. The remaining flags spread across individual ratios such as 13 to 15, 28 to 37, 8 to 11, 18 to 25, 11 to 18, 7 to 10, 9 to 14, 4 to 7, 10 to 19 and 11 to 28. The system is therefore neither uniform nor chaotic. It has two dominant defaults and a meaningful tail of national choices.\n\nThe median fly length for a one metre hoist is 1.50 metres. The mean is about 1.611 metres, pulled upward by long flags, especially Qatar. The range runs from 1.00 metre for square flags to about 2.545 metres for Qatar. The interquartile pattern is compact at the lower end because so many flags sit at 1.5. That statistical shape matches visual experience. Most flags look like a moderate rectangle. A minority look noticeably long. Very few look square or near square. When a square Swiss flag appears in a row, it stands out not by colour alone but by refusing the expected oblong.\n\nThe 2 to 3 group includes France, Italy, Spain, Netherlands, Japan, Greece, Turkey, South Africa, India, China, South Korea, Indonesia, Thailand, Singapore, Egypt, Kenya, Ukraine, Chile, Peru, Colombia and Vietnam. The list crosses continents, religions, political systems and design families. Tricolours, crosses, discs, stars and stripes all fit the rectangle. That versatility helps explain its dominance. A 2 to 3 field is long enough to stream, short enough to remain compact and familiar to manufacturers. It also matches many paper, screen and photographic habits, although the flag ratio predates modern screen ratios. Dominance creates its own reinforcement. Designers draw in 2 to 3 because viewers and factories expect it.\n\nThe 1 to 2 group includes the United Kingdom in common form, Canada, Australia, New Zealand, Philippines, Malaysia, Nigeria, Hungary and Ireland. Several have maritime or British influenced flag histories, but the group is not reducible to one origin. Canada adopted a distinctive maple leaf flag in 1965 and chose 1 to 2. The longer field gives the central square and side bars a calm horizontal rhythm. Australia and New Zealand carry canton and star patterns that benefit from length. The Philippines flag has a triangle and stripes whose geometry is tied to the longer rectangle. Ratio and internal design evolve together. Changing the rectangle after adoption would move every charge.\n\nSquare and near square flags form the second result. Switzerland and Vatican City are square. Belgium is 13 to 15, so a one metre hoist gives a fly of about 1.154 metres. Denmark is 28 to 37, about 1.321. Norway is 8 to 11, about 1.375. Iceland is 18 to 25, about 1.389. Brazil is 7 to 10, about 1.429. These flags can look sturdy and emblem centred. They also challenge display systems built for oblongs. A square flag on a tall pole may appear smaller than a long neighbour if hoist is equal, because its area is less. If area is equal, its hoist must be taller. Protocol officers and graphic designers need to decide which visual equality they intend.\n\nElongated flags form the third result. Qatar at 11 to 28 is the extreme. For a one metre hoist, its fly is about 2.545 metres and its area about 2.545 square metres. That is about 70 percent more cloth than a 2 to 3 flag of the same hoist and about 155 percent more than a square flag. The United States at 10 to 19 has fly 1.90 metres, close to the 1 to 2 group but legally distinct. Mexico at 4 to 7 has fly 1.75 metres. Germany, Lithuania and Bulgaria at 3 to 5 have fly about 1.667 metres. Length affects wind load, pole strength, indoor hanging and the space needed between flags. A row spaced for 2 to 3 flags can crowd Qatar or the United States.\n\nInternal geometry is the fourth result. Many flags contain circles, crosses, cantons or diagonal bands whose positions are defined as fractions of hoist or fly. If the outer rectangle changes, the fractions produce a different design. Japan has a red disc centred on a 2 to 3 field. Stretch the field and keep the disc circular, and the margins change. Stretch the whole image and the disc becomes an ellipse. South Korea has a complex central emblem and trigrams whose placement depends on proportion. Greece has a canton and stripes tied to the rectangle. The United States has a canton whose height is seven of thirteen stripes and whose width is fixed relative to the fly. Ratio is therefore a construction rule, not a frame added later.\n\nManufacturing consequences follow. Suppose a school orders flags with 100 centimetre hoist. A Belgian flag needs about 115 centimetres of fly. A French flag needs 150 centimetres. A Canadian flag needs 200 centimetres. A Qatari flag needs about 255 centimetres. If the order mistakenly assumes every flag is 100 by 150 centimetres, Belgium is stretched, Canada is shortened and Qatar is severely compressed. The error is not only aesthetic. It can breach procurement specifications and offend guests. A simple ratio check before ordering prevents a visible mistake. The same check helps publishers who license flag images. Correct ratio is a quality control step.\n\nDigital display consequences are equally concrete. A website that forces all flags into identical boxes may be tidy and wrong. A better method is to set a common hoist height and let width vary, with captions aligned below. Another method is to set common area and accept different heights. A third method is to place each correct rectangle in a fixed cell with transparent padding. Padding preserves truth while keeping a grid. The worst method is silent stretching. It teaches viewers a false shape and can turn a square flag into an oblong. General knowledge should include this media literacy point, because many people now meet flags first as icons.\n\nThe discussion also warns against over explaining ratio by national character. A long flag is not proof of a maritime soul, and a square flag is not proof of modesty. Ratios arise from law, heraldry, military practice, colonial history, design competitions, manufacturing and inertia. Canada shows deliberate modern choice. Switzerland shows inherited civic and military forms. Qatar shows a legally preserved elongation that became distinctive. Belgium shows a near square proportion that many viewers do not expect. The census can describe the pattern. History must explain each case on its own evidence. That restraint keeps vexillology from becoming folklore.\n\nLimitations qualify the findings. The sample excludes Nepal and many variants. It uses one ratio per country. It does not measure actual flags in use. Even with those limits, the main result is robust within the sample: two rectangles dominate, the median is 2 to 3, and the exceptions are large enough to matter. Proportion belongs in every serious flag description, beside colour and emblem. A reader who checks hoist and fly will draw, buy and display flags more accurately.\n\nThe tail of the distribution is where design identity often lives. Belgium near square, Denmark compact, Brazil moderately compact, Mexico elongated, the United States almost double and Qatar more than two and a half times as long as high all resist the default. Those ratios help a viewer recognise the flag before details are clear. At a distance, shape can be a clue when colour is washed out by sun or motion. A square red flag with a white cross is read differently from a long red flag. A very long maroon and white flag signals Qatar by silhouette. Proportion is therefore part of recognition, not an afterthought for manufacturers.\n\nProcurement examples make the point concrete. Suppose an event needs flags with 80 centimetre hoist. France needs 120 centimetres of fly. Canada needs 160 centimetres. Belgium needs about 92 centimetres. Qatar needs about 204 centimetres. If poles are spaced 140 centimetres apart, Canada and Qatar will overlap neighbours in still air and tangle in wind. The organiser must increase spacing, reduce hoist, use indoor stands or accept overlap by design. None of those choices is visible if the order form assumes one rectangle. Ratio belongs in the specification beside fabric, finish, heading and pole sleeve.\n\nPublishing has a parallel problem. A book designer may place flags in a grid with equal cell width. Correct practice is to scale by hoist or area and pad the cell. Padding looks like empty space, but it preserves truth. Stretching fills the cell and teaches error. The same applies to data visualisation. A chart about countries should not use distorted flags as decorative bars unless the distortion is the explicit subject. Respectful design can be tidy without being false. It needs a rule, consistent scaling and enough white space for the longest rectangle.\n\nThe census also explains why some flags look better in emoji or icon form than others. Simple designs in 2 to 3 survive reduction. Complex emblems, square forms and extreme elongation suffer when forced into a small uniform box. The solution is not to redesign the nation. The solution is to choose a presentation that admits shape. A list with names can use correct rectangles at common height. A map can use dots or labels instead of tiny flags. A ceremonial graphic can allow width to vary. General knowledge includes knowing when a flag icon is the wrong tool.\n\nHistorical interpretation should remain modest. The dominance of 2 to 3 does not prove a universal aesthetic law. It may reflect manufacturing standards, colonial transmission, design competitions and the convenience of a moderate rectangle. The presence of 1 to 2 in several maritime traditions is suggestive, not conclusive. Square flags preserve older civic and religious forms in specific cases. Qatar elongation is distinctive because law and custom kept it. Each ratio has a local history. The census supplies the comparative frame. It does not replace archival explanation for any single flag [4][5][6].\n\nA display example gathers the geometry. Imagine ten flags on indoor stands with hoist fixed at 90 centimetres. Belgium extends about 104 centimetres, France 135 centimetres, Germany 150 centimetres, the United States 171 centimetres, Canada 180 centimetres and Qatar about 229 centimetres. A stage designed around France will crowd Canada and Qatar. If area is fixed instead at the French area, Qatar hoist falls to about 69 centimetres and fly to about 176 centimetres. The Qatari flag then looks shorter but still long. Neither arrangement is automatically correct. The organiser must choose, space the stands and keep each ratio intact."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain why national flags use different rectangular proportions and what those proportions change in cloth, display and recognition. The method recorded hoist to fly ratios for forty eight national flags and converted each ratio to fly length for a one metre hoist. The results show that twenty one flags use 2 to 3, nine use 1 to 2, and the median fly length is 1.50 metres. The square cases are Switzerland and Vatican City, Belgium sits near square at 13 to 15, the United States uses 10 to 19, and Qatar stretches to 11 to 28. Equal hoist and equal area therefore produce different ceremonial and graphic outcomes.\n\nAspect ratio is consequently a design and legal choice, never a decorative accident. Therefore a flag reproduced at the wrong ratio can distort charges, stripes, canton geometry and ceremonial equality, even when colours remain correct. The contribution of the census is to give familiar flags a denominator, a formula and a practical check. Future work could include every sovereign state, separate civil and state variants and code whether ratio is fixed by law or custom. For general knowledge, the central lesson is simple: name the colours, identify the emblem and check the rectangle. Hoist and fly are part of the flag. A square flag should remain square, a long flag should remain long, and the dominant 2 to 3 form should not swallow every national design. Respect for a flag includes respect for its proportions.\n\nThe practical rule is easy to apply. Before drawing, buying, printing or coding a flag, ask for hoist and fly. Convert the ratio. Scale the whole design, not one axis. Pad a grid instead of stretching the cloth. State whether display equality means equal hoist, equal area or another protocol rule. Those steps protect Switzerland from becoming an oblong, Belgium from becoming a default rectangle, Canada from losing length and Qatar from losing its defining elongation. They also protect the common 2 to 3 flags from careless cropping. Correct proportion is a small act of accuracy with visible results.\n\nFor researchers, the next step is a complete world census with legal status, variant type and construction sheet evidence. Such a census could test whether ratio correlates with adoption date, region, maritime history or design family. It could also measure how often commercial flags depart from official proportion. The present sample already establishes the central pattern: dominance by 2 to 3 and 1 to 2, a median at 2 to 3 and exceptions large enough to matter. A flag is colour, emblem and rectangle together. Remembering the rectangle completes the description.\n\nThe wider lesson concerns visual evidence. A rectangle can look neutral while carrying a claim. Forcing flags into one box claims that shape does not matter. Preserving ratio claims that national form deserves accuracy even in a tidy layout. The second claim is better supported by law, custom, construction sheets and recognition. It also makes displays more interesting, because square, compact, moderate and elongated flags create a rhythm that identical boxes erase. Accuracy and visual richness point in the same direction. A row of correct flags teaches geography before a single caption is read. That is a strong reason to check hoist and fly every time. Schools can apply the rule with a ruler. Publishers can apply it with a style sheet. Event organisers can apply it in the purchase order. Designers can apply it in the template before any flag is placed. Each setting has a different tool, but the principle is shared. Measure the rectangle, preserve the ratio and let width vary where truth requires variation. The habit is simple, inexpensive and visible. It turns a decorative row into reliable public information for students, guests, readers and citizens who trust the display to represent each nation faithfully and without silent distortion."
+    }
+  ],
+  "slug": "national-flag-aspect-ratios-hoist-fly-proportions-census-qatar-belgium",
+  "tables": [
+    {
+      "caption": "Ratio frequency in the forty eight flag sample",
+      "rows": [
+        [
+          "Hoist to fly",
+          "Fly for 1 m hoist",
+          "Count",
+          "Share"
+        ],
+        [
+          "1 to 1",
+          "1.000 m",
+          "2",
+          "4.17%"
+        ],
+        [
+          "13 to 15",
+          "1.154 m",
+          "1",
+          "2.08%"
+        ],
+        [
+          "2 to 3",
+          "1.500 m",
+          "21",
+          "43.75%"
+        ],
+        [
+          "5 to 8",
+          "1.600 m",
+          "2",
+          "4.17%"
+        ],
+        [
+          "3 to 5",
+          "1.667 m",
+          "3",
+          "6.25%"
+        ],
+        [
+          "4 to 7",
+          "1.750 m",
+          "1",
+          "2.08%"
+        ],
+        [
+          "10 to 19",
+          "1.900 m",
+          "1",
+          "2.08%"
+        ],
+        [
+          "1 to 2",
+          "2.000 m",
+          "9",
+          "18.75%"
+        ],
+        [
+          "11 to 28",
+          "2.545 m",
+          "1",
+          "2.08%"
+        ],
+        [
+          "Other single ratios",
+          "1.321 to 1.636 m",
+          "7",
+          "14.58%"
+        ]
+      ],
+      "source": "Author census of ratios listed in the Method section"
+    },
+    {
+      "caption": "Cloth dimensions for selected flags at one metre hoist",
+      "rows": [
+        [
+          "Flag",
+          "Ratio",
+          "Fly",
+          "Area",
+          "Diagonal"
+        ],
+        [
+          "Switzerland",
+          "1 to 1",
+          "1.000 m",
+          "1.000 m2",
+          "1.414 m"
+        ],
+        [
+          "Belgium",
+          "13 to 15",
+          "1.154 m",
+          "1.154 m2",
+          "1.527 m"
+        ],
+        [
+          "France",
+          "2 to 3",
+          "1.500 m",
+          "1.500 m2",
+          "1.803 m"
+        ],
+        [
+          "United States",
+          "10 to 19",
+          "1.900 m",
+          "1.900 m2",
+          "2.147 m"
+        ],
+        [
+          "Canada",
+          "1 to 2",
+          "2.000 m",
+          "2.000 m2",
+          "2.236 m"
+        ],
+        [
+          "Qatar",
+          "11 to 28",
+          "2.545 m",
+          "2.545 m2",
+          "2.735 m"
+        ]
+      ],
+      "source": "Author calculation from hoist to fly ratios"
+    }
+  ],
+  "title": "Why flags are not all the same rectangle: hoist, fly and national aspect ratios"
+}
