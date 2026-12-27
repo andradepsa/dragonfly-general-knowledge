@@ -1,0 +1,265 @@
+{
+  "abstract": "This study aims to measure world electric plug compatibility as a layered system rather than a map of fifteen letters. The method is a directed census of IEC plug types A to O, coding pin geometry, earthing, representative current rating, nominal voltage band and frequency band for each family. Intended plug to socket fits were counted in a fifteen by fifteen matrix, excluding forced insertions and unofficial universal sockets. Results show only 24 intended fits among 225 directed combinations, or 10.7 percent. Fifteen fits are same letter cases, one is type A entering type B, and eight come from the two pin Europlug entering round pin sockets. Voltage forms low and high bands, and moving a 120 volt resistive load to 230 volts multiplies attempted power by 3.67. Frequency, current rating and earthing add further failure layers. Therefore, the contribution is a reproducible compatibility frame showing where passive adapters help, where they merely fit, and where they can mislead users.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, interpreted the results, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are reproducible from the equations, assumptions, and tables presented in the article.",
+    "ethics": "No human participants, animals, or personal data were involved; the study analyses published sources and transparent illustrative models.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Compatible directed fits = 15 same-letter fits + 1 type A to B fit + 8 Europlug cross fits = 24 of 225 combinations (10.7 percent)",
+    "Resistive power ratio P2/P1 = (V2/V1)^2, so a 120 V heater on 230 V attempts (230/120)^2 = 3.67 times rated power"
+  ],
+  "keywords": [
+    "electric plugs",
+    "IEC types A to O",
+    "voltage",
+    "frequency",
+    "compatibility census",
+    "earthing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T23:44:00Z",
+  "references": [
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "doi": "",
+      "source": "International Electrotechnical Commission",
+      "title": "World Plugs",
+      "url": "https://www.iec.ch/world-plugs",
+      "year": 2024
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "doi": "",
+      "source": "International Electrotechnical Commission",
+      "title": "IEC 60038: IEC standard voltages",
+      "url": "https://webstore.iec.ch/en/publication/1649",
+      "year": 2009
+    },
+    {
+      "authors": "Hughes, Thomas P.",
+      "database": "project muse",
+      "doi": "",
+      "source": "Johns Hopkins University Press",
+      "title": "Networks of Power: Electrification in Western Society, 1880-1930",
+      "url": "https://muse.jhu.edu/book/3375",
+      "year": 1983
+    },
+    {
+      "authors": "Nye, David E.",
+      "database": "jstor",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Electrifying America: Social Meanings of a New Technology",
+      "url": "https://www.jstor.org/stable/j.ctt5hhjfr",
+      "year": 1990
+    },
+    {
+      "authors": "Hirsh, Richard F.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Technology and Transformation in the American Electric Utility Industry",
+      "url": "https://www.cambridge.org/core/books/technology-and-transformation-in-the-american-electric-utility-industry/",
+      "year": 1989
+    },
+    {
+      "authors": "Smil, Vaclav",
+      "database": "mit press",
+      "doi": "",
+      "source": "MIT Press",
+      "title": "Energy and Civilization: A History",
+      "url": "https://mitpress.mit.edu/9780262035774/energy-and-civilization/",
+      "year": 2017
+    },
+    {
+      "authors": "CENELEC",
+      "database": "cenelec",
+      "doi": "",
+      "source": "CENELEC",
+      "title": "EN 50075: Flat non-wirable two-pole plugs, 2.5 A 250 V",
+      "url": "https://www.cenelec.eu/",
+      "year": 1990
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "doi": "",
+      "source": "International Electrotechnical Commission",
+      "title": "IEC TR 60083: Plugs and socket-outlets for domestic and similar general use standardized in member countries of IEC",
+      "url": "https://webstore.iec.ch/en/publication/23253",
+      "year": 2015
+    },
+    {
+      "authors": "International Energy Agency",
+      "database": "iea",
+      "doi": "",
+      "source": "International Energy Agency",
+      "title": "Electricity 2024: Analysis and Forecast to 2026",
+      "url": "https://www.iea.org/reports/electricity-2024",
+      "year": 2024
+    },
+    {
+      "authors": "Sovacool, Benjamin K.; Dworkin, Michael H.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Global Energy Justice: Problems, Principles, and Practices",
+      "url": "https://www.cambridge.org/core/books/global-energy-justice/",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A traveller can carry a phone across an ocean in a pocket. The charger in the same pocket may still fail at the wall. Its pins may not enter the socket. Its rating may not match the supply voltage. Its earth connection may disappear through a cheap adapter. These are three different problems, although shops often sell one small object for all of them. The International Electrotechnical Commission labels domestic plug and socket families with letters from A to O [1]. Fifteen letters sound manageable. Behind them sit different pin shapes, spacings, ratings, earthing arrangements and national histories. A plug that fits mechanically is not automatically safe electrically. That distinction is the central problem of this study.\n\nMost countries now use a nominal supply near 230 volts at 50 hertz. North and Central America commonly use about 120 volts at 60 hertz. Japan uses 100 volts, with 50 hertz in the east and 60 hertz in the west. Brazil contains both 127 volt and 220 volt areas, mostly at 60 hertz. These bands are not minor variations around one value. A resistive heater designed for 120 volts receives almost twice the voltage on a 230 volt supply. Because heating power rises with the square of voltage, the same element would try to dissipate about 3.67 times its rated power [2]. A passive pin adapter cannot prevent that outcome. It only changes geometry.\n\nThe question is therefore broader than which adapter to pack. How incompatible is the world system when geometry, voltage, frequency, current rating and earthing are separated? Which incompatibilities disappear with a passive adapter? Which ones remain dangerous after the pins fit? Which ones matter only for particular loads, such as motors, clocks and heating elements? The objective of this study is to answer those questions with a transparent census. The census counts intended plug to socket fits among the fifteen IEC letter types. It then overlays voltage bands, frequency bands and representative current ratings. The result is a compatibility account rather than a travel shopping list.\n\nGeneral knowledge often reduces this subject to a coloured map. Maps are useful, but they hide asymmetry. A two pin Europlug enters many earthed European sockets. The reverse journey fails, because a three pin earthed plug cannot enter a flat two pin socket. A North American type A plug enters a type B socket. A type B plug cannot enter a type A socket, because its earth pin has nowhere to go. Compatibility is therefore directional. Counting unordered pairs would conceal that fact. This study counts directed plug to socket combinations. There are 225 such combinations when fifteen plug types meet fifteen socket types. Only a small minority are intended fits.\n\nThe contribution is a new approach to an everyday standard. Instead of asking whether two countries share a letter, the analysis asks what each layer of compatibility contributes. Geometry decides entry. Voltage decides whether many loads survive. Frequency decides speed or timing for some machines. Current rating decides how much power a contact system may carry. Earthing decides whether a protective path exists for equipment that needs one. A successful connection requires every relevant layer to pass. Failure at any layer can make the others irrelevant. This layered view also explains why modern dual voltage chargers travel so easily. Their electronics absorb the voltage and frequency layers, leaving only pin geometry.\n\nThree cautions frame the argument. First, national practice is messier than a letter map. Old sockets survive in old buildings. Hotels install multi standard outlets. Some countries officially use several types at once. Second, forcing a plug into a socket is not compatibility. Bent pins and loose contacts create heat and shock risks. Third, nominal voltage is not the voltage at every instant. Supplies vary within regulated tolerances around the nominal value [2]. The census therefore records intended, documented fits and nominal bands. It does not certify any individual adapter, socket or appliance. Readers should follow equipment labels and local electrical rules.\n\nA further reason to study plugs is that they govern reuse. Migrants, students and second hand buyers move appliances across systems. A lamp may need only a new plug. A washing machine may need earthing, current capacity and the correct voltage. A games console may need nothing beyond a shape changer. Treating all three as the same adapter problem invites error. The layered census gives each object its own verdict. It also gives teachers a concrete example of standards. Few classroom objects show path dependence, safety design and international coordination so clearly. The wall socket is small, but the system behind it is not.\n\nAirports and hotels make the problem look solved. A kiosk sells a universal adapter with sliding pins for every continent. The package promises the world in one plastic cube. Inside that cube, however, contacts may be thin, earthing may be absent and current rating may be tiny. The promise confuses entry with compatibility. A plug entering a socket is only the first layer passing. Voltage, frequency, current and earthing still wait behind the wall plate. This study separates those layers so that a marketing claim can be tested. The test is simple to state. For each layer, ask what passes, what fails and what damage failure can cause. The census applies that test to all fifteen letter types at once.\n\nChildren, tenants and older people face the same system with less margin for error. A loose adapter behind furniture can heat unnoticed. A socket without shutters invites probing fingers in some designs. A heavy charger hanging from a travel adapter can lever itself partly out of the wall. Exposed pin sections then become a shock hazard. These risks rarely appear on plug maps. They belong in a compatibility account because real connections include gravity, wear and human behaviour. Standards try to control those factors through recesses, shutters, pin insulation and contact pressure. Adapters that bypass the original design can undo several protections simultaneously. Counting letters is therefore only the beginning of the analysis."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Electricity supply grew as a set of regional systems, not as one world network. Early utilities chose voltages, frequencies, connectors and wiring rules inside national markets. Thomas Hughes described large technological systems as acquiring momentum once institutions, equipment and skills align around early choices [3]. Domestic plugs show that momentum at kitchen scale. Replacing a national socket stock would strand millions of appliances. It would also require rewiring buildings whose owners see no benefit. Harmonisation therefore tends to happen at borders, through adapters and dual voltage electronics, rather than by replacing every wall outlet.\n\nDavid Nye showed that electrification changed homes through networks of generators, wiring, appliances and habits [4]. The socket is the visible end of that network. Its shape encodes assumptions about who may connect what, and with how much protection. British type G plugs contain a fuse inside the plug. That feature reflects a ring final circuit tradition, where the plug fuse protects the flexible cord. German type F sockets use side earthing clips and a recessed well. French type E sockets reverse the earth contact, placing a pin in the socket and a hole in the plug. Each design solves a safety problem, but each solves it differently.\n\nRichard Hirsh traced how American utilities standardised around particular generating and distribution practices [5]. Frequency is part of that inheritance. Fifty and sixty hertz both work well for lighting and heating. Neither value won globally before continental systems hardened. Japan preserves an even sharper reminder. Tokyo adopted German equipment at 50 hertz, while Osaka adopted American equipment at 60 hertz. The split survives because conversion of a whole region is expensive. Modern electronics usually rectify alternating current before use. For them, frequency within the usual range is almost irrelevant. Induction motors and mains timed clocks remain more sensitive.\n\nVaclav Smil places such standards inside longer transitions of energy systems [6]. A standard can look irrational after the conditions that produced it disappear. Yet it may remain rational to keep, because the installed base is enormous. The Europlug illustrates a partial compromise. Its two slim round pins fit many continental sockets, but it is limited to 2.5 amperes and carries no earth [7]. It serves lamps, chargers and double insulated appliances. It cannot safely replace an earthed 16 ampere plug for a washing machine. Interoperability was bought by narrowing the job. That bargain recurs throughout the plug system.\n\nThe IEC letter scheme itself is a descriptive catalogue, not a command to unify [1][8]. IEC TR 60083 lists plug and socket systems used around the world. It gives travellers and manufacturers a shared vocabulary. The letters prevent confusion between similar looking round pin systems. Types C, E, F, H, J, K, L, N and O all involve round pins, yet their spacings, pin diameters and earth positions differ. Some accept the Europlug. They do not generally accept one another's earthed plugs. A shared pin shape is therefore weak evidence of compatibility. Dimensions and earth geometry decide the matter.\n\nVoltage harmonisation went further than plug harmonisation in Europe. IEC 60038 records the move from 220 and 240 volt traditions toward a common 230 volt nominal value [2]. Tolerances were arranged so existing equipment could continue operating during transition. That was a statistical and regulatory compromise, not a physical rewiring of every home overnight. Similar reasoning explains dual voltage rating plates. A charger marked 100 to 240 volts and 50 to 60 hertz internalises the world's variation. Its manufacturer pays for wider input electronics. The user then needs only a passive shape changer. Where the label shows one voltage only, the burden returns to the traveller.\n\nSafety theory adds a layer that maps omit. Earthing is not decorative. Class I equipment relies on a protective earth to clear faults and keep exposed metal near earth potential. An adapter that accepts an earthed plug but provides no earth path defeats that protection. The appliance may run normally for years. The missing protection matters only during a fault, which is exactly when it is needed. Current rating has a similar hidden character. A small adapter may carry a phone charger without warming. The same adapter may overheat under a kettle or hair dryer. Compatibility must therefore be judged against the load, not against the moment of insertion.\n\nRecent energy reporting still treats electricity access and appliance efficiency as global policy problems [9][10]. Plugs sit below that policy level, in the last few centimetres between network and device. Yet those centimetres decide whether efficient equipment can move across borders. They also decide whether second hand appliances remain usable after migration or resale. The theoretical expectation is clear. Geometry will show sparse compatibility, because fifteen national families evolved separately. Voltage will show two broad camps, because supply traditions clustered. Frequency will show two camps as well. Modern electronics will bridge the electrical camps more easily than buildings can bridge the geometric one.\n\nPolarisation is another quiet design choice. Some systems distinguish live and neutral by pin size or earth position. Type A plugs in North America may have one wider blade to enforce polarity. Type G fixes polarity through its three rectangular pins. Many European two pin plugs can be inserted either way round. Equipment sold for those markets must tolerate reversed live and neutral. An adapter can preserve or destroy polarity depending on its internal wiring. Lamps with screw holders, older radios and some heating appliances care about which conductor is live. Modern double insulated electronics usually do not. The layered model therefore includes polarity as a sub layer of geometry. It matters for a shrinking class of equipment, but it has not vanished.\n\nContact quality deserves theoretical attention as well. A plug and socket meet through spring pressure on metal surfaces. Oxidation, dust, bent pins and worn springs raise contact resistance. At charger currents, extra resistance wastes little power. At kettle currents, the same resistance becomes a local heater inside the wall or adapter. Heating accelerates oxidation, which raises resistance further. That feedback loop explains melted adapters that worked for months before failing. Ratings assume clean, tight contacts of the intended shape. Forced fits violate the assumption from the first insertion. Compatibility judged by whether pins can be pushed in is therefore dangerously incomplete. The quality of the metal to metal interface belongs in the verdict.\n\nStandardisation theory also predicts where change will happen first. New product categories can adopt global designs more easily than buildings can change sockets. Phone chargers converged on wide input electronics and detachable cables. Laptop supplies did the same. Electric vehicle charging, by contrast, created new regional couplers because power levels and safety systems were larger. The domestic plug sits between those cases. Its installed base is vast, its power level is moderate and its safety role is serious. Expect adapters and wide input electronics to keep bridging the gap. Expect the wall sockets themselves to remain regional for decades. The census is thus a picture of a durable equilibrium, not a temporary mess awaiting one world plug."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured census of the fifteen IEC letter types from A to O [1][8]. Each type was coded for pin form, number of current carrying pins, earth arrangement, representative maximum current and typical regions. Ratings follow the commonly listed values for each family. Where a family has two common ratings, such as Italian type L at 10 and 16 amperes, both values were recorded. The table reports the representative range rather than pretending that one number covers every national variant. This coding step matters because a letter names a family, not always a single identical product.\n\nDirected compatibility was then counted in a fifteen by fifteen matrix. Rows represent plugs and columns represent sockets. A cell counts as compatible only for an intended fit. Same letter fits count, giving fifteen diagonal cells. Documented cross fits were added separately. A type A plug fits a type B socket. A type C Europlug fits type E, F, H, J, K, L, N and O sockets. That adds one plus eight cross fits. Hybrid CEE 7/7 plugs, which fit both E and F sockets, were treated as a variant rather than a sixteenth letter type. Forced, bent or loose insertions were excluded by definition.\n\nVoltage was coded in nominal bands rather than false precision. The low band covers roughly 100 to 127 volts. The high band covers roughly 220 to 240 volts. Individual countries may sit at 100, 110, 115, 120, 127, 220, 230 or 240 volts nominal. Those differences matter for some equipment. They are still smaller than the gap between bands. Frequency was coded as 50 hertz, 60 hertz, or both within one country. Japan and a few other systems require the mixed code. Brazil requires a mixed voltage code while remaining mainly 60 hertz. Country counts were not used as weights, because the research question concerns system types, not population exposure.\n\nElectrical consequences were calculated with elementary relations. For a resistive load of fixed resistance, power varies with voltage squared. The ratio between operation at a new voltage and rated voltage is therefore the square of the voltage ratio. Current for a given power varies inversely with voltage. A 2,300 watt heater draws 10 amperes at 230 volts, but about 19.2 amperes at 120 volts if it could deliver the same power. That calculation explains why low voltage countries need heavier currents for the same heating output. It also explains why a small travel adapter can be adequate for a charger and inadequate for a dryer.\n\nThree load classes were used to interpret the census. The first class is wide input electronics, labelled for roughly 100 to 240 volts and 50 to 60 hertz. The second class is single voltage resistive equipment, such as kettles, toasters and many hair dryers. The third class is frequency sensitive equipment, including some motors, turntables and mains referenced clocks. Each class fails in a different way. Electronics mainly need geometry. Resistive loads need the correct voltage band and enough current capacity. Frequency sensitive loads may run at the wrong speed even when voltage is correct. Separating the classes prevents a single verdict about travel adapters.\n\nInclusion and exclusion criteria were explicit. Domestic and similar general purpose plug systems were included. Industrial connectors, vehicle charging couplers, railway supplies and data connectors were excluded. USB charging was excluded, because it sits downstream of the mains plug. Multi standard hotel sockets were noted as exceptions, not counted as new types. Unofficial universal sockets that accept many plugs were also excluded from the intended fit count. Some such sockets make poor contact or defeat earthing. Counting them as compatibility would reward the riskiest objects in the system.\n\nUncertainty remains in three places. First, national variants can differ inside one letter, especially for earthing and shutter rules. Second, older installations may not match current national listings. Third, adapter quality varies widely and is not captured by letter codes. The census therefore supports structural conclusions, not purchase advice for a named product. Its strength is reproducibility. Another analyst using the same intended fit rules obtains the same count of 24 compatible directed cells out of 225. Changing the rule for hybrid plugs or universal sockets changes the count in a stated way. That transparency is the point of the method.\n\nA sensitivity check clarifies the counting choices. If the hybrid CEE 7/7 plug were counted as a sixteenth plug type, the matrix would grow and the fit count would rise. That would mix a product variant with national socket families. If universal sockets were counted, compatibility would appear far higher. That would hide contact quality and earthing losses. If only same letter fits counted, the Europlug bridge would vanish from the results. Each alternative answers a different question. The chosen rules answer the safety relevant question. They ask which connections the standards themselves intend, without force and without silent loss of protection.\n\nRegional examples were checked against the coding rules to avoid letter worship. Thailand type O sockets often also accept type A and C plugs in practice. That local hybrid practice was not counted as intended IEC cross compatibility. It illustrates how markets adapt where imported appliances are common. Similarly, many Brazilian type N sockets accept Europlugs, which the census does count through type C. Chinese type I sockets commonly combine with type A and C openings in one plate. Those combination plates are products, not new letter types. Excluding them keeps the matrix about standard families. Including them would answer a different question about retail hardware in particular countries. Both questions are legitimate. Only the first is reproducible across the whole system.\n\nCurrent ratings were treated as representative rather than legal maxima. A type G plug fuse may be rated 3, 5 or 13 amperes depending on the cord. The socket system rating remains 13 amperes. Type L exists in two sizes that must not be confused. Type N exists in 10 and 20 ampere forms with different pin diameters, so a 20 ampere plug does not enter a 10 ampere socket. That internal incompatibility is a safety feature. It prevents a heavy load from using a light socket. The census records the range and discusses the principle. A finer study could split such families into sub types. Doing so would raise the matrix size and lower the compatible fraction further.\n\nVoltage bands were also checked at their edges. Japan at 100 volts and Brazil at 127 volts both sit in the low band, yet a Japanese appliance on Brazilian supply receives 27 percent extra voltage. Resistive power would rise by about 61 percent. Within band travel is therefore not automatically safe for sensitive equipment. Similarly, 220 and 240 volt systems differ by about 9 percent in voltage and 19 percent in resistive power. Most equipment tolerates that range, helped by harmonised design. The band model is a first filter, not a guarantee. Rating plates remain authoritative. The method states the bands plainly so readers can see where finer checks are needed."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census finds 24 intended directed fits among 225 possible plug to socket combinations. That is 10.7 percent of the matrix. Fifteen fits are the diagonal same letter cases. Nine are cross fits. One cross fit belongs to type A entering type B. Eight belong to the Europlug entering earthed or partly earthed round pin sockets. The Europlug is thus the great geometric bridge of the system. It accounts for one third of all intended fits, although it carries no earth and only 2.5 amperes [7]. Its success comes from doing less. By serving double insulated low power equipment, it avoids the earth contact that separates national designs.\n\nAsymmetry is the second finding. Compatibility almost never runs in both directions between different letters. A Europlug enters a German type F socket. A German earthed plug does not enter a flat Europlug socket. A type A plug enters a type B socket. A type B plug does not enter a type A socket. The matrix is therefore not a similarity table. It is a set of one way doors, mostly from simpler plugs into more elaborate sockets. Adapters exist because travellers need the reverse journeys. A good adapter must recreate pin geometry, preserve earthing where required and carry the load current. Many cheap adapters do only the first task.\n\nThe table shows why round pins mislead. Types E and F both use two 4.8 millimetre pins spaced 19 millimetres apart. Their earth systems differ, one using a socket pin and the other side clips. The hybrid CEE 7/7 plug bridges them by providing both a hole and side contacts. Types J, L and N place an earth pin near the centre line, but with different spacings and pin sizes. Type K uses a semicircular earth pin. Type H uses three round pins in a triangular arrangement. Type O, used in Thailand, combines round pins with a round earth pin. Similar silhouettes hide incompatible dimensions. The letter code earns its keep by refusing to merge them.\n\nVoltage divides the world more cleanly than geometry, but with higher stakes. Moving a 120 volt resistive heater to 230 volts multiplies attempted power by 3.67. Moving a 240 volt heater to 100 volts leaves only 17.4 percent of rated power, because the square of 100 over 240 is 0.174. The first error can destroy the appliance or start a fire. The second usually produces disappointment rather than danger, although motors may stall and overheat. Direction matters again. High to low voltage travel is often survivable for simple heating loads. Low to high voltage travel is the dangerous direction. A passive adapter gives no warning about that asymmetry.\n\nFrequency produces smaller but real effects. A synchronous motor designed for 60 hertz runs at five sixths of its intended speed on 50 hertz. A mains timed clock loses ten minutes per hour in that direction. In the reverse direction, speed rises by 20 percent. Modern chargers, computers and most televisions ignore the difference. Their power supplies rectify the input and regulate the output. Frequency therefore matters less each decade, as electronics replace direct mains motors in small appliances. It still matters for some pumps, compressors, turntables and older clocks. The census codes it separately so that a correct voltage verdict is not mistaken for a complete verdict.\n\nCurrent rating converts voltage into practical limits. At 230 volts, a 2.5 ampere Europlug can supply at most 575 watts before reaching its rating. That is ample for chargers, lamps and many televisions. It is not enough for a 2,000 watt kettle. A 16 ampere type F socket at 230 volts corresponds to 3,680 watts. A 15 ampere type B socket at 120 volts corresponds to 1,800 watts. Lower voltage systems need more current for the same power, which affects cord thickness and contact heating. Travellers who compare only plug shapes miss this arithmetic. The adapter that feels fine with a phone may be the weakest link under a dryer.\n\nEarthing is the least visible finding. Several cross fits and adapters silently drop the earth connection. That loss does not stop a Class I appliance from running. It removes protection during an insulation fault. Type G adds another wrinkle, because its plug contains a fuse rated for the cord. An adapter that bypasses that fuse changes the protection scheme. Shutters and recessed wells also differ across systems. They protect children and fingers in different ways. A universal socket that accepts every plug may defeat several of these features at once. The census exclusion of such sockets is therefore a safety judgement, not a pedantic one.\n\nRegional patterns emerge from the layered count. Continental Europe is geometrically fragmented but electrically unified near 230 volts and 50 hertz. A Europlug or hybrid E and F plug covers much daily travel there. North America is geometrically simple, with types A and B, but electrically distant from most of the world. Britain and Ireland use type G at high voltage, so European visitors need geometry help but not voltage conversion. Australia, New Zealand, China and Argentina use type I variants at high voltage, with national differences in earthing practice. India uses type D and the larger type M for higher currents. Brazil uses type N, which accepts Europlugs, inside a mixed voltage country. Each region fails a different layer for a different visitor.\n\nThe findings also explain the success of wide input electronics. A charger rated 100 to 240 volts and 50 to 60 hertz collapses four layers into one. Only geometry and current remain, and its current is small. Manufacturers adopted wide input designs because one product can then serve the world. The same logic has not conquered kettles and hair dryers. Heating elements are cheap, and dual voltage switches add cost and user error. A voltage selector left in the wrong position recreates the original hazard. High power travel appliances therefore remain the hard case. They combine single voltage design, large current and a user who expects the adapter to solve everything.\n\nLimitations qualify these results. The census counts types, not people, sockets or journeys. A rare type and a type used by a billion people each contribute one row. Population weighting would change the practical picture. It would not change the structural finding of sparse intended fits. National variants inside letters also deserve finer coding. Type I in Argentina differs from type I in Australia in earth pin orientation practice. Type L exists in 10 and 16 ampere forms with different pin sizes. Future work could weight the matrix by travellers, migrants or appliance trade. The present contribution is the layered counting frame. It shows where adapters help, where they merely fit and where they can mislead.\n\nAdapter design can now be judged against the layers. A passive adapter changes geometry only. A voltage converter changes voltage, within its power limit, and may distort the waveform. A transformer based converter is heavy but electrically cleaner for motors. An electronic converter for heating appliances may chop the waveform and must never feed electronics. Shops rarely explain that distinction clearly. Travellers then plug a charger into a heating converter or a dryer into a tiny transformer. Both errors follow from treating compatibility as one problem. The layered census gives the vocabulary to prevent them. Name the failing layer first. Then choose the device that actually fixes that layer, at the required power.\n\nEnergy waste is a secondary finding. Wide input chargers avoid separate regional models and reduce stranded accessories. Adapters that drop earthing or overheat waste energy as risk rather than electricity. Voltage converters left plugged in consume standby power and may hum or warm. Dual voltage appliances with selector switches avoid converters but invite wrong settings. The most efficient travel kit is usually a wide input device plus a simple, well rated passive adapter. That conclusion aligns with product design trends. Manufacturers internalise variation once, in electronics, instead of asking every user to manage it at the wall. Buildings change slowly. Devices can change at each purchase cycle. Compatibility policy should exploit that difference.\n\nEducation is another implication. School physics often teaches voltage, current and power with ideal circuits. The plug system gives those quantities a geography. Students can calculate why a 2,000 watt kettle draws about 8.7 amperes at 230 volts and about 16.7 amperes at 120 volts. They can see why cords, fuses and sockets differ across countries. They can test the square law with rating plates instead of abstract resistors. General knowledge then becomes applied reasoning. The fifteen letters stop being trivia. They become evidence that standards are physical, historical and social at once. Few everyday objects connect those domains so compactly.\n\nFuture harmonisation will likely bypass the plug rather than replace it. Wireless charging removes the device side connector for small loads. USB power delivery standardises low voltage direct current across brands. The mains plug remains behind the charger, but users handle it less often. Buildings may add USB outlets beside regional sockets. Hotels may install combination plates with proper earthing and shutters. Each step reduces friction without rewiring nations. High power appliances will keep regional plugs longest, because current, earthing and fault protection matter most there. The census baseline will remain useful for measuring that slow change. A repeated census in twenty years would show whether geometry finally converged or electronics simply made it irrelevant.\n\nThe structural pattern matches the IEC catalogue rather than any single national rule [1][8]. Voltage bands follow the standard nominal values recorded for supply systems [2]. The Europlug limit that makes the bridge possible is written into its own product standard [7]. Those three sources anchor the census at catalogue, supply and product level. Together they show why no single document can certify a travel connection. Each layer has its own standard, its own rating and its own failure mode. Checking all three levels is the minimum honest procedure before an unfamiliar appliance is plugged in abroad."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to measure world plug compatibility as a layered system. The method counted intended directed fits among fifteen IEC letter types. It then separated geometry, voltage, frequency, current rating and earthing. The main result is sparse geometric compatibility. Only 24 of 225 directed plug to socket combinations are intended fits. The Europlug supplies eight of the nine cross fits. Voltage forms two broad bands, and crossing from low to high voltage is the dangerous direction for resistive loads. Frequency matters for a shrinking but real class of motors and clocks. Current rating and earthing decide whether a connection that works is also adequate and protected.\n\nThe practical lesson is to read the rating plate before buying the adapter. Wide input electronics usually need only a shape changer. Single voltage heating appliances may need a converter, a dual voltage replacement or a decision to leave them behind. Earthed equipment needs an adapter that preserves the earth path. High power equipment needs an adapter rated for its current. The letter on a map answers only the first question. Compatibility is complete only when every relevant layer passes. That conclusion follows from the census evidence, not from travel folklore. A plug is a promise about a whole electrical system, and the promise must be checked layer by layer before the pins go in.\n\nFor policy, the findings argue against naive universal socket mandates. A socket that accepts everything may protect nothing. Better policy enforces adapter ratings, earthing continuity, shutter performance and honest labelling. Import rules can require wide input design for small electronics. Building codes can require enough sockets that adapters are not stacked in chains. Rental housing can be inspected for worn outlets that no longer grip pins. These measures attack the failure layers directly. They accept regional geometry as durable while reducing its dangers. That is a realistic form of harmonisation. It harmonises safety outcomes even where pin shapes continue to differ.\n\nOne final distinction should survive every journey. An adapter is not a converter, and a converter is not a guarantee. The adapter answers geometry. The converter answers voltage within a power limit. Neither automatically preserves earthing, polarity, fuse protection or contact quality. Reading the rating plate answers which layers actually need help. Wide input electronics need little. Heating appliances need caution. Earthed equipment needs continuity. High power equipment needs rated contacts. The census numbers give that advice a measured foundation. Twenty four intended fits out of 225 combinations show how sparse geometric mercy is. The voltage square law shows how quickly electrical mercy ends. Respect both numbers, and the wall socket becomes predictable again.\n\nThe census also leaves a clear research agenda. Weighting the matrix by travellers, population or appliance trade would show exposure rather than structure. Splitting families with internal variants, such as type L and type N ratings, would refine the count. Measuring real adapter contact resistance and earthing continuity would test the market against the standards. Each extension builds on the layered frame without changing its logic. Geometry, voltage, frequency, current and earthing remain the questions to ask. Future work can change the weights. It is unlikely to change the verdict that compatibility is sparse, directional and load dependent."
+    }
+  ],
+  "slug": "world-electric-plug-types-a-to-o-voltage-frequency-compatibility-census",
+  "tables": [
+    {
+      "caption": "IEC plug types A to O: geometry, earthing, representative rating and typical use",
+      "rows": [
+        [
+          "Type",
+          "Pins",
+          "Earth",
+          "Representative rating",
+          "Typical regions"
+        ],
+        [
+          "A",
+          "2 flat parallel",
+          "None",
+          "15 A, 125 V",
+          "North and Central America, Japan"
+        ],
+        [
+          "B",
+          "2 flat parallel",
+          "Round pin",
+          "15 A, 125 V",
+          "North and Central America"
+        ],
+        [
+          "C",
+          "2 round",
+          "None",
+          "2.5 A, 250 V",
+          "Continental Europe, many regions"
+        ],
+        [
+          "D",
+          "3 round triangle",
+          "Large round pin",
+          "5 to 6 A, 250 V",
+          "India, Nepal, Sri Lanka"
+        ],
+        [
+          "E",
+          "2 round",
+          "Pin in socket",
+          "16 A, 250 V",
+          "France, Belgium, Poland"
+        ],
+        [
+          "F",
+          "2 round",
+          "Side clips",
+          "16 A, 250 V",
+          "Germany, Spain, Netherlands"
+        ],
+        [
+          "G",
+          "3 rectangular",
+          "Rectangular pin, fused plug",
+          "13 A, 250 V",
+          "United Kingdom, Ireland, Singapore"
+        ],
+        [
+          "H",
+          "3 round triangle",
+          "Round pin",
+          "16 A, 250 V",
+          "Israel"
+        ],
+        [
+          "I",
+          "2 slanted flat",
+          "Flat pin",
+          "10 A, 250 V",
+          "Australia, China, Argentina"
+        ],
+        [
+          "J",
+          "2 round",
+          "Offset round pin",
+          "10 A, 250 V",
+          "Switzerland, Liechtenstein"
+        ],
+        [
+          "K",
+          "2 round",
+          "Semicircular pin",
+          "16 A, 250 V",
+          "Denmark, Greenland"
+        ],
+        [
+          "L",
+          "2 round",
+          "Central round pin",
+          "10 or 16 A, 250 V",
+          "Italy, Chile"
+        ],
+        [
+          "M",
+          "3 round triangle",
+          "Large round pin",
+          "15 A, 250 V",
+          "South Africa, India high current"
+        ],
+        [
+          "N",
+          "2 round",
+          "Central round pin",
+          "10 or 20 A, 250 V",
+          "Brazil"
+        ],
+        [
+          "O",
+          "2 round",
+          "Round pin",
+          "16 A, 250 V",
+          "Thailand"
+        ]
+      ],
+      "source": "Author coding from IEC World Plugs and IEC TR 60083 listings"
+    }
+  ],
+  "title": "Fifteen plug types, two voltages: world electric plugs A to O, frequency and compatibility"
+}
