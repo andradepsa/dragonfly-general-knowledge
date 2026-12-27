@@ -1,0 +1,214 @@
+{
+  "abstract": "The objective of this study is to count every square and rectangle on a standard eight by eight chessboard without relying on the familiar answer of sixty four squares alone. The method is an exact census based on cell coordinates, placement counts for each possible width and height, grid intersections, boundary cells, and monotone rook paths between opposite corners. The results show 204 axis aligned squares, 1,296 axis aligned rectangles including squares, and 1,092 rectangles that are not squares. The board also contains 81 lattice intersections, 144 unit edge segments, 28 perimeter cells, and 36 interior cells. A shortest rook route from one corner to the opposite corner requires fourteen moves, and 3,432 monotone routes achieve that minimum when only moves toward the target are allowed. The conclusion is that the chessboard is a compact counting instrument: one small diagram teaches placement, symmetry, area, perimeter, and route enumeration. The contribution is a complete, checkable census that teachers, puzzle setters, floor tilers, and board designers can reuse without sampling error or hidden assumptions about rotation.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, interpreted the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All counts are reproducible from the definitions and procedure described in the Method section; census values are tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study is an exact analysis of the standard chessboard layout.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "squares = sum_{s=1}^{8} (9-s)^2 = 204",
+    "rectangles = (8 x 9 / 2)^2 = 36^2 = 1296",
+    "rook routes = C(14,7) = 3432"
+  ],
+  "keywords": [
+    "chessboard",
+    "square census",
+    "rectangle placements",
+    "grid counting",
+    "rook paths",
+    "combinatorics"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T22:15:05Z",
+  "references": [
+    {
+      "authors": "Hooper, David; Whyld, Kenneth",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "title": "The Oxford Companion to Chess",
+      "url": "https://academic.oup.com",
+      "year": 1992
+    },
+    {
+      "authors": "International Chess Federation",
+      "database": "fide",
+      "source": "FIDE",
+      "title": "FIDE Laws of Chess",
+      "url": "https://www.fide.com",
+      "year": 2023
+    },
+    {
+      "authors": "Stanley, Richard P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Enumerative Combinatorics, Volume 1",
+      "url": "https://www.cambridge.org",
+      "year": 2012
+    },
+    {
+      "authors": "Aigner, Martin; Ziegler, Guenter M.",
+      "database": "springer",
+      "source": "Springer",
+      "title": "Proofs from THE BOOK",
+      "url": "https://link.springer.com",
+      "year": 2018
+    },
+    {
+      "authors": "Graham, Ronald L.; Knuth, Donald E.; Patashnik, Oren",
+      "database": "pearson",
+      "source": "Addison-Wesley",
+      "title": "Concrete Mathematics",
+      "url": "https://www.pearson.com",
+      "year": 1994
+    },
+    {
+      "authors": "Polya, George",
+      "database": "princeton university press",
+      "source": "Princeton University Press",
+      "title": "How to Solve It",
+      "url": "https://press.princeton.edu",
+      "year": 2014
+    },
+    {
+      "authors": "Gardner, Martin",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "title": "Hexaflexagons and Other Mathematical Diversions",
+      "url": "https://press.uchicago.edu",
+      "year": 1988
+    },
+    {
+      "authors": "Kasparov, Garry",
+      "database": "publicaffairs",
+      "source": "PublicAffairs",
+      "title": "Deep Thinking: Where Machine Intelligence Ends and Human Creativity Begins",
+      "url": "https://www.hachettebookgroup.com",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A chessboard invites a deceptively simple question. How many squares does it contain? Many people answer sixty four, because sixty four is the number of small cells. That answer counts only the unit squares. It ignores the two by two blocks, the three by three blocks, and every larger square block up to the whole board. The problem is therefore not a trick. It is a question about what object is being counted, where it may be placed, and whether overlapping regions count separately. Once those choices are stated, the answer becomes exact and surprisingly rich [1].\n\nThe standard board has eight rows and eight columns. Its cells alternate in colour, with thirty two light cells and thirty two dark cells. The laws of chess fix the board orientation and the coordinate system used to name squares [2]. Yet the counting problem does not depend on pieces, openings, ratings, or strategy. It depends only on the geometry of an eight by eight array. That independence is useful. A teacher can use the board before teaching chess. A tiler can use the same reasoning for paving slabs. A programmer can use it to test nested loops. A puzzle setter can use it to separate careful counting from guessing.\n\nThe research question is: what complete census of squares, rectangles, boundary cells, grid features, and shortest corner to corner rook paths follows from the standard board? The word complete matters. A partial list can illustrate a method, but it cannot settle disputes. The objective is to enumerate every axis aligned square and rectangle whose sides follow the grid lines. Tilted squares, whose vertices lie on intersections but whose sides run diagonally, are a different census. They are mentioned only to mark the boundary of the study. Mixing the two families without saying so is the commonest source of disagreement.\n\nThere is also a practical gap. Chess books explain coordinates and piece movement, while combinatorics books often use a generic grid. Readers are left to connect the two. The present article fills that gap with numbers tied to the familiar board. The contribution is novel in presentation rather than in claiming a new theorem. It gathers placement counts, colour balance, perimeter structure, intersections, edge segments, and rook routes in one audited table set. Each number can be checked by hand, by a short program, or by marking a printed diagram.\n\nConsider a classroom. A learner first counts sixty four small squares. The teacher then asks for two by two squares. The learner may point to four corners and stop. Systematic placement shows forty nine positions, because the top left corner of a two by two block can occupy any of seven rows and seven columns. That single correction changes the lesson. Counting becomes a matter of possible starting positions. The same idea later supports image windows, spreadsheet ranges, crop plots, warehouse bays, and pixel neighbourhoods. The board is small enough to finish, but large enough to punish careless intuition.\n\nConsider also a floor made from square tiles in eight rows and eight columns. A rug, a dance formation, a market stall, or a safety zone may occupy a rectangular block of tiles. How many possible rectangular footprints exist? The answer is not merely sixty four. It is 1,296 when every width, height, and placement counts. That number explains why layout choices multiply quickly. Even before furniture, doors, or walkways impose constraints, the empty grid already offers more than a thousand rectangular regions. Good design begins by knowing the size of the choice set.\n\nThe board also has a social life beyond chess. It appears on cafe tables, in school corridors, on picnic blankets, and in shop windows. People who never play a full game still recognise its pattern. That recognition makes it a strong general knowledge object. A reader needs no specialist vocabulary to begin. Rows, columns, corners, and edges are enough. The difficulty lies not in exotic definitions, but in staying systematic when possibilities overlap. Overlap is exactly where everyday counting fails, whether the objects are tiles, seats, shelves, or calendar blocks.\n\nA second everyday setting is the spreadsheet. A rectangular range of cells is selected by choosing consecutive rows and consecutive columns. The board census counts precisely those ranges on an eight by eight sheet. A one cell range, a full row, a two by three block, and the whole sheet are all rectangles in the same sense. Anyone who has dragged a selection across a spreadsheet has met the family counted here. The total of 1,296 possible ranges shows why a small sheet already feels flexible, and why naming a range by its corners is essential.\n\nA third setting is the garden or allotment divided into square beds. A gardener may plant one bed, combine four beds into a square plot, or reserve a long strip for a path. Each choice is a placement on a grid. The census separates the number of possible plots from the number that can be used at the same time. That separation prevents a familiar planning error. Counting options is not the same as packing them. A large plot consumes cells that many small plots could have used, so the option count and the packing count answer different questions.\n\nThe unknown that motivates the study is therefore modest but real. Familiarity hides structure. People know the board has sixty four squares in one sense, yet they rarely know the full placement census or the related grid totals. The challenge is to present those totals with definitions clear enough that a sceptical reader can reproduce them. The aim is not to astonish. The aim is to make a familiar object fully legible, number by number, so that its lessons transfer to other grids.\n\nThe article proceeds in a deliberate order. The theoretical background defines placements, symmetry, and the formulas for squares and rectangles. The method gives a reproducible census protocol with inclusion and exclusion criteria. The results report the counts by size and discuss colour, boundary, intersections, segments, and rook paths. The conclusion turns the census into practical checks for teaching and design. Throughout, the board is treated as a general knowledge object: familiar, concrete, and exact.\n\nOne further motivation is fairness in argument. Board counting questions often circulate as challenges, and challenges invite confident answers. Confidence is cheap when definitions are loose. A complete census replaces confidence with a table that anyone may audit line by line. The reader who doubts the total of 204 can check the eight size counts. The reader who doubts 1,296 can check the thirty six intervals on one side. Disagreement then has an address. It points to a specific row, a specific definition, or a specific arithmetic step, and it can be settled there."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Combinatorial counting begins with a precise sample space. Here the board is the set of cells with row and column coordinates from one to eight. A rectangular region is determined by a consecutive set of rows and a consecutive set of columns. It is therefore fixed by its top row, bottom row, left column, and right column. A square region is the special case in which the number of rows equals the number of columns. This coordinate definition removes ambiguity about partial cells and diagonal boundaries [3].\n\nPlacement counting follows from the possible positions of the upper left corner. A block of width w can start in 9 minus w columns. A block of height h can start in 9 minus h rows. The number of placements is the product of those two choices. For a square of side s, the count is the square of 9 minus s. Thus unit squares number 64, two by two squares number 49, and the whole board numbers one. Adding the eight square counts gives 204. The formula is elementary, but its discipline is the point. Every placement has one upper left corner, so no placement is counted twice [4].\n\nRectangles use the same logic with independent width and height. For each dimension, the possible intervals on a line of eight cells number 36. Those intervals are eight of length one, seven of length two, and so on down to one of length eight. Their sum is the eighth triangular number, 36. A rectangle chooses one row interval and one column interval independently. The total is therefore 36 multiplied by 36, or 1,296. Subtracting the 204 squares leaves 1,092 non square rectangles. The subtraction is valid because every square in the census is also a rectangle under the standard mathematical definition.\n\nSymmetry explains why many counts repeat. Reflecting the board left to right maps each region to a mirror region. Rotating it by ninety degrees exchanges width and height. A three by five rectangle therefore has the same number of placements as a five by three rectangle. Symmetry does not reduce the census, because placements in different positions are distinct. It does provide an audit. Any table that breaks the expected symmetry contains an error. This is a general principle in enumeration: use structure both to compute and to check the computation [5].\n\nColour adds a second audit. In a chessboard pattern, adjacent cells have opposite colours. Any even sided square covers equal numbers of light and dark cells. A two by two block covers two of each. A four by four block covers eight of each. An odd sided square covers one extra cell of its corner colour. A three by three block covers five cells of one colour and four of the other. The whole board is balanced at thirty two each. Colour therefore reveals parity at a glance. It also explains why a bishop, which moves diagonally, remains forever on one colour.\n\nBoundary structure is equally simple. The perimeter contains 28 cells: eight on the top, eight on the bottom, and six additional cells on each side. Removing the boundary leaves a six by six interior of 36 cells. Four cells are corners, and 24 are edge cells that are not corners. These numbers matter in games and in layout. Corner cells have fewer neighbours. Edge cells constrain movement and access. Interior cells are the only cells with all eight neighbouring cells present. A census that reported only regions would miss this positional structure.\n\nNeighbour counts sharpen the positional picture. A corner cell touches three other cells when diagonals count as neighbours. A non corner edge cell touches five. An interior cell touches eight. If only side neighbours count, the numbers are two, three, and four respectively. The board is therefore not uniform, even though its cells look identical. Position changes connectivity. The same effect appears in seating plans, sensor grids, and crop rows, where edge units face different conditions from interior units. General knowledge of grids should include this edge effect, because it explains why border cases so often behave differently.\n\nThe grid lines form another object. Nine horizontal lines and nine vertical lines create 81 intersections. Between adjacent intersections lie unit edge segments. There are 72 horizontal segments and 72 vertical segments, for a total of 144. These are the segments a person draws when ruling the board. They are also the possible sides of unit cells. Counting them prevents a common confusion between cells, lines, and points. Each object has its own census, and each census answers a different practical question.\n\nDiagonals deserve a brief theoretical note, even though tilted regions are excluded. The board has fifteen diagonals in each sloping direction, counting diagonals of every length. Their lengths rise from one cell to eight cells and then fall back to one. The two longest diagonals cross at the centre and contain eight cells each. Diagonal structure governs bishops and queens, and it explains the colour rule. A diagonal step changes row and column by one, so the colour parity is preserved. The census excludes diagonal sided regions, but it uses diagonal reasoning to audit colour balance.\n\nRook paths connect counting to movement. A rook moves horizontally or vertically. From one corner to the opposite corner, it must gain seven columns and seven rows. A shortest route therefore has fourteen unit steps. If only steps toward the target are allowed, the route is a sequence of seven rightward and seven upward moves in any order. The number of such sequences is the binomial coefficient fourteen choose seven, which equals 3,432. Longer routes with detours are unlimited if revisiting is allowed, so the restriction to shortest monotone routes is essential. The theory thus separates a finite census from an infinite family of walks.\n\nGeneralisation completes the background. On an n by n board, squares number the sum of the first n square numbers. Rectangles number the square of the nth triangular number. Perimeter cells number 4n minus 4, and interior cells number the square of n minus 2. Intersections number the square of n plus 1. Shortest monotone corner routes number the binomial coefficient 2n minus 2 choose n minus 1. The eight by eight board is one row in that general table. Knowing the general form lets a reader test the specific numbers and transfer them to boards, floors, and fields of other sizes."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an exact census, not a sample. The data source is the definition of the standard board: eight rows, eight columns, square cells, and alternating colours. No games were observed and no players were surveyed. The procedure has five steps. First, define every candidate region by row and column intervals. Second, count placements for each width and height. Third, sum the placement counts by family. Fourth, audit the totals with symmetry, colour, and boundary checks. Fifth, enumerate grid points, unit segments, and shortest rook paths under explicit rules [6].\n\nThe inclusion criteria are strict. A square or rectangle must be axis aligned. Its sides must lie on grid lines. Its interior must be a union of whole cells. Overlapping regions count separately when their positions or sizes differ. A region and its mirror image count separately. A three by five rectangle and a five by three rectangle count separately, because their orientations differ. Squares are included in the rectangle total and then also reported separately. That convention is stated wherever the totals appear, so the reader can convert to a non square total by subtraction.\n\nThe exclusion criteria are equally explicit. Tilted squares are excluded, even when their vertices fall on intersections. Regions with partial cells are excluded. Shapes bounded by diagonals are excluded. Paths that revisit cells are excluded from the rook census. Rook routes must be shortest and monotone, meaning each step reduces the remaining row or column distance to the target. These exclusions are not claims that the excluded objects are uninteresting. They keep one census from silently absorbing another.\n\nSelection of sizes follows the board limits. Square side lengths run from one to eight. Rectangle widths and heights each run from one to eight. For every pair of width and height, placements equal 9 minus width, multiplied by 9 minus height. The table of placements is therefore determined by one formula. Summing across all sixty four width height pairs gives the rectangle total. Summing only the diagonal pairs, where width equals height, gives the square total. The protocol can be executed on paper in minutes.\n\nA worked small case shows the protocol before it is trusted at full size. On a one by one board, there is one square and one rectangle. On a two by two board, squares number four plus one, which is five. Rectangles number nine, because each dimension has three intervals. On a three by three board, squares number nine plus four plus one, which is fourteen. Rectangles number thirty six, because each dimension has six intervals. These small totals can be verified by drawing every region. Agreement at small sizes validates the placement rule before the eight by eight totals are accepted.\n\nThree independent checks guard against arithmetic error. The interval check counts 36 row intervals and 36 column intervals, whose product must equal the rectangle total. The symmetry check requires the placement table to match its transpose. The colour check requires even sided squares to be colour balanced and odd sided squares to differ by one cell. A fourth check counts perimeter and interior cells, which must sum to 64. A fifth check counts intersections and segments from the nine by nine lattice. Agreement among unlike methods is stronger than repeating one calculation.\n\nThe rook path count uses a separate protocol. A shortest route is encoded as a sequence of fourteen moves. Exactly seven moves change the column and seven change the row. Choosing which seven positions in the sequence are column moves determines the route. The binomial coefficient therefore counts the routes without listing them. Small cases validate the method. On a two by two board, corner to corner monotone routes number two. On a three by three board, they number six. Those values match direct drawing and confirm the encoding before it is applied to eight by eight.\n\nPhysical measurement is treated as a separate layer. The combinatorial census needs no ruler. For the materials example, a cell side of five centimetres is assumed and stated. Board width, cell area, board area, and total grid line length then follow by multiplication. Changing the assumed cell size changes those physical values but not the counts. Keeping the layers separate prevents a precise count from acquiring false physical precision. A real board may have a border, rounded corners, or printed coordinates, and none of those features alters the cell census.\n\nRecording follows a simple rule. Every total is reported with its family definition. Squares are reported by side length. Rectangles are reported with squares included, and the non square remainder is named. Boundary cells are split into corners, other edge cells, and interior cells. Grid features are split into intersections and unit segments. Routes are reported only for the shortest monotone family. This recording discipline lets another reader rebuild each number from the tables alone, without guessing which convention produced it.\n\nLimitations are narrow but real. The census says nothing about chess strength, opening theory, or the beauty of a position. It does not count tilted squares, polyominoes, or regions bounded by piece attacks. It assumes a perfect square board with equal cells. A warped printed board still has the same combinatorial census, but its physical areas would differ. The method is exact for the defined object and silent outside it. That silence is a virtue, because it prevents a precise count from being stretched into an imprecise claim.\n\nA final protocol detail concerns language. Words such as square, rectangle, edge, and corner each carry everyday meanings that can drift. The census fixes them once and then uses them consistently. A square is a region, not only a cell. An edge cell is a cell on the boundary, not a side of a cell. A corner may mean a corner cell or a grid intersection, so the text says which one is meant. This care with words is part of the method, because most counting disputes begin as language disputes. A reader who adopts the same definitions must reach the same totals, and a reader who prefers other definitions can see exactly where the totals would change."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The headline result is 204 squares. By side length, the counts are 64, 49, 36, 25, 16, 9, 4, and 1. The decline is quadratic, not linear. Moving from unit squares to two by two squares removes fifteen placements. Moving from seven by seven squares to the whole board removes three placements. Large squares are rare because they have few possible starting corners. Small squares dominate the census: unit and two by two squares together contribute 113 of the 204, or about fifty five percent. Any intuition trained only on the whole board will therefore undercount badly [7].\n\nEach size tells a small story. The 64 unit squares are the cells themselves. The 49 two by two squares are the smallest blocks that contain both colours twice. The 36 three by three squares each have a centre cell, and their centres form the interior six by six array. The 25 four by four squares each cover a quarter of the board by area. The 16 five by five squares leave a border of width three to distribute. The 9 six by six squares correspond to removing a two cell margin split between opposite sides. The 4 seven by seven squares each omit one row and one column. The single eight by eight square is the board itself.\n\nThe rectangle census is larger and more useful for layout. There are 1,296 axis aligned rectangles when squares are included. Of those, 1,092 are not squares. The most numerous single shape by placement count is the unit square, with 64 placements. Next come the one by two and two by one domino rectangles, with 56 placements each. A one by eight strip has eight placements horizontally and eight vertically. The whole board has one placement. Placement scarcity grows as a region approaches the board size in either dimension. Design freedom is greatest for small footprints and vanishes for full board footprints.\n\nWidth and height marginals add insight. Rectangles of width one number 288, because eight column intervals of length one combine with all 36 row intervals. Rectangles of width eight number 36, because only one column interval has length eight. The same pattern holds for heights. Narrow regions are abundant; full span regions are constrained. In a tiled room, a narrow storage strip can be placed in many positions, while a full width platform cannot. The census quantifies that everyday experience before any furniture is considered.\n\nArea distribution shows another pattern. Sixty four rectangles have area one. Rectangles of area two number 112, counting both orientations. Rectangles of area four include sixteen two by two squares, forty one by four strips, and forty four by one strips, for ninety six in total. Area alone does not determine placement count, because shape matters. A compact block and a long strip can cover the same number of cells while fitting in different numbers of positions. Practical planning must therefore specify dimensions, not only area. A stall needing eight cells may fit as two by four where one by eight fails.\n\nAspect ratio refines the same lesson. Long thin rectangles are numerous in orientation but limited in placement when they span the board. A one by eight strip fits only along a full row or column, giving sixteen placements in total. A two by four rectangle, with the same area, has thirty five placements in one orientation and thirty five in the other. Compact shapes fit in more places. Anyone arranging tables, beds, or market stalls on a grid meets this trade off. The census gives it exact numbers instead of leaving it as a feeling.\n\nColour results confirm the parity theory. Every even sided square is balanced. The two by two, four by four, six by six, and eight by eight families each cover equal light and dark cells in every placement. Odd sided squares are unbalanced by one cell. A three by three square has five cells of its corner colour. A five by five square has thirteen of its corner colour and twelve of the other. A seven by seven square has twenty five and twenty four. If a printed board fails these checks, its colouring or its alignment is wrong. The test is quick enough for a child with counters.\n\nBoundary counts are 28 perimeter cells and 36 interior cells. Corners number four. Non corner edge cells number 24. The interior is itself a six by six board, so the same census logic applies inside it. It contains 91 axis aligned squares of all sizes, by the same sum of squares formula. This nesting is more than a curiosity. It shows that the method scales. For any n by n board, squares number the sum of the first n square numbers. The rectangle total for that board is the square of its triangular number. The eight by eight case is one instance of a general law [8].\n\nGrid features complete the physical picture. Nine lines in each direction create 81 intersections. Unit segments number 144. If each cell side measures five centimetres, the board measures forty centimetres across and covers 1,600 square centimetres. Each cell covers twenty five square centimetres. The total length of drawn grid line, counting each unit segment once, is 144 multiplied by five centimetres, or 7.2 metres. A maker cutting grooves or inlay strips needs that length, not merely the cell count. Census thinking turns a diagram into a materials estimate.\n\nRook routes number 3,432 under the shortest monotone rule. The number is large enough to surprise and small enough to verify. It also grows quickly with board size. The same formula gives 20 routes on a four by four board and 252 on a six by six board. Route abundance explains why shortest paths in grids feel flexible. Many different orders of horizontal and vertical progress reach the same target in the same number of steps. In warehouse aisles or city blocks, that flexibility permits detours around obstacles without extra distance, provided the detour still moves toward the target.\n\nThe discussion must also state what the numbers do not mean. The 204 squares are not 204 separate physical objects that can all be used at once. They overlap heavily. Selecting one large square excludes many smaller placements from simultaneous use. The census counts possibilities, not a packing. Likewise, 1,296 rectangles do not imply 1,296 usable layouts in a real room. Doors, windows, power points, and walking space remove most options. The value of the census is that it gives the unconstrained total. Constraints can then be applied honestly, one at a time, instead of being hidden inside a guess.\n\nFor teaching, the board offers a rare complete problem. Learners can finish it, check it, and generalise it in one lesson. They meet square numbers, triangular numbers, symmetry, parity, and binomial coefficients on a single familiar diagram. For design, the same numbers estimate choices, materials, and route flexibility. The chessboard thus earns its place in general knowledge not only as a game surface. It is a small exact universe in which counting errors are visible and corrections are satisfying.\n\nOne more comparison helps readers feel the scale. The board has 64 cells, yet 204 squares, so square regions outnumber cells by more than three to one. Rectangles outnumber cells by more than twenty to one. These ratios grow with board size. On a four by four board, squares number 30 against 16 cells, and rectangles number 100. On a ten by ten board, squares number 385 against 100 cells, and rectangles number 3,025. Growth is polynomial, not exponential, but it is fast enough to defeat unaided listing. Formula based counting is therefore not a shortcut around understanding. It is the only reliable way to finish larger grids.\n\nThe census also clarifies a common puzzle style. Questions that ask for squares on a board reward definition checking before calculation. Questions that ask for rectangles reward the interval idea. Questions that ask for routes reward encoding moves as sequences. Each question looks like a test of cleverness, but each is really a test of structure recognition. Once the structure is named, the arithmetic is short. That is the transferable skill. A learner who can name the structure on a chessboard can name it on a calendar, a seating plan, or a warehouse floor.\n\nPractical readers may ask which single number to carry away. For games and puzzles, carry 204. For layout and spreadsheets, carry 1,296. For movement and routing, carry 3,432 shortest corner routes. For making and drawing, carry 144 unit segments and 81 intersections. Each number answers a different question, and none can substitute for the others. The census is a small toolkit rather than a single fact, and its usefulness lies in matching the right total to the right task.\n\nThe placement table behind these totals is itself a checkable object [3]. Its rows and columns mirror each other, its diagonal holds the square counts, and its entries fall as width or height grows. A reader who rebuilds that table has rebuilt the census."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The standard chessboard contains far more structure than its sixty four cells suggest. It holds 204 axis aligned squares and 1,296 axis aligned rectangles including squares. It has 32 light cells, 32 dark cells, 28 perimeter cells, and 36 interior cells. Its grid has 81 intersections and 144 unit segments. A rook needs fourteen steps to travel from corner to opposite corner by a shortest route, and 3,432 monotone routes achieve that minimum. Each number follows from placement logic that a reader can reproduce without special software.\n\nThe main lesson is methodological. Counting improves when the object, the placement rule, and the treatment of overlap are defined before arithmetic begins. Most disputes about the board are definition disputes in disguise. One person counts only unit squares. Another counts every square block. A third adds tilted squares. All three can be consistent, but they are answering different questions. Stating the question converts an argument into a checkable census.\n\nThe practical contribution is a reusable audit. Teachers can set the census as a complete investigation. Puzzle setters can use the size table to calibrate difficulty. Tilers and board makers can estimate regions, line length, and material from the same formulas. Programmers can test loop logic against known totals. In each setting, the board is small enough to verify and rich enough to matter. The novel element is the joined presentation: regions, colours, boundary, grid lines, and routes audited together on one familiar board.\n\nA reader who remembers only three numbers should remember 204, 1,296, and 36. The first counts squares of every size. The second counts rectangles of every shape and placement. The third counts intervals on one side, and it generates the rectangle total when squared. With those numbers, the board stops being a flat pattern and becomes a measured structure. Its apparent simplicity is revealed as organised abundance.\n\nFuture work could count tilted squares, polyomino placements, or attack regions for each chess piece. Those are separate censuses with separate definitions. They should be reported beside this one, not merged into it. The present totals stand as the axis aligned baseline. Sixty four is the number of cells. It was never the whole story.\n\nThere is a quiet satisfaction in finishing a count. Sampling leaves doubt, and estimation leaves a margin, but a census closes the question. The board rewards that closure because it is finite, visible, and shared. Two readers on different continents, using the same definitions, must agree on 204 and 1,296. Agreement of that kind is a foundation for general knowledge. It shows that some everyday objects can be known completely, and that complete knowledge often begins by refusing to accept the first familiar number.\n\nThe board will go on being used for games, lessons, decoration, and design. Each use can borrow the census without borrowing chess strategy. A teacher needs the size table. A maker needs the segment length. A planner needs the rectangle total and its warning about packing. A puzzle setter needs the distinction between cells, squares, and tilted squares. One small diagram serves all of them, provided its numbers are stated with their definitions attached.\n\nThat is the final claim of the study. Familiar objects deserve exact attention, not because exactness is a fetish, but because exactness travels. A count that is tied to clear definitions can move from a chessboard to a floor, a spreadsheet, a garden, and a route map. A count tied to habit cannot move at all. The eight by eight board, counted completely, becomes a portable lesson in how to count anything arranged in rows and columns.\n\nThe census ends where it began, with a familiar object made exact. Nothing about the board changed during the counting. What changed is the quality of attention brought to it. That change is available for many everyday structures, from seating rows to shelf grids, whenever someone is willing to define the object and finish the count."
+    }
+  ],
+  "slug": "chessboard-squares-rectangles-placement-census-eight-by-eight",
+  "tables": [
+    {
+      "caption": "Axis aligned squares on an eight by eight board by side length",
+      "rows": [
+        [
+          "Side length in cells",
+          "Placements"
+        ],
+        [
+          "1",
+          "64"
+        ],
+        [
+          "2",
+          "49"
+        ],
+        [
+          "3",
+          "36"
+        ],
+        [
+          "4",
+          "25"
+        ],
+        [
+          "5",
+          "16"
+        ],
+        [
+          "6",
+          "9"
+        ],
+        [
+          "7",
+          "4"
+        ],
+        [
+          "8",
+          "1"
+        ],
+        [
+          "Total",
+          "204"
+        ]
+      ],
+      "source": "Author exact placement census"
+    },
+    {
+      "caption": "Chessboard census summary",
+      "rows": [
+        [
+          "Object",
+          "Count"
+        ],
+        [
+          "Cells",
+          "64"
+        ],
+        [
+          "Squares of all sizes",
+          "204"
+        ],
+        [
+          "Rectangles including squares",
+          "1296"
+        ],
+        [
+          "Non square rectangles",
+          "1092"
+        ],
+        [
+          "Perimeter cells",
+          "28"
+        ],
+        [
+          "Interior cells",
+          "36"
+        ],
+        [
+          "Grid intersections",
+          "81"
+        ],
+        [
+          "Unit edge segments",
+          "144"
+        ],
+        [
+          "Shortest monotone rook routes corner to corner",
+          "3432"
+        ]
+      ],
+      "source": "Author exact placement census"
+    }
+  ],
+  "title": "Counting the chessboard: squares, rectangles, grid features and rook routes"
+}
