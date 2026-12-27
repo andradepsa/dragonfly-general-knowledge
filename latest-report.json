@@ -1,117 +1,34 @@
 {
-  "approved": [
-    {
-      "slug": "check-digits-gtin-isbn-issn-luhn-error-detection-transposition-census",
-      "title": "Check Digits in Everyday Codes: Error Detection in GTIN, ISBN, ISSN and Luhn Systems",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:37:58Z",
-      "published_long": "26 December 2026, 21:37 UTC (GMT)",
-      "abstract": "The objective of this study is to measure how well the guard digit in everyday codes catches copying mistakes. The method enumerates every ordered digit pair and tests three error patterns against the defining equation of each scheme. GTIN barcodes, both ISBN forms, the ISSN and the Luhn formula are compared on identical terms. The results show perfect detection of single substitutions in all five variants. Adjacent swaps separate them, because the barcode family misses swaps five apart while modulus eleven schemes miss none. Card numbers fall between those extremes, failing only on the zero nine exchange. Twin errors reveal a shared blind spot where neighbouring weights sum to eleven. The conclusion is that redundancy works, but its strength is pattern dependent. Therefore designers should choose modulus and weights for the errors their users actually commit, rather than trusting one digit blindly. Retailers, librarians and payment designers can read the comparison table as practical guidance. It states exactly which mistakes survive validation and which mistakes trigger rejection at the point of entry.",
-      "keywords": [
-        "check digit",
-        "GTIN barcode",
-        "ISBN and ISSN",
-        "Luhn algorithm",
-        "error detection",
-        "transposition errors"
-      ],
-      "code": "jWyMNNB2Te3L"
-    },
-    {
-      "slug": "ridged-coin-edges-clipping-milling-tactile-recognition-authentication",
-      "title": "Why coins have ridged edges: clipping, milling and trust by touch",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:06:00Z",
-      "published_long": "26 December 2026, 21:06 UTC (GMT)",
-      "abstract": "The objective of this study is to explain why many coins have ridged edges, why smaller denominations often stay smooth, and why the practice survives now that circulating coins are token money. The method is a structured historical and comparative analysis tracing the edge through commodity coinage, mechanised recoinage and modern coin families. The results show that ridges and lettering first made clipping visible when coins contained precious metal, collapsing the market for shaved money, while graded protection left small change smooth for economy. Evidence from modern mint specifications shows the same rim now serving tactile denomination recognition, counterfeit detection, grip and public confidence. The conclusion is that the ridge persisted by changing jobs, being reselected for new functions before its original anti-clipping work disappeared. This framework contributes a clearer account of money as an object handled and trusted by touch, not only read by sight, and explains a familiar pocket pattern as design evolution rather than mere tradition.",
-      "keywords": [
-        "coin edges",
-        "clipping",
-        "milled coinage",
-        "tactile recognition",
-        "counterfeiting",
-        "history of money"
-      ],
-      "code": "st8oYYuTF8xt"
-    },
-    {
-      "slug": "umbrella-canopy-ribs-wind-inversion-drag-rain-protection-design",
-      "title": "Umbrella Canopy and Ribs: Wind Drag, Inversion Failure and Rain Protection",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:17:00Z",
-      "published_long": "26 December 2026, 21:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how an umbrella canopy and ribs shed rain, resist wind drag, and sometimes invert in a gust. The method combines a historical and mechanical review with aerodynamic force calculations, a structural analysis of ribs and stretchers, and a comparison of common designs from compact folding models to large golf umbrellas. The results show that wind force rises with the square of wind speed, so a gust twice as fast loads the canopy four times as hard, and that inversion is a designed escape that protects ribs from breaking. Evidence also shows that canopy size, venting, rib material, and user angle decide survival more than fabric strength alone. The conclusion is that umbrellas fail predictably and can be chosen and handled accordingly. Therefore buyers and users should match canopy size to exposure, angle the canopy into gusts, and treat inversion as information rather than catastrophe. This original synthesis contributes a practical selection and handling framework grounded in mechanics rather than marketing claims.",
-      "keywords": [
-        "umbrella",
-        "canopy drag",
-        "rib structure",
-        "wind inversion",
-        "rain protection",
-        "product design"
-      ],
-      "code": "SucOPpk24lKj"
-    },
-    {
-      "slug": "zipper-slider-teeth-interlocking-wedge-failure-repair-clothing-longevity",
-      "title": "Zipper Slider and Teeth: Wedge Interlocking, Failure Diagnosis and Clothing Longevity",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:17:00Z",
-      "published_long": "26 December 2026, 21:17 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how a zipper slider joins and separates two rows of teeth, and why that small wedge mechanism decides whether a garment stays in service. The method combines a historical and mechanical review with simple geometric calculations, a failure-mode analysis, and a repair decision procedure that any owner can apply before discarding clothing. The analysis shows that most everyday failures are local and diagnosable: a worn slider mouth, a missing tooth, a bent pin, frayed tape, or contamination along the chain. Each cause leaves a different symptom, and each symptom points to a different remedy, from cleaning and slider replacement to a full zipper change. Results also show that pulling force rises sharply when the slider is dragged sideways or when fabric is trapped, so handling matters as much as materials. The conclusion is that zipper literacy extends clothing longevity at almost no cost. Therefore owners, repairers, and designers should treat the slider, teeth, tape, stops, and pin as one system, inspect it in order, and repair the smallest failed part first. This original synthesis contributes a practical diagnostic framework grounded in mechanics rather than folklore.",
-      "keywords": [
-        "zipper",
-        "slider mechanism",
-        "clothing repair",
-        "failure diagnosis",
-        "garment longevity",
-        "fasteners"
-      ],
-      "code": "cNDinan3B7qv"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "assisted-digital-banking-view-only-delegation-credential-sharing-revocation-audit.json",
+      "file": "archive-reading-room-rules-in-mining-towns-how-noticeboards-compete-with-group-chats.json",
       "reasons": [
-        "paper page off-pattern TOP 2: old menu/share still present >Share<"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: assisted-digital-banking-view-only-delegation-credential-sharing-revocation-audit | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. paper page off-pattern TOP 2: old menu/share still present >Share<\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: archive-reading-room-rules-in-mining-towns-how-noticeboards-compete-with-group-chats | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "paper-clip-wire-bending-elastic-clamping-document-holding-reuse.json",
+      "file": "neighbourhood-watch-rotas-in-canal-side-neighbourhoods-how-transport-timetables-shape-job-access.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: paper-clip-wire-bending-elastic-clamping-document-holding-reuse | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-watch-rotas-in-canal-side-neighbourhoods-how-transport-timetables-shape-job-access | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "pond-dipping-sessions-in-fishing-village-harbours-when-home-remedies-complement-clinic-care.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pond-dipping-sessions-in-fishing-village-harbours-when-home-remedies-complement-clinic-care | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 242865,
+  "batch_inbox_bytes": 129893,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-jWyMNNB2Te3L",
-    "Dragonfly-st8oYYuTF8xt",
-    "Dragonfly-SucOPpk24lKj",
-    "Dragonfly-cNDinan3B7qv"
-  ]
+  "code_check": []
 }
