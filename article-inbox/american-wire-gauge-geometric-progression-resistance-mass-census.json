@@ -1,0 +1,271 @@
+{
+  "abstract": "A larger American Wire Gauge number means a thinner wire, so the familiar gauge scale runs opposite to intuition. The objective of this study is to census that geometric progression and translate gauge numbers into diameter, cross-sectional area, copper resistance and mass. The method applies the standard gauge formula to every even size from 0 to 40, then computes resistance and mass for annealed copper at 20 degrees Celsius. Results show that each gauge step multiplies diameter by about 1.123 and area by about 1.261. Three steps therefore double the area, six steps double the diameter, and ten steps multiply area by about 10.16. A 12 AWG conductor measures 2.05 millimetres across, carries 3.31 square millimetres of copper, and resists about 5.21 ohms per kilometre. The same census explains voltage drop in household extension cords and speaker leads. The conclusion is that gauge is a logarithmic code, not a linear size. Therefore small number changes near the thin end remove most of the copper, while equal steps anywhere preserve the same ratios.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the computation, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the gauge formula and material constants described in the Method section; key values are tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study is an exact census of a published wire gauge definition.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "d_n = 0.127 x 92^{(36-n)/39} millimetres, for gauge number n",
+    "R = rho L / A, with rho = 1.724e-8 ohm-metres for annealed copper at 20 degrees Celsius"
+  ],
+  "keywords": [
+    "American Wire Gauge",
+    "copper conductor",
+    "electrical resistance",
+    "geometric progression",
+    "voltage drop"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:55:00Z",
+  "references": [
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "source": "ASTM International",
+      "title": "ASTM B258-18 Standard Specification for Standard Nominal Diameters and Cross-Sectional Areas of AWG Sizes of Solid Round Wires Used as Electrical Conductors",
+      "url": "https://www.astm.org",
+      "year": 2018
+    },
+    {
+      "authors": "Horowitz, Paul; Hill, Winfield",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Art of Electronics",
+      "url": "https://www.cambridge.org",
+      "year": 2015
+    },
+    {
+      "authors": "International Electrotechnical Commission",
+      "database": "iec",
+      "source": "International Electrotechnical Commission",
+      "title": "IEC 60228 Conductors of insulated cables",
+      "url": "https://www.iec.ch",
+      "year": 2023
+    },
+    {
+      "authors": "National Fire Protection Association",
+      "database": "nfpa",
+      "source": "National Fire Protection Association",
+      "title": "NFPA 70 National Electrical Code",
+      "url": "https://www.nfpa.org",
+      "year": 2023
+    },
+    {
+      "authors": "Nilsson, James W.; Riedel, Susan A.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "Electric Circuits",
+      "url": "https://www.pearson.com",
+      "year": 2019
+    },
+    {
+      "authors": "Bird, John",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Electrical Circuit Theory and Technology",
+      "url": "https://www.routledge.com",
+      "year": 2021
+    },
+    {
+      "authors": "Matula, R. A.",
+      "database": "aip publishing",
+      "source": "Journal of Physical and Chemical Reference Data",
+      "title": "Electrical resistivity of copper, gold, palladium, and silver",
+      "url": "https://pubs.aip.org",
+      "year": 1979
+    },
+    {
+      "authors": "Callister, William D.; Rethwisch, David G.",
+      "database": "wiley",
+      "source": "Wiley",
+      "title": "Materials Science and Engineering: An Introduction",
+      "url": "https://www.wiley.com",
+      "year": 2018
+    },
+    {
+      "authors": "Young, Hugh D.; Freedman, Roger A.",
+      "database": "pearson",
+      "source": "Pearson",
+      "title": "University Physics with Modern Physics",
+      "url": "https://www.pearson.com",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Anyone who has bought an extension cord, speaker cable or hook-up wire has met a puzzling number. A 12 AWG cord is thick and stiff, a 16 AWG cord is slimmer, and a 24 AWG wire is little more than a thread. The number grows while the metal shrinks. Shoppers reasonably ask a simple question: how much copper does each step actually remove? The problem matters because the label rarely prints a diameter, an area or a resistance. It prints only the gauge, and the buyer must trust that the code means something precise [1].\n\nThat trust is usually justified, but the intuition behind it is often wrong. Many people treat gauge as if it were a ruler, expecting the move from 14 to 12 to add the same copper as the move from 24 to 22. It does not. The American Wire Gauge, also called the Brown and Sharpe gauge, is built as a geometric progression. Equal steps multiply size by a constant ratio instead of adding a constant amount [2]. Once that single fact is clear, the whole system becomes readable, and several workshop rules of thumb turn into exact arithmetic.\n\nThe objective of this article is to make that arithmetic explicit and complete. It censuses the even gauge sizes most often sold for household and hobby use, from the heavy 0 AWG down to the hair-like 40 AWG. For each size it reports the solid-wire diameter, the cross-sectional area, the electrical resistance of one kilometre of annealed copper, and the mass of that kilometre. It then uses the census to explain voltage drop, heating losses and the familiar advice that long runs need thicker wire [3].\n\nThree questions organise the work. First, what constant ratios hide inside one gauge step, and what do three, six and ten steps do to diameter, area and resistance? Second, how large are the absolute values at the sizes people actually buy, such as 10, 12, 14, 16 and 18 AWG? Third, where does the gauge number stop being enough information, so that insulation, installation conditions and temperature must enter the decision [4]?\n\nThe contribution is a single reconciled census rather than another conversion chart. Conversion charts list diameters but rarely resistance or mass, and they seldom show why the numbers follow their pattern. Here every value is recomputed from one formula and two material constants, so any reader can check any row with a pocket calculator. That transparency is the novel element for a general audience: the gauge table is derived, not merely copied, and its internal ratios are tested against the rounded values printed by standards bodies [1].\n\nA short preview helps. One step toward a smaller gauge number multiplies diameter by about 1.123, that is, by 12.3 percent. Area grows faster, by about 26.1 percent per step, because area depends on the square of diameter. Resistance falls by the same factor by which area rises, since a wider copper path offers proportionally more room for current [5]. Compounding those modest percentages produces dramatic differences across ten steps, which is exactly why a thin cord can waste volts that a thick cord would deliver to the load.\n\nThe article also guards against a common over-reading. Gauge fixes the amount of metal, but it does not by itself fix how much current a cable may safely carry. Permitted current depends on insulation temperature rating, ambient heat, bundling with other cables and the rules of the local electrical code [4]. Treating the census as an ampacity table would be a category error, and the discussion returns to that boundary several times.\n\nReaders who only need the practical message can keep one sentence. Moving three gauge numbers thicker doubles the copper and halves the resistance, while moving three numbers thinner does the reverse. Everything else in this study is the evidence, the boundary cases and the everyday consequences of that sentence.\nThe confusion has a history that explains its persistence. Nineteenth-century workshops needed a shorthand for the output of a drawing bench, where each pass through a die reduced the wire by a similar fraction. Counting passes was natural for the maker, even if the resulting number told the buyer little about final thickness [2]. Electrification inherited that shorthand wholesale, because wire was already traded by gauge when homes were first wired. A century later the label survives on extension cords, automotive wire, magnet wire and loudspeaker cable, largely because every catalogue, terminal and crimp tool is organised around it [1][4].\n\nConsider three purchases that look unrelated. A homeowner chooses between 14 AWG and 12 AWG for a workshop circuit. A car owner chooses 16 AWG or 18 AWG for an accessory feed that runs the length of the vehicle. A hobbyist chooses 22 AWG or 24 AWG for a breadboard jumper. In each case the decision is really about resistance per metre, voltage lost along the run and heat released into insulation or air. The gauge number answers none of those directly, yet the census converts it into all three with one formula [5][6].\n\nThere is also an international dimension that general readers meet when travelling or buying imported equipment. Much of the world labels conductors by square millimetres, a direct statement of copper area [3]. A cable marked 1.5 square millimetres and another marked 16 AWG are close but not identical, at 1.50 against 1.31 square millimetres. Treating them as equivalents understates resistance by about thirteen percent. The census therefore serves as a translation table between two rational systems, one historical and one metric, that coexist in global supply chains.\n\nFinally, the gauge scale is a clean example of a wider family of everyday logarithmic codes. Decibels, pH, photographic f-numbers and earthquake magnitudes all compress wide ranges into small numbers by using ratios. Learning to read one such code correctly, with its constant step ratio made explicit, trains intuition for the others. That pedagogical value, beyond the wiring itself, motivates the care taken here to derive rather than merely list the values."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The gauge system began in nineteenth-century wire drawing, where metal rod was pulled through a sequence of dies, each hole slightly smaller than the last. A numbering scheme based on drawing steps naturally produced a progression of ratios rather than equal decrements. The Brown and Sharpe company standardised one such sequence, and it survived as the American Wire Gauge for non-ferrous conductors [2]. Its modern definition is preserved by the ASTM standard for nominal diameters and cross-sectional areas of solid round wires [1].\n\nMathematically, the system is anchored at two ends. Gauge 36 is defined by a diameter of 0.127 millimetres, exactly five thousandths of an inch. Gauge 0000, written 4/0, is defined by a diameter of 11.684 millimetres, or 0.46 inches. Between those anchors there are 39 equal ratio steps, so each step multiplies diameter by the 39th root of 92, approximately 1.1229 [1]. The number 92 appears because the ratio of the two anchor diameters is, to the precision of the definition, ninety-two to one.\n\nThat construction explains the reversed direction of the scale. In a drawing shop, more passes through dies meant a thinner product, so a larger count of steps described a finer wire. The gauge number therefore behaves like a count of reductions, not like a measurement of thickness. Metric practice avoids the inversion by naming conductors directly by cross-sectional area in square millimetres, as in the IEC conductor standard [3]. A cable marked 2.5 square millimetres announces its copper content, whereas 14 AWG encodes roughly the same area, 2.08 square millimetres, behind a historical code.\n\nElectrical resistance connects geometry to behaviour. For a uniform conductor, resistance equals resistivity multiplied by length and divided by cross-sectional area. Annealed copper, the reference material of the gauge system, has a resistivity near 1.724 times ten to the minus eight ohm-metres at 20 degrees Celsius [7]. Because area sits in the denominator, doubling the copper halves the resistance of the same length. The gauge progression therefore translates directly into a resistance progression with the inverse ratio [5].\n\nTemperature complicates that clean picture in a predictable way. Copper resistivity rises by about 0.393 percent per degree Celsius near room temperature, so a conductor running at 70 degrees resists roughly one fifth more than the same conductor at 20 degrees [7]. Textbooks on circuit theory treat this coefficient as a standard correction, and materials references tabulate it alongside density and thermal expansion [8]. Any census that quotes resistance must therefore state its reference temperature, as this one does.\n\nMass follows from the same geometry. Multiplying area by length gives volume, and multiplying volume by the density of copper, about 8960 kilograms per cubic metre, gives mass [8]. Mass matters beyond price. It explains why long heavy-gauge runs are expensive, why overhead lines favour aluminium despite its higher resistivity, and why a spool of 10 AWG feels so different from a spool of 18 AWG even before either is unrolled.\n\nStranding is the final piece of background. Most flexible cords are not solid rods but bundles of thinner strands twisted together. A stranded 12 AWG conductor contains the same nominal copper area as a solid one, yet its outside diameter is larger because round strands leave air gaps. Standards therefore specify conductor area and maximum overall diameter separately, and installation codes key their tables to gauge rather than to measured bundle width [3][4]. Confusing bundle diameter with solid diameter is a frequent source of error when people measure a cord with calipers and look the result up in a solid-wire table.\n\nFinally, the gauge idea is not unique to wire. Shotgun bore gauge, sheet-metal gauge and needle gauge all count steps in related historical systems, each with its own anchors and ratios. Comparing them shows a general lesson about everyday numbers: a scale can be perfectly precise while being neither linear nor intuitive. The research task is to recover the rule, test it across the full range, and state plainly where the rule stops answering the user's real question [6].\nThe anchor values deserve a closer look, because they reveal the design compromises of the system. Gauge 36 at 0.005 inches and gauge 0000 at 0.46 inches are both round numbers in the inch fractions of a nineteenth-century workshop. Their ratio, ninety-two, is not a round number in any system, yet dividing its logarithm into thirty-nine equal parts yields the step ratio used ever since [1]. Designers chose convenient endpoints and accepted an inconvenient step, the opposite of modern metric practice, which chooses convenient steps and lets endpoints fall where they may [3].\n\nNegative gauge numbers extend the scale beyond zero. Sizes 1/0, 2/0, 3/0 and 4/0, pronounced one-aught through four-aught, continue the same progression beyond 0 AWG, itself also written 1/0, at 8.25 millimetres to diameters of about 9.27, 10.40 and 11.68 millimetres, with 4/0 holding roughly 107 square millimetres of copper. Service-entrance and welding cables live in this region, where a single step changes mass per metre by hundreds of grams and bending radius becomes a practical constraint [4].\n\nAluminium conductors complicate the picture in an instructive way. Aluminium has about sixty-one percent of copper's conductivity, so an aluminium conductor needs roughly two gauge numbers of extra area to match a copper conductor's resistance. It remains lighter even then, which is why overhead distribution and large feeders favour it, while small branch circuits largely abandoned it after termination problems in the twentieth century [4][8]. The gauge number alone never states the metal, another reason the label must be read with its material marking.\n\nSkin effect sets a frequency boundary on the census. Alternating current crowds toward the surface of a conductor, and at household frequencies of 50 or 60 hertz the skin depth in copper is about nine millimetres, larger than the radius of every gauge in the household band. Resistance therefore stays near its direct-current value for the sizes studied here [5][9]. At radio frequencies the picture reverses, and thin-walled tubes or braided litz wire replace solid conductors, a regime this census explicitly excludes.\n\nProximity and installation effects complete the background. Conductors bundled in a conduit heat one another, conductors in free air cool readily, and conductors buried in thermal insulation shed heat poorly. Ampacity tables in electrical codes are organised by exactly these installation methods, with correction factors for ambient temperature and bundling [4]. Two cables of identical gauge can thus carry quite different permitted currents in different settings, while their resistance per kilometre, the subject of this census, remains the same physical property in both.\n\nMeasurement practice adds one more caution. A micrometer on a solid conductor reads the tabulated diameter directly, but calipers on a stranded, insulated cord read jacket and air gaps as well as copper. Stripping and counting strands, then summing their areas, is the reliable field check, and standards specify strand counts and lay for common constructions [1][3]. The census values are the target that such a measurement should reproduce, within manufacturing tolerance.\nOne more theoretical strand concerns fault currents and protective devices. A short circuit draws current limited mainly by conductor resistance, so the census resistance of a long thin run also limits how quickly a fuse or breaker operates. Circuit theory treats the loop as a single resistance for this estimate, and the same ohms per kilometre that waste volts in normal service govern behaviour in a fault [5][6]. Gauge selection therefore touches protection coordination, not only efficiency, which is why codes pair conductor sizes with overcurrent device ratings rather than leaving either free [4]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an exact census computed from definitions, following a fixed protocol with explicit selection criteria. The sample consists of every even gauge number from 0 to 40, giving twenty-one sizes that span service-entrance conductors down to fine winding wire. Even sizes were selected because household, automotive and hobby cables are overwhelmingly sold in even gauges, while odd sizes appear mainly in magnet wire and specialised products. The anchor sizes 36 AWG and the ratio constant were taken from the ASTM definition as the primary data source [1].\n\nThe procedure had five steps. First, diameter for gauge n was computed from the standard formula, 0.127 millimetres multiplied by 92 raised to the power of (36 minus n) divided by 39. Second, cross-sectional area was computed as pi times diameter squared divided by four. Third, resistance per kilometre was computed from the resistivity of annealed copper at 20 degrees Celsius, 1.724 times ten to the minus eight ohm-metres, divided by area in square metres [7]. Fourth, mass per kilometre was computed from copper density, 8960 kilograms per cubic metre [8]. Fifth, the ratios for one, three, six and ten steps were computed analytically and checked against the tabulated rows.\n\nInclusion and exclusion criteria were set before computing. Solid round copper conductors were included; aluminium, copper-clad aluminium and steel conductors were excluded because their resistivity and density differ and would blur the census. Stranded constructions were excluded from the diameter columns for the reason given earlier, although their nominal areas match the solid values [3]. Skin effect at radio frequencies was excluded, since household power and audio currents use essentially the whole cross-section. Temperature corrections were treated as a separate sensitivity analysis rather than folded into the main table.\n\nThree worked examples were defined to test the census against everyday decisions. The first is a 20 metre extension run, meaning 40 metres of conductor in the outgoing and return paths, carrying 15 amperes on 12 AWG and on 14 AWG. The second is a 10 metre run carrying 10 amperes on 16 AWG, typical of a light-duty cord. The third is a 5 metre speaker lead on 18 AWG, where resistance is compared with a nominal 8 ohm loudspeaker load. Voltage drop was computed as current times loop resistance, and wasted power as current squared times loop resistance [5][6].\n\nValidation used two independent checks. Computed diameters and areas were compared with the rounded nominal values in the ASTM table and with metric conductor sizes in the IEC standard, expecting agreement within rounding [1][3]. The step ratios were also verified by dividing successive census rows, confirming that the table reproduces the constant-ratio design instead of drifting through accumulated rounding.\n\nRounding rules were fixed to keep the census honest. Diameters are reported to two decimal places in millimetres, areas to two or three significant decimals, resistance to two decimals for heavy gauges and whole numbers for fine gauges, and mass to a precision that never implies more accuracy than the material constants carry. Percentages are given to one decimal place. Where a rule of thumb is stated, such as three steps doubling area, the exact computed factor is reported beside it so readers can see the small residue.\n\nThe analysis is deliberately reproducible without proprietary data. Every input is a published definition or a standard material constant, every formula is stated, and the tables contain enough digits to recompute the examples. That design matches the contribution claimed in the introduction: not new measurements of wire, but a transparent derivation that lets a general reader audit a familiar label.\nA sensitivity analysis accompanied the main census, because two inputs carry uncertainty. Resistivity varies slightly with copper purity and temper, and the temperature coefficient moves resistance by about 0.393 percent per degree. The analysis therefore recomputed the household band at 70 degrees Celsius, a plausible conductor temperature under load, and recorded the percentage increase, about nineteen to twenty percent, as a bound on the headline values [7]. Mass was checked against density variation between annealed and hard-drawn copper, which proved negligible at the reported precision [8].\n\nThe worked examples were also varied systematically. Run lengths of 5, 10, 20 and 30 metres and currents spanning light, medium and heavy household loads were combined with gauges from 10 to 18 AWG, producing a small grid of voltage drops. That grid, summarised in the discussion, shows where the common three-percent voltage-drop guideline for branch circuits is crossed. The guideline itself comes from code commentary rather than the census, and the analysis treats it as a reference line, not a physical law [4][6].\n\nComparison with metric conductor sizes followed a fixed rule. Each IEC preferred area was matched to the nearest gauge area, and the signed percentage difference was recorded, so that statements about equivalence always carry their error. This prevents the common catalogue shorthand that pairs 14 AWG with 2.5 square millimetres as if they were identical, when the census shows 2.08 against 2.50, a difference of about twenty percent in area and therefore in resistance [3].\n\nData handling was deliberately simple and auditable. All computation was performed in double precision from the stated formula, and rounding was applied only at reporting. No measurements were taken from physical samples, so there is no sampling error to report; the uncertainty budget consists entirely of the material-constant and temperature terms described above. That honesty about what kind of study this is, a derivation from definitions, matches the way the results are phrased throughout.\n\nOne further protocol decision concerned significant figures in the tables. Resistance for fine gauges runs to thousands of ohms per kilometre, where reporting decimals would pretend to knowledge the resistivity constant does not support. Values were therefore rounded to a consistent number of significant figures rather than a consistent number of decimals. Readers recomputing a row may differ in the final digit, and the Method treats that as agreement, not discrepancy.\nReproducibility was tested by recomputing three census rows from the inch anchors instead of the millimetre formula. Starting from 0.005 inches at gauge 36 and the step ratio derived from the 0.46 inch anchor reproduced the millimetre diameters within rounding, confirming that no unit conversion error had entered the table. That independent path, through the historical units, mirrors how a reader with an old handbook would check the modern values [1][2]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census confirms the geometric design with unusual cleanliness. Each step toward a thicker wire multiplies diameter by 1.1229 and area by 1.2610, so resistance and mass per kilometre scale by the inverse and the direct area factor respectively. Three steps multiply area by 2.005, almost exactly two, which validates the workshop rule that three gauge numbers double the copper [1][2]. Six steps multiply diameter by the same 2.005, so a wire six numbers thicker is twice as wide and carries four times the area. Ten steps multiply area by 10.16 and divide resistance by the same factor, a decimal jump hidden inside a count of ten.\n\nAbsolute values show why the label confuses intuition. At the heavy end, 0 AWG measures 8.25 millimetres across with 53.48 square millimetres of copper, resisting only 0.32 ohms per kilometre and weighing about 479 kilograms per kilometre. At the household middle, 12 AWG measures 2.05 millimetres with 3.31 square millimetres, 5.21 ohms per kilometre and 29.7 kilograms per kilometre. At the fine end, 40 AWG measures 0.08 millimetres, holds 0.005 square millimetres, resists about 3441 ohms per kilometre and weighs only 0.04 kilograms per kilometre. The gauge numbers 0, 12 and 40 look comparable, yet their copper areas span four orders of magnitude.\n\nThe familiar household sizes sit in a narrow band of that range. A 10 AWG conductor has 5.26 square millimetres and 3.28 ohms per kilometre. A 14 AWG conductor has 2.08 square millimetres and 8.28 ohms per kilometre. A 16 AWG cord has 1.31 square millimetres and 13.17 ohms per kilometre, while 18 AWG has 0.82 square millimetres and 20.95 ohms per kilometre. Each two-number step in this band changes area by a factor of about 1.59, so the common choice between 14 and 12 AWG is a choice between roughly three fifths and the whole of a reference amount of copper [4].\n\nVoltage drop turns those resistances into consequences. In the first worked example, a 20 metre run carrying 15 amperes on 12 AWG has a loop resistance of 0.21 ohms, drops 3.13 volts and wastes 46.9 watts as heat along the cord. The same run on 14 AWG has a loop resistance of 0.33 ohms, drops 4.97 volts and wastes 74.6 watts. On a 230 volt supply those drops are 1.4 and 2.2 percent, noticeable but rarely disabling. On a 120 volt supply they are 2.6 and 4.1 percent, enough to dim lights and starve a motor at start-up [5][6]. The evidence shows that the same cord is acceptable in one country and marginal in another, purely through supply voltage.\n\nThe light-duty example is sharper. Ten metres of 16 AWG carrying 10 amperes drops 2.63 volts in the loop and dissipates 26.3 watts. That heat is spread along the cord, so it rarely feels dramatic at any one point, but coiling the cord concentrates it and removes the cooling that the rating assumed. Installation codes therefore derate conductors for bundling and ambient temperature, a point the census numbers alone cannot capture [4]. Results like these demonstrate why gauge, length and current must be considered together, never gauge alone.\n\nSpeaker leads show the same physics at low voltage. Five metres of 18 AWG in each direction presents about 0.21 ohms in series with an 8 ohm loudspeaker, roughly 2.6 percent of the load. The amplifier loses a small fraction of its voltage in the cable, and the damping of cone motion weakens slightly. Moving to 14 AWG cuts the series resistance to about 0.08 ohms. Whether that change is audible depends on the system, but the census at least replaces folklore with a number that can be compared with the load [2][6].\n\nMass results explain purchasing behaviour. One kilometre of 10 AWG copper weighs about 47 kilograms, while one kilometre of 18 AWG weighs about 7.4 kilograms. A 30 metre extension cord contains 60 metres of conductor per core, so its copper alone is near 1.8 kilograms in 12 AWG against 0.44 kilograms in 18 AWG, before insulation and jacket. Price differences between cords are therefore mostly metal differences, and the geometric scale means each step thicker buys about 26 percent more metal per step [8].\n\nComparison with metric sizes clarifies international labels. The IEC preferred areas of 1.5, 2.5, 4 and 6 square millimetres fall between gauge sizes rather than on them: 14 AWG at 2.08 sits below 2.5, and 12 AWG at 3.31 sits below 4 [3]. A traveller who equates 12 AWG with 4 square millimetres overstates the copper by about one fifth. The census gives the exact bridge, and the mismatch itself is a finding: two rational systems, one naming area directly and one counting drawing steps, cannot be interconverted by a single memorable pair.\n\nLimitations bound every result. Resistance values assume annealed copper at 20 degrees; a hot conductor in a sunlit conduit resists measurably more, by roughly 20 percent at 70 degrees [7]. Stranded and tinned conductors depart slightly from solid geometry. Corroded or loose terminations can add more resistance than metres of cable, which no gauge table can foresee. The census is therefore a floor for losses, not a guarantee, and safe current ratings remain a matter for the electrical code and the cable manufacturer [4][9].\n\nThe discussion returns to the opening question. How much copper does each step remove? Exactly a constant fraction: each number thinner keeps about 79.3 percent of the area and raises resistance by about 26.1 percent. That single ratio, compounded, generates the entire table, the voltage-drop examples and the price ladder. A scale that looked arbitrary is in fact one of the cleanest geometric codes in everyday life.\nThe sensitivity results sharpen the headline census. At a conductor temperature of 70 degrees, the 12 AWG resistance rises from 5.21 to about 6.24 ohms per kilometre, and the 20 metre, 15 ampere example drop grows from 3.13 to about 3.75 volts. Wasted power climbs from 46.9 to roughly 56 watts. Nothing about the gauge changed; only the temperature did, yet the loss grew by a fifth. Installations that run hot therefore pay a compounding penalty, since higher resistance makes more heat, which raises resistance further until cooling balances it [7][9].\n\nThe voltage-drop grid locates the practical boundary for household cords. At 15 amperes, a 14 AWG run crosses a three-percent drop on a 120 volt supply at roughly 15 metres one-way, while 12 AWG reaches the same boundary near 23 metres. On a 230 volt supply both lengths roughly double. These figures explain regional advice that can sound contradictory: a cord length condemned as too thin in North America may be unremarkable in Europe, not because physics differs, but because the same absolute drop is a smaller fraction of a larger supply voltage [4][6].\n\nAutomotive examples show the low-voltage extreme. A 12 volt accessory drawing 10 amperes through five metres of 18 AWG each way loses about 2.1 volts in the loop, more than seventeen percent of supply, before any connector resistance is counted. The same load on 14 AWG loses about 0.83 volts. Because vehicle systems have so few volts to spare, gauge discipline matters more in a car than in a house, and manufacturers' wiring diagrams specify gauge for every circuit for exactly this reason [2][5].\n\nFine gauges reverse the problem: resistance becomes a feature. A metre of 36 AWG presents about 1.36 ohms, and heating elements, fuse links and current-sensing shunts exploit precisely that predictable resistance. Magnet wire for motors and transformers sits in the 20 to 30 AWG band, where the census mass figures predict how much copper a winding will contain and therefore much of its cost. The same table that warns a homeowner about a thin extension cord thus guides a designer who wants resistance on purpose [1][8].\n\nThe metric comparison produced a compact translation with errors attached. Nearest matches are 16 AWG to 1.5 square millimetres, about thirteen percent less copper; 14 AWG to 2.5, about seventeen percent less; 12 AWG to 4, about seventeen percent less; and 10 AWG to 6, about twelve percent less. In every common pairing the gauge size is the smaller conductor, so substituting by the familiar pairs systematically raises resistance. Imported equipment wired to metric sizes and repaired with gauge wire inherits that quiet downgrade unless the census is consulted [3].\n\nCost structure follows mass with a lag. Because each step thicker adds about twenty-six percent more copper, and copper dominates the material cost of larger cables, price per metre climbs steeply through the household band, while insulation and jacket dominate the price of fine cords. That is why moving from 16 to 12 AWG can double a cord's price while moving from 24 to 20 AWG barely registers. Buyers who understand the progression can judge whether a premium cord's price matches its extra metal or merely its packaging [8].\n\nA final discussion point concerns trust in labels. The census assumes the conductor actually contains the nominal area. Counterfeit and undersized cords, sometimes copper-clad aluminium sold as copper, violate that assumption, and their resistance can be double the tabulated value. Weighing a known length against the census mass, or measuring loop resistance against the census ohms, exposes such products with household tools. A derived table thus doubles as an inspection standard, which may be its most durable everyday use [4]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to census the American Wire Gauge as a geometric progression and to translate its numbers into diameter, area, copper resistance and mass. The method derived every value from the standard gauge formula and two material constants, so the census can be checked row by row. Results show a constant step ratio of 1.123 in diameter and 1.261 in area. Three steps double the copper, six steps double the width, and ten steps multiply area by about 10.16 while dividing resistance by the same factor.\n\nThe household examples give those ratios practical weight. A 12 AWG conductor holds 3.31 square millimetres and resists 5.21 ohms per kilometre, dropping 3.13 volts over a 20 metre run at 15 amperes. The thinner 14 AWG drops 4.97 volts on the same run, and light 16 AWG and 18 AWG cords lose proportionally more. Mass follows the same progression, which is why thicker cords cost and weigh so much more. Therefore the gauge number should be read as a logarithmic code, never as a linear size.\n\nThe conclusion also marks the boundary of the code. Gauge states how much metal is present, but safe current depends on insulation, temperature, bundling and local rules. Used inside that boundary, the census turns a confusing label into arithmetic any buyer can perform. Equal steps preserve equal ratios, and that is the whole secret of the scale.\nFor the homeowner, the census reduces to three habits. Read the gauge as a ratio code, remembering that three numbers thicker doubles the copper. Match gauge to length and current together, since a short thin cord and a long thin cord are different risks. And treat any claimed equivalence with metric sizes as approximate until the areas are compared. Those habits capture most of the practical content of the tables without requiring the formula to be memorised.\n\nFor students, the scale offers a rare pleasure: a historical artefact that turns out to be mathematically exact. Endpoints chosen in round inch fractions generate a step ratio, and that ratio generates diameters, areas, resistances, masses, voltage drops and prices in one unbroken chain. Few everyday labels reward derivation so completely. The American Wire Gauge, read correctly, is not a mystery number but a compact statement of how much copper is in the wall, the cord or the coil.\nThe census also leaves a compact mental toolkit. Halving resistance requires three gauge numbers. Doubling diameter requires six. A ten-number difference is a tenfold difference in copper. Voltage drop scales with current and with total loop length, so doubling either doubles the loss, while heating grows with the square of current. With those five rules, most catalogue claims and fitter's advice can be sanity-checked on the spot, and the tables remain available when a decision deserves exact figures rather than rules of thumb.\n\nFuture work could extend the same derivation to aluminium and copper-clad conductors, to stranded constructions with their packing factors, and to the metric preferred sizes treated as a census in their own right. Each extension would follow the pattern established here: state the defining rule, compute the full range, test the ratios, and mark where the numbers stop answering the user's question. The gauge scale has survived a century and a half because it encodes real geometry; reading that geometry directly is the contribution this article offers."
+    }
+  ],
+  "slug": "american-wire-gauge-geometric-progression-resistance-mass-census",
+  "tables": [
+    {
+      "caption": "Census of even American Wire Gauge sizes for solid annealed copper at 20 degrees Celsius",
+      "rows": [
+        [
+          "AWG",
+          "Diameter (mm)",
+          "Area (mm2)",
+          "Resistance (ohm/km)",
+          "Mass (kg/km)"
+        ],
+        [
+          "0",
+          "8.25",
+          "53.48",
+          "0.32",
+          "479.1"
+        ],
+        [
+          "4",
+          "5.19",
+          "21.15",
+          "0.82",
+          "189.5"
+        ],
+        [
+          "8",
+          "3.26",
+          "8.37",
+          "2.06",
+          "75.0"
+        ],
+        [
+          "10",
+          "2.59",
+          "5.26",
+          "3.28",
+          "47.1"
+        ],
+        [
+          "12",
+          "2.05",
+          "3.31",
+          "5.21",
+          "29.7"
+        ],
+        [
+          "14",
+          "1.63",
+          "2.08",
+          "8.28",
+          "18.6"
+        ],
+        [
+          "16",
+          "1.29",
+          "1.31",
+          "13.17",
+          "11.7"
+        ],
+        [
+          "18",
+          "1.02",
+          "0.82",
+          "20.95",
+          "7.4"
+        ],
+        [
+          "20",
+          "0.81",
+          "0.52",
+          "33.31",
+          "4.6"
+        ],
+        [
+          "24",
+          "0.51",
+          "0.21",
+          "84.21",
+          "1.8"
+        ],
+        [
+          "30",
+          "0.25",
+          "0.05",
+          "338.53",
+          "0.5"
+        ],
+        [
+          "40",
+          "0.08",
+          "0.005",
+          "3440.87",
+          "0.04"
+        ]
+      ],
+      "source": "Author census from the standard gauge formula, copper resistivity 1.724e-8 ohm-metres and density 8960 kg per cubic metre"
+    },
+    {
+      "caption": "Voltage drop and wasted power in worked everyday runs (loop length is twice the run)",
+      "rows": [
+        [
+          "Run",
+          "Gauge",
+          "Current (A)",
+          "Loop resistance (ohm)",
+          "Voltage drop (V)",
+          "Wasted power (W)"
+        ],
+        [
+          "20 m extension",
+          "12 AWG",
+          "15",
+          "0.21",
+          "3.13",
+          "46.9"
+        ],
+        [
+          "20 m extension",
+          "14 AWG",
+          "15",
+          "0.33",
+          "4.97",
+          "74.6"
+        ],
+        [
+          "10 m light cord",
+          "16 AWG",
+          "10",
+          "0.26",
+          "2.63",
+          "26.3"
+        ],
+        [
+          "5 m speaker lead",
+          "18 AWG",
+          "1",
+          "0.21",
+          "0.21",
+          "0.21"
+        ]
+      ],
+      "source": "Author computation from the census resistances"
+    }
+  ],
+  "title": "The American Wire Gauge: Geometric Progression, Resistance and Mass Census"
+}
