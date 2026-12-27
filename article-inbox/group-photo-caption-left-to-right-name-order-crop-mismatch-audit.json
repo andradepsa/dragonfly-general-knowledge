@@ -1,0 +1,247 @@
+{
+  "abstract": "The objective of this theoretical article is to audit left-to-right caption order in group photograph reportage. The method builds an invented set of forty-eight group photographs, each with five named people in known positions. Every photograph appears as an original, a newspaper crop, and a mobile crop, giving 144 caption versions. The audit counts matching captions, orphan names whose person was cropped out, and shifted names read onto neighbouring faces. The results show that seven original captions already misidentify people through importance order, row flattening, or mirroring. Cropping then breaks correct captions, leaving seven stale newspaper captions and nineteen stale mobile captions with twenty-six orphan names. Sequential reading shifts fifty-two mobile names onto wrong faces. A four-step repair protocol cuts faulty versions from thirty-three to three. The novel contribution is a caption order audit separating orphan names from shifted names. The conclusion is that every crop is a republication needing its own caption check. Therefore, editors should count faces and names, read left to right, mark rows, and revise the caption for each frame.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite photographs, captions, crops, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the photographs, people, captions, crops and counts are invented composite teaching constructions declared as such in the text, and no real person, newsroom or photograph was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Original faulty captions: 7 / 48 = 14.6 percent",
+    "Original misassigned slots: 8 + 6 + 4 = 18 of 240 slots = 7.5 percent",
+    "Mobile stale captions: 19 / 48 = 39.6 percent",
+    "Mobile orphan names: 12 x 1 + 7 x 2 = 26 orphan names",
+    "Faulty versions before repair: 7 + 7 + 19 = 33 of 144 = 22.9 percent",
+    "Repair reduction: (33 - 3) / 33 = 90.9 percent of faults removed"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "photo caption",
+    "group photograph",
+    "left-to-right naming",
+    "image cropping",
+    "image-text relations",
+    "photojournalism"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:14:19Z",
+  "references": [
+    {
+      "authors": "Martinec, R.; Salway, A.",
+      "database": "sage journals",
+      "source": "Visual Communication, SAGE Journals",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "A System for Image-Text Relations in New (and Old) Media",
+      "url": "https://journals.sagepub.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Liu, Y.; O'Halloran, K. L.",
+      "database": "taylor francis",
+      "source": "Social Semiotics, Taylor & Francis Online",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Intersemiotic Texture: Analyzing Cohesive Devices between Language and Images",
+      "url": "https://www.tandfonline.com/",
+      "year": 2009
+    },
+    {
+      "authors": "Barthes, R.",
+      "database": "fontana press",
+      "source": "Fontana Press",
+      "source_site": "https://www.harpercollins.co.uk/",
+      "title": "Image-Music-Text",
+      "url": "https://www.harpercollins.co.uk/",
+      "year": 1977
+    },
+    {
+      "authors": "Kress, G.; van Leeuwen, T.",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Reading Images: The Grammar of Visual Design",
+      "url": "https://www.routledge.com/",
+      "year": 2006
+    },
+    {
+      "authors": "Messaris, P.",
+      "database": "sage",
+      "source": "SAGE Publications",
+      "source_site": "https://us.sagepub.com/",
+      "title": "Visual Persuasion: The Role of Images in Advertising",
+      "url": "https://us.sagepub.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Caple, H.",
+      "database": "palgrave macmillan",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://link.springer.com/",
+      "title": "Photojournalism: A Social Semiotic Approach",
+      "url": "https://link.springer.com/",
+      "year": 2013
+    },
+    {
+      "authors": "Jewitt, C. (Ed.)",
+      "database": "routledge",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "The Routledge Handbook of Visual Analysis",
+      "url": "https://www.routledge.com/",
+      "year": 2014
+    },
+    {
+      "authors": "Bock, M. A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press, Oxford Academic",
+      "source_site": "https://academic.oup.com/",
+      "title": "Seeing Justice: Witnessing, Crime and Punishment in Visual Media",
+      "url": "https://academic.oup.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Ireton, C.; Posetti, J. (Eds.)",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Journalism, Fake News and Disinformation: Handbook for Journalism Education and Training",
+      "url": "https://www.unesco.org/",
+      "year": 2018
+    },
+    {
+      "authors": "Ministério da Educação",
+      "database": "mec",
+      "source": "MEC",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Five names sit under a group photograph in a news report. Four faces remain inside the frame. The caption still lists the person who stood at the left edge. That person was removed by a crop for a phone screen. A reader now matches the first name to the first visible face. Every following name then lands on the wrong person. Nobody changed a word of the caption. The image changed underneath the words. This small mismatch is the problem examined in this article.\n\nA caption does quiet but decisive work in reportage. It tells the reader who is present, where, and in what role. In a group photograph, it also performs a mapping task. The list of names must align with bodies arranged in space. Readers usually assume a left-to-right correspondence. Editors often write the list from notes taken at the scene. Those notes may follow importance, arrival order, or speaking order. The photograph, meanwhile, records a different order entirely. When the two orders diverge, the caption misidentifies real people.\n\nImage and text relations have been studied as a system. Martinec and Salway describe how captions extend, elaborate, or anchor photographs [1]. Liu and O'Halloran show that cohesion can run between language and image [2]. A name list is a cohesive device of a special kind. It points, one item at a time, at visible referents. Each name promises a face at a matching position. A broken promise is not a stylistic flaw. It is a factual error about identity.\n\nThe objective of this article is to audit that promise. It asks three questions about invented reportage photographs. How often does a left-to-right name list match the visible order? What happens to the list when the photograph is cropped? Which simple checks repair the mismatch before publication? The questions matter beyond one newsroom habit. Group photographs travel across print, web, and social feeds. Each platform crops the frame to a new shape. The caption usually travels unchanged with the file.\n\nThe scenario is invented and declared as such. Forty-eight reportage group photographs form a composite teaching set. Each photograph shows five named people in a row or two rows. Each exists in three versions: original, newspaper crop, and mobile crop. The people, events, captions, and counts are constructed for this audit. No real person, newsroom, or photograph was examined. The invention is deliberate, because it makes every error countable. A real archive would hide the photographer's original notes. Here, the ground truth of each position is known by design.\n\nThis design also separates two different failures. The first failure is born with the caption itself. Names may follow rank instead of position from the start. The second failure arrives later, through cropping. A correct caption becomes false when an edge person disappears. Both failures produce the same reader experience. A name is attached to the wrong face. Yet they need different remedies at different desks. One remedy belongs to the reporter writing the caption. The other belongs to the editor preparing each version.\n\nThe stakes are easy to underestimate. Misidentification in a caption can embarrass a private person. It can credit a statement to someone who never spoke. It can place a bystander inside a controversy. Photojournalism carries an expectation of witnessed truth [1]. A wrong name quietly breaks that expectation. Readers rarely write in to report the error. They simply remember the wrong face with the name. Correction, when it comes, rarely travels as far as the image.\n\nThe novel contribution of this article is a caption order audit. It treats the name list as a sequence that must be verified. Verification covers position, row structure, and crop survival. The audit counts orphan names whose person has left the frame. It also counts shifted names that land on a neighbour. These two counts are usually merged into one vague complaint. Separating them shows where the damage actually sits. The contribution extends image-text cohesion research into a newsroom checklist [1][2].\n\nThe article proceeds in four steps. The theoretical background reviews anchorage, cohesion, and visual grammar. The approach defines the invented set and the counting rules. The development section reports the ledger and tests a repair protocol. The conclusion states what editors should check, and in what order. Throughout, the argument stays close to the caption line itself. That single line, read against the frame, decides who is who.\n\nConsider how the error feels from inside the photograph. A school secretary stands at the left edge of a ceremony picture. The caption names the principal first, although she stands third. The secretary is therefore presented to the town as the principal. Colleagues laugh, but the archive keeps the wrong pairing. Years later, a researcher retrieves the image by the principal's name. The secretary's face answers the search. Identity errors compound quietly inside archives and databases.\n\nDigital publishing multiplies the versions that need checking. One photograph becomes a homepage card, a newsletter banner, and a thumbnail. Each derivative may crop a different edge of the row. The caption, stored once in a content system, follows every derivative. A correction made for the article page may not reach the card. The audit's three versions are thus a modest model of reality. Real packages often hold more shapes than three.\n\nThere is also a fairness dimension for less powerful people. Senior figures are recognised even when a caption shifts. Junior staff, students, and volunteers depend on the caption entirely. Importance order systematically risks their identities first. The famous face survives the error; the unknown face absorbs it. Caption accuracy is therefore a small act of institutional fairness. It gives every person in the row the same claim to their name.\n\nThe question is therefore not whether captions matter. Everyone in a newsroom agrees that names must be right. The question is whether the workflow notices when they stop being right. A caption can be correct at noon and false by the evening edition. Nothing in the text changed; the frame around it did. Workflows built for text alone cannot catch that transformation. The check has to join the words to the image, version by version."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Barthes gave the classic account of the caption's power. In his terms, linguistic messages anchor the floating meanings of images [3]. A photograph of five people is polysemous without its caption. The caption selects one reading and fixes the identities. Anchorage is usually discussed for events and emotions. It applies with special force to names. A name in a caption does not describe a face. It assigns that face an identity in public record.\n\nKress and van Leeuwen describe images as structured visual grammar [4]. Position inside the frame carries meaning for the reader. Left and right placement suggests order, priority, and sequence. A caption list read left to right borrows that spatial logic. The reader maps the first name onto the leftmost body. This mapping feels natural, so it is rarely questioned. The audit begins from that natural but fragile assumption. When editors write names in another order, grammar and caption collide.\n\nMartinec and Salway classify relations between images and accompanying text [1]. A caption may elaborate the photograph by identifying its parts. Identification is exactly what a name list performs. Their framework predicts a risk that newsrooms seldom name. Elaboration fails when the identified part is no longer visible. Cropping therefore changes the text-image relation itself. The words stay identical, but their function breaks. A caption that once identified now misidentifies.\n\nLiu and O'Halloran analyse intersemiotic cohesion between language and images [2]. Cohesive ties link a verbal element to a visual element. A personal name ties to a depicted person through position. The tie depends on the survival of both elements. Remove the person, and the name becomes an orphan tie. Keep the name in sequence, and later ties shift sideways. Their cohesion account thus explains both error types counted here. Orphan names and shifted names are broken ties of different shapes.\n\nMessaris argues that images persuade partly through their apparent transparency [5]. Viewers feel they are seeing the event directly. That feeling lowers scrutiny of the accompanying words. A caption under a photograph inherits the photograph's credibility. Readers who would doubt a claim in body text trust the caption. The trust is misplaced when the name order is wrong. Visual persuasion makes caption errors unusually durable. The image seems to confirm the very names it contradicts.\n\nCaple studies photojournalism as a social semiotic practice [6]. News photographs are selected, cropped, and captioned within routines. Each routine step can alter what the image claims. Cropping is often treated as a purely aesthetic decision. In a group photograph, cropping is also an editorial deletion. Removing a person removes a referent from the caption. If the caption is not revised, the deletion stays invisible. The published package then asserts five people over four faces.\n\nThe Handbook of Visual Analysis collects methods for reading images systematically [7]. Its contributors stress that composition guides the order of reading. Salience, framing, and placement direct the eye across a scene. A row of people invites a scanning path from left to right. Caption lists either follow that path or fight against it. Editors who list by importance force a second, invisible path. Readers cannot know which path the list intends. The audit therefore treats unmarked importance order as an error.\n\nBock examines how visual media witness and assign responsibility [8]. Images of people in news settings carry moral and legal weight. Naming a person in a caption attaches actions to that person. A shifted name can attach an accusation to a neighbour. The harm does not require malice or a false photograph. It requires only a sequence error under a true image. This is why caption order deserves the same care as quotation. Both decide who said and did what.\n\nUNESCO guidance on disinformation stresses verification of context and provenance [9]. A cropped photograph with a stale caption is a context failure. The image is genuine, and the names are genuine. Their combination, however, states something false. Verification routines usually check whether an image is old or manipulated. They less often check whether the caption still fits the frame. The present audit adds that missing check to the routine. It is cheap, fast, and possible at every desk.\n\nFinally, the Brazilian curriculum frames reading across languages and genres [10]. Students learn to relate parts of a text to its whole. A caption and a photograph form such a composed whole. Reading them together is a teachable, testable skill. The audit doubles as a classroom exercise in that skill. Learners can count faces, names, rows, and crop losses themselves. The invented set makes the exercise safe and repeatable. Theory, newsroom practice, and school reading meet in one line of names.\n\nA further concept is the difference between denotation and identification. A caption may correctly denote an event while misidentifying its people. The ceremony happened, the school is right, the date is right. Only the pairing of names to faces is wrong. Fact-checking routines that verify the event pass the package. The error hides inside an otherwise accurate report. This is why the audit isolates identification as its own claim. Each name-face pairing is a separate factual assertion.\n\nReading direction also shapes the mapping convention. In left-to-right reading cultures, lists and rows align naturally. The first item of a list seeks the first position in space. Editors inherit this convention whether they state it or not. Breaking it silently is what makes importance order deceptive. A labelled ranking would be honest and readable. An unlabelled ranking borrows the authority of position. The distinction matters for every list placed under a row of people.\n\nVisual grammar also explains why the centre of a row is safer. Edge positions are the first casualties of any crop. Names at the ends of a list carry the highest orphan risk. Middle names shift only when an edge deletion moves the sequence. Editors short of time could at least verify the two ends. The first name, the last name, and the two edge faces decide most errors. A partial check beats no check, although the full check is short."
+    },
+    {
+      "title": "Approach",
+      "text": "The method builds an invented composite set of forty-eight photographs. Each photograph shows five named people at a public event. Settings include school ceremonies, council meetings, team presentations, and charity visits. Every person has a fixed position in the ground-truth record. Positions run from left to right within each row. Two-row photographs hold three people behind and two in front. The caption of each photograph lists five names in one line. No caption in the set marks rows or positions explicitly.\n\nThree versions of each photograph enter the audit. The original version shows the full frame as photographed. The newspaper version applies a moderate crop for a column width. The mobile version applies a tighter crop for a phone thumbnail. Crops may remove a person at the left or right edge. Some mobile crops remove one person from each side. The caption text is copied unchanged unless the ledger says revised. This copying rule imitates a common publishing workflow. It also isolates the effect of the crop itself.\n\nThe sample was constructed with known error ingredients. Four original captions list names by importance instead of position. Two original captions flatten two rows into one sequence. One original photograph is mirrored during layout, reversing the row. The remaining forty-one original captions match the visible order. Newspaper crops remove an edge person in eighteen cases. Mobile crops remove at least one person in thirty-one cases. These ingredients are stated openly as design choices. They are not estimates of any real newsroom's error rate.\n\nCounting rules were fixed before the ledger was totalled. A caption matches when every name sits over its own person. An orphan name belongs to a person outside the cropped frame. A shifted name is read by a sequential reader onto a neighbour. Sequential reading means matching names to visible faces in order. This models the ordinary reader who trusts the list. Misassigned slots in original captions count names over wrong people. Each photograph contributes five name slots in each version. The full set therefore holds 240 slots per version.\n\nThe audit records four quantities for every version. First, it counts captions that fully match the frame. Second, it counts orphan names created by cropping. Third, it counts visible faces receiving a shifted name. Fourth, it counts captions revised after the crop. Revision means deleting orphan names and rechecking the order. A revised caption can still be wrong if the order was wrong. The ledger keeps revision and correctness as separate facts. That separation prevents a tidy workflow from hiding old errors.\n\nA repair protocol was then applied to all 144 versions. Step one counts faces and names and compares the totals. Step two reads the names against positions, row by row. Step three checks each crop for people who left the frame. Step four rewrites the caption for that specific version. Row markers are added whenever two rows appear. Importance order is either converted to position order or labelled. The protocol takes under a minute per version in this exercise. Its cost is attention, not software or extra staff.\n\nThree exclusion rules protect the audit from ambiguity. Photographs with unnamed crowds are excluded from the set. Captions naming only one spokesperson are also excluded. Images where faces overlap so much that order is unclear are excluded. These exclusions keep every counted error decidable. A caption either matches the ground truth or it does not. Borderline taste in cropping is never counted as an error. Only identity mapping is judged, never photographic quality.\n\nThe analysis compares versions within the same photograph. This pairing shows how a correct caption decays under cropping. It also shows how an incorrect caption survives every version. Percentages use captions or name slots as denominators, always stated. The repair test compares faulty versions before and after the protocol. Residual errors after repair are described individually. No statistical inference is claimed from an invented set. The numbers demonstrate a mechanism and size its parts.\n\nTwo worked examples show the counting in miniature. In one invented ceremony photograph, five teachers stand in a row. The caption names the head teacher first, from third position. The audit records two misassigned slots for that caption. The head teacher and the leftmost teacher exchange identities. In a second example, a mobile crop removes the leftmost councillor. The stale caption still names five people over four faces. Four shifted faces and one orphan name are recorded.\n\nThe protocol follows the cohesion account of image and text [1][2]. Each name is checked against a surviving visual referent. A name without a referent is deleted or the crop is widened. A referent without a name is either named or cropped deliberately. Row markers restore the spatial structure that flattening erased [4]. The check is therefore theoretical and practical at once. It applies published image-text research at the caption desk.\n\nOne further rule governed the repair test. The checker worked version by version, never from memory of the original. Each crop was treated as a fresh publication with its own caption. This rule imitates the reader's experience of meeting one version alone. A thumbnail shared on a phone arrives without the article page. Its caption must therefore be true by itself. Judging versions independently is the audit's most transferable habit."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the original, uncropped photographs. Forty-one of forty-eight captions match the visible order exactly. Seven captions misidentify at least one person from the start. That is 14.6 percent of captions in the invented set. The seven faulty captions misassign eighteen of 240 name slots. The slot error rate is therefore 7.5 percent. Most names are right, which is precisely the danger. A mostly correct list earns trust for its wrong entries.\n\nImportance order accounts for four of the seven faulty originals. In each case, the most senior person is named first. That person stands third or fourth in the row. A sequential reader gives the senior name to the leftmost face. Two names swap identities in each such caption. Eight misassigned slots come from this single habit. The habit feels respectful inside the newsroom. Outside, it reads as a position list and deceives. Unless the caption says otherwise, order means position.\n\nTwo-row flattening accounts for two more faulty originals. Three people stand behind and two sit in front. The caption lists the back row, then the front row. Readers scan the image as one band of five faces. Front-row faces, being lower and larger, attract early attention. Three names land on wrong people in each flattened caption. Six misassigned slots come from this row problem. A simple row marker would prevent every one of them. Words such as back row and front row cost almost nothing.\n\nOne original photograph was mirrored during page layout. Mirroring reversed the row while the caption stayed correct for the original. Four of five names then sat over wrong people. Only the centre person kept the correct name. Mirroring is rare, but it is catastrophic for identity. It also flips signs, badges, and clothing details. The audit counts it because layout software makes it one click. A position check catches it immediately, since names reverse too.\n\nCropping then creates a second wave of errors. Newspaper crops remove an edge person in eighteen photographs. Editors revise the caption in eleven of those cases. Seven newspaper captions keep naming a person outside the frame. Each stale caption carries exactly one orphan name. Five of the seven removals happen at the left edge. A sequential reader shifts four names onto wrong faces there. Twenty visible faces receive a neighbour's name in print. The two right-edge removals shift nobody, but still overcount the group.\n\nMobile crops damage the caption far more often. Thirty-one mobile versions remove at least one named person. Only twelve of those captions are revised for the thumbnail. Nineteen mobile captions therefore publish with orphan names. Those nineteen captions carry twenty-six orphan names in total. Twelve lose one person, and seven lose two people. Sequential reading misidentifies fifty-two visible faces across the set. The smallest screen thus carries the largest identity error. It is also the version most likely to be shared.\n\nThe contrast between versions is the central finding. Original captions are faulty in 14.6 percent of cases. Newspaper versions publish a stale caption in 7 of 48 cases. Mobile versions publish a stale caption in 19 of 48 cases. That mobile figure is 39.6 percent of published thumbnails. The photograph did not become less truthful on the phone. The caption simply stopped describing the frame it accompanied. Image-text cohesion broke at the moment of cropping [1][2]. Nobody edited the words, yet the statement became false.\n\nOrphan names and shifted names harm readers differently. An orphan name announces a person who is not there. Attentive readers may notice the count mismatch. A shifted name, by contrast, looks perfectly plausible. The face is present, and the name is present. Only their pairing is wrong, and nothing signals it. In the mobile ledger, shifted faces outnumber orphan names two to one. Fifty-two shifted faces stand against twenty-six orphan names. The invisible error is therefore the larger one. Counting only missing people understates the misidentification.\n\nLeft-edge crops deserve special attention from editors. Removing the rightmost person leaves the sequence intact. Removing the leftmost person shifts every remaining name. The same crop width thus has unequal editorial consequences. In this set, left removals produced all newspaper shift errors. A crop centred on the group can still cut the left person. Thumbnail generators often centre on faces automatically. They know nothing about the caption's first name. Automation without a caption check manufactures shifted identities at scale.\n\nThe repair protocol was applied to all 144 versions. Before repair, thirty-three versions carried a faulty caption. Seven were faulty originals, seven stale newspaper versions, and nineteen stale mobile versions. Faulty versions thus made up 22.9 percent of the package. After the four-step protocol, three versions remained faulty. The residual rate fell to 2.1 percent of versions. Thirty of thirty-three faults were removed, a 90.9 percent reduction. The protocol needed no new technology and no extra meeting.\n\nThe three residual faults are instructive rather than embarrassing. Two involve people in near-identical uniforms standing side by side. The checker could not confirm which twin-like figure was which. One involves a disputed row boundary in a crowded ceremony. These cases need a call to the photographer, not a checklist. The protocol's job is to surface them before publication. A flagged uncertainty is far better than a confident error. Editors can then caption fewer names or describe positions cautiously.\n\nSeveral practical rules follow from the ledger. Count faces and names before anything else. Read the list against the frame, left to right, every time. Mark rows explicitly whenever people stand in two lines. Treat every crop as a new captioning event. Delete orphan names, then recheck the surviving order. Never let importance order masquerade as position order. If rank must lead, say so in words. These rules convert anchorage from a hope into a check [3].\n\nThe findings also speak to readers and teachers. A caption is a claim, not a label glued to truth. Students can test it by counting and pointing, name by name. That exercise builds the relational reading the curriculum values [10]. It also builds healthy suspicion of shared thumbnails. The most shared version is the most cropped version. Verification guidance should therefore include the caption-frame fit [9]. Checking provenance alone misses errors created after capture.\n\nLimitations must be stated plainly. The set is invented, so its rates prove nothing about real newsrooms. Real captions may be better, worse, or differently flawed. The sequential reader is a model, not an observed audience. Some readers know the people and notice errors at once. Others never read captions at all. The audit also excludes crowds, single portraits, and overlapping faces. Those exclusions were needed for decidable counting. What the audit does prove is mechanical, not statistical. Given these ingredients, the errors follow necessarily from the workflow.\n\nThat mechanical proof is the article's evidence. A name list is a sequence tied to positions in a frame [2][4]. Cropping deletes positions without deleting names. Unless someone revises the list, orphans and shifts must appear. The only question in a real workflow is how often revision happens. In this ledger, revision lagged furthest behind the tightest crop. Closing that lag is a management decision, not a research problem. The checklist exists; the desk must use it for every version.\n\nNewsrooms could also store captions per derivative, not per photograph. A caption field attached to each crop would force a fresh decision. The editor choosing a thumbnail shape would see the name list beside it. Count mismatch would become visible at the moment of cropping. Content systems already store alternative text for accessibility. A position-checked caption serves accessibility as well. Screen readers announce the same list that sighted readers scan. Orphan names mislead both audiences in the same way.\n\nArchives and picture libraries inherit whatever the desk publishes. A stale caption entering an archive becomes tomorrow's reference. Future stories reuse the image with its wrong names attached. Each reuse looks like independent confirmation of the pairing. Correction then requires hunting copies across many stories. Preventing the first stale publication is far cheaper. The audit's one-minute check is also an archive policy.\n\nPhotographers can help before the caption is written. A quick position note at the scene prevents importance order. Recording left to right, row by row, takes seconds. That note should travel with the image file as metadata. Editors then copy a sequence that already matches the frame. The remaining risk is only the crop, which the desk controls. Dividing responsibility this way matches the two failure sources.\n\nReaders, finally, can protect themselves with one habit. Count the faces, then count the names, before believing either. A mismatch warns that the pairing may have shifted. Even a matching count deserves a glance at the edges. The leftmost face and the first name should belong together. This small scepticism is media literacy in action [9][10]. It costs seconds and prevents a false memory.\n\nThe same habit protects organisations that publish their own photographs. Schools, councils, clubs, and companies caption group pictures constantly. Their staff lists and award ceremonies follow the same geometry. A shifted name in a school newsletter misidentifies a child or teacher. The repair protocol transfers without modification to those settings. Count, read across, mark rows, and revise after every crop. Small publishers gain the same protection as large newsrooms."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit caption name order. The method used forty-eight invented group photographs in three versions. Each caption listed five names against five known positions. The results show two distinct sources of misidentification. Seven original captions were wrong from the moment of writing. Cropping then made correct captions false, above all on mobile thumbnails. Nineteen of forty-eight mobile versions kept orphan names. Sequential readers shifted fifty-two names onto neighbouring faces.\n\nThe conclusion is that a caption belongs to a specific frame. When the frame changes, the caption must be checked again. Counting faces and names catches orphan names immediately. Reading left to right catches shifted names and importance order. Marking rows prevents two lines of people from flattening. Together, these checks removed thirty of thirty-three faulty versions. The residual rate fell from 22.9 percent to 2.1 percent. No software purchase was required for that improvement.\n\nTherefore, editors should treat every crop as a republication. The newspaper version and the thumbnail need their own caption check. A name list is a sequence, and sequences break when items vanish. Readers trust the list because the photograph looks like proof. That trust obliges the desk to verify the pairing. Five names over four faces is not a small slip. It is a false statement about who was present. The one-minute check protects people who never asked to be misnamed.\n\nThe audit also offers a teaching instrument for the classroom. Students receive the forty-eight invented captions without the answers. They count faces and names, mark rows, and flag stale crops. Their tallies can be compared with the ledger in this article. Disagreements become discussions about evidence and reading order. The exercise joins language study with visual literacy. It shows that relating parts of a text includes relating words to images.\n\nFuture work could apply the same ledger to real published packages. A sample of group photographs across print and mobile editions would size the problem. Interviews with picture editors would reveal where revision breaks down. The invented set cannot answer those empirical questions. It does, however, supply the counting categories in advance. Orphan names, shifted names, and row flattening are ready to use. A real audit would then measure rates instead of demonstrating mechanisms.\n\nUntil then, the practical message stands on its own. Five names must answer to five faces, in order, in every version. When a crop removes a person, the caption loses a name too. Anything less publishes an identity that the photograph does not support.\n\nThe invented ledger ends with three residual faults, honestly reported. They mark the boundary where checklists need human confirmation. A call to the photographer resolves what counting cannot. Flagging that uncertainty is part of the protocol, not its failure. Editors who know which caption is doubtful can caption more cautiously. Naming three certain people beats naming five uncertain ones. Accuracy, not completeness, is the caption's first duty.\n\nIn short, the caption line is a map, and maps must match territory. Cropping redraws the territory while the map stays in the drawer. This article has shown how the mismatch arises and how cheaply it heals. Count the faces, count the names, and read them across the frame. Do it for the original, the newspaper crop, and the thumbnail alike. The people in the row will keep their own names."
+    }
+  ],
+  "slug": "group-photo-caption-left-to-right-name-order-crop-mismatch-audit",
+  "tables": [
+    {
+      "caption": "Invented caption ledger by photograph version, forty-eight group photographs per version.",
+      "rows": [
+        [
+          "Version",
+          "Captions matching frame",
+          "Faulty captions",
+          "Orphan names",
+          "Shifted visible faces"
+        ],
+        [
+          "Original",
+          "41",
+          "7",
+          "0",
+          "18 misassigned slots"
+        ],
+        [
+          "Newspaper crop",
+          "41",
+          "7 stale",
+          "7",
+          "20"
+        ],
+        [
+          "Mobile crop",
+          "29",
+          "19 stale",
+          "26",
+          "52"
+        ],
+        [
+          "All versions before repair",
+          "111",
+          "33 of 144",
+          "33",
+          "90"
+        ],
+        [
+          "All versions after repair",
+          "141",
+          "3 of 144",
+          "0",
+          "3 residual"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts and sums by the author."
+    },
+    {
+      "caption": "Error taxonomy in the invented set, by cause and name slots affected.",
+      "rows": [
+        [
+          "Cause",
+          "Captions affected",
+          "Slots or faces affected",
+          "Repair"
+        ],
+        [
+          "Importance order instead of position",
+          "4 originals",
+          "8 misassigned slots",
+          "Convert to position order or label rank"
+        ],
+        [
+          "Two rows flattened into one list",
+          "2 originals",
+          "6 misassigned slots",
+          "Add back row and front row markers"
+        ],
+        [
+          "Mirrored photograph in layout",
+          "1 original",
+          "4 misassigned slots",
+          "Position check against caption"
+        ],
+        [
+          "Left-edge crop, stale caption",
+          "5 newspaper, part of 19 mobile",
+          "20 newspaper shifted faces",
+          "Delete orphan name, recheck order"
+        ],
+        [
+          "Right-edge or two-side crop, stale caption",
+          "2 newspaper, part of 19 mobile",
+          "26 mobile orphan names",
+          "Revise caption for each crop"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; classification by the author."
+    }
+  ],
+  "title": "Five Names, Four Faces: Left-to-Right Caption Order, Cropping and Visual Misidentification in a Group Photograph"
+}
