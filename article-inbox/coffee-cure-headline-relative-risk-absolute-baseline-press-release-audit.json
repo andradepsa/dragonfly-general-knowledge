@@ -1,0 +1,262 @@
+{
+  "slug": "coffee-cure-headline-relative-risk-absolute-baseline-press-release-audit",
+  "title": "Thirty Percent of Almost Nothing: Auditing a Coffee Cure Headline from Relative Risk to Missing Baseline",
+  "abstract": "A headline that turns a coffee study into a promise of cure is audited in this theoretical article, which examines how exaggeration enters the chain from journal abstract to press release to news headline. The method reconstructs an invented composite cohort of twelve thousand adults in which heavy coffee drinkers show twenty-eight abnormal liver enzyme readings per thousand against forty per thousand among non-drinkers over six years. Results show that the celebrated thirty percent relative reduction equals an absolute difference of twelve per thousand, that adjustment for confounding shrinks the relative reduction to twelve percent, and that endpoint substitution and verb escalation convert an association with a laboratory marker into a cure for liver disease. The article offers a five question audit covering baseline, endpoint, verb, population and alternative explanation for classrooms, newsrooms and press offices. Coffee, headline, relative risk, absolute baseline and press release therefore reveal a wider problem of evidence in everyday health news. Reading such claims well requires restoring the denominator before believing the percentage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "discipline": "General Knowledge",
+  "classification": [
+    "General Knowledge"
+  ],
+  "language": "en",
+  "bncc": "EM13CNT303",
+  "keywords": [
+    "coffee headline",
+    "relative risk",
+    "absolute baseline",
+    "press release exaggeration",
+    "surrogate endpoint",
+    "science communication"
+  ],
+  "published_at": "2026-12-27T02:35:03Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A headline that promises a cure travels faster than the study behind it. When a morning news site announces that coffee cuts liver disease by thirty percent and may soon cure it, readers meet a conclusion before they meet any evidence. The cup on the breakfast table suddenly looks like medicine. Friends forward the link, a radio presenter repeats the number, and by lunchtime the claim has hardened into common knowledge. Yet the study underneath such a headline is usually far more modest. It may have followed a group of adults, recorded how much coffee they reported drinking, and compared a laboratory marker between drinkers and non-drinkers. That design can show an association. It cannot, by itself, show that coffee caused the difference, still less that coffee cures a disease.\n\nThis article audits that gap. Its object is not coffee as a beverage, and it offers no advice about drinking more or less of it. Its object is the chain of translations that turns an observational association into a promise of cure. Three translations matter most. The first replaces an absolute difference with a relative percentage, so a small change in a rare outcome sounds large. The second replaces a surrogate marker, such as an abnormal enzyme value, with the disease itself. The third replaces the cautious verb associated with the causal verbs cuts, prevents and cures. Each translation is small enough to pass unnoticed. Together they manufacture certainty that the original data never contained.\n\nThe scene is invented, and it is declared as invented throughout. No real cohort, journal, university press office or newsroom was studied. The numbers form a composite teaching construction, designed so that every calculation can be checked by the reader with pencil and paper. A hypothetical cohort of twelve thousand adults is followed for six years. Participants who report drinking at least four cups of coffee a day are compared with participants who report drinking none. The outcome is an abnormal liver enzyme reading, not diagnosed liver disease. The crude rates are twenty-eight per thousand among heavy coffee drinkers and forty per thousand among non-drinkers. From those two rates, a press release and then a headline are built, step by step, and each step is audited.\n\nThe audit matters because exaggeration in health news is not a rare accident. A well known study of press releases from leading universities found that exaggeration in news stories often began in the press release itself, before journalists wrote a word [1]. When a press release contained advice, causal language or exaggerated inference, the resulting news usually repeated it. That finding shifts attention upstream. Blaming only headline writers misses the institutional machinery that rewards a striking claim. Universities want visibility, journals want citations, newsrooms want readers, and readers want simple answers about everyday habits. Coffee is an ideal subject for this machinery because almost everyone has a stake in the answer and the exposure is easy to picture.\n\nCoffee research also illustrates why observational nutrition findings need careful handling. Umbrella reviews of coffee consumption have reported associations with several outcomes, mostly in the direction of benefit, while stressing heterogeneity, residual confounding and the low quality of much of the underlying evidence [2]. Large cohort studies have likewise reported lower mortality among coffee drinkers, with the authors themselves warning that the association may reflect other differences between drinkers and non-drinkers [3]. Such warnings are not decorative. People who drink four cups a day differ from people who drink none in smoking, income, work patterns, sleep and prior illness. Some non-drinkers abstain precisely because they are already unwell. That single fact can create an apparent protective effect for almost any pleasant habit.\n\nThree hypotheses organise the audit. The first is denominator loss: the headline keeps the relative percentage and discards the absolute baseline, so readers cannot judge how much difference is at stake. The second is endpoint substitution: a laboratory marker quietly becomes the disease in the retelling. The third is causal escalation: each retelling strengthens the verb, from associated to linked, from linked to cuts, and from cuts to cures. These hypotheses are testable within the composite construction because every number and every sentence in the chain is stated explicitly. If the audit is right, restoring the baseline, naming the endpoint and returning the verb to its original strength should dissolve most of the cure promise while leaving the underlying association intact and honestly reported.\n\nThe stakes are practical. A reader who believes coffee cures liver disease may delay medical care, ignore symptoms or spend money on supplements marketed beside the headline. A reader who later discovers the exaggeration may conclude that all health research is unreliable, including findings that are solid. Both reactions damage the same civic capacity: judging evidence about one's own body. General knowledge, in the sense used here, is exactly that capacity applied to ordinary claims. It requires no laboratory and no advanced degree. It requires asking what was compared, in whom, over how long, with what outcome, and how large the difference was in absolute terms. Those questions are teachable, and a coffee headline is a friendly place to teach them.\n\nThe article proceeds in four steps. The theoretical background reviews research on press release exaggeration, relative and absolute risk, surrogate endpoints, confounding and the fragility of published findings. The approach defines the composite cohort, the press release chain and the audit equations. The development section computes the relative and absolute effects, follows the adjustment for confounding, tracks the endpoint substitution and the verb escalation, and tests how a corrected headline changes the claim. The conclusion draws lessons for classrooms, newsrooms and press offices. Throughout, invented figures are labelled as composite teaching constructions. Real references support the mechanisms, never the invented counts. That separation keeps the argument honest and reproducible."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first mechanism is exaggeration at the source. Sumner and colleagues compared press releases, journal articles and news stories for health research from leading universities and found that exaggeration was already present in a large share of the press releases [1]. Advice to readers, causal claims from correlational studies and inference beyond the studied population all appeared upstream and then travelled into the news. The importance of that result is structural. It means the headline is often the last step of a chain, not the first act of distortion. An audit that stops at the headline therefore arrives too late. It must reconstruct the whole chain and locate the exact sentence where the claim grew stronger than the evidence.\n\nThe second mechanism is the arithmetic of relative risk. A relative reduction describes the proportional change between two rates, while an absolute reduction describes the difference between them. When the baseline rate is small, a large relative reduction can correspond to a tiny absolute difference. Research on health statistics communication has repeatedly shown that relative formats inflate perceived benefit compared with absolute formats, for patients and for doctors alike [4]. A thirty percent reduction sounds like thirty people in every hundred being spared. If the baseline is forty in every thousand, the same reduction spares twelve in every thousand. Both statements describe the same data. Only one of them lets a reader judge whether the difference matters for a decision.\n\nDenominators are the quiet heroes of this story. Every percentage hides a count of people and a count of events. Removing the denominator removes the scale of the claim. Studies of numeracy show that many readers, including highly educated ones, struggle to convert percentages into frequencies without help [5]. Presenting natural frequencies, such as twenty-eight in a thousand against forty in a thousand, improves understanding because the reference class stays visible. A headline rarely has room for frequencies, which is precisely why the first paragraph of a story must restore them. When neither headline nor story restores the baseline, the relative number floats free and the imagination supplies a much larger denominator than the study ever had.\n\nThe third mechanism is endpoint substitution. Many studies measure a surrogate marker because the clinical outcome is rare, slow or expensive to observe. An abnormal enzyme value is easier to count than cirrhosis, and it responds sooner. Surrogates are legitimate research tools, but an association with a marker is not an association with the disease, and improving a marker is not the same as curing a patient. The history of medicine contains painful cases where treatments improved surrogate measures while harming patients. An honest report therefore names the endpoint in plain words and states its distance from the outcome readers care about. In the composite case, the distance is large: most people with a mildly abnormal enzyme reading never develop serious liver disease.\n\nThe fourth mechanism is confounding, the oldest problem in observational research. Coffee drinkers and non-drinkers are not randomly assigned groups. They differ in smoking, alcohol use, income, education, shift work, sleep and existing illness. Statistical adjustment can reduce the resulting bias, but only for variables that were measured, and only as well as they were measured. Umbrella reviews of coffee and health emphasise exactly this limitation, noting that residual confounding may explain part of the observed benefits [2]. The famous warning that most published research findings may be false rests on related ground: small effects, flexible analyses and strong prior beliefs make published associations fragile [6]. A single cohort association with a surrogate endpoint sits near the fragile end of that spectrum.\n\nReverse causation deserves separate mention because it is so intuitive once stated. People who feel unwell, who have been told to protect their liver, or who take medication that interacts with caffeine may cut down or stop drinking coffee. The non-drinking group then contains a higher share of already sick people, and coffee appears protective even if it does nothing. Cohort studies try to handle this by excluding early events or asking about past consumption, and large coffee cohorts discuss the problem openly [3]. A headline never mentions it. Yet for a reader deciding whether coffee is medicine, the possibility that illness caused abstinence rather than abstinence causing illness is the single most important alternative explanation.\n\nThe fifth mechanism is causal escalation through verbs. Scientific writing has a graded vocabulary: associated, correlated, linked, predicts, reduces, prevents, cures. Each step claims more. Press releases and headlines tend to climb this ladder because stronger verbs make stronger stories. The press release study found causal language applied to correlational designs in a substantial share of releases, and news stories usually preserved the stronger verb [1]. Verb choice is therefore not a stylistic detail. It is the claim itself, compressed. Auditing a headline means placing its verb on the ladder and asking what design would be needed to justify that rung. A cure claim needs a trial in patients with the disease. An observational cohort of healthy adults cannot supply it, however large the cohort.\n\nLow statistical power and selective reporting add a sixth mechanism. When studies are small or outcomes are many, the results that reach publication are biased upward, a problem documented across fields [7]. Nutrition cohorts often examine dozens of outcomes and several exposure categories. The comparison that looks cleanest, four cups against none for one enzyme, may be the survivor of many comparisons that looked messy. None of this implies fraud. It implies that a single striking percentage should be read as the maximum of a search, not as a precise estimate. Replication, pre-registration and umbrella reviews exist to correct that optimism over time [2].\n\nFinally, the curricular frame matters. The Brazilian national curriculum expects students to interpret scientific dissemination critically, distinguishing evidence, hypothesis and conclusion in texts that circulate outside school [8]. A coffee cure headline is an ideal training object because the mathematics is elementary and the rhetoric is visible. Students can compute both risks, locate the endpoint, grade the verb and rewrite the headline. International guidance on media and information literacy makes the same point at a general level: citizens need routines for checking claims, not merely warnings that false claims exist. The audit below is designed as such a routine, with five questions that fit on an index card."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a forensic reconstruction of an invented chain. Three documents are constructed: a journal abstract, a university press release and a news headline with its opening paragraph. Each document is written to be plausible rather than caricatured. The abstract is cautious and complete. The press release is enthusiastic but not absurd. The headline is the kind that a busy editor might approve. The audit then compares the three documents sentence by sentence and number by number, recording what was dropped, what was substituted and what was strengthened at each step. Because the chain is invented, the comparison is exact. Nothing depends on guessing what a real editor intended.\n\nThe composite cohort is defined as follows. Twelve thousand adults aged forty to sixty-five are enrolled and followed for six years. At enrolment, participants report their usual coffee consumption. Four thousand report drinking at least four cups a day, and four thousand report drinking none; the remaining four thousand, who drink one to three cups, are set aside to mirror the extreme comparison that headlines prefer. The outcome is at least one abnormal liver enzyme reading during follow-up. Among heavy drinkers, one hundred and twelve of four thousand develop the outcome, a rate of twenty-eight per thousand. Among non-drinkers, one hundred and sixty of four thousand develop it, a rate of forty per thousand. These counts are the entire empirical basis of the claim.\n\nFrom these counts the audit computes five quantities. The relative risk is the ratio of the two rates. The relative reduction is one minus that ratio. The absolute difference is the subtraction of the rates, expressed per thousand people. The number needed to treat analogue, here better called the number needed to expose, is the reciprocal of the absolute difference, stating how many people would need to be in the exposed group for one fewer outcome if the association were causal. Finally, an adjusted relative risk is introduced to represent the effect of accounting for smoking, alcohol, income and prior illness. In the composite, adjustment moves the relative risk from nought point seven nought to nought point eight eight. Every quantity is computed in the text so the reader can verify it.\n\nThe press release in the construction reads, in its key sentence, that drinking four cups of coffee a day reduces the risk of liver problems by thirty percent. Three changes have already occurred. The enzyme outcome has become liver problems, a phrase closer to disease. The association has become a reduction, a causal verb. The absolute rates have disappeared, leaving only the relative percentage. The headline then completes the journey: coffee cuts liver disease by thirty percent and may cure it, scientists say. Liver problems have become liver disease, reduces has become cuts, and a cure has appeared from nowhere, softened only by the word may. The attribution scientists say lends authority while naming nobody.\n\nThe audit applies five questions to each document in the chain. First, what is the baseline rate, and is it stated? Second, what exactly was the outcome, a disease, a symptom or a marker? Third, what verb carries the claim, and does the design justify it? Fourth, who was studied, and does the claim stay inside that population? Fifth, what alternative explanation, especially confounding or reverse causation, could produce the same numbers? A document passes the audit only if a careful reader can answer all five questions from the document itself. The abstract passes. The press release fails three questions. The headline fails all five.\n\nTwo sensitivity checks test the robustness of the conclusion. The first asks how the claim changes if the baseline rate is ten times smaller while the relative reduction stays at thirty percent. The second asks how the claim changes if adjustment for confounding is taken seriously and the adjusted estimate replaces the crude one. Both checks are arithmetic, not speculation. They show which parts of the cure promise depend on the missing denominator and which depend on ignoring the differences between drinkers and non-drinkers. A third check rewrites the headline honestly and measures what remains of the story. If an honest headline is still interesting, exaggeration was a choice rather than a necessity.\n\nThe construction has declared limits. Invented counts cannot estimate any real effect of coffee, and nothing here should be read as evidence about coffee and health in either direction. The press release and headline are composites, so the audit shows what can happen in such a chain, not how often it happens; frequency claims rest on the cited literature [1]. The adjustment figure is illustrative, chosen to be plausible rather than estimated from data. These limits are acceptable because the objective is methodological. The article demonstrates a checking routine on fully transparent numbers, so that the routine can then be applied to real claims whose numbers are harder to obtain.\n\nEthical boundaries are simple. No human participants were involved, no personal data were used and no real institution is criticised. The invented university and newsroom are unnamed. The article's advice is limited to reading practice: restore the baseline, name the endpoint, grade the verb, check the population and ask for the alternative explanation. It does not advise any reader to change coffee consumption, seek or avoid medical care, or distrust a named source. Where real studies are cited, their own cautions are reported alongside their findings, in line with the standard the article recommends to others."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the arithmetic, because the arithmetic is where the cure promise is manufactured. The rate among heavy coffee drinkers is one hundred and twelve divided by four thousand, which equals nought point nought two eight, or twenty-eight per thousand. The rate among non-drinkers is one hundred and sixty divided by four thousand, which equals nought point nought four nought, or forty per thousand. The relative risk is twenty-eight divided by forty, which equals nought point seven nought. The relative reduction is one minus nought point seven nought, which equals nought point three nought, the celebrated thirty percent. So far, every number is correct. The headline's percentage is not fabricated. It is selected.\n\nThe absolute difference tells the other half of the story. Forty per thousand minus twenty-eight per thousand equals twelve per thousand, or one point two percentage points. If the association were causal, which the design cannot establish, then among every thousand heavy drinkers there would be twelve fewer abnormal enzyme readings over six years than among every thousand non-drinkers. The reciprocal of nought point nought one two is about eighty-three. Eighty-three people would need to drink four cups a day for six years for one fewer abnormal reading, again only under a causal assumption the study cannot support. Compare the emotional weight of the two framings. Thirty percent sounds like a breakthrough. Twelve per thousand over six years, for a laboratory marker, sounds like a footnote. They are the same data.\n\nThe first sensitivity check shows why the missing baseline is decisive. Suppose the outcome were ten times rarer: four per thousand among non-drinkers and two point eight per thousand among heavy drinkers. The relative reduction is still exactly thirty percent, and the headline can stay word for word the same. The absolute difference, however, falls to one point two per thousand, and the number needed to expose rises to about eight hundred and thirty-three. A claim that survives a tenfold change in importance without changing a single word is not informing the reader about importance at all. This is the denominator problem in its purest form, and it is why communication research insists on absolute formats alongside relative ones [4].\n\nNow follow the endpoint. The study measured an abnormal enzyme reading. The press release called it liver problems. The headline called it liver disease and added a cure. Each noun moves closer to what readers fear and further from what was counted. In the composite, suppose only one in twenty people with an abnormal reading goes on to develop diagnosed liver disease within the follow-up period. Then the forty per thousand marker rate corresponds to roughly two per thousand disease cases, and the twelve per thousand marker difference corresponds to roughly nought point six per thousand disease cases, even before questioning causality. The cure promise thus rests on a double substitution: marker for disease, and association for treatment effect. Neither substitution is announced. Both are invisible to a reader who sees only the headline.\n\nAdjustment for confounding weakens the claim further. In the composite, heavy drinkers smoke more, which would bias against coffee, but they also have higher incomes, more regular work and, crucially, less prior illness, because people told to protect their liver often stop drinking coffee. When smoking, alcohol, income and prior illness are accounted for, the relative risk moves from nought point seven nought to nought point eight eight. The relative reduction shrinks from thirty percent to twelve percent. Applied to the baseline of forty per thousand, the adjusted absolute difference is about four point eight per thousand, and the number needed to expose rises to about two hundred and eight. The press release, in the construction, reported only the crude thirty percent. That choice is common and consequential: the adjusted number is the authors' own best estimate, and burying it is a form of exaggeration even when every printed number is accurate.\n\nReverse causation can generate the whole pattern without any effect of coffee. Imagine that two hundred of the four thousand non-drinkers stopped drinking coffee because of early liver trouble or medical advice, and that these two hundred carry a much higher rate of abnormal readings. Removing them from the non-drinking group would lower its rate substantially and shrink or erase the apparent benefit. Cohort studies guard against this by excluding participants with baseline disease and by lagging the analysis, and careful coffee researchers discuss the issue explicitly [3]. The point for the reader is simpler. Whenever the comparison group is defined by abstaining from a pleasant habit, ask why they abstain. The answer is often illness, and illness predicts illness.\n\nThe verb ladder completes the audit. The abstract says heavy coffee consumption was associated with a lower rate of abnormal enzyme readings. The press release says coffee reduces the risk of liver problems. The headline says coffee cuts liver disease and may cure it. Associated, reduces, cuts, cures: four rungs, three climbs, zero new data. Each climb also changes what a reader is licensed to do. An association licenses curiosity. A reduction licenses a habit change. A cure licenses hope for patients and, potentially, delay of real treatment. The press release literature shows this escalation is systematic rather than exceptional, and that news stories usually inherit the press release verb [1]. Grading the verb is therefore the fastest single check a reader can perform. If the verb is cures and the design is a cohort, the claim has already failed.\n\nPopulation drift is the quieter failure. The composite cohort consists of adults aged forty to sixty-five, free of diagnosed liver disease at enrolment, in one hypothetical region. The headline addresses everyone, including patients who already have liver disease, for whom the study contains no information at all. A cure claim is aimed precisely at those patients. The gap between the studied population and the addressed population is thus not a technicality; it is where the harm concentrates. Exaggeration research counts inference beyond the studied population among the standard forms of overclaiming [1]. The audit question who was studied catches it in seconds.\n\nWhat would an honest version look like? A fair headline might read: heavy coffee drinkers had fewer abnormal liver enzyme readings in a six year study, but cause is unclear. The opening paragraph would give the frequencies: twenty-eight per thousand against forty per thousand, a difference of twelve per thousand that shrank to about five per thousand after accounting for smoking, income and prior illness. It would state that the outcome was a laboratory marker, not liver disease, and that people who abstain may do so because they are already unwell. That story is less thrilling. It is also still interesting, because it teaches the reader something true about evidence. The choice between the two headlines is a choice about what news is for.\n\nClassroom use follows naturally. Students can be given the three documents without the audit and asked to find every change between versions. The arithmetic fits a single lesson: two divisions, one subtraction, one reciprocal. The rhetoric fits another: underline the verbs, circle the nouns that name the outcome, and mark where the denominator vanished. This matches the curricular expectation that students distinguish evidence from conclusion in scientific dissemination [8]. It also builds the numeracy that health decisions require, since converting percentages to frequencies is a learnable routine rather than a talent [5]. A coffee headline earns its place in the classroom precisely because students care about the answer before they learn to doubt the question.\n\nNewsrooms and press offices can apply the same routine before publication. A press release that states the absolute rates, names the endpoint plainly, keeps the verb at the level the design supports and reports the adjusted estimate would make the exaggerated headline much harder to write. The evidence that exaggeration begins upstream is, read optimistically, good news: fixing the press release fixes much of the chain [1]. Journals can help by requiring absolute effects in abstracts of observational studies. None of these reforms requires new science. They require treating the denominator, the endpoint and the verb as part of the finding rather than as decoration around it.\n\nSeveral objections deserve answers. The first says readers will not read cautious headlines, so exaggeration is the price of attention. The composite suggests otherwise: the honest headline still contains a surprising association and a clear human stake. The second objection says coffee probably is beneficial, given umbrella reviews reporting favourable associations [2]. Perhaps, but a true conclusion reached by a false route still misleads, because the same route will tomorrow certify a false conclusion with equal confidence. The third objection says the audit is unfair to a single invented case. The reply is that the case is a teaching model; the frequency and direction of real exaggeration are established by the cited literature, not by the composite [1][6].\n\nUncertainty remains, and it should be stated plainly. The composite cannot show how often real coffee headlines exaggerate, nor whether coffee has any real effect on liver outcomes. Adjustment in real studies is imperfect, and residual confounding can bias in either direction. Surrogate markers sometimes do predict clinical benefit, and dismissing them entirely would be as careless as worshipping them. The audit's claim is narrower and stronger for it: whatever the truth about coffee, a thirty percent relative reduction in a marker, from an observational comparison, cannot support a promise of cure. That conclusion depends only on arithmetic and design logic, both fully displayed.\n\nThe wider lesson concerns everyday epistemology. Most health claims that reach citizens arrive as headlines about habits: coffee, wine, chocolate, sleep, steps. The five audit questions apply to all of them. What is the baseline? What was the outcome? What verb is used, and does the design justify it? Who was studied? What else could explain the difference? A reader who asks these five questions will not become a statistician, but will become much harder to mislead. That is a realistic ambition for general knowledge, and it is the ambition this article has tried to serve with one cup of coffee and twelve missing cases per thousand."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The cure promise dissolved under inspection, and nothing of value was lost in the dissolving. The composite study still reports an association worth discussing: twenty-eight abnormal enzyme readings per thousand heavy coffee drinkers against forty per thousand non-drinkers over six years. What disappeared was only the inflation. Restoring the baseline turned thirty percent into twelve per thousand. Naming the endpoint turned liver disease back into a laboratory marker. Adjusting for confounding shrank the relative reduction from thirty percent to twelve. Returning the verb to associated removed the cure. Each repair is elementary, and together they show that exaggeration is not a mystery but a sequence of identifiable edits.\n\nThree conclusions follow. First, relative percentages without baselines should be treated as incomplete claims, in headlines and everywhere else. The same thirty percent can describe a difference of twelve per thousand or of one point two per thousand, and no reader can judge importance until the denominator returns [4]. Second, the verb is the claim. Associated, reduces and cures demand different designs, and an observational cohort can only pay for the first of them [1]. Third, exaggeration is a chain, not a moment. It begins in press releases, hardens in headlines and settles into common knowledge, which means it can be interrupted at every link by the same five questions.\n\nFor teaching, the case offers a compact routine with honest mathematics. Students compute two rates, a ratio, a difference and a reciprocal, then grade verbs and track nouns across three documents. The exercise serves the curricular goal of critical reading of scientific dissemination [8] and builds frequency based numeracy that transfers to medical decisions [5]. For newsrooms and press offices, the routine is a pre-publication checklist that costs minutes. For readers, it is a habit of asking for the baseline before believing the percentage. None of these uses requires taking a position on coffee itself, which is exactly as it should be.\n\nThe limits of this article mirror the limits it criticises, and they are declared rather than hidden. The cohort, press release and headline are invented composites; the adjustment figure is illustrative; no real effect of coffee was estimated. Frequency claims about exaggeration rest on peer reviewed literature, not on the composite [1][2]. Within those limits, the demonstration is complete because every number can be checked and every edit can be located. A method that shows its own workings is the appropriate answer to a headline that hides them.\n\nCoffee will return to the headlines, as will wine, chocolate and sleep. The next cure promise is already being drafted somewhere, complete with a relative percentage, a substituted endpoint and a verb one rung too high. Readers equipped with five questions will meet it calmly. They will ask for the baseline, name the outcome, grade the verb, check the population and look for the alternative explanation. The cup on the table can then go back to being a cup of coffee, enjoyed or not on its merits, rather than a medicine that never was.\n\nA final word concerns proportion. Auditing a headline is not an attack on coffee, on journalism or on the researchers whose careful abstract began the chain. It is a defence of the distinction between what was shown and what was sold. Science earns public trust by stating its limits in the same breath as its findings. A headline that preserves the baseline, the endpoint and the verb honours that trust, and a reader who checks those three things repays it. Between the laboratory and the breakfast table there will always be translators. The task of general knowledge is to keep the translation honest."
+    }
+  ],
+  "references": [
+    {
+      "authors": "Sumner, P.; Vivian-Griffiths, S.; Boivin, J.; et al.",
+      "year": 2014,
+      "title": "The Association Between Exaggeration in Health Related Science News and Academic Press Releases: Retrospective Observational Study",
+      "source": "BMJ",
+      "database": "bmj",
+      "doi": "10.1136/bmj.g7015",
+      "url": "https://www.bmj.com/",
+      "source_site": "https://www.bmj.com/"
+    },
+    {
+      "authors": "Poole, R.; Kennedy, O. J.; Roderick, P.; Fallowfield, J. A.; Hayes, P. C.; Parkes, J.",
+      "year": 2017,
+      "title": "Coffee Consumption and Health: Umbrella Review of Meta-analyses of Multiple Health Outcomes",
+      "source": "BMJ",
+      "database": "bmj",
+      "doi": "10.1136/bmj.j5024",
+      "url": "https://www.bmj.com/",
+      "source_site": "https://www.bmj.com/"
+    },
+    {
+      "authors": "Freedman, N. D.; Park, Y.; Abnet, C. C.; Hollenbeck, A. R.; Sinha, R.",
+      "year": 2012,
+      "title": "Association of Coffee Drinking with Total and Cause-Specific Mortality",
+      "source": "New England Journal of Medicine",
+      "database": "nejm",
+      "doi": "10.1056/NEJMoa1112010",
+      "url": "https://www.nejm.org/",
+      "source_site": "https://www.nejm.org/"
+    },
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "year": 2007,
+      "title": "Helping Doctors and Patients Make Sense of Health Statistics",
+      "source": "Psychological Science in the Public Interest, SAGE",
+      "database": "sage",
+      "doi": "10.1111/j.1539-6053.2008.00033.x",
+      "url": "https://journals.sagepub.com/",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Schwartz, L. M.; Woloshin, S.; Black, W. C.; Welch, H. G.",
+      "year": 1997,
+      "title": "The Role of Numeracy in Understanding the Benefit of Screening Mammography",
+      "source": "Annals of Internal Medicine",
+      "database": "acp",
+      "doi": "10.7326/0003-4819-127-11-199712010-00003",
+      "url": "https://www.acpjournals.org/",
+      "source_site": "https://www.acpjournals.org/"
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "year": 2005,
+      "title": "Why Most Published Research Findings Are False",
+      "source": "PLOS Medicine",
+      "database": "plos",
+      "doi": "10.1371/journal.pmed.0020124",
+      "url": "https://journals.plos.org/plosmedicine/",
+      "source_site": "https://plos.org/"
+    },
+    {
+      "authors": "Button, K. S.; Ioannidis, J. P. A.; Mokrysz, C.; et al.",
+      "year": 2013,
+      "title": "Power Failure: Why Small Sample Size Undermines the Reliability of Neuroscience",
+      "source": "Nature Reviews Neuroscience, Nature Portfolio",
+      "database": "nature",
+      "doi": "10.1038/nrn3475",
+      "url": "https://www.nature.com/",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "source": "MEC",
+      "database": "mec",
+      "url": "https://www.gov.br/mec/",
+      "source_site": "https://www.gov.br/mec/"
+    }
+  ],
+  "equations": [
+    "Rate in heavy drinkers: 112 / 4000 = 0.028 = 28 per thousand",
+    "Rate in non-drinkers: 160 / 4000 = 0.040 = 40 per thousand",
+    "Relative risk: 28 / 40 = 0.70; relative reduction: 1 - 0.70 = 0.30 = 30 percent",
+    "Absolute difference: 40 - 28 = 12 per thousand = 1.2 percentage points",
+    "Number needed to expose, crude: 1 / 0.012 = 83.3, about 83 people",
+    "Adjusted relative risk 0.88; adjusted absolute difference: 40 x 0.12 = 4.8 per thousand",
+    "Number needed to expose, adjusted: 1 / 0.0048 = 208.3, about 208 people",
+    "Tenfold rarer outcome: 4 - 2.8 = 1.2 per thousand; 1 / 0.0012 = 833 people"
+  ],
+  "tables": [
+    {
+      "caption": "Crude and adjusted effects in the invented composite coffee cohort.",
+      "rows": [
+        [
+          "Group",
+          "People",
+          "Abnormal readings",
+          "Rate per thousand"
+        ],
+        [
+          "Heavy drinkers, 4+ cups a day",
+          "4000",
+          "112",
+          "28"
+        ],
+        [
+          "Non-drinkers",
+          "4000",
+          "160",
+          "40"
+        ],
+        [
+          "Relative risk, crude",
+          "-",
+          "28 / 40",
+          "0.70"
+        ],
+        [
+          "Relative reduction, crude",
+          "-",
+          "1 - 0.70",
+          "30%"
+        ],
+        [
+          "Absolute difference, crude",
+          "-",
+          "40 - 28",
+          "12 per thousand"
+        ],
+        [
+          "Relative risk, adjusted",
+          "-",
+          "-",
+          "0.88"
+        ],
+        [
+          "Absolute difference, adjusted",
+          "-",
+          "40 x 0.12",
+          "4.8 per thousand"
+        ]
+      ],
+      "source": "Invented composite teaching construction stated in the text; calculations by the author."
+    },
+    {
+      "caption": "The exaggeration chain from abstract to headline in the composite construction.",
+      "rows": [
+        [
+          "Document",
+          "Outcome named",
+          "Verb used",
+          "Baseline stated"
+        ],
+        [
+          "Journal abstract",
+          "Abnormal enzyme reading",
+          "Was associated with",
+          "Yes, 28 vs 40 per thousand"
+        ],
+        [
+          "Press release",
+          "Liver problems",
+          "Reduces the risk",
+          "No, relative only"
+        ],
+        [
+          "News headline",
+          "Liver disease, possible cure",
+          "Cuts, may cure",
+          "No"
+        ]
+      ],
+      "source": "Invented composite teaching construction stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Sensitivity of the same thirty percent relative reduction to the baseline rate.",
+      "rows": [
+        [
+          "Baseline per thousand",
+          "Exposed per thousand",
+          "Absolute difference",
+          "Number needed to expose"
+        ],
+        [
+          "40",
+          "28",
+          "12 per thousand",
+          "83"
+        ],
+        [
+          "4",
+          "2.8",
+          "1.2 per thousand",
+          "833"
+        ],
+        [
+          "400",
+          "280",
+          "120 per thousand",
+          "8"
+        ]
+      ],
+      "source": "Invented composite teaching construction stated in the text; calculations by the author."
+    }
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, calculations, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cohort, press release, headline and counts are invented composite teaching constructions declared as such in the text, and no real study, institution or newsroom was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  }
+}
