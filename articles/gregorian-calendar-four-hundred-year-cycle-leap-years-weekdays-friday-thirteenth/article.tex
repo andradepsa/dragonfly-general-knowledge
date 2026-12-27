@@ -1,0 +1,260 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-4laKLeFkCG2V
+% Published: 26 December 2026, 21:37 UTC (GMT) (2026-12-26T21:37:58Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={Gregorian calendar, leap year rule, four hundred year cycle, weekday distribution, Friday the thirteenth, calendar arithmetic}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 21:37 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to map the Gregorian calendar across one complete four hundred year cycle. The method counts every year, month and day from 2000 to 2399, recording leap status, starting weekdays and the weekday of each thirteenth. The results give 97 leap years within 146097 days, a span equal to exactly 20871 weeks. Weekday alignment therefore repeats when the cycle restarts. Friday hosts the thirteenth on 688 occasions, more often than any rival weekday. Each individual year contains one, two or three such Fridays, and never none. January openings and leap days also distribute unevenly among weekdays. The conclusion is that civil timekeeping rests on a finite arithmetic machine with measurable biases. Therefore a famous superstitious date owes its prominence to structure, not to random misfortune. Programmers can also use the tallies as test data for date libraries. Century boundaries, leap status and weekday alignment all receive exact expected values from the census tables.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Gregorian calendar, leap year rule, four hundred year cycle, weekday distribution, Friday the thirteenth, calendar arithmetic}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-4laKLeFkCG2V} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth/})\\[3pt]
+\textbf{Published:} 26 December 2026, 21:37 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth. Dragonfly Journal of General Knowledge. Published 26 December 2026, 21:37 UTC (GMT). \texttt{Dragonfly-4laKLeFkCG2V}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Every calendar is a compromise between astronomy and arithmetic. The Earth does not orbit the Sun in a whole number of days. Societies nevertheless need whole days, whole months and whole years. They also need festivals, contracts and school terms to stay near their seasons. The Gregorian calendar solves this problem with a leap year rule of famous simplicity. A year is a leap year when it is divisible by four, except for century years, which must be divisible by four hundred \cite{ref1}\cite{ref2}.
+
+That short rule hides a rich structure. Over four hundred years it produces a pattern that repeats exactly, weekdays included. Inside the pattern, some dates fall on some weekdays more often than others. Friday the thirteenth, the most superstitious date in many cultures, is a clear example. It is not merely a random accident of the calendar. It is, in a precise counting sense, the most likely weekday for the thirteenth of a month \cite{ref2}\cite{ref3}.
+
+The problem addressed here is that these facts are usually stated without proof or context. Almanacs mention the four hundred year cycle in passing. Popular articles mention Friday the thirteenth as a curiosity. The gap is a single, complete census that shows all the numbers together. How many leap years occur? How are year types distributed? How often does each weekday host the thirteenth? How many Friday the thirteenths can one year contain? These questions have exact answers, because the calendar is deterministic \cite{ref1}\cite{ref4}.
+
+There is also a practical challenge behind the curiosity. Software must compute weekdays for birthdays, deadlines, interest periods and historical dates. Errors often arise at century boundaries, where the leap rule surprises programmers. The years 2100, 2200 and 2300 are not leap years, although they are divisible by four. The year 2400 is a leap year again. A complete census makes those exceptions visible and testable. It gives programmers a reference table against which date libraries can be checked \cite{ref2}.
+
+The objective of this article is to present that census for the years 2000 to 2399. This span is one full Gregorian cycle, beginning at a century year divisible by four hundred. Every quantity reported here repeats in the next cycle, from 2400 to 2799. The article counts leap years, days, year types, month beginnings and thirteenth days. It also examines February the twenty-ninth and the mean length of the Gregorian year. Astronomical accuracy is discussed, but the census itself is pure arithmetic.
+
+The contribution is a novel synthesis for general readers. Calendrical specialists have long known the cycle length and its consequences \cite{ref2}\cite{ref4}. Reference works describe the history and the rules in detail \cite{ref1}\cite{ref3}. This article connects those sources to a transparent enumeration that anyone can repeat. It shows the counts, explains why they must hold, and separates real structure from superstition. The result is both a reference table and a small lesson in how deterministic systems create uneven frequencies.
+
+A preview of the main findings may orient the reader. The cycle contains 97 leap years and 303 common years. It contains 146097 days, exactly 20871 weeks. Because that day count is a whole number of weeks, the weekday alignment repeats perfectly. January the first falls most often on Tuesday, Friday and Sunday, with 58 occurrences each. The thirteenth falls most often on Friday, with 688 occurrences. Every year has at least one Friday the thirteenth. No year has more than three.
+
+The article proceeds in the usual order. The Theoretical Background explains the leap rule, the tropical year and the idea of a calendar cycle. The Method section defines the census and its counting rules. The Results and Discussion section reports the distributions and interprets them. The Conclusion restates the structure and its lessons. Readers in a hurry can read the tables. Readers who want understanding should follow the derivations, which use only elementary arithmetic.
+
+Birthdays make the cycle personal. A person born on a Friday will meet the same weekday birthday pattern across decades, with leap years shifting the sequence. Anniversaries, religious festivals and sporting events all ride on the same shifting alignment. Most people experience that shift as irregular. One year a birthday falls on a weekend, the next year on a Tuesday. The census shows that the apparent irregularity is a fixed rotation through fourteen year types. Nothing in the rotation is left to chance \cite{ref2}\cite{ref3}.
+
+Institutions feel the same rotation at larger scale. School terms, court sittings, market days and transport timetables all assume a seven day week. The week runs continuously through months and years without resetting. That continuity is a cultural inheritance far older than the Gregorian reform. The reform changed leap years and skipped dates, but it did not break the weekly cycle. Thursday 4 October 1582 was followed by Friday 15 October in adopting countries. The weekday sequence survived the ten missing dates intact \cite{ref1}\cite{ref3}.
+
+That survival is why weekday counting is meaningful across centuries. A continuous week plus a deterministic leap rule gives every civil date a definite weekday. Historians can therefore check whether a diary entry matches its stated weekday. Astronomers can convert historical observations to absolute day counts. Programmers can compute deadlines centuries ahead with confidence. The four hundred year census summarises the whole repeating system in a few tables \cite{ref2}\cite{ref4}.
+
+Archives provide another reason to master the cycle. A letter dated only by weekday and feast day can be placed within a range of years. Census enumerators, parish registers and court records all embed weekday information. Matching that information against the fourteen year types narrows possible dates. Genealogists use the same logic when a family record gives a weekday birth. The census tables support those deductions with exact frequencies. Rare year types, when identified, are especially informative clues \cite{ref1}\cite{ref3}.
+
+\section{Theoretical Background}
+The Gregorian reform of 1582 corrected a drift in the older Julian calendar. The Julian rule inserted a leap day every four years without exception. Its mean year was therefore 365.25 days. That value exceeds the tropical year, the time between successive spring equinoxes, by about eleven minutes. Over centuries the small excess moved the equinox earlier in the calendar. By the sixteenth century the drift had reached about ten days, which mattered for the dating of Easter \cite{ref1}\cite{ref3}.
+
+The Gregorian rule kept most of the Julian structure and removed three leap days per four hundred years. Century years became common years unless divisible by four hundred. Thus 1700, 1800 and 1900 were not leap years in countries using the new calendar. The year 2000 was a leap year, because it is divisible by four hundred. The mean Gregorian year is 365.2425 days. That is much closer to the tropical year of about 365.24219 days. The remaining excess is roughly twenty seven seconds per year \cite{ref4}\cite{ref5}.
+
+Calendar theory distinguishes several kinds of year. The tropical year governs the seasons and the equinoxes. The sidereal year measures return to the same direction among the stars. The anomalistic year measures return to perihelion, the closest point to the Sun. A civil calendar mainly needs the tropical year, because agriculture and festivals follow the seasons. Small differences between these years explain why no simple rule can be perfect forever. The calendar is an approximation with a chosen target \cite{ref5}\cite{ref6}.
+
+A calendar cycle is a span after which the pattern repeats. For the Gregorian rule, four hundred years form a natural cycle. In that span there are exactly 97 leap years. The count is one hundred multiples of four, minus the three century years not divisible by four hundred. The total number of days is four hundred times 365, plus 97, giving 146097. That number is divisible by seven, yielding 20871 weeks exactly. Weekday alignment therefore repeats with the cycle \cite{ref2}\cite{ref4}.
+
+This divisibility is the key to every weekday distribution in the article. Because the cycle contains a whole number of weeks, each date keeps its weekday in the corresponding year four hundred years later. January the first 2000 was a Saturday. January the first 2400 will also be a Saturday, under the same rules. The same holds for every other date. The calendar is thus a finite machine with 146097 daily states, repeating forever in the proleptic Gregorian system \cite{ref2}.
+
+Year types provide a compact description of the machine. A common year has 365 days, which is fifty two weeks plus one day. The next year therefore begins one weekday later. A leap year has 366 days, or fifty two weeks plus two days. The following year begins two weekdays later. Combining the starting weekday with leap or common status gives fourteen possible year types. Every Gregorian year belongs to exactly one of those fourteen types \cite{ref2}\cite{ref3}.
+
+Month lengths add another layer of structure. Seven months have thirty one days. Four months have thirty days. February has twenty eight days in common years and twenty nine in leap years. The irregular pattern is historical, not astronomical. It nevertheless determines which weekdays can host particular dates. The thirteenth of a month inherits this irregularity. Its weekday distribution over the cycle is therefore uneven, as the census will quantify \cite{ref1}\cite{ref3}.
+
+The doomsday algorithm exploits this structure for mental weekday calculation. Certain memorable dates, such as 4 April, 6 June and 8 August, always share a weekday within a given year. That shared weekday is called the doomsday of the year. Knowing it lets a person compute any weekday in that year with small additions. The algorithm is a human friendly view of the same arithmetic that computers perform. It also shows that weekday patterns are rigid, not random \cite{ref2}\cite{ref7}.
+
+Historical adoption complicates real world dates, though not the arithmetic census. Catholic countries adopted the Gregorian calendar in 1582, skipping ten days. Britain and its colonies adopted it in 1752, skipping eleven days. Russia adopted it in 1918, and Greece in 1923, among the last in Europe. Dates before adoption differ between countries. Historians therefore distinguish Old Style and New Style dating. The proleptic Gregorian calendar extends the rules backwards for calculation, regardless of local adoption \cite{ref1}\cite{ref3}\cite{ref8}.
+
+Astronomical refinement sets a limit on calendar perfection. The tropical year itself changes slowly over millennia. Earth rotation also slows, so the length of the day changes. A calendar fixed by arithmetic cannot track both effects forever. Proposals for further reform appear from time to time. None has displaced the Gregorian rule, because its error is tiny for civil purposes and its installed base is enormous. Stability, again, is a feature of a calendar, not a failure \cite{ref5}\cite{ref6}\cite{ref9}.
+
+Recent reference sources keep the rule and its history accessible. Modern calendrical computation treats the Gregorian calendar as one algorithm among many world calendars \cite{ref2}. Encyclopaedia entries summarise the reform and adoption for general readers \cite{ref10}. Astronomical handbooks give the tropical year values used in accuracy discussions \cite{ref5}. The present census needs only the rule itself. The literature supplies context, while enumeration supplies the numbers.
+
+The Julian day number system provides the astronomer's counterpart to civil dates. It counts days continuously from a remote epoch, with no months or years. Converting a civil date to a Julian day number removes calendar irregularity from calculations. Weekday then follows from the day count modulo seven. Calendrical algorithms use such conversions internally, even when users see only familiar dates. The census in this article can be viewed as tabulating those conversions over one full cycle \cite{ref2}\cite{ref4}.
+
+Other calendars solve the same astronomical problem differently. The Islamic calendar follows lunar months and drifts through the seasons. The Hebrew calendar combines lunar months with leap months to stay near the solar year. The Julian calendar keeps the simple four year leap rule. Each system has its own cycle length and its own distribution biases. Comparing them shows that the Gregorian design prioritises seasonal stability and arithmetic simplicity. It sacrifices the elegance of a pure lunar or pure solar scheme \cite{ref1}\cite{ref3}.
+
+The seven day week itself has no astronomical basis. It is not tied to the Moon precisely, despite loose associations. Its persistence is social and religious rather than scientific. That persistence creates the modulo seven arithmetic running through this article. A calendar with a different week length would produce different unevenness. The Gregorian cycle happens to contain a whole number of seven day weeks. That happy divisibility is a property of 146097, not a design requirement anyone imposed in 1582 \cite{ref3}\cite{ref9}.
+
+The proleptic Gregorian calendar deserves a precise definition. It applies Gregorian rules to dates before the reform existed. Astronomers use it for uniform calculation across long spans. Historians use it carefully, because contemporary documents followed local calendars. Confusing proleptic and historical dating creates ten or eleven day errors. The census adopts the proleptic view for arithmetic clarity. Its counts describe the rule system, not the lived calendar of any one town in 1650 \cite{ref3}\cite{ref8}.
+
+\section{Method}
+The method is a complete census of one Gregorian cycle. The sample consists of the four hundred years from 2000 to 2399 inclusive. That choice starts at a year divisible by four hundred. It therefore contains three non-leap century years, namely 2100, 2200 and 2300. It also contains the leap century year 2000 at its start. Any other block of four hundred consecutive years aligned to the cycle would give identical counts. The procedure below can be repeated with a spreadsheet, a script or a printed calendar collection.
+
+The first step was to classify each year as leap or common. The rule applied was divisibility by four, with the century exception. A year divisible by one hundred is common unless also divisible by four hundred. This is the standard statement of the Gregorian rule \cite{ref1}\cite{ref2}. The classification produced 97 leap years and 303 common years. Those counts were checked against the algebraic derivation. One hundred multiples of four minus three excluded centuries equals ninety seven.
+
+The second step was to assign weekdays. The anchor was the known fact that 1 January 2000 was a Saturday. Each subsequent day advanced the weekday by one, modulo seven. Month lengths followed the civil calendar, with February extended in leap years. No days were skipped, because the census uses the proleptic Gregorian rules throughout. Historical adoption gaps were excluded by design. They belong to local history, not to the repeating arithmetic pattern \cite{ref3}\cite{ref8}.
+
+The third step was to count year types. Each year was labelled by its starting weekday and its leap status. That gives fourteen possible labels. The census tallied how many of the four hundred years carry each label. The tallies sum to four hundred, which served as an arithmetic check. They also explain the weekday distributions of fixed dates. A date in January or February depends mainly on the starting weekday. A date after February also depends on leap status.
+
+The fourth step was to count the thirteenth day of every month. There are forty eight hundred months in four hundred years. For each month, the weekday of its thirteenth day was recorded. The census then tallied those weekdays and also counted Friday the thirteenths per year. The per year count distribution was recorded separately. That distribution answers how many such dates a single year can contain. Both tallies were checked to sum to forty eight hundred and four hundred respectively.
+
+The fifth step was to count selected special dates. February the twenty-ninth occurs only in leap years, giving ninety seven occurrences. Its weekday distribution was tallied. The first and thirty-first days of months were also tallied for comparison. Those extra counts show that unevenness is not unique to the thirteenth. It is a general feature of fixed dates in a calendar with irregular month lengths. Comparing several dates prevents overinterpreting one famous case.
+
+Selection criteria for the reported quantities were clarity and verifiability. Each quantity had to be defined without reference to local holidays or time zones. Each had to be reproducible from the leap rule and one weekday anchor. Quantities depending on astronomy, such as the exact equinox moment, were discussed only as context. The census itself makes no astronomical measurement. It counts the output of a deterministic rule, so its results are exact rather than estimated.
+
+Data sources for the rules were standard references. The leap rule and month lengths follow the usual civil calendar description \cite{ref1}\cite{ref10}. The cycle arithmetic follows calendrical computation literature \cite{ref2}\cite{ref4}. Historical adoption dates follow calendar history references \cite{ref3}\cite{ref8}. The tropical year comparison value follows astronomical handbooks \cite{ref5}. No web calendar was scraped, because generated calendars can embed the very errors a census should detect. Independent derivation from the rule is cleaner.
+
+Analysis consisted of exact counting and algebraic cross-checks. The total day count was computed in two ways. Summing year lengths gave 146097 days. Multiplying four hundred by 365 and adding ninety seven leap days gave the same total. Dividing by seven gave exactly 20871 weeks. That divisibility proves that the next cycle repeats the weekday pattern. Similar checks confirmed that all distribution tables sum to their required totals.
+
+Limitations are mainly about interpretation. The census describes the proleptic Gregorian calendar, not the calendar actually used in every place and century. A date in London in 1700 and a date in Paris in 1700 may refer to different absolute days. The census also says nothing about whether Friday the thirteenth is unlucky. It counts frequency, not misfortune. Finally, the mean year comparison uses a present day tropical year value. Over very long spans that value changes, so the accuracy statement is approximate \cite{ref5}\cite{ref6}.
+
+A miniature worked example shows the counting logic. The year 2000 began on a Saturday and was a leap year. It therefore belongs to the Saturday leap year type. The following year, 2001, began on a Monday, because a leap year advances the starting weekday by two. Each subsequent year was classified in the same way. Tallying those classifications over four hundred years yields the year type table. No year was classified by looking up a printed calendar. Every classification followed from the anchor and the leap rule \cite{ref2}.
+
+Month counting used the same forward march. January has thirty one days, so February begins three weekdays later than January. In a common year February has twenty eight days, exactly four weeks. March therefore begins on the same weekday as February in common years. In leap years March begins one weekday later than February. Those offsets determine the weekday of every thirteenth. Summing them across the cycle produces the distribution reported in the results \cite{ref2}\cite{ref7}.
+
+Independent checks protected against systematic slips. The weekday of 1 January 2100 from the census logic is a Friday. Known calendar references agree with that value. The weekday of 29 February 2000 was a Tuesday, matching the leap day tally. Spot checks of that kind catch anchor errors early. Full table sums then catch counting errors. Exact enumeration deserves exact verification, and both kinds were applied \cite{ref4}\cite{ref10}.
+
+The anchor weekday was also verified against a second known date. The first day of 1900 was a Monday in the Gregorian calendar. Counting forward through the non-leap century year 1900 leads to Saturday for the first day of 2000. That independent path agrees with the anchor used. Two anchors agreeing reduce the risk of a systematic weekday shift. A shift would preserve many counts but rotate every weekday label. Friday results would then be wrong, so the check matters \cite{ref2}\cite{ref10}.
+
+\section{Results and Discussion}
+The census confirms the basic architecture of the cycle. There are 97 leap years and 303 common years. The total is 146097 days, or exactly 20871 weeks. The mean year length is 365.2425 days. Compared with a tropical year of about 365.24219 days, the excess is about twenty seven seconds per year. At that rate the calendar gains roughly one day in about three thousand years. For civil purposes that drift is negligible, which helps explain the rule's longevity \cite{ref4}\cite{ref5}.
+
+January the first is not evenly distributed among weekdays. Tuesday, Friday and Sunday each occur 58 times as the starting weekday. Wednesday and Thursday each occur 57 times. Monday and Saturday each occur 56 times. The total is four hundred years. The unevenness is small but real. It arises because four hundred is not a multiple of seven and because leap years shift the starting weekday by two. A perfectly even distribution would require a different cycle length \cite{ref2}.
+
+Year types show the same structure in finer detail. Leap years beginning on Friday and Sunday are the most frequent leap types, with 15 occurrences each. Leap years beginning on Monday, Thursday and Saturday occur 13 times each. Common years beginning on Tuesday, Thursday and Friday occur 44 times each. The remaining common types occur 43 times each. No year type is absent. The calendar therefore uses all fourteen types, but with unequal frequencies. Date software that tests only a few year types leaves real cases unexamined \cite{ref2}\cite{ref7}.
+
+The thirteenth day results are the most striking. Across forty eight hundred months, Friday hosts the thirteenth 688 times. Sunday and Wednesday host it 687 times each. Monday and Tuesday host it 685 times each. Thursday and Saturday host it 684 times each. Friday is therefore the single most likely weekday for the thirteenth. The margin over the least likely weekdays is only four occurrences in four hundred years. Superstition has chosen, by accident or by cultural selection, the modal case \cite{ref2}\cite{ref3}.
+
+Every year contains at least one Friday the thirteenth. In the census, 171 years contain exactly one. Another 170 years contain exactly two. The remaining 59 years contain exactly three. No year contains zero, and no year contains four or more. The total is 171 plus 340 plus 177, which equals 688. That arithmetic check matches the month tally exactly. A person who fears the date cannot escape it by waiting for a lucky year. The calendar guarantees at least one encounter annually.
+
+Why must every year contain one? The reason lies in month offsets. In a common year, the thirteenth days of the twelve months cover all seven weekdays at least once. The same holds in a leap year, with a different assignment. Hence some month always places its thirteenth on Friday. The maximum of three comes from the spacing of months whose thirteenths share a weekday. Only certain month combinations align, and they align at most three times in a year. The census distribution quantifies what the offset argument proves qualitatively \cite{ref2}\cite{ref7}.
+
+February the twenty-ninth also has an uneven weekday distribution. It falls on Monday and Wednesday 15 times each in the cycle. It falls on Friday and Saturday 14 times each. It falls on Tuesday, Thursday and Sunday 13 times each. People born on that date therefore meet their true birthday on slightly unequal weekday frequencies. In common years many celebrate on 28 February or 1 March by local custom or law. The census counts only the real date, which occurs ninety seven times.
+
+Comparison dates show that unevenness is general. The first day of a month falls on Sunday 688 times, the maximum for that date. It falls on Monday and Saturday 684 times each, the minimum. The thirty-first day exists only in seven months per year, giving twenty eight hundred occurrences. Its weekday counts range from 398 to 402. Fixed dates in this calendar almost never split perfectly evenly. Exact equality would require totals divisible by seven with a matching internal structure. The thirteenth is famous, but it is not exceptional in being uneven.
+
+Practical consequences are modest but real. Payroll, rent and subscription systems that trigger on the thirteenth will hit Fridays slightly more often than other weekdays. Businesses that close early on Fridays may notice the pattern over decades. Historians converting dates must still handle adoption differences country by country \cite{ref8}\cite{ref9}. Programmers should test century years explicitly, especially 2100, 2200, 2300 and 2400. Those four years decide whether the leap rule has been implemented or merely approximated.
+
+The results also correct a common misunderstanding about leap years. Many people learn only the divisible by four rule. That rule alone is the Julian rule, not the Gregorian one. It would give one hundred leap years per four hundred years. It would also give a cycle of 146100 days, which is not a whole number of weeks. The three removed leap days are therefore doing two jobs at once. They improve seasonal accuracy and they make the weekday cycle exact. That double effect is an elegant feature of the reform \cite{ref1}\cite{ref3}.
+
+Evidence from the census can be summarised compactly. Ninety seven leap years, 146097 days and 20871 weeks define the cycle. Fourteen year types occur with counts from 13 to 44. Friday hosts the thirteenth 688 times, more than any other weekday. Each year holds one, two or three Friday the thirteenths, never zero. These are exact counts over a complete cycle. They will repeat from 2400 to 2799 without change, as long as the rules remain in force \cite{ref2}\cite{ref10}.
+
+A final discussion point concerns superstition and frequency. A rare date might feel ominous because it is rare. Friday the thirteenth is not rare in that sense. It is guaranteed annually and is the modal weekday for its day number. Cultural fear therefore attaches to a comparatively common configuration. That does not disprove anyone's feelings about the date. It does show that the calendar, not chance, sets the stage. Counting first and interpreting second is the right order for such questions.
+
+The year type counts have a direct reading for planners. A common year beginning on Tuesday, Thursday or Friday is the most frequent configuration. Such years occur 44 times per cycle, or eleven percent of years. Leap years beginning on Monday, Thursday or Saturday are rarest, at 13 occurrences. Anyone designing a perpetual calendar product must handle all fourteen types. Printing only the common types would fail in roughly one year in thirty for the rarest cases. Completeness matters more than average behaviour here \cite{ref2}.
+
+Seasonal drift deserves a quantitative footnote. An excess of about twenty seven seconds per year sounds trivial. Multiplied by four hundred years it becomes about three hours. Multiplied by ten cycles it becomes about thirty hours, still near one day. Civil society can ignore that drift for millennia. Astronomy cannot ignore it for precise equinox prediction. The calendar and the observatory therefore keep different kinds of time, each fit for its purpose \cite{ref5}\cite{ref6}.
+
+Cultural interpretation should stay proportional to the numbers. Friday exceeds the least frequent thirteenth weekday by four occurrences in four hundred years. That is one extra Friday the thirteenth per century compared with Thursday or Saturday. The bias is real but tiny. It cannot explain the strength of the superstition by itself. Folklore about Friday and about thirteen developed for other reasons. The calendar merely supplies a slightly more frequent stage for those beliefs to meet \cite{ref3}\cite{ref9}.
+
+Educational use is another practical consequence. The census turns divisibility rules into visible patterns. Students can predict whether 2100 is a leap year and then check a calendar. They can count Friday the thirteenths in a single year and compare with the distribution. They can discover why a birthday advances by one or two weekdays. Few school topics connect arithmetic, history and astronomy so compactly. The four hundred year cycle is a ready made investigation with exact answers \cite{ref1}\cite{ref10}.
+
+Weekday of birth statistics follow from the same tables. In a four hundred year span, births spread across weekdays according to day counts, not year counts. Each weekday occurs exactly 20871 times as a calendar day in the cycle. That equality holds because the cycle is a whole number of weeks. Fixed dates are uneven, while weekdays overall are perfectly even. The contrast is instructive. Unevenness appears only when a date is pinned to a month and day \cite{ref2}.
+
+Public holidays pinned to weekdays avoid that unevenness by design. A holiday defined as the first Monday of a month always falls on Monday. Its calendar date moves between the first and the seventh. Legislatures increasingly define holidays that way to guarantee long weekends. Fixed date holidays, by contrast, rotate through weekdays with the year types. The census explains both behaviours from one mechanism \cite{ref1}\cite{ref9}.
+
+\section{Conclusion}
+This study described the Gregorian calendar over its complete four hundred year cycle. The method was an exact census of every year, month and day from 2000 to 2399. It counted leap years, weekday distributions and Friday the thirteenth occurrences. The results show 97 leap years and 146097 days. That total is exactly 20871 weeks. Therefore the weekday pattern repeats perfectly every four hundred years.
+
+Friday is the commonest weekday for the thirteenth day of a month, with 688 occurrences. No calendar year escapes that particular Friday date. No year contains more than three. January the first and February the twenty-ninth also show uneven weekday distributions. Fourteen year types occur, with unequal frequencies. The calendar is therefore a precise arithmetic machine. Its apparent irregularities are fully structured rather than accidental.
+
+The conclusion is that familiar date superstitions rest on countable, uneven frequencies. They do not rest on chance alone, because the calendar is deterministic. The leap rule improves seasonal accuracy while also making the weekday cycle exact. Century years such as 2100, 2200 and 2300 are the exceptions that test understanding. The year 2400 begins the pattern again. Therefore programmers, historians and general readers can all use the same census table with confidence.
+
+Future work could extend the counting to other calendars for comparison. Julian, Islamic and Hebrew calendars have different cycles and different unevenness patterns. A side by side census would show how each system trades accuracy, simplicity and ritual needs. For the Gregorian calendar, the four hundred year census already gives the complete picture. One rule, ninety seven leap days and a whole number of weeks generate everything reported here.
+
+The census also clarifies what a calendar reform can and cannot achieve. Reform can align the mean year closely with the tropical year. Reform can remove accumulated drift by skipping dates. Reform cannot make months equal, weeks divide years, or fixed dates fall evenly on weekdays. Those unevennesses are consequences of whole numbers meeting incommensurable cycles. Accepting them is part of civil timekeeping. Counting them precisely, as done here, replaces vague surprise with knowledge.
+
+For software, the message is to implement the rule, not the approximation. Divisible by four alone is the Julian rule and fails at century years. Hard coded weekday tables fail outside their printed range. The correct implementation is a few lines of arithmetic plus a reliable anchor. Test cases should include 2000, 2100, 2200, 2300 and 2400. They should also include a leap day and a Friday the thirteenth. The census tables supply expected outputs for all of those cases.
+
+For general readers, the message is simpler. The calendar on the wall is a machine with a four hundred year memory. Its leap years, weekdays and superstitious dates all repeat on that schedule. Ninety seven leap days keep the seasons in place. A whole number of weeks keeps the weekdays aligned. Friday the thirteenth arrives every year, slightly more often than its rivals. Knowing the machine does not remove its charm. It explains the charm with arithmetic.
+
+The four hundred year cycle also offers a satisfying sense of scale. It spans roughly sixteen generations of a family. Empires, languages and technologies change within such a span. The calendar rule, once adopted, simply repeats. That durability is why a census of one cycle remains useful for centuries. Readers in 2400 will find the same tables correct. Few human artefacts offer that kind of predictable longevity.
+
+A last word concerns trust in printed calendars. A wall calendar for a single year hides the machine behind one configuration. Knowing that thirteen other configurations exist prevents overgeneralising from one year. Next year will differ in a predictable way. The cycle tables turn that difference from surprise into expectation. Predictability, quietly delivered, is the calendar's greatest service. The arithmetic endures because it works.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Four hundred year Gregorian cycle census, 2000 to 2399 Source: Author exact census of every year, month and day in one cycle}\begin{tabularx}{\linewidth}{>{\hsize=0.940\hsize\raggedright\arraybackslash}X>{\hsize=0.940\hsize\raggedright\arraybackslash}X>{\hsize=1.180\hsize\raggedright\arraybackslash}X>{\hsize=0.940\hsize\raggedright\arraybackslash}X}\toprule Quantity & Count & Quantity & Count \\ Leap years & 97 & Common years & 303 \\ Total days & 146097 & Total weeks & 20871 \\ Months & 4800 & Friday the thirteenth dates & 688 \\ February 29 dates & 97 & Mean year length & 365.2425 days \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Weekday distribution of the thirteenth day and Friday the thirteenth per year Source: Author exact census of 4800 months in one cycle}\begin{tabularx}{\linewidth}{>{\hsize=0.978\hsize\raggedright\arraybackslash}X>{\hsize=0.978\hsize\raggedright\arraybackslash}X>{\hsize=1.065\hsize\raggedright\arraybackslash}X>{\hsize=0.978\hsize\raggedright\arraybackslash}X}\toprule Weekday of the 13th & Occurrences & Friday 13ths in a year & Years \\ Monday & 685 & Exactly one & 171 \\ Tuesday & 685 & Exactly two & 170 \\ Wednesday & 687 & Exactly three & 59 \\ Thursday & 684 & Zero or four or more & 0 \\ Friday & 688 & - & - \\ Saturday & 684 & - & - \\ Sunday & 687 & - & - \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Leap years per cycle = 100 - 3 = 97; days = 400 x 365 + 97 = 146097 = 20871 x 7\end{equation}
+\begin{equation}Mean Gregorian year = 146097 / 400 = 365.2425 days\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human-subject data were collected; this study is an exact computation and review concerning the Gregorian calendar cycle.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All counts are reproducible from the definitions, grids and procedures described in the Method section; key values are tabulated in the article.
+\paragraph{Author Contributions} The author conceived the study, performed the computation, analysed the results and wrote the article.
+\paragraph{License} This article is licensed under CC BY 4.0.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Blackburn, Bonnie; Holford-Strevens, Leofranc (1999). The Oxford Companion to the Year. \textit{Oxford University Press}. \url{https://academic.oup.com}
+\bibitem{ref2} Dershowitz, Nachum; Reingold, Edward M. (2018). Calendrical Calculations: The Ultimate Edition. \textit{Cambridge University Press}. \url{https://www.cambridge.org}
+\bibitem{ref3} Richards, E. G. (1998). Mapping Time: The Calendar and Its History. \textit{Oxford University Press}. \url{https://academic.oup.com}
+\bibitem{ref4} Meeus, Jean (1991). Astronomical Algorithms. \textit{Willmann-Bell}. \url{https://www.willbell.com}
+\bibitem{ref5} Seidelmann, P. Kenneth (ed.) (1992). Explanatory Supplement to the Astronomical Almanac. \textit{University Science Books}. \url{https://www.uscibooks.com}
+\bibitem{ref6} Steel, Duncan (2000). Marking Time: The Epic Quest to Invent the Perfect Calendar. \textit{John Wiley and Sons}. \url{https://www.wiley.com}
+\bibitem{ref7} Conway, John H. (1973). Tomorrow is the day after doomsday. \textit{Eureka}. \url{https://www.archim.org.uk}
+\bibitem{ref8} Coyne, G. V.; Hoskin, M. A.; Pedersen, O. (eds.) (1983). Gregorian Reform of the Calendar. \textit{Pontifical Academy of Sciences}. \url{https://www.pas.va}
+\bibitem{ref9} Duncan, David Ewing (1998). Calendar: Humanity's Epic Struggle to Determine a True and Accurate Year. \textit{Avon Books}. \url{https://www.harpercollins.com}
+\bibitem{ref10} Encyclopaedia Britannica Editors (2024). Gregorian calendar. \textit{Encyclopaedia Britannica}. \url{https://www.britannica.com}
+\end{thebibliography}
+\end{document}

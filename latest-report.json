@@ -1,34 +1,65 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "beaufort-wind-force-scale-band-widths-pressure-formula-census",
+      "title": "The Beaufort Wind Force Scale: Band Widths, Pressure Growth and Formula Census",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:50:49Z",
+      "published_long": "26 December 2026, 21:50 UTC (GMT)",
+      "abstract": "The Beaufort wind force scale translates visible effects on sea and land into thirteen numbered bands, yet everyday users often read those bands as if each step added the same amount of wind. The objective of this study is to measure how unequal the steps really are. The method is an exact census of the standard speed bands in metres per second and knots, combined with the empirical relation between force number and wind speed and with the dynamic pressure that moving air exerts. Every band width, midpoint, threshold ratio and pressure ratio was computed directly from the published limits, and a fine speed grid tested whether rounding the empirical formula reproduces the official bands. The results show that band width grows from just over one metre per second at the first force to more than four at force 11, while pressure at the lower edge rises from about 0.1 pascal to 655 pascals at force 12. Rounding the formula matched all 401 grid speeds, although four whole-knot values sit on the opposite side of a boundary. The conclusion is that Beaufort numbers compress a strongly nonlinear physical range into a friendly count. This novel census contributes a clear warning: one extra force number near a gale means far more extra push than one extra number in a light breeze, therefore forecasts, teaching and safety guidance should state speeds beside force numbers.",
+      "keywords": [
+        "Beaufort scale",
+        "wind force",
+        "dynamic pressure",
+        "wind speed bands",
+        "nonlinear scales"
+      ],
+      "code": "Jm9AxQivG2tH"
+    },
+    {
+      "slug": "gregorian-calendar-four-hundred-year-cycle-leap-years-weekdays-friday-thirteenth",
+      "title": "The Gregorian Calendar in Four Hundred Years: Leap Years, Weekdays and Friday the Thirteenth",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:37:58Z",
+      "published_long": "26 December 2026, 21:37 UTC (GMT)",
+      "abstract": "The objective of this study is to map the Gregorian calendar across one complete four hundred year cycle. The method counts every year, month and day from 2000 to 2399, recording leap status, starting weekdays and the weekday of each thirteenth. The results give 97 leap years within 146097 days, a span equal to exactly 20871 weeks. Weekday alignment therefore repeats when the cycle restarts. Friday hosts the thirteenth on 688 occasions, more often than any rival weekday. Each individual year contains one, two or three such Fridays, and never none. January openings and leap days also distribute unevenly among weekdays. The conclusion is that civil timekeeping rests on a finite arithmetic machine with measurable biases. Therefore a famous superstitious date owes its prominence to structure, not to random misfortune. Programmers can also use the tallies as test data for date libraries. Century boundaries, leap status and weekday alignment all receive exact expected values from the census tables.",
+      "keywords": [
+        "Gregorian calendar",
+        "leap year rule",
+        "four hundred year cycle",
+        "weekday distribution",
+        "Friday the thirteenth",
+        "calendar arithmetic"
+      ],
+      "code": "4laKLeFkCG2V"
+    }
+  ],
   "rejected": [
     {
-      "file": "archive-reading-room-rules-in-mining-towns-how-noticeboards-compete-with-group-chats.json",
+      "file": "heat-index-wind-chill-feels-like-temperature-formula-grid-census.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'RH 40 percent': '109' (swapped indicator); percentage over 100 in column 'RH 60 percent': '113' (swapped indicator); percentage over 100 in column 'RH 60 percent': '130' (swapped indicator); percentage over 100 in column 'RH 80 percent': '113' (swapped indicator); percentage over 100 in column 'RH 80 percent': '134' (swapped indicator); percentage over 100 in column 'RH 80 percent': '158' (swapped indicator); fix the table values/labels)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: archive-reading-room-rules-in-mining-towns-how-noticeboards-compete-with-group-chats | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "neighbourhood-watch-rotas-in-canal-side-neighbourhoods-how-transport-timetables-shape-job-access.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: neighbourhood-watch-rotas-in-canal-side-neighbourhoods-how-transport-timetables-shape-job-access | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "pond-dipping-sessions-in-fishing-village-harbours-when-home-remedies-complement-clinic-care.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pond-dipping-sessions-in-fishing-village-harbours-when-home-remedies-complement-clinic-care | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: heat-index-wind-chill-feels-like-temperature-formula-grid-census | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: table indicator error: percentage over 100 in column 'RH 40 percent': '109' (swapped indicator); percentage over 100 in column 'RH 60 percent': '113' (swapped indicator); percentage over 100 in column 'RH 60 percent': '130' (swapped indicator); percentage over 100 in column 'RH 80 percent': '113' (swapped indicator); percentage over 100 in column 'RH 80 percent': '134' (swapped indicator); percentage over 100 in column 'RH 80 percent': '158' (swapped indicator); fix the table values/labels)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 129893,
+  "batch_inbox_bytes": 126537,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Jm9AxQivG2tH",
+    "Dragonfly-4laKLeFkCG2V"
+  ]
 }
