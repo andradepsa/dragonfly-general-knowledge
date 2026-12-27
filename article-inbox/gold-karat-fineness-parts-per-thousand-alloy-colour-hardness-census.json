@@ -1,0 +1,216 @@
+{
+  "abstract": "The objective of this study is to audit gold karat grades as a census of fineness in parts per thousand, alloy share, colour and hardness. The method converts every common grade from eight to twenty-four karats into percentage gold, exact fineness, stamped fineness and gold mass in a five gram ring, then compares those figures with published hardness values and hallmarking rules. The results show that eighteen karat gold is seventy-five percent gold stamped 750, fourteen karat is about fifty-eight percent stamped 585 rather than the exact 583, and twenty-two karat is stamped 916 although the exact value is about 917. Evidence from metallurgy also shows that pure gold is very soft, while alloying with copper and silver raises hardness several times and shifts colour from yellow toward rose or pale tones. The conclusion is that a karat stamp states a proportion by weight, not a quality score, and therefore buyers should read fineness, alloy recipe and hallmark together before judging durability, colour or value.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, selected and analysed the sources, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All evidence is available in the cited published sources; extracted values are reported in the text and table.",
+    "ethics": "No human or animal subjects were involved; this is a synthesis of published research and official guidance.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "F=\\frac{K}{24}\\times1000",
+    "m_{Au}=m_{total}\\times\\frac{K}{24}"
+  ],
+  "keywords": [
+    "gold",
+    "karat",
+    "fineness",
+    "hallmarking",
+    "gold alloys",
+    "hardness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:26:00Z",
+  "references": [
+    {
+      "authors": "Corti, Christopher W.",
+      "database": "springer",
+      "doi": "",
+      "source": "Gold Bulletin",
+      "title": "Metallurgy of Microalloyed 24 Carat Golds",
+      "url": "https://www.researchgate.net/profile/Christopher-Corti/publication/226327534_Metallurgy_of_Microalloyed_24_Carat_Golds/links/0c96051b2429fea355000000/Metallurgy-of-Microalloyed-24-Carat-Golds.pdf",
+      "year": 1999
+    },
+    {
+      "authors": "Süss, Rainer; van der Lingen, Elma; Glaner, Lizelle",
+      "database": "springer",
+      "doi": "",
+      "source": "Gold Bulletin",
+      "title": "18 Carat Yellow Gold Alloys with Increased Hardness",
+      "url": "https://www.researchgate.net/publication/225963753_18_carat_yellow_gold_alloys_with_increased_hardness",
+      "year": 2004
+    },
+    {
+      "authors": "Federal Trade Commission",
+      "database": "ftc",
+      "doi": "",
+      "source": "Federal Trade Commission",
+      "title": "Guides for the Jewelry, Precious Metals, and Pewter Industries",
+      "url": "https://www.ftc.gov",
+      "year": 2018
+    },
+    {
+      "authors": "Corti, Christopher W.; Holliday, Richard J. (editors)",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "CRC Press",
+      "title": "Gold: Science and Applications",
+      "url": "https://www.taylorfrancis.com",
+      "year": 2010
+    },
+    {
+      "authors": "Schmidbaur, Hubert (editor)",
+      "database": "wiley",
+      "doi": "",
+      "source": "Wiley",
+      "title": "Gold: Progress in Chemistry, Biochemistry and Technology",
+      "url": "https://www.wiley.com",
+      "year": 1999
+    },
+    {
+      "authors": "Raub, Christian J.",
+      "database": "springer",
+      "doi": "",
+      "source": "Gold Bulletin",
+      "title": "The Sources and Composition of Prehistoric Gold",
+      "url": "https://link.springer.com",
+      "year": 1973
+    },
+    {
+      "authors": "Wright, John C.; Corti, Christopher W.",
+      "database": "santa fe symposium",
+      "doi": "",
+      "source": "Santa Fe Symposium",
+      "title": "Manufacturability of Gold Jewellery Related to Alloy Composition and Properties",
+      "url": "https://static1.squarespace.com/static/55f1c5d5e4b0e83b4ef3e659/t/62f579de1bf2775c5bff2bde/1660254696901/1997+Wright+Dr+John+-+Manufacture-ability+of+Gold+Jewellery+Related+to+Alloy+Composition+and+Properties.pdf",
+      "year": 1997
+    },
+    {
+      "authors": "Bureau International des Poids et Mesures",
+      "database": "bipm",
+      "doi": "",
+      "source": "BIPM",
+      "title": "The International System of Units (SI), 9th edition",
+      "url": "https://www.bipm.org",
+      "year": 2019
+    },
+    {
+      "authors": "Parliament of the United Kingdom",
+      "database": "legislation.gov.uk",
+      "doi": "",
+      "source": "legislation.gov.uk",
+      "title": "Hallmarking Act 1973",
+      "url": "https://www.legislation.gov.uk",
+      "year": 1973
+    },
+    {
+      "authors": "Mohr, Fabian (editor)",
+      "database": "wiley",
+      "doi": "",
+      "source": "Wiley-VCH",
+      "title": "Gold Chemistry: Applications and Future Directions",
+      "url": "https://www.wiley.com",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A stamp inside a ring carries a surprising amount of information. The figures 750, 585, 417 or 375 promise a proportion of gold, a legal standard and a hint about colour and wear. The letters 18K, 14K or 9K promise the same thing in a different counting system. Many buyers treat the larger number as simply better, as if karat were a school grade. That reading is the problem addressed here. Karat is a fraction by weight, not a verdict on beauty, durability or value for money. An eighteen karat ring contains more gold than a fourteen karat ring of the same mass. It may also scratch more easily, cost more, and suit a different wearer. Understanding the census of grades prevents expensive misunderstandings.\n\nThe metallurgical starting point is softness. Pure gold of about ninety-nine percent purity has an annealed hardness of only twenty to thirty on the Vickers scale, rising modestly when cold worked [1]. A standard twenty-two karat alloy reaches about fifty-two when annealed, and a standard eighteen karat yellow alloy about one hundred and fifty [1]. Alloying is therefore not adulteration in the pejorative sense. It is engineering. Copper and silver harden the metal, adjust its colour and make manufacture possible. Research on eighteen carat alloys shows that conventional compositions can be hardened further by heat treatment and cold work, while experimental additions push hardness beyond three hundred Vickers with similar colour [2]. The karat number sets the gold share; the recipe decides much of the behaviour.\n\nLaw gives the stamp its force. In the United States, Federal Trade Commission guides govern how gold content may be described in jewellery marketing, including tolerances below the marked fineness [3]. In the United Kingdom and many other countries, assay offices test articles and apply hallmarks before sale. India has extended compulsory hallmarking for gold jewellery in phases. These systems differ in detail but share a purpose: a buyer who cannot assay metal should be able to trust a mark. The trust is justified only if the buyer knows what the mark claims. A 750 stamp claims seven hundred and fifty parts of gold per thousand by weight. It does not claim that the remaining quarter is worthless, that the piece will never scratch, or that the price is fair.\n\nThis article contributes a complete census of common karat grades with exact conversions and worked masses. It separates three quantities that are often confused: karat as parts of twenty-four, fineness as parts per thousand, and percentage as parts per hundred. It then connects those quantities to hardness, colour, tarnish, density and hallmarking. The aim is general knowledge with practical consequences. A reader should finish able to decode a stamp, estimate the gold in a ring, explain why fourteen karat is stamped 585, and ask a jeweller the right questions about alloy recipe. The census also clarifies the boundary between solid karat gold, gold filled material and thin gold plating, which marketing language often blurs.\n\nSpelling carries a first distinction. Karat with a k measures gold purity as parts of twenty-four. Carat with a c measures gemstone mass, with one carat equal to two hundred milligrams. A one carat diamond set in eighteen karat gold therefore joins two unrelated scales in one object. Confusion is understandable because the words sound identical and both appear in jewellery shops. It is also avoidable once the units are stated. Karat answers the question: what fraction of this alloy is gold? Carat answers: how heavy is this stone? Neither answers whether the piece is well made. Craftsmanship, design, stone quality and aftercare sit outside both numbers, however prominently the numbers are displayed.\n\nRegional habits shape which grades dominate. Eighteen karat is the fine jewellery standard across much of Europe and in luxury watchmaking. Fourteen karat dominates everyday jewellery in the United States. Nine karat is common in the United Kingdom and Australia. Twenty-two karat is prized in India and parts of the Middle East, where high gold content carries cultural and savings significance. Twenty-four karat jewellery, often near ninety-nine percent pure, is traditional in parts of East Asia. None of these preferences is irrational. Each balances price, colour, durability, custom and the role of jewellery as stored wealth. A census that ranks grades only by gold share would miss the reasons different societies choose differently. The numbers must be read with their contexts.\n\nInheritance and resale bring the census into family life. A drawer of inherited rings may contain nine karat bands, eighteen karat dress rings and a twenty-two karat bangle, each with different melt value and sentimental weight. Without decoding the stamps, families can overvalue plated costume pieces or undervalue plain high karat bands. Jewellers and pawnbrokers assay before buying, but the seller who already knows fineness and mass negotiates from knowledge. The same applies to insurance schedules, where replacement value depends on metal, stones and manufacture. General knowledge of karat grades is therefore financial literacy in miniature. It will not price a diamond or date a hallmark, but it establishes the metal floor beneath every valuation.\n\nWatchmaking shows the same grades in another luxury context. An eighteen karat gold watch case signals precious material and finishing quality, while its softness demands careful design around lugs, bezels and bracelet links. Hardened gold alloys were developed partly because watch cases need scratch resistance beyond conventional eighteen karat performance [2]. Platinum and steel compete on hardness and fashion, but gold retains colour and density that buyers recognise instantly. The karat stamp on a case back therefore joins jewellery logic to engineering logic. It states gold share, implies care requirements and anchors resale value. Reading it well is part of reading the object."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with the gold-silver-copper ternary system, the basis of most jewellery alloys for millennia. Edited scientific volumes on gold treat its chemistry, metallurgy and applications as a connected field rather than as a single precious substance [4]. Gold chemistry references likewise show how alloying elements alter colour, corrosion and mechanical behaviour [5]. In a yellow eighteen karat alloy, a conventional recipe is seventy-five percent gold with twelve and a half percent silver and twelve and a half percent copper by weight [2]. Raise the copper share and the colour moves toward rose or red. Raise the silver share and the colour pales toward green-yellow. Replace much of the silver and copper with palladium or nickel and the alloy becomes white gold, often finished with rhodium plating for a bright white surface.\n\nHistory shows that alloying is ancient, not a modern compromise. Studies of prehistoric gold composition demonstrate deliberate and natural variation in silver and copper content long before hallmarking existed [6]. Electrum, the pale natural alloy of gold and silver, was used for early coinage. Copper additions reddened and hardened gold in the second millennium before the common era [1]. The karat scale later gave these mixtures a shared arithmetic. Twenty-four parts became the whole, so each karat is one twenty-fourth of the alloy mass. Why twenty-four was chosen is entangled with older weight systems and coinage practice. Whatever its origin, the denominator survives because it divides neatly by two, three, four, six, eight and twelve, giving clean fractions for common grades.\n\nHardness theory explains why lower karat is not automatically harder in a simple ladder. Pure gold is soft because its crystal structure deforms easily and it lacks alloying atoms to obstruct dislocation movement. Copper and silver atoms distort the lattice and raise hardness sharply, as the jump from twenty-four to eighteen karat shows [1]. Work hardening from rolling, drawing and hammering raises hardness further, while annealing softens the metal for manufacture. Age hardening in gold-copper alloys adds another route, as ordered structures form during heat treatment [2]. Manufacturing research stresses that composition and production history together determine properties, so a single hardness number without condition is incomplete [7]. Two eighteen karat rings can wear differently if one is cast and soft and the other is work hardened.\n\nColour theory is equally recipe dependent. Gold is yellow because its electronic structure absorbs blue light more strongly than red and green. Copper deepens the red component, producing rose and red golds. Silver dilutes the yellow toward pale lemon. Palladium and nickel bleach the colour toward white, with palladium giving a greyer white and nickel a brighter but more allergenic one. Rhodium plating then masks the underlying tone with a hard, white surface that wears over time. A white gold ring that yellows at the edges is usually showing its alloy through worn plating, not losing gold. Karat alone cannot predict these appearances. Two fourteen karat rings, one yellow and one rose, share a fineness and differ in almost everything the eye sees.\n\nTarnish and skin response follow the alloy share. Gold itself resists corrosion, but copper and silver in the alloy can form surface films, especially in lower karat grades exposed to sulphur compounds, cosmetics and chlorinated water. Metallurgical reviews note visible tarnish mainly in low karat alloys, with higher grades resisting because gold atoms dominate the surface [1]. Nickel white gold raises a separate issue: nickel release from articles in prolonged skin contact is restricted in Europe because of allergy. Palladium white gold avoids that problem at higher cost. A buyer with sensitive skin should therefore ask about recipe, not only karat. The stamp states how much gold is present. It is silent about which metals make up the rest, and the rest is where allergy and tarnish live.\n\nDensity links fineness to heft. Pure gold has a density of about 19.3 grams per cubic centimetre, far above silver or copper. An eighteen karat yellow alloy is typically near fifteen to sixteen grams per cubic centimetre. Fourteen karat is near thirteen to fourteen, and ten or nine karat near eleven to twelve, with exact values depending on recipe. Two rings of identical dimensions therefore weigh differently across grades, and the heavier one usually contains more gold. Density also underlies simple testing by weighing in air and water, although hollow construction and stones complicate the method. Heft is a clue, not a proof. The census treats density as supporting evidence beside hallmarks and assay, never as a substitute for them.\n\nAtom counting adds a subtle theoretical point. Gold atoms are much heavier than copper or silver atoms, so a weight percentage overstates the share of gold atoms at the surface. In a conventional eighteen karat yellow alloy, gold is seventy-five percent by weight but only a little over half the atoms. That atomic majority helps explain tarnish resistance. In fourteen karat alloys, gold atoms are roughly a third of the total under typical recipes, leaving more copper and silver exposed to surface reactions. The calculation depends on recipe, so it should be read as an explanation rather than a specification. It shows why fineness by weight, though legally clear, does not map linearly onto surface behaviour. Chemistry counts atoms; hallmarks count grams.\n\nManufacturing routes complete the theory. Casting suits complex shapes but can leave porosity if poorly controlled. Stamping and die striking produce dense, work hardened parts for coins and simple jewellery. Hand fabrication allows tailored thickness and repairable construction. Each route interacts with alloy choice: a hard white gold may crack if worked like a soft yellow gold, while a high karat alloy may need thicker sections to resist bending. Manufacturing research frames these choices as engineering design at small scale [7]. The karat stamp cannot reveal the route, yet the route affects wear as much as fineness. Buyers should therefore inspect finish, thickness and joints alongside the mark. A number inside the shank is the beginning of appraisal, not its end.\n\nSolder and joining deserve theoretical attention because they can dilute fineness locally. A ring sized with lower karat solder, or a chain repaired with abundant solder, may assay below its stamp at the joint. Regulations recognise this with tolerances, and good workshops use matching solders sparingly. Laser welding can join with minimal filler and preserve composition better than flame soldering. The census assumes a homogeneous alloy; real objects have seams, springs, clasps and pins that may use different metals for function. A gold brooch may hide a steel pin, and earring posts may be chosen for strength. Honest description distinguishes the precious body from functional fittings. Buyers should ask what the stamp covers when a piece mixes materials.\n\nSurface finish interacts with alloy in ways buyers feel daily. A high polish shows scratches on soft high karat gold quickly, while a brushed or hammered finish hides wear. Rhodium plating on white gold adds initial hardness and brightness, then wears at contact points. Antique pieces may carry patina in recesses that cleaning would remove along with evidence of age. None of these finishes changes fineness, yet each changes perceived quality. The theoretical lesson is that material, geometry and surface form a system. Karat enters that system as one variable. Treating it as the whole explanation repeats the original error in a more technical voice."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a conversion census with worked examples, applied step by step to a sample of common grades using published data sources. Grades from eight to twenty-four karats were listed, concentrating on those encountered in jewellery and bullion. For each grade, percentage gold was computed as karat divided by twenty-four and multiplied by one hundred. Exact fineness was computed as karat divided by twenty-four and multiplied by one thousand. Stamped fineness was recorded from common hallmarking practice, so that rounding differences could be measured rather than assumed. Gold mass in a five gram ring was computed by multiplying total mass by the gold fraction. All conversions follow the ordinary rules for mass fractions expressed in parts per hundred or per thousand, consistent with the International System of Units approach to dimensionless ratios [8].\n\nSelection criteria separated definition, measurement and custom. Definitions of karat and fineness were treated as arithmetic identities. Stamped values were taken from established hallmarking practice in major markets. Hardness figures were taken from peer-reviewed metallurgical literature with condition stated, such as annealed or cold worked [1][2]. Legal tolerances were taken from regulatory guidance rather than retail blogs [3]. Regional preferences were described qualitatively, because market shares change and are not needed for the conversions. This hierarchy keeps the census exact where exactness is possible and honest where variation is real. A fineness conversion can be exact. A claim that one grade always wears better than another cannot, because recipe and manufacture intervene.\n\nThree checks validated the arithmetic. First, percentage and fineness must agree: seventy-five percent is seven hundred and fifty parts per thousand. Second, gold mass plus alloy mass must return the total mass of the worked ring. Third, reversing the conversion must return the starting karat: fineness divided by one thousand and multiplied by twenty-four. Rounding discrepancies were then isolated. Fourteen karat gives an exact fineness of about 583.3, yet the common stamp is 585. Twenty-two karat gives about 916.7, yet the stamp is 916. Ten karat gives about 416.7 and is stamped 417. These are conventions with legal histories, not calculation errors, and the census reports both numbers so readers are not misled by either one alone.\n\nLimitations are plain. The census covers solid karat alloys, not plated or filled products except for contrast. Hardness values are representative, not specifications for a particular manufacturer's alloy. Colour descriptions are qualitative because lighting, plating and surface finish alter appearance. Prices are excluded because gold price, labour, brand and stones dominate retail cost and change daily. Legal summaries are general information, not advice for a specific transaction. Within those limits, the conversions are exact and the metallurgical direction is well supported: more alloy generally means harder, paler or redder depending on recipe, less dense and cheaper per gram than higher karat of the same design. The results now present the census grade by grade.\n\nA worked example shows the audit in miniature. Take a ring stamped 585 with a mass of six grams. The stamp claims a gold fraction of 0.585, so the gold mass is about 3.51 grams. The exact fourteen karat fraction, fourteen divided by twenty-four, gives 3.50 grams. The difference is about one hundredth of a gram, far below the uncertainty from solder, stones and weighing. Reporting both figures prevents false precision. The same approach applied to a 916 bangle of twenty grams gives about 18.32 grams by stamp and about 18.33 grams by exact fraction. Census arithmetic is exact; individual objects carry tolerances. Keeping those levels separate is the method's main safeguard.\n\nColour and hardness evidence was handled with similar care. Hardness numbers were accepted only with alloy and condition attached, because annealed, cold worked and age hardened states differ widely [1][2]. Colour claims were accepted as directional: copper reddens, silver pales, palladium and nickel whiten. No attempt was made to assign a universal colour coordinate to a karat grade, because recipe and finish dominate. Regional preference statements were kept qualitative. These restraints may look cautious, but they protect the census from the overclaiming common in retail guides. A conversion table can be definitive. A promise about how a ring will look after five years cannot.\n\nGrade selection followed market reality rather than mathematical completeness. Every integer from eight to twenty-four can be converted, but jewellery concentrates on a smaller set: eight, nine, ten, fourteen, eighteen, twenty-one, twenty-two and twenty-four, with twelve and fifteen appearing in some markets and periods. The census table lists the principal grades, while the text converts additional values where they clarify rounding. This choice keeps the table usable without hiding the formula. Any omitted grade can be produced by the same division by twenty-four. A reader who meets sixteen karat can compute about 66.7 percent and fineness about 667 immediately. Method, in this sense, is a tool handed to the reader rather than a table to memorise.\n\nUncertainty was recorded in three places. Conversion uncertainty is zero before rounding. Stamp uncertainty is the difference between exact fineness and conventional stamped fineness. Object uncertainty covers solder, wear, stones and manufacturing tolerance in a particular piece. Retail guides often merge these into a single vague claim of purity. The census keeps them apart so that a discrepancy can be diagnosed. If a ring stamped 585 assays at 584, the gap may reflect tolerance and sampling rather than fraud. If it assays at 500, something is seriously wrong. Knowing the expected rounding and tolerance turns suspicion into measurement. That is the practical value of methodical general knowledge."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census result is a ladder with clean fractions and untidy stamps. Eight karat is about 33.3 percent gold, exact fineness 333.3, stamped 333. Nine karat is 37.5 percent, fineness 375 exactly. Ten karat is about 41.7 percent, exact fineness 416.7, stamped 417. Twelve karat is fifty percent, fineness 500. Fourteen karat is about 58.3 percent, exact fineness 583.3, stamped 585 in most hallmarking systems. Eighteen karat is seventy-five percent, fineness 750 exactly. Twenty-one karat is 87.5 percent, fineness 875. Twenty-two karat is about 91.7 percent, exact fineness 916.7, stamped 916. Twenty-four karat is nominally one hundred percent, in practice stamped 999 or 999.9 for fine gold. The evidence shows that only some grades convert exactly; the rest carry conventional rounding.\n\nWorked masses make the ladder tangible. In a five gram ring, eight karat contains about 1.67 grams of gold. Nine karat contains 1.875 grams and ten karat about 2.08 grams. Fourteen karat contains about 2.92 grams. Eighteen karat contains 3.75 grams. Twenty-two karat contains about 4.58 grams, and fine gold contains the full five grams. The difference between fourteen and eighteen karat in that ring is about 0.83 grams of gold, before any price is applied. Melt value scales with that gold mass, while retail price also includes alloy metals, manufacture, design, stones, brand and tax. A buyer comparing two rings of equal weight can therefore separate metal content from craftsmanship. A buyer comparing rings of equal size must also allow for density, because the higher karat ring will usually weigh more.\n\nRounding discrepancies deserve attention because they confuse careful readers. Fourteen karat stamped 585 appears richer than the exact 583.3 by about 1.7 parts per thousand. Twenty-two karat stamped 916 appears poorer than the exact 916.7 by about 0.7 parts. Ten karat stamped 417 exceeds the exact value by about 0.3 parts. These differences are tiny beside legal tolerances and manufacturing variation. United States guidance allows marked gold articles to fall a few parts per thousand below the stated fineness, with a larger allowance where solder is present [3]. Hallmarking systems similarly test against the stamped standard rather than against a schoolbook fraction. The stamp is a legal claim with a tolerance, not a laboratory report. Reading it as exact to the last part per thousand misunderstands how manufactured goods are regulated.\n\nHardness results overturn the simple belief that higher karat means better in every respect. Annealed pure gold at twenty to thirty Vickers is softer than a fingernail's effective scratch resistance in daily wear and deforms under knocks. Twenty-two karat at about fifty-two annealed remains comparatively soft, which is why traditional high karat jewellery often uses generous metal thickness. Eighteen karat yellow at about one hundred and fifty annealed, rising above two hundred when worked, balances richness with serviceability [1]. Conventional eighteen carat alloys can approach two hundred and ninety Vickers with combined cold work and heat treatment, and experimental alloys exceed three hundred [2]. Fourteen karat alloys are often harder still in everyday use, though recipe and condition matter. For a ring worn daily with a raised stone, prong strength may favour fourteen or eighteen karat over twenty-two, whatever the prestige ranking suggests.\n\nColour results show why recipe must accompany karat in any description. An eighteen karat yellow alloy with equal silver and copper looks richly yellow. An eighteen karat rose alloy with copper dominant looks pink. An eighteen karat white alloy with palladium looks grey-white and may be rhodium plated to look brighter. All three stamp 750. Gold chemistry references explain these shifts through the alloying elements' effects on light absorption and surface films [5][9]. A photograph cannot reliably identify karat, because lighting and plating intervene. Nor can colour alone prove fineness: a well made nine karat yellow ring can look pleasingly golden, while a dirty eighteen karat ring can look dull. Cleaning, hallmark reading and, where value justifies it, assay are the reliable routes. The eye judges appearance; the stamp states proportion.\n\nHallmarking results differ by country in ways buyers should know. The United Kingdom requires hallmarking for most gold articles above a small weight threshold, with assay offices in London, Birmingham, Sheffield and Edinburgh applying sponsor, fineness and office marks under the Hallmarking Act framework [10]. The United States relies more on maker marks and marketing rules enforced after the fact [3]. India has moved toward compulsory hallmarking with standards such as 916, 750 and 585. A piece bought abroad may therefore carry marks that are unfamiliar but valid, or claims that would not satisfy another market. Travellers should ask what standard a stamp represents and keep receipts. The census equivalents travel well; legal protection does not always travel with them.\n\nPlated and filled products form the boundary case. Gold plating deposits a thin layer of gold over base metal or silver; vermeil is gold over sterling silver with a minimum thickness in some standards; gold filled material bonds a substantial gold layer that forms a stated fraction of total weight. None of these is solid karat gold throughout, and honest marking says so. Their appearance can be excellent and their price lower, but wear eventually exposes the substrate, especially on ring edges and clasps. Melt value is correspondingly small. Confusion arises when advertisements foreground a karat number for the surface layer while burying the word plated. The census applies to the whole article only when the article is karat gold throughout. Readers should ask one direct question: is this solid, filled or plated, and what exactly does the number describe?\n\nTesting results explain why professionals do not rely on colour or heft alone. X-ray fluorescence can estimate surface composition quickly and non-destructively, though plating can mislead it. Touchstone and acid tests compare a streak against known standards and suit workshop use. Fire assay remains the reference method for precise fineness, at the cost of destroying a sample. Specific gravity helps where construction is solid and stones are absent. Each method answers a slightly different question, and disputes usually arise when a surface test is treated as a bulk assay. The hallmark system exists to move that burden from the buyer to an accredited office. Where no hallmark exists, the buyer should ask which test supports the claim and whether it sampled surface or substance.\n\nRecycling closes the material loop. Old jewellery, dental gold and manufacturing scrap are refined back to fine gold and re-alloyed to any grade. Karat therefore describes a temporary mixture, not a permanent identity. A nine karat ring and a twenty-two karat bangle can both become 999 fine bars after refining, losing their design value and gaining metal purity. This recyclability underpins melt value and explains why broken gold jewellery retains worth. It also carries environmental weight: recycled gold avoids much of the impact of new mining, though refining and transport still matter. Consumers who choose recycled metal should still check fineness and hallmark, because origin claims and purity claims are different claims. The census measures purity; provenance requires separate evidence.\n\nInvestment comparison is the final result. Jewellery carries making charges, retail margin and tax that melt value rarely recovers, especially in low karat fashion pieces. Fine gold coins and bars carry smaller premiums and recognised purity, making them efficient stores of metal value. High karat jewellery in cultures where it functions as savings sits between those poles: wearable wealth with moderate making cost. None of this makes jewellery a poor purchase. It makes the purpose explicit. Buy jewellery for adornment, meaning and craft, with metal value as a floor. Buy bullion for metal exposure. Confusing the two purposes leads to disappointment at resale, however honest the karat stamp was.\n\nEveryday wear scenarios translate hardness into advice. A fourteen karat engagement ring with a secure setting suits hands that type, lift, garden or play sport, provided the stone is protected and the shank is not too thin. An eighteen karat ring suits similar use with richer colour and somewhat faster prong wear, so inspection intervals matter. A twenty-two karat band suits ceremonial wear and cultural preference, with the understanding that knocks will mark it and resizing needs care. Nine or ten karat suits budget and toughness in some designs, though pale colour and tarnish may disappoint buyers expecting deep yellow. No grade removes the need for maintenance. Prongs, clasps and chain links wear in every alloy, and annual checks prevent stone loss more reliably than karat choice alone.\n\nPrice comparison becomes clearer with the census in hand. Suppose two plain bands weigh five grams, one fourteen karat and one eighteen karat. The eighteen karat band contains about 0.83 grams more gold. If its price exceeds the other by far more than the value of that gold plus reasonable making differences, the buyer is paying for brand, design or retail setting. That may be worthwhile, but it should be conscious. Conversely, a suspiciously cheap eighteen karat claim deserves assay, because metal cost sets a floor below which honest solid gold cannot fall. The census cannot set a fair price. It can reveal when a price needs explanation, which is often enough to protect a buyer.\n\nCultural meaning remains a result in its own right. In some families, twenty-two karat gold given at marriage is both adornment and emergency reserve, valued precisely because fineness is high and making charges are modest. In other settings, eighteen karat designer jewellery signals taste more than savings, and nine karat fashion pieces signal accessibility. A purely metallurgical ranking would call one tradition correct and the others mistaken. The census refuses that move. It supplies the shared arithmetic by which traditions can be understood and compared, while leaving their values intact. General knowledge succeeds when it clarifies choices without flattening the reasons people make them."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this census is that a karat stamp states a proportion by weight, not a quality score. The objective was to audit gold grades as fineness in parts per thousand, alloy share, colour and hardness, and the method of exact conversion with worked masses has done so grade by grade. Eighteen karat is seventy-five percent gold stamped 750. Fourteen karat is about fifty-eight percent stamped 585 rather than the exact 583. Twenty-two karat is stamped 916 although the exact value is about 917. Those three examples capture the whole system: clean fractions, conventional rounding and legal tolerances working together. A reader who grasps them can decode almost any stamp encountered in a jewellery shop.\n\nEvidence from metallurgy completes the picture. Pure gold is very soft, while alloying with copper and silver raises hardness several times and shifts colour toward rose, pale or white tones depending on recipe. Lower karat therefore brings durability and lower cost per gram, at the price of less gold, paler colour in yellow alloys and greater tarnish risk. Higher karat brings richer colour, greater density, stronger melt value and cultural prestige, at the price of softness and cost. Neither direction is universally better. The right grade depends on whether the piece is a daily ring, a ceremonial bangle, a watch case or a store of wealth. Judging durability, colour and value requires fineness, alloy recipe and hallmark read together, exactly as the abstract proposed.\n\nPractical guidance follows. Read the stamp and convert it: divide fineness by ten for percentage, or divide karat by twenty-four. Ask whether the piece is solid, filled or plated. Ask what alloy gives white or rose colour, and whether nickel is present if skin sensitivity matters. Consider prong wear, ring thickness and lifestyle before choosing high karat for daily use. Keep hallmark and receipt information for insurance and resale. For investment metal, favour recognised fine gold bars and coins with stated purity over jewellery, whose making charges rarely return on resale. These habits cost nothing and prevent the commonest disappointments. They also respect the craft involved: a well made fourteen karat ring can serve a lifetime better than a poorly made eighteen karat one.\n\nFor general knowledge, the lasting contribution is a portable ladder. Nine karat is 375, ten is 417, fourteen is 585, eighteen is 750, twenty-two is 916 and fine gold is 999. Each step adds gold share in a fraction of twenty-four. Hardness rises sharply from pure gold to eighteen karat, then depends on recipe and working. Colour follows copper, silver, palladium and nickel more than karat alone. Hallmarks turn those facts into a trustworthy claim where assay systems operate. With that ladder in mind, a stamp inside a ring stops being a mysterious badge and becomes a readable statement about matter, manufacture and value. That is the proper use of a number: not to end judgement, but to inform it.\n\nA last word concerns language in shops and online listings. Phrases such as gold tone, gold colour and gold plated describe appearance or surface, not solid karat content. A karat number without the word solid may describe only a coating. Reputable sellers state fineness, total mass, dimensions, stones and whether the article is solid, filled or plated. Buyers should reward that clarity and question its absence. The census gives every reader the conversions needed to test a claim in seconds. Used routinely, that small habit improves the market for honest makers as well as for customers. Clear numbers and clear words belong together, in hallmarks as in every other part of general knowledge.\n\nThe reader can now perform the essential checks unaided. Convert the stamp to a fraction. Multiply by mass to estimate gold content. Ask about recipe where colour or allergy matters. Ask whether the article is solid, filled or plated. Look for a hallmark where the legal system provides one, and keep the paperwork. Those five habits turn a mysterious number into usable knowledge. They also honour the material itself, which has carried value, beauty and meaning across millennia precisely because its mixtures can be measured and trusted. Karat grades endure because they make that trust portable, stamped inside a ring where the wearer can find it.\n\nThat portability is the final point. A stamp travels with the object through gift, inheritance, resale and repair, long after the original receipt is lost. It cannot tell the whole story, but it tells a verifiable part of it in a code that crosses languages and markets. Learning the code takes minutes. Using it well takes the habits this census has practised: convert, compare, ask about recipe and construction, and respect the difference between proportion and quality. Gold will keep its lustre either way. The informed wearer simply knows what the lustre is made of."
+    }
+  ],
+  "slug": "gold-karat-fineness-parts-per-thousand-alloy-colour-hardness-census",
+  "tables": [
+    {
+      "caption": "Census of gold karat grades, fineness and gold mass in a five gram ring",
+      "rows": [
+        [
+          "Karat",
+          "Gold percent",
+          "Exact fineness",
+          "Stamped fineness",
+          "Gold in 5 g ring"
+        ],
+        [
+          "8K",
+          "33.3",
+          "333.3",
+          "333",
+          "1.67 g"
+        ],
+        [
+          "9K",
+          "37.5",
+          "375",
+          "375",
+          "1.88 g"
+        ],
+        [
+          "10K",
+          "41.7",
+          "416.7",
+          "417",
+          "2.08 g"
+        ],
+        [
+          "14K",
+          "58.3",
+          "583.3",
+          "585",
+          "2.92 g"
+        ],
+        [
+          "18K",
+          "75.0",
+          "750",
+          "750",
+          "3.75 g"
+        ],
+        [
+          "21K",
+          "87.5",
+          "875",
+          "875",
+          "4.38 g"
+        ],
+        [
+          "22K",
+          "91.7",
+          "916.7",
+          "916",
+          "4.58 g"
+        ],
+        [
+          "24K",
+          "100",
+          "1000",
+          "999",
+          "5.00 g"
+        ]
+      ],
+      "source": "Conversions by the author from karat fractions and common stamped fineness"
+    }
+  ],
+  "title": "Gold karat grades as fineness: a census of parts per thousand, alloy colour and hardness"
+}
