@@ -1,0 +1,235 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-qUjEQ8TdCVZN
+% Published: 26 December 2026, 23:14 UTC (GMT) (2026-12-26T23:14:53Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Four hundred points and ten to one: chess Elo ratings, expected score, K factor and rating drift},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={Elo rating, chess, expected score, K factor, rating inflation, paired comparisons}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Four hundred points and ten to one: chess Elo ratings, expected score, K factor and rating drift\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 23:14 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to explain how the chess Elo rating turns wins, draws and losses into a number that predicts future results. The method reviews Arpad Elo's original system, the statistical models behind paired comparisons, modern rating regulations, and later Bayesian alternatives. It then computes expected scores for rating differences from zero to six hundred points and simulates rating updates under different K factors for a newcomer, an established player and a grandmaster. The results show that a one hundred point advantage predicts about sixty four percent of the available points, two hundred points predict about seventy six percent, and four hundred points predict about ninety one percent, close to ten to one odds in score terms. The conclusion is that an Elo rating is not a measure of chess knowledge or human worth; it is a calibrated forecast inside a particular pool, at a particular time control, under particular update rules. Therefore ratings should be compared with their pool, date and K factor attached, and rating inflation or deflation should be diagnosed from pool behaviour rather than from nostalgia. This contribution gives players and teachers a clear audit for reading any rating list.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Elo rating, chess, expected score, K factor, rating inflation, paired comparisons}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-qUjEQ8TdCVZN} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/chess-elo-rating-expected-score-k-factor-rating-inflation-deflation/})\\[3pt]
+\textbf{Published:} 26 December 2026, 23:14 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Four hundred points and ten to one: chess Elo ratings, expected score, K factor and rating drift. Dragonfly Journal of General Knowledge. Published 26 December 2026, 23:14 UTC (GMT). \texttt{Dragonfly-qUjEQ8TdCVZN}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A chess rating looks like a school mark. A player rated twenty four hundred seems simply better than a player rated twenty one hundred, in the way a taller person is taller than a shorter one. That impression is useful and misleading. A rating is not a direct measurement of knowledge stored in the head. It is a forecast, built from past results against a particular pool of opponents, stating how many points the player is expected to score in future games. The problem examined here is how that forecast is calculated, why the same performance can move one rating quickly and another barely at all, and why whole pools can drift upward or downward over time \cite{ref1}\cite{ref2}.
+
+Arpad Elo, a Hungarian American physics professor and chess master, designed the system that the United States Chess Federation adopted in the nineteen sixties and that FIDE, the international chess federation, adopted in nineteen seventy \cite{ref1}. His insight was statistical rather than mystical. If player A is stronger than player B, A should score more than half the points over many games, counting a win as one, a draw as half and a loss as zero. The rating difference should encode how much more. A difference of four hundred points was set so that the stronger player is expected to score about ninety one percent, roughly ten points for every one point scored by the weaker player.
+
+That scale gives ordinary language a precise meaning. Equal ratings predict an even score. A one hundred point gap is meaningful but far from decisive. A two hundred point gap makes the favourite score about three points for every one point of the underdog. Grandmasters live above twenty five hundred, while beginners may start below one thousand in some pools, yet the same formula governs both ends. The number travels across languages and generations, which is why a rating list feels like a universal table of chess strength. The feeling needs qualification, because pools, time controls and update rules differ.
+
+This article asks three questions. First, what expected score does a given rating difference imply, exactly? Second, how does the K factor control learning speed, stability and the treatment of new players? Third, what do rating inflation and deflation mean when the average rating of a pool changes even though no individual has necessarily become stronger or weaker in an absolute sense? These questions matter to club players choosing events, teachers setting goals, organisers seeding tournaments and parents interpreting a child's first rating.
+
+The contribution is a transparent numerical audit joined to the statistical history. It is original as a general knowledge synthesis: Elo's logistic curve, Bradley and Terry's paired comparison model, Glickman's criticism and Bayesian extensions, FIDE update rules and the practical politics of rating floors are treated in one account \cite{ref1}\cite{ref2}\cite{ref3}\cite{ref4}. A novel framework is proposed for reading any rating: state the pool, the time control, the date, the number of rated games and the K factor before comparing two numbers. Without those five items, a comparison is incomplete.
+
+A preview of the findings may help. Expected score rises smoothly with rating difference and never reaches certainty: even a six hundred point favourite is predicted to concede about three percent of points. The K factor then decides how strongly a surprising result revises the forecast. With K equal to forty, a newcomer who beats an equal opponent gains twenty points. With K equal to ten, a grandmaster gains five. Rating drift emerges when new players enter below the pool average, when improving juniors take points from established players, or when rules inject or remove points through floors and initial ratings.
+
+Chess is an ideal case for general knowledge because the data are clean. Every rated game has two identified players, a result and a date. Yet even here, a single number hides style, colour, opening preparation, fatigue, age and motivation. If a clean domain needs this much caution, messier rankings in education or business need more. The rating is best honoured by understanding it, not by worshipping it.
+
+The article proceeds as follows. The theoretical background traces paired comparison models, Elo's logistic assumption, draws, Bayesian rating systems and FIDE regulation. The method states the formulas, the rating differences computed, and the update simulations. Results and discussion report the expected score table, K factor examples, drift mechanisms and practical reading rules. The conclusion returns to the objective: a rating is a calibrated forecast inside a pool, and it should be quoted with the conditions that make the forecast meaningful.
+
+Titles attach social meaning to rating thresholds. FIDE awards grandmaster, international master and other titles using rating requirements together with norm performances in tournaments \cite{ref4}\cite{ref5}. A player crossing twenty five hundred therefore gains more than forecast accuracy; the number unlocks invitations, fees and prestige. That creates pressure near thresholds, including choosing events to protect a rating or chasing norms against suitable opposition. The rating system was designed to measure strength, but once rewards hang on it, behaviour adapts to the measure. Economists call that pattern Goodhart's law in other domains. Chess shows it in miniature every time a player withdraws from an event to safeguard a number.
+
+Online chess has multiplied the pools. Servers run their own ratings for bullet, blitz and rapid games, often with faster updates and different starting values. A server rating of twenty two hundred and a FIDE standard rating of twenty two hundred may describe the same person without being interchangeable. Time control changes the skill mixture: fast chess rewards intuition, mouse speed and practical traps, while classical chess rewards deep calculation and endgame technique. The introduction of separate FIDE rapid and blitz lists recognised that one number cannot forecast every format equally well \cite{ref4}.
+
+Seeding and pairing show the rating at work. Swiss system tournaments pair players with similar scores, often using ratings to order the field in the first round. A correctly rated field produces competitive games and a credible winner. A field full of underrated juniors produces upsets that are really measurement lag. Organisers therefore care about rating accuracy for practical fairness, not only prestige. The same logic applies to school and club ladders: a good forecast makes contests instructive, because neither player is wasting time in a foregone conclusion \cite{ref4}\cite{ref5}.
+
+The rating also travels into other sports and games, from football club rankings to online matchmaking, often still called Elo even when the details have changed. That migration shows the power of a simple idea: compare expected with actual, and move the estimate by a controlled step. It also creates confusion when systems borrow the name without the same scale, K factor or pool. Chess remains the reference case because its data are clean and its federation publishes the rules. Understanding the original makes the imitations easier to judge \cite{ref1}\cite{ref6}.
+
+\section{Theoretical Background}
+Paired comparison theory begins with a simple idea: each competitor has a latent strength, and the probability of winning depends on the difference between strengths. Bradley and Terry formalised that idea in nineteen fifty two for incomplete block designs, estimating strengths from win and loss records \cite{ref7}. Chess adds draws, which complicate the outcome space. A draw is neither a win nor a loss, and strong players draw more often than weak players at classical time controls. Elo handled the complication by predicting score rather than win probability, counting a draw as half a point for each player \cite{ref1}. That choice keeps the arithmetic simple and matches tournament scoring.
+
+Elo's curve is logistic in base ten. Expected score for player A equals one divided by one plus ten raised to the power of minus rating difference over four hundred. The constant four hundred sets the scale. It is a convention, not a law of nature: a different constant would stretch or compress all ratings. Elo chose the scale so that four hundred points correspond to about ten to one in expected score, and so that class intervals of two hundred points felt meaningful to players. Because the curve is smooth, small differences predict small edges and large differences approach, but never reach, certainty \cite{ref1}\cite{ref8}.
+
+Batchelder and Bershad analysed chess rating through a Thurstone model, in which performance in a game is treated as a random draw from a distribution centred on strength \cite{ref8}. That viewpoint explains upsets without accusing the rating of failure. A weaker player does not need to be secretly stronger to win one game; performances overlap. Over many games, the stronger player's average asserts itself. A single result is therefore weak evidence, while a tournament score against varied opposition is stronger evidence. The update rule must respect that difference, which is the job of the K factor.
+
+The update rule is equally simple. New rating equals old rating plus K multiplied by actual score minus expected score. Beating a much weaker opponent gains little, because the result was expected. Losing to that opponent costs much, because the forecast was badly wrong. Drawing with a stronger opponent gains points. K controls step size. Large K learns quickly and fluctuates. Small K is stable and slow to recognise genuine improvement or decline. FIDE regulations assign different K values according to rating level, age and experience, with newcomers and juniors generally moving faster than established grandmasters \cite{ref4}\cite{ref5}.
+
+Glickman showed that Elo style updates ignore a crucial variable: uncertainty \cite{ref2}. A player returning after ten years, or a child improving monthly, has a less certain rating than an active professional with hundreds of recent games. The Glicko system therefore tracks a rating deviation alongside the rating, and updates more when uncertainty is high. Glickman and Jones explained the chess rating system to a statistical audience and stressed that ratings estimate a moving target, because strength itself changes \cite{ref3}. That insight generalises: a rating is a state estimate, not a permanent property.
+
+Bayesian systems extend the same logic. TrueSkill, developed for online games, represents skill as a probability distribution and updates it after each match, including team games and draws \cite{ref6}. Whole history rating methods use all of a player's games jointly, so an early result is reinterpreted when later results reveal how strong the opponent truly was \cite{ref9}. These systems can be more accurate, especially with sparse data. Elo survives in chess because it is transparent, stable, historically continuous and easy to compute by hand. A federation must also govern incentives, titles and norms, not only maximise predictive accuracy.
+
+Regulation shapes the pool. FIDE publishes standard, rapid and blitz lists separately, because strength at different time controls is related but not identical \cite{ref4}. Rating floors stop a rating falling below a threshold, which protects beginners from absurd numbers but injects points into the system when players sit on the floor. Initial ratings for new players, minimum game requirements and the treatment of forfeits all affect the point economy. Regan and Haworth studied intrinsic chess ratings from move quality, offering an independent check on whether performance levels change across eras \cite{ref10}. Such work warns against comparing rating numbers across decades as if the pool were a fixed physical unit.
+
+Inflation and deflation are pool level phenomena. If many new players enter with initial ratings below the existing average and then leave, points flow upward to established players. If rapidly improving juniors enter underrated, they take points from adults, deflating adult ratings while their own rise. If a floor keeps adding points, the average can inflate. None of these movements necessarily means chess itself became stronger or weaker. They mean the accounting system and the population changed. Theory therefore separates three things that casual talk merges: individual strength, rating estimate and pool average.
+
+The draw problem deserves emphasis because it separates chess from sports with only win and loss. In elite classical chess, more than half of games may be drawn, and a player can score seventy percent without winning most games. Elo's score based approach handles the arithmetic, but interpretation must follow. Expected score is not win probability. A favourite expected to score zero point seven six might win half the games, draw half and lose none, or win three quarters and lose one quarter. Those are different competitive profiles with the same rating implication. Modern systems that model win, draw and loss separately can capture the difference when the question requires it \cite{ref2}\cite{ref6}.
+
+Strength itself is not one dimensional. A player may be formidable in sharp tactical positions and fragile in quiet endgames, or superb with White and passive with Black. Ratings average those traits against the opposition actually faced. A specialist who avoids unfavourable matchups can protect a rating, while a player who enters the strongest open tournaments may lose points against rising juniors. The average is still useful for seeding and forecasting. It becomes misleading only when treated as a complete description of chess ability rather than a summary of results.
+
+Rating systems also face manipulation. A player who deliberately loses to lower a rating, then enters a class prize section, exploits the forecast for profit. Federations counter with rating floors based on past peaks, prize eligibility rules and disciplinary sanctions. The existence of manipulation proves the number has value beyond measurement. Designers must therefore protect the accounting system as well as the statistics. Elo's simple formula assumed honest effort in every rated game. Governance supplies that assumption where incentives might break it \cite{ref4}.
+
+Historical continuity is a further reason federations keep Elo despite better statistical models. A rating list is also an archive: titles, norms and records reference thresholds that players planned careers around. Changing the system would break comparability and require converting every threshold. Bayesian systems may forecast slightly better, especially for new players, but governance values stability, transparency and legitimacy alongside accuracy \cite{ref2}\cite{ref6}\cite{ref9}. That trade off is familiar in all measurement institutions. The best instrument on paper is not always the best institution in practice.
+
+\section{Method}
+The method combines documentary review with exact calculation. Sources include Elo's book, FIDE rating regulations and rating lists, statistical work on paired comparisons and chess rating, and Bayesian alternatives \cite{ref1}\cite{ref2}\cite{ref3}\cite{ref4}\cite{ref7}\cite{ref8}\cite{ref5}\cite{ref6}\cite{ref9}\cite{ref10}. Selection criteria were primary authority for rules, peer reviewed or scholarly standing for statistical claims, and clarity for general readers. Where FIDE rules have changed over time, the article describes the mechanism rather than pretending one year's K table is eternal. Exact current values should always be checked in the handbook before an official event \cite{ref4}.
+
+Expected scores were computed from the standard formula for rating differences of zero, fifty, one hundred, two hundred, three hundred, four hundred and six hundred points. For each difference, the favourite's expected score and the underdog's complementary score were calculated, and the ratio of the two was derived. Results are reported as percentages and as points per ten games, because ten games make the meaning concrete: a seventy six percent expectation is about seven and a half points from ten, allowing for draws. Rounding is to three decimal places in the table and to whole percentages in prose.
+
+Update simulations use three K values that represent common regimes: forty for a new or junior player, twenty for an established club player and ten for a high rated player. Three scenarios are computed. First, beating an equal opponent, where expected score is one half. Second, beating an opponent rated two hundred points higher, where expected score is about zero point two four. Third, losing to an opponent rated two hundred points lower, where expected score is about zero point seven six. The rating change equals K multiplied by actual minus expected score. The same arithmetic is then read in reverse for the opponent, showing that points gained by one player equal points lost by the other when both share the same K.
+
+That zero sum property needs care when K values differ. If a junior with K forty beats a grandmaster with K ten, the junior gains four times as many points as the grandmaster loses. The pool gains points from the transaction. Conversely, if the grandmaster wins as expected, the junior loses more than the grandmaster gains. Asymmetric K is therefore not a neutral technicality; it is a point injection or removal mechanism whose net effect depends on results between groups. The method makes that explicit with numbers instead of leaving it as a slogan about inflation.
+
+Drift analysis is qualitative and accounting based. The pool average changes when players enter, leave, hit floors, or exchange points under asymmetric K. A simple accounting identity is used: total points change equals points brought in by entrants minus points taken out by leavers plus net injection from floors and asymmetric updates. If entrants arrive below the average and stay, they dilute the average. If low rated players leave after donating points upward, the remaining average rises. The article does not estimate the size of these flows for any real federation, because that requires longitudinal rating data beyond the documentary sources.
+
+Limitations are stated plainly. The logistic curve predicts score, not the separate probabilities of win, draw and loss. Two players with the same expected score may have very different draw rates. Colour matters: White scores more than half at elite level, yet standard Elo updates do not adjust expectation for colour. Opening preparation, match strategy and tournament incentives can make a player seek or avoid draws. The simulations assume the published ratings are correct before the game, which is exactly what an upset calls into question. Those limits do not invalidate the system. They define the questions it can and cannot answer.
+
+Interpretive criteria complete the method. A rating comparison is considered well formed only when pool, time control, date, games played and K regime are known. A claim of inflation is considered supported only when pool average movement is shown and entry, exit, floor and asymmetric K effects are considered. A claim that one era was stronger than another requires evidence beyond rating numbers, such as move quality analysis \cite{ref10}. Those criteria protect the conclusion from the most common misuse: treating a forecast inside one accounting system as a timeless measure of chess worth.
+
+A reproducibility note is simple enough for a classroom. Students need only the two formulas, a calculator with powers of ten, and the rating differences in the table. Computing expected score for one hundred points gives one divided by one plus ten to the minus zero point two five, which is zero point six four zero. Repeating the calculation for two hundred and four hundred points shows the curve bending towards certainty without reaching it. The exercise teaches logarithms, percentages and forecasting in one sporting context. It also shows why rating differences, not rating levels, drive prediction: twenty one hundred against twenty thousand and twenty six hundred against twenty five hundred imply the same expected score \cite{ref1}.
+
+Sensitivity to the constant four hundred was also considered. If the divisor were three hundred, a three hundred point gap would predict ninety one percent instead of eighty five percent, and all ratings would need rescaling to keep the same meaning. The constant is therefore part of the unit definition, like the length of a metre. Comparing ratings from systems with different constants or update rules without conversion is like comparing temperatures in Celsius and Fahrenheit by number alone. The method keeps one system fixed so that differences retain a stable interpretation.
+
+Worked update examples were checked by symmetry. When two players share the same K, points gained by one equal points lost by the other, because actual scores sum to one and expected scores sum to one. When K values differ, that conservation fails by design, and the pool total changes. Recording both sides of each simulated game prevented a common error in popular explanations, which report the winner's gain without asking what the loser surrendered. Rating points are transferred, created or destroyed; they never appear from nowhere without a rule permitting it.
+
+A final check concerned language about probability. Expected score was never converted into a claim that the favourite will win a stated percentage of games, because draws make that conversion invalid without extra assumptions. Where prose uses odds language for the four hundred point case, it says score terms explicitly. That precision matters for students meeting probability through chess. A forecast of points is not a forecast of wins, and confusing the two is the most common mathematical error in popular rating explanations \cite{ref1}\cite{ref8}.
+
+\section{Results and Discussion}
+The expected score table gives the rating scale its meaning. At equality, each player expects half the points. A fifty point advantage raises expectation to fifty seven point two percent, a modest edge that still leaves the underdog scoring almost forty three percent. One hundred points predict sixty four percent, roughly six and a half points from ten games. Two hundred points predict seventy six percent, about three points scored by the favourite for every one point scored by the underdog. Three hundred points predict eighty four point nine percent. Four hundred points predict ninety point nine percent, the famous ten to one ratio in score terms. Six hundred points predict ninety six point nine percent, yet still concede about one point in thirty two, because the logistic curve never promises certainty \cite{ref1}.
+
+Those numbers correct two common exaggerations. Club players often speak as if one hundred points were a chasm. In fact the lower rated player is expected to score more than one point in three, and in a single game an upset is ordinary. Conversely, a four hundred point gap is sometimes described as merely a class difference. In score terms it is overwhelming: over ten games the favourite expects about nine points, so the underdog needs an exceptional performance simply to reach two. Rating language becomes honest when translated into expected points per ten games.
+
+The K factor simulations show how learning speed is allocated. Beating an equal opponent gains twenty points at K forty, ten points at K twenty and five points at K ten. Beating an opponent two hundred points higher, where expectation is zero point two four, gains about thirty point four points at K forty, fifteen point two at K twenty and seven point six at K ten. Losing to an opponent two hundred points lower costs the same magnitudes. A newcomer's rating therefore jumps in visible steps, while a grandmaster's rating moves like a large ship. That asymmetry is intentional: new players are unknown and improving, grandmasters are measured and comparatively stable \cite{ref4}\cite{ref5}.
+
+Asymmetric K also moves the pool total. Suppose a junior with K forty beats a grandmaster rated two hundred points higher. The junior gains about thirty point four points. The grandmaster, with K ten, loses about seven point six points. The pool gains about twenty two point eight points from one game. If the grandmaster wins as expected, the junior loses about nine point six points, because actual score zero minus expectation zero point two four, multiplied by forty, while the grandmaster gains about two point four points. The pool then loses about seven point two points. Because favourites usually win, the second flow is more frequent, but the first flow is larger when it happens. Net drift depends on the balance of upsets, entries and exits, which is an empirical question for each federation.
+
+Rating inflation talk often ignores that accounting. An older player who says ratings were harder in the past may be reporting a real pool change, a memory of being younger, or a change in who plays rated chess. If online chess brings many beginners into rated pools at low initial ratings and they remain active, averages can fall while top ratings stay stable. If floors prevent ratings dropping below a threshold, points accumulate at the bottom and can flow upward. If juniors improve faster than K allows, they are underrated and extract points from adults, making adult ratings deflate even when adult strength is unchanged. Each mechanism has a different remedy, so diagnosis must precede reform \cite{ref2}\cite{ref3}.
+
+Draws deserve separate attention. Expected score of seventy six percent for a two hundred point favourite could be produced by many combinations: mostly wins with few draws, or fewer wins with many draws and almost no losses. At elite classical chess, the second pattern is common. A rating therefore predicts points without predicting entertainment, risk or decisive games. Tournament organisers who want decisive chess change incentives through scoring, tie breaks or time controls, not through the rating formula. Teachers should likewise tell students that drawing a stronger player is a genuine rating success, worth points, even though no king fell.
+
+Colour and context remain outside the standard formula. White's advantage means the same rating difference predicts slightly different scores depending on who moves first. Match strategy can make a player accept a draw that the rating system treats as underperformance. Fatigue in the last round, preparation for a specific opponent and age related change all move true strength away from the published estimate. Glicko style uncertainty and Bayesian systems address part of that gap by tracking confidence and using whole histories \cite{ref2}\cite{ref6}\cite{ref9}. Their existence shows that Elo is a good instrument, not a complete theory of chess strength.
+
+Cross era comparison is the most tempting misuse. A rating of twenty six hundred in one decade and twenty seven hundred in another do not prove that chess improved by one hundred points, because the pools, floors, K rules, event structures and player populations differ. Intrinsic ratings from engine evaluated move quality offer an independent yardstick, and they suggest more nuanced stories about accuracy across eras \cite{ref10}. Even then, opening knowledge, computer preparation and time controls change the task itself. The honest statement is comparative within a list: this player is expected to score so much against that pool now.
+
+For practical reading, five attachments should travel with every rating: pool, time control, date, rated games and K regime. A blitz rating of twenty two hundred online, a standard FIDE rating of twenty two hundred over the board and a national rating of twenty two hundred are three different forecasts. A junior rating based on fifteen games is a provisional sketch. A grandmaster rating based on a thousand games is a surveyed boundary. Quoting the attachments prevents false precision and makes improvement goals sensible: a student should aim to raise expected score against the next class of opponents, not merely to chase a round number.
+
+The results therefore support respect without reverence. Elo's system endures because a simple logistic curve and a simple update rule predict well, explain themselves and govern fairly enough across millions of games \cite{ref1}\cite{ref4}. Its weaknesses, uncertainty, draws, colour, drift and pool dependence, are known and partly repaired by later systems \cite{ref2}\cite{ref6}\cite{ref9}. A player who understands expected score and K factor can read a rating list as a set of forecasts with error bars implied, rather than as a caste system. That understanding is the real gain, worth more than the twenty points from beating an equal opponent.
+
+Juniors are the engine of many rating debates. A talented child may gain two hundred points of true strength in a year, far faster than K twenty updates can track if rated events are sparse. During that year the child is underrated, beats adults who lose points they would not lose to a correctly rated opponent, and then arrives at the next list with a rating that still lags behind. Higher K for juniors and newcomers is the regulatory answer \cite{ref4}. It speeds recognition of improvement at the cost of volatility. Parents should therefore read a junior rating as a trailing indicator, useful for pairing but often behind current strength.
+
+Floors create a different visible effect. When a rating cannot fall below a threshold, players at the floor who lose games do not surrender the full points the formula would remove, while their opponents still gain points for winning. Points are created. Over a large pool with many beginners, that creation can lift averages. Removing floors entirely would let ratings fall to levels that discourage participation and complicate pairing. The policy question is therefore not whether floors distort, since they do by design, but whether the distortion is small, transparent and worth the participation benefit.
+
+The difference between standard, rapid and blitz ratings illustrates pool specificity with the same human beings. A grandmaster may hold a standard rating near twenty seven hundred, a rapid rating somewhat lower and a blitz rating different again, because preparation time changes the balance of calculation and intuition. None of those numbers is the true rating of which others are shadows. Each forecasts performance in its format against its pool. Comparing a child's online blitz rating with a master's classical rating is therefore a category error, however tempting the shared scale makes it look \cite{ref4}\cite{ref5}.
+
+Engine analysis adds an external check that earlier generations lacked. When a computer evaluates every move, researchers can estimate playing accuracy independently of results against a pool \cite{ref10}. That helps separate questions that ratings merge: whether players became more accurate, whether pools inflated, and whether opening preparation changed the character of games. Engines do not replace ratings, because tournaments are still decided by results under pressure. They give historians and federations a second instrument, and two instruments that disagree teach more than one instrument worshipped alone.
+
+\section{Conclusion}
+The objective of this study was to explain how the chess Elo rating turns wins, draws and losses into a number that predicts future results. The method reviewed Elo's original system, paired comparison statistics, FIDE regulations and Bayesian alternatives, then computed expected scores and K factor updates exactly. The results show that one hundred points predict about sixty four percent of the points, two hundred points about seventy six percent, and four hundred points about ninety one percent, close to ten to one in score terms. They also show that K forty moves a newcomer four times as fast as K ten moves a grandmaster, and that asymmetric K, floors, entry and exit can make a whole pool inflate or deflate without any simple change in chess strength.
+
+The conclusion is that an Elo rating is a calibrated forecast inside a particular pool, at a particular time control, under particular update rules. It is not a measure of knowledge, intelligence or human worth, and it does not travel unchanged across decades, federations or time controls. Therefore every rating should be quoted with its pool, date, games played and K regime, and every claim of inflation or deflation should be diagnosed from pool accounting rather than nostalgia.
+
+This contribution gives players, teachers and organisers a clear audit: translate rating differences into expected points per ten games, check how fast a rating can move, and ask where points enter or leave the pool. With those habits, a rating list becomes what Elo intended, a practical forecast that helps arrange fair contests and measure progress, instead of a mysterious rank that players fear or worship.
+
+Teachers can use the rating idea without turning lessons into ranking anxiety. A student who scores four points from ten against opponents rated one hundred points higher has performed above expectation, since the forecast was about three point six points. That framing rewards progress against stronger opposition and explains why losing to a master can still show growth. It also teaches probability honestly: one upset does not prove equality, and one loss does not prove hopelessness. Few school statistics topics offer such immediate personal data with such clear formulas.
+
+The mature attitude to a rating is therefore instrumental. Use it to find suitable opponents, set goals, seed events and track progress over time. Do not use it to rank human worth, predict a single game with certainty, or compare eras without evidence. Elo built a forecasting instrument of remarkable durability. Understanding its curve, its K factor and its pool accounting is the best way to respect both the instrument and the players it describes.
+
+A last recommendation concerns language. Say a player is rated twenty one hundred in the current FIDE standard list, not that the player is a twenty one hundred in some absolute sense. Say the rating predicts about sixty four percent against a twenty thousand opponent, not that victory is guaranteed. Precise language keeps the forecast honest and the player human. Numbers should organise competition and reveal progress. When they start to define identity, the instrument has escaped its purpose, and understanding its mathematics is the way to put it back in its place.
+
+For federations, the corresponding duty is maintenance: publish rules clearly, review K factors and floors against pool data, and explain changes before they surprise players. A rating system is a public utility for competition. Its legitimacy depends on players believing that points are earned, transferred and removed by rules they can inspect. Elo supplied the mathematics. Institutions must supply the trust, list after list, if the numbers are to keep organising fair and instructive contests.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Expected score by Elo rating difference Source: Author calculation from the Elo logistic formula}\begin{tabularx}{\linewidth}{>{\hsize=0.864\hsize\raggedright\arraybackslash}X>{\hsize=0.999\hsize\raggedright\arraybackslash}X>{\hsize=0.970\hsize\raggedright\arraybackslash}X>{\hsize=1.168\hsize\raggedright\arraybackslash}X}\toprule Rating difference & Favourite expected score & Underdog expected score & Points per 10 games, favourite \\ 0 & 0.500 & 0.500 & 5.0 \\ 50 & 0.572 & 0.428 & 5.7 \\ 100 & 0.640 & 0.360 & 6.4 \\ 200 & 0.760 & 0.240 & 7.6 \\ 300 & 0.849 & 0.151 & 8.5 \\ 400 & 0.909 & 0.091 & 9.1 \\ 600 & 0.969 & 0.031 & 9.7 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Expected score E = 1 / (1 + 10^(-D/400)), where D is the rating difference in favour of the player\end{equation}
+\begin{equation}New rating R' = R + K x (S - E), where S is actual score, E is expected score and K is the update factor\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals, or personal data were involved; the study analyses published sources and transparent illustrative models.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All numerical values are reproducible from the equations, assumptions, and tables presented in the article.
+\paragraph{Author Contributions} The author conceived the study, performed the analysis, interpreted the results, and wrote the article.
+\paragraph{License} This article is licensed under CC BY 4.0.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Elo, A. E. (1978). The Rating of Chessplayers, Past and Present. \textit{Arco Publishing}. \url{https://www.jstor.org/stable/j.ctt1t89k5f}
+\bibitem{ref2} Glickman, M. E. (1999). Parameter Estimation in Large Dynamic Paired Comparison Experiments. \textit{Journal of the Royal Statistical Society Series C}. \href{https://doi.org/10.1111/1467-9876.00159}{https://doi.org/10.1111/1467-9876.00159}
+\bibitem{ref3} Glickman, M. E. and Jones, A. C. (1999). Rating the Chess Rating System. \textit{CHANCE}. \href{https://doi.org/10.1080/09332480.1999.10542152}{https://doi.org/10.1080/09332480.1999.10542152}
+\bibitem{ref4} FIDE (2024). FIDE Rating Regulations. \textit{FIDE Handbook}. \url{https://handbook.fide.com/chapter/B022024}
+\bibitem{ref5} FIDE (2024). FIDE Standard Rating List. \textit{FIDE Ratings}. \url{https://ratings.fide.com/}
+\bibitem{ref6} Herbrich, R., Minka, T. and Graepel, T. (2007). TrueSkill: A Bayesian Skill Rating System. \textit{Advances in Neural Information Processing Systems}. \url{https://proceedings.neurips.cc/paper/2006/hash/94b3dc98a06f7696a3fb5d03e0a9c8c4-Abstract.html}
+\bibitem{ref7} Bradley, R. A. and Terry, M. E. (1952). Rank Analysis of Incomplete Block Designs: The Method of Paired Comparisons. \textit{Biometrika}. \href{https://doi.org/10.1093/biomet/39.3-4.324}{https://doi.org/10.1093/biomet/39.3-4.324}
+\bibitem{ref8} Batchelder, W. H. and Bershad, N. J. (1979). The Statistical Analysis of a Thurstone Model for Rating Chess Players. \textit{Journal of Mathematical Psychology}. \href{https://doi.org/10.1016/0022-2496(79)90007-6}{https://doi.org/10.1016/0022-2496(79)90007-6}
+\bibitem{ref9} Coulom, R. (2008). Whole-History Rating: A Bayesian Rating System for Players of Time-Varying Strength. \textit{Computers and Games}. \href{https://doi.org/10.1007/978-3-540-87608-3\_18}{https://doi.org/10.1007/978-3-540-87608-3\_18}
+\bibitem{ref10} Regan, K. W. and Haworth, G. M. C. (2011). Intrinsic Chess Ratings. \textit{Proceedings of the AAAI Conference on Artificial Intelligence}. \url{https://ojs.aaai.org/index.php/AAAI/article/view/7958}
+\end{thebibliography}
+\end{document}
