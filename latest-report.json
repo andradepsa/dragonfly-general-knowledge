@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "elder-futhark-twenty-four-runes-three-aettir-reconstructed-names-census",
-      "title": "The Elder Futhark: twenty-four runes, three groups of eight and reconstructed names",
+      "slug": "global-solar-uv-index-levels-categories-erythemal-dose-rate-census",
+      "title": "The Global Solar UV Index: levels, five categories and erythemal dose rates",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "research",
@@ -10,42 +10,35 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-27T00:54:42Z",
       "published_long": "27 December 2026, 00:54 UTC (GMT)",
-      "abstract": "The objective of this study is to audit the Elder Futhark as a census of twenty-four runes in three groups of eight, separating attested sign forms from reconstructed names and debated sound values. The method combines runology handbooks, comparative script-transfer research and recent excavation reporting from Svingerud in Norway, then counts vowels, consonants and signs later lost in Scandinavia. The results show a secure structure of three groups of eight, six vowel signs and eighteen consonant signs, with concrete reconstructed names such as cattle, gift, hail, ice, sun and inherited land. Uncertainty concentrates in perthro, eihwaz, algiz and othala, while the younger Scandinavian row later removed eight signs, exactly one third of the inventory. The conclusion is that the twenty-four runes form a durable and teachable early Germanic writing system, provided charts flag reconstruction, date every object and refuse fixed fortune meanings that early evidence cannot support. Teachers and museum writers can apply the census directly in lessons, labels and charts.",
+      "abstract": "The objective of this study is to audit the Global Solar UV Index as a census of levels from zero to eleven and above, connecting each integer to erythemal irradiance, dose rate and protective action. The method combines the international guide, photobiology reviews and recent photoprotection research, then derives dose arithmetic from the exact unit definition. The results show that one index unit equals twenty-five milliwatts per square metre and one point five joules per square metre per minute, so index eight delivers twelve joules per minute and index eleven accumulates a standard erythemal dose in about six ambient minutes. Five categories, low through extreme, organise the scale, with protection advice beginning in earnest at index three and no ceiling above eleven. The conclusion is that intensity and duration together determine harm, and a daily protocol of checking the index, scheduling around midday, seeking shade and covering skin turns one integer into reliable guidance.",
       "keywords": [
-        "Elder Futhark",
-        "runes",
-        "runic inscriptions",
-        "acrophony",
-        "Svingerud",
-        "early Germanic writing"
+        "UV Index",
+        "erythemal irradiance",
+        "sun protection",
+        "ultraviolet radiation",
+        "standard erythemal dose",
+        "photoprotection"
       ],
-      "code": "9QntIzjFLXGC"
+      "code": "RSM5ieQ6Skd1"
     }
   ],
   "rejected": [
     {
-      "file": "e164-country-calling-codes-nine-zones-fifteen-digit-ceiling-census.json",
+      "file": "mahjong-144-tile-set-suits-honours-flowers-seasons-census.json",
       "reasons": [
-        "already published as Dragonfly-FcW3wGoGUEbn; redundant inbox copy removed"
-      ]
-    },
-    {
-      "file": "general-knowledge-education-innovation-examination-preparation-collaboration-and-dialogue-422.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-education-innovation-examination-preparation-collaboration-and-dialogue-422 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mahjong-144-tile-set-suits-honours-flowers-seasons-census | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 135303,
+  "batch_inbox_bytes": 87954,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-9QntIzjFLXGC"
+    "Dragonfly-RSM5ieQ6Skd1"
   ]
 }
