@@ -1,0 +1,337 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-Y99HeUSnO4VF
+% Published: 27 December 2026, 02:15 UTC (GMT) (2026-12-27T02:15:18Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={telemedicine, video consultation, referral completion, rural access, digital health, denominators}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 02:15 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS202 · General Knowledge\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+A video consultation can reach a village long before care is completed. The objective of this theoretical article is to audit that gap with explicit denominators. The method is a declared invented composite case of 180 scheduled telemedicine consultations over twelve weeks. A nurse facilitated each session in a remote village, and a doctor joined from a district hospital. Of the 180 scheduled sessions, 162 were held, or 90.0 percent. Among held consultations, 96 were resolved locally and 54 generated a referral. Only 38 of those 54 referrals were completed inside the stated window, or 70.4 percent. Planned referrals completed far less often than urgent transfers. Connection failure, transport cost and appointment confusion explain most losses. The conclusion is that telemedicine should be judged end to end. Counting held calls alone overstates access, while counting completed referrals shows where support must go. Equity gaps affected older patients, interpreter-needing patients and far-hamlet patients most. Two modest repairs, audio backup and referral navigation, recover most losses in stated scenarios.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} telemedicine, video consultation, referral completion, rural access, digital health, denominators}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-Y99HeUSnO4VF} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/telemedicine-video-village-referral-completion-connection-drop-audit/})\\[3pt]
+\textbf{Published:} 27 December 2026, 02:15 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village. Dragonfly Journal of General Knowledge. Published 27 December 2026, 02:15 UTC (GMT). \texttt{Dragonfly-Y99HeUSnO4VF}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A screen lights up in a small clinic room. The doctor appears from a hospital many hours away. The patient no longer needs a boat, a bus and a full day of travel. This scene is often told as a simple victory for technology. The victory is real, but it is only the first step. A consultation is not the same thing as completed care.
+
+Between the lit screen and completed care there is a chain. The connection must hold long enough for a clinical conversation. The nurse must examine, translate and operate the equipment. The doctor must decide whether the problem can stay local. Some patients must still travel for tests, surgery or specialist review. Each link in that chain can quietly lose people.
+
+This article audits the whole chain with counts a school class can repeat. The case is invented, and it is declared invented from the start. Its village, clinic, patients and twelve-week programme are composites. No real patient, nurse, doctor or health service is described. The value of the construction is that every denominator stays visible. A reader can check each percentage with a pocket calculator.
+
+The catalogue theme behind the article is the video medical consultation. Such a consultation arrives in a village far from the hospital. The theme belongs to technologies and their social dynamics. Technology changes who travels, who waits and who decides. It also changes which failures become visible in official numbers. A held call is easy to count, while a missed referral is not.
+
+Digital health strategy usually begins with access and equity. The World Health Organization frames digital tools as means to stronger systems. Technology should support universal coverage, not merely modernise buildings (World Health Organization, 2021) \cite{ref1}. That framing matters for a remote village clinic. The question is not whether a screen can connect. The question is whether care reaches completion for the patient.
+
+Evidence reviews give a similarly conditional picture of telemedicine. Dorsey and Topol described telehealth as a major shift in care delivery. They also noted limits in examination, regulation and payment (Dorsey and Topol, 2016) \cite{ref2}. A video link removes distance for conversation and some observation. It does not remove distance for a laboratory, an operating theatre or a scanner. Those remaining distances return through the referral door.
+
+The audit therefore asks four plain questions about the composite programme. First, how many scheduled consultations were actually held? Second, what happened clinically after each held consultation? Third, how many referred patients completed the referral on time? Fourth, which losses could a modest repair plausibly recover? Each question has a numerator, a denominator and a stated rule.
+
+The answers are deliberately unglamorous, and that is their strength. Nine in ten scheduled consultations were held in the composite. That headline sounds like near-complete access for the village. Yet only about seven in ten referrals were completed in window. Planned referrals were the weak link, not urgent transfers. The screen arrived reliably more often than the patient reached hospital.
+
+This contrast is the central finding of the article. Telemedicine moved the first conversation into the village. It did not move the whole health system into the village. Counting only calls therefore flatters the programme. Counting completed referrals directs attention to transport, reminders and navigation. Those supports are less photogenic than a new screen. They decide, however, whether the screen changes outcomes.
+
+The article proceeds in four steps from here. The theoretical background sets out digital health, barriers and equity. The approach defines the composite case and its counting rules. The development section audits flow, disposition, referrals and subgroups. The conclusion states the end-to-end standard in one paragraph. Every number needed for checking appears in the text.
+
+Distance in rural health is rarely a single number. Kilometres matter less than boats, road conditions and departure times. A hospital six hours away is unreachable on a storm day. It may be merely expensive on a calm market day. Telemedicine promises to flatten that variable geography. The audit tests how much flattening actually survives contact with reality.
+
+Trust also travels along the chain in both directions. Patients must trust a doctor they meet only on screen. Doctors must trust measurements taken by hands they cannot guide. Nurses must trust that referrals they arrange will be honoured. Each broken link teaches the village a lesson about promises. Completion rates are therefore also trust rates in disguise.
+
+Policy makers often fund the visible start of the chain. Cameras, screens and connectivity contracts photograph well at launches. Reminder systems and transport vouchers rarely get a ceremony. Yet the composite counts will show losses after the launch moment. Funding should follow the losses, not the photographs. That principle guides the repair scenarios later in the article.
+
+General knowledge readers meet telemedicine through headlines and anecdotes. A dramatic rescue story can hide a hundred quiet failures. A failure story can hide hundreds of spared journeys. Counting denominators protects readers from both distortions. The composite case is a training ground for that protection. Its numbers are invented, but its questions are portable.
+
+\section{Theoretical Background}
+Digital health is best understood as a system intervention. Devices and connections are only its most visible layer. Workflows, staffing, records, referral rules and payment sit underneath. The World Health Organization global strategy makes this point explicitly. It links digital health to governance, infrastructure and workforce capacity (World Health Organization, 2021) \cite{ref1}. A village screen without those supports is fragile equipment.
+
+Guideline work on digital interventions adds a second caution. The World Health Organization assessed tools such as telemedicine and reminders. Benefits depended on context, implementation quality and health-system readiness (World Health Organization, 2019) \cite{ref3}. The same video platform can help in one district and fail in another. Electricity, bandwidth and staffing explain much of that difference. Evaluation must therefore describe the setting, not only the tool.
+
+Telemedicine itself has a long clinical history before video. Richard Wootton reviewed telephone, image transfer and early video links. He stressed that telemedicine changes the organisation of care (Wootton, 2001) \cite{ref4}. The remote doctor depends on local hands and local judgement. In the composite case, the nurse is not a camera operator. She examines, measures, interprets symptoms and protects privacy.
+
+Barrier research explains why adoption often stalls after pilots. Kruse and colleagues reviewed barriers to telemedicine adoption worldwide. They found technology, cost, training and resistance among recurring obstacles (Kruse et al., 2018) \cite{ref5}. Several of those barriers appear inside the composite counts. Connection failure blocks the call itself in some sessions. Transport cost blocks the referral after a successful call.
+
+Outcome evidence is also more mixed than promotional accounts suggest. A Cochrane review examined interactive telemedicine for long-term conditions. Effects varied by condition, outcome and comparison care (Flodgren et al., 2015) \cite{ref6}. Satisfaction often improved even when clinical effects were modest. That pattern warns against judging programmes by enthusiasm alone. Completed pathways and clinical resolution deserve equal billing.
+
+International comparisons show how policy shapes telemedicine use. The OECD reviewed telemedicine across its member countries. Legal clarity, reimbursement and infrastructure separated leaders from laggards (OECD, 2020) \cite{ref7}. Rural access was a recurring motive for adoption. Yet rural patients still faced travel for procedures and diagnostics. The referral step remained a physical journey for many.
+
+Equity theory adds the question of who is left behind. The World Bank argues that digital health value depends on inclusion. Connectivity, affordability, literacy and trust condition who benefits (World Bank, 2023) \cite{ref8}. Older patients may need help hearing, seeing or describing symptoms. Patients needing an interpreter may need a third person present. Averages can hide those groups inside a successful headline.
+
+Three denominators organise the theory into an audit. The first denominator is scheduled consultations, measuring reliability. The second is held consultations, measuring clinical disposition. The third is referrals issued, measuring pathway completion. Each denominator answers a different management question. Mixing them produces inflated or deflated claims at will. The composite case keeps all three separate throughout.
+
+A final concept is the counterfactual journey. Not every remote consultation replaces a real trip. Some patients would have travelled, while others would have waited. Others would have forgone care altogether without the screen. Honest savings claims must separate those three groups. The composite triage form records that distinction explicitly. Only would-have-travelled patients generate avoided-trip savings.
+
+Implementation science adds the idea of fidelity under strain. A protocol designed in a capital city meets river weather locally. Staff improvise around power cuts and missing interpreters. Those improvisations are data, not noise, for an audit. Audio fallback is exactly such an improvisation made visible. Counting it separately honours adaptation without hiding failure.
+
+Continuity of care is another theoretical stake in telemedicine. A remote consultation can fragment records across two sites. The hospital doctor writes notes the clinic may never see. The clinic nurse holds context the hospital never receives. Referral letters become the bridge between those partial records. A missed referral also means a broken information bridge.
+
+Privacy theory matters in a small village clinic room. Consultations may be overheard through thin walls or open doors. Family members may attend, helpfully or intrusively. Interpreters add a third listener to sensitive conversations. Patients may withhold symptoms they would state in private. Completion audits should remember what counts cannot capture.
+
+Workforce theory completes the background picture. Telemedicine redistributes work rather than simply removing it. The nurse gains scheduling, examination and troubleshooting duties. The doctor gains screen clinics on top of ward work. Support staff gain reminder and navigation tasks. Unfunded redistribution quietly exhausts the people holding the chain.
+
+\section{Approach}
+The composite village is called Serra do Vento in this article. It has one small clinic staffed by a nurse and an assistant. The district hospital sits six travel hours away by boat and bus. The programme runs for twelve weeks in the invented record. Fifteen consultations are scheduled each week, giving 180 in total. Every count that follows derives from that stated base.
+
+Each scheduled session has a named patient and a time slot. The nurse prepares the patient, records vital signs and joins the call. The hospital doctor conducts the consultation by video where possible. If video cannot be established, an audio call may replace it. A session counts as held only when doctor and patient speak. Technical tests without the patient never count as consultations.
+
+Four dispositions close every held consultation in the record. The problem may be resolved locally with advice or medication. The patient may receive a planned referral to the hospital. The patient may need urgent transfer within twenty-four hours. Or the patient may return for a follow-up video session. These four categories are mutually exclusive by construction. Their counts must sum to the number held.
+
+Referral completion has a strict time window in the audit. Planned referrals must reach the hospital within fourteen days. Urgent transfers must arrive within twenty-four hours. Arrival after the window counts as incomplete for this audit. That rule is harsh, but it is stated before counting. It measures timely completion, not eventual contact with hospital.
+
+Connection quality is recorded in three simple ways. A session may fail before any clinical conversation occurs. A video session may drop at least once and recover. Or a session may run without any recorded drop. Recovery within five minutes is recorded separately. These categories distinguish total failure from survivable interruption. They also show whether backup procedures are worth funding.
+
+Three subgroup comparisons test equity inside the average. Patients aged sixty or over are compared with younger patients. Patients needing an interpreter are compared with those who do not. Patients from far hamlets are compared with near-village patients. Each comparison uses scheduled sessions as its denominator. Small counts mean the gaps are signals, not proof. The article treats them as prompts for support design.
+
+The triage form also records the counterfactual journey. Before each session, the nurse asks what the patient would have done. Options are travel to hospital, wait, or forgo care. Only resolved and follow-up patients can generate avoided trips. Referred patients still travel, so they generate none. This rule prevents the commonest savings exaggeration in telemedicine reports.
+
+Costs are stated in invented currency units, not real prices. A hospital round trip costs 180 units in the composite. A telemedicine session costs 25 marginal units in the composite. Fixed programme costs are excluded and declared excluded. Time is counted separately from money throughout the audit. A round trip takes six hours, while a local visit takes forty minutes.
+
+Two repair scenarios close the approach section. The first adds an audio-first backup for connection failures. The second adds referral navigation, reminders and transport support. Scenarios assume stated recovery counts, not guaranteed effects. A sensitivity check halves the referral recovery assumption. Readers can substitute their own recovery counts easily. The arithmetic, not the optimism, is the contribution.
+
+Scheduling rules shape the record before any technology runs. Slots are booked through the nurse during the previous week. Urgent cases can displace planned slots on the same day. That displacement is recorded as rescheduling, not as failure. The audit counts only the final scheduled slot per patient. This prevents double counting displaced appointments as losses.
+
+Data quality rules are deliberately simple and strict. Every session has exactly one flow outcome in Table 1. Every held session has exactly one disposition in Table 2. Every referral has exactly one completion status at window close. Subgroup membership is recorded at booking, not afterwards. These rules make the tables reconcile without residual categories.
+
+Rounding follows one declared convention throughout the article. Percentages are shown to one decimal place. Counts are always shown beside their percentages. Where a share is exact, the text says so. Readers can therefore distinguish precision from mere formatting. No percentage appears without its numerator and denominator nearby.
+
+Ethical boundaries for the composite are stated plainly. No real patient story is retold or disguised here. Clinical details stay generic and non-identifying by design. The invented village cannot be matched to a real place. Lessons are drawn about systems, never about named people. That restraint matches the declarations closing the article.
+
+The procedure follows five explicit steps in sequence. First, selection criteria define which scheduled sessions enter the sample. Second, data recording assigns one flow outcome per session. Third, the protocol classifies disposition and referral completion windows. Fourth, the analysis compares subgroups against scheduled denominators. Fifth, a review step checks that every table reconciles. This method mirrors digital-intervention guidance on context and readiness (World Health Organization, 2019) \cite{ref3}. Inclusion requires a named patient and a booked slot. Exclusion removes technical tests without patient contact.
+
+\section{Development and Discussion}
+The first result concerns simple reliability of the service. Of 180 scheduled consultations, 144 were completed by video. Another 18 were held by audio after video failed. The remaining 18 sessions were not held at all. Held consultations therefore total 162 of 180 scheduled. The held rate is exactly 90.0 percent in the composite.
+
+Table 1 lays out that flow without any hidden remainder. Video completion accounts for 80.0 percent of scheduled sessions. Audio fallback adds a further 10.0 percent of scheduled sessions. Non-held sessions make up the final 10.0 percent. The three shares sum to 100 percent by construction. A manager can see both the headline and its composition.
+
+The eighteen non-held sessions have three recorded causes. Twelve failed through connection problems before conversation began. Four were lost to power cuts at the clinic. Two patients simply did not attend their slot. Connection failure is thus two-thirds of all non-held sessions. Infrastructure, not patient behaviour, dominates the reliability loss. That ordering matters when choosing the first repair to fund.
+
+Interruptions also affected many sessions that eventually succeeded. Among 144 video consultations, 48 dropped at least once. That is exactly one-third of completed video sessions. Thirty-six of those 48 recovered within five minutes. Twelve took longer, yet still finished the clinical encounter. The clinic coped, but coping consumed nurse time and patience.
+
+Waiting time adds a quieter burden inside the clinic. The median session started eighteen minutes after its slot. Thirty-six of 162 held sessions started over thirty minutes late. That late share is 22.2 percent of held consultations. Late starts compress the nurse schedule for the whole day. They also test the trust of patients who walked far.
+
+Audio fallback deserves credit rather than stigma in reporting. Eighteen patients still spoke with the doctor without video. Their consultations count as held, honestly labelled by channel. Hiding them would understate the service actually delivered. Merging them silently would overstate video reliability instead. Separate counting avoids both distortions at once.
+
+Power cuts reveal a second infrastructure dependency. Four sessions died with the clinic electricity supply. A battery backup sized for the router and screen is cheap. It cannot run the whole clinic, nor need it. Protecting the consultation corner is a targeted investment. Reliability planning should name such small, specific protections.
+
+Patient absence was rare in the composite record. Only two scheduled patients failed to attend. That small count contradicts lazy stereotypes about rural patients. People walked from far hamlets for a screen appointment. Demand was real, and the clinic schedule was respected. Losses came from systems more than from patients.
+
+The second result concerns clinical disposition after held consultations. Ninety-six patients had their problem resolved locally. Forty-two received a planned referral to the district hospital. Twelve needed urgent transfer within twenty-four hours. Twelve were booked for a follow-up video consultation. The four counts sum to the 162 held consultations.
+
+Table 2 presents disposition and referral completion together. Local resolution covers 59.3 percent of held consultations. Planned referral covers 25.9 percent of held consultations. Urgent transfer and follow-up each cover 7.4 percent. Most patients, in other words, never needed to travel. The minority who did travel carry the audit story.
+
+Local resolution is the quiet triumph of the programme. Ninety-six problems ended with advice, medication or reassurance. Each such ending spared a possible hospital journey. It also kept care inside a familiar setting and language. Resolution quality cannot be judged from counts alone, however. A resolved label could hide a missed diagnosis.
+
+Follow-up bookings show telemedicine acting as continuity care. Twelve patients returned to the screen rather than travelling. Their pathway remained open at the close of the audit. Counting them as successes would be premature. Counting them as failures would be equally wrong. Pending is the honest category for open pathways.
+
+Referrals total 54 when planned and urgent cases combine. That is exactly one-third of the 162 held consultations. Telemedicine did not abolish travel for this third. It sorted who must travel from who need not. Sorting is valuable, but it creates a new obligation. A referral issued and not completed is unfinished care.
+
+The third result is therefore the referral completion rate. Thirty-eight of 54 referred patients arrived inside the window. The overall completion rate is 70.4 percent of referrals. Sixteen referred patients missed their window in the composite. Those sixteen are invisible in a report counting only calls. They are the most important patients in this audit.
+
+Planned and urgent referrals behaved very differently. Eleven of twelve urgent transfers arrived within twenty-four hours. That urgent completion rate is 91.7 percent. Only 27 of 42 planned referrals arrived within fourteen days. That planned completion rate is just 64.3 percent. Urgency mobilised boats, family and clinic staff together.
+
+Planned referrals failed for ordinary, fixable reasons. Six patients could not afford the transport cost. Four misunderstood or forgot the appointment date. Three felt better and decided not to travel. Two had no escort available for the journey. None of these reasons is a failure of video technology.
+
+Transport cost is the single largest stated barrier. Six patients were priced out of completing their referral. The video consultation was free at the point of use. The boat and bus that followed it were not. Free diagnosis followed by paid treatment access is a trap. Vouchers or scheduled transport days would close that trap.
+
+Date confusion is the second barrier, and the cheapest to fix. Four patients misunderstood or forgot when to travel. A written card in the local language costs almost nothing. A reminder call two days before costs a few minutes. Health literacy support is infrastructure, not decoration. The audit counts prove its absence has clinical consequences.
+
+Feeling better is a subtler reason for non-completion. Three patients improved and chose not to travel. Some of those decisions may have been clinically reasonable. Others may have abandoned needed investigation too early. Only follow-up contact can distinguish the two cases. A navigator call would convert silent dropout into triage.
+
+Escort availability reflects the social organisation of travel. Two patients had nobody to accompany them to hospital. Older and frailer patients rarely travel alone safely. Referral planning that ignores escorts plans for nobody. Family schedules are part of the transport system. The clinic calendar should ask about escorts at booking.
+
+That finding reframes where telemedicine programmes should spend. The screen worked well enough to identify who needed hospital. The system then lost patients to bus fares and calendar confusion. A reminder message costs almost nothing beside a camera. A transport voucher costs less than a repeated consultation. Navigation support may outperform bandwidth upgrades at the margin.
+
+The single missed urgent transfer deserves separate attention. That patient arrived after the twenty-four-hour window closed. River conditions delayed the boat in the invented record. Urgent pathways need weather contingencies, not only clinical rules. A backup departure time could have protected that transfer. Small numbers still teach design lessons when stakes are high.
+
+Three denominators now tell three different success stories. Held consultations reach 90.0 percent of scheduled sessions. Referral completion reaches 70.4 percent of referrals issued. Definitive disposition reaches 74.4 percent of scheduled sessions. That last figure combines 96 local resolutions with 38 arrivals. Each percentage is correct, yet each answers a different question.
+
+Promotional reporting would naturally choose the largest number. Ninety percent held sounds like access nearly solved. End-to-end reporting chooses the smallest honest number instead. About three-quarters of scheduled patients reached a definitive step. Twelve follow-up patients were still mid-pathway at audit close. Honesty requires naming them as pending, not resolved.
+
+Equity comparisons show the average hiding weaker groups. Table 3 compares held rates across three subgroup splits. Patients aged sixty or over held 45 of 54 sessions. Their held rate is 83.3 percent of scheduled sessions. Younger patients held 117 of 126 sessions, or 92.9 percent. The age gap is 9.5 percentage points in the composite.
+
+Language support shows the widest gap in Table 3. Patients needing an interpreter held 27 of 36 sessions. Their held rate is 75.0 percent of scheduled sessions. Other patients held 135 of 144 sessions, or 93.8 percent. The interpreter gap reaches 18.8 percentage points. Scheduling interpreters is apparently harder than scheduling doctors.
+
+Distance inside the catchment area also matters. Patients from far hamlets held 60 of 72 sessions. Their held rate is 83.3 percent of scheduled sessions. Near-village patients held 102 of 108 sessions, or 94.4 percent. The distance gap is 11.1 percentage points. Telemedicine shortened the long journey, not the short walk.
+
+These subgroup gaps are signals, not statistical proof. The composite counts are invented and deliberately small. Still, the pattern matches the inclusion warnings in the literature (World Bank, 2023) \cite{ref8}. Older, interpreter-needing and far patients need deliberate support. A programme reporting only its average will miss them. Equity auditing costs one extra table per report.
+
+Age gaps suggest practical scheduling adjustments. Older patients may need longer slots and hearing support. Morning appointments may suit those travelling from hamlets. A relative present can help describe medication routines. None of these adjustments requires new technology. They require the schedule to admit human variation.
+
+Interpreter gaps suggest a staffing roster, not goodwill. Thirty-six sessions needed language support in twelve weeks. That demand is predictable enough to roster in advance. A named interpreter for clinic days would stabilise access. Without one, the nurse improvises under time pressure. Improvisation quietly taxes the patients least able to complain.
+
+Travel savings require the counterfactual discipline from the approach. Resolved and follow-up patients total 108 held consultations. Triage forms say 90 of them would have travelled. The other 18 would have waited or forgone care. Avoided trips therefore number 90, not 108. The correction removes one-sixth of the naive claim.
+
+Time savings follow from those 90 avoided trips. Each avoided round trip saves six travel hours. Each local visit still takes forty minutes of patient time. Net saving per avoided trip is five hours and twenty minutes. Across 90 trips, total saving reaches 480 hours. That equals sixty eight-hour days returned to village families.
+
+Money savings use the declared invented unit costs. Each avoided trip saves 180 units of travel cost. Each telemedicine session costs 25 marginal units instead. Net saving per avoided trip is 155 currency units. Across 90 trips, gross saving reaches 13,950 units. Fixed programme costs remain excluded from that figure.
+
+That exclusion must stay attached to the savings claim. Screens, connectivity contracts and nurse time are real costs. A full economic evaluation would include every one of them. The composite audit claims only avoided-trip arithmetic. Readers who add fixed costs may reach a different verdict. Transparency about scope is what makes the claim checkable.
+
+Referred patients complicate the savings story further. Thirty-eight completed referrals still paid for hospital travel. Their journeys were necessary and probably better targeted. Telemedicine may have brought some journeys forward in time. Earlier treatment can save money later, or cost more. The composite record cannot settle that clinical question. It can only refuse to count those trips as avoided.
+
+Forgone care is the hidden benefit inside the counterfactual. Eighteen patients would have waited or gone without care. For them, telemedicine created access rather than saving travel. That creation may matter more than any fare saved. Yet it produces no saving figure for a spreadsheet. Audits should name it beside the money, not beneath it.
+
+The first repair scenario targets connection failure directly. Twelve sessions failed before any conversation could begin. An audio-first backup protocol might rescue some of them. The scenario assumes nine of twelve are rescued by audio. Held consultations would rise from 162 to 171. The held rate would reach 95.0 percent of scheduled.
+
+That scenario is an assumption, not a forecast. Some connection failures may also kill the audio channel. Power cuts would remain untouched by an audio protocol. Still, the arithmetic shows where reliability gains live. Rescuing nine sessions beats rescheduling them weeks later. A cheap backup beats an expensive bandwidth promise here.
+
+The second repair scenario targets planned referral completion. Fifteen planned referrals missed their fourteen-day window. Navigation, reminders and transport support address their stated reasons. The scenario assumes ten of fifteen are recovered. Planned completion would rise to 37 of 42 referrals. That rate is 88.1 percent, against 64.3 percent now.
+
+Overall referral completion would rise with that repair. Completed referrals would reach 48 of 54 issued. The overall rate would become 88.9 percent. Definitive disposition would reach 144 of 180 scheduled. That end-to-end rate is exactly 80.0 percent. Modest human support moves the honest headline most.
+
+A sensitivity check halves the recovery assumption. If only five planned referrals are recovered instead, results soften. Planned completion becomes 32 of 42 referrals, or 76.2 percent. Overall completion becomes 43 of 54 referrals, or 79.6 percent. Even the weaker scenario beats the current 70.4 percent. The direction of the repair is robust to optimism.
+
+Comparing the two repairs teaches a budgeting lesson. The audio backup raises the held rate by five points. Referral support raises completion by over eighteen points. Both repairs are cheap beside new clinical infrastructure. Yet only one is usually counted in telemedicine reports. What gets counted gets funded, and calls get counted.
+
+Sequencing the repairs matters for a small clinic budget. Reminders and navigation need staff time before money. Transport vouchers need a small, protected cash line. Audio backup needs protocol discipline and a charged phone. Battery protection needs one modest equipment purchase. None requires waiting for a national digital programme.
+
+Governance should assign each denominator an owner. The clinic owns scheduling and held-session reliability. The hospital owns appointment clarity and arrival recording. Both share referral completion as a joint indicator. Joint ownership prevents each side blaming the river. Monthly review of sixteen names beats annual percentage theatre.
+
+Several limitations bound every claim in this article. The case is invented, so no real programme is measured. Counts are small, especially the twelve urgent transfers. Clinical outcomes after arrival are not recorded at all. Patient satisfaction and diagnostic accuracy are likewise absent. The audit measures pathway completion, not quality of care.
+
+Those limits are declared rather than hidden for a reason. A theoretical audit can still discipline real reporting. Any real programme can adopt the same three denominators. Scheduled, held and referred counts already exist in most systems. Publishing all three costs nothing but institutional pride. Withholding two of them is a choice, not a constraint.
+
+The framework also travels beyond this one village setting. Urban telehealth faces the same denominator temptation. Held video visits are counted, while incomplete referrals vanish. Interpreter and age gaps appear in city systems too. The composite numbers will differ, but the audit questions hold. That portability is the article contribution beyond its arithmetic.
+
+Classroom use follows naturally from the construction. Students can recompute every percentage from the tables. They can argue about which denominator a headline should use. They can redesign repairs for the sixteen missed referrals. BNCC skill EM13CHS202 asks students to analyse technology impacts. This case gives that analysis numbers, people and trade-offs.
+
+These findings align with barrier evidence from wider telemedicine research. Cost, training and technology obstacles recur across settings and countries (Kruse et al., 2018) \cite{ref5}. Policy comparisons likewise show infrastructure separating strong systems from weak ones (OECD, 2020) \cite{ref7}. Digital strategy guidance insists that tools serve coverage, not equipment counts (World Health Organization, 2021) \cite{ref1}. The composite audit translates those general warnings into local denominators.
+
+Earlier telemedicine reviews already warned that organisation decides outcomes (Wootton, 2001) \cite{ref4}. Outcome reviews likewise found effects varying by condition and setting (Flodgren et al., 2015) \cite{ref6}. Telehealth expansion therefore needs pathway discipline, not enthusiasm alone (Dorsey and Topol, 2016) \cite{ref2}. Inclusion analysis adds that affordability conditions who finally benefits (World Bank, 2023) \cite{ref8}.
+
+\section{Conclusion}
+The objective was to audit video telemedicine end to end. The method used a declared invented composite of 180 scheduled consultations. Results show 90.0 percent of sessions were held. Only 70.4 percent of referrals were completed in window. Planned referrals, at 64.3 percent, were the weak link. The conclusion follows directly from those counts and denominators.
+
+A consultation that arrives is not yet care completed. Telemedicine sorted patients well and spared ninety journeys. It then lost sixteen referred patients to ordinary obstacles. Transport cost, date confusion and missing escorts dominated. Navigation and reminders are therefore clinical infrastructure, not extras. The cheapest completion intervention may be a phone call.
+
+This framework extends telemedicine evaluation beyond call counts. It asks programmes to publish three denominators every time. Scheduled, held and referred counts together prevent flattering headlines. Serra do Vento is invented, but its missed referrals are recognisable. The next real audit needs only honest registers and patience.
+
+Technology brought the doctor into the village clinic. Organisation must now bring the referred patient to hospital. Both journeys deserve counting, funding and public reporting. Access is complete only when the pathway is complete.
+
+This new framework makes one contribution above all others. It separates reliability, disposition and completion into three public numbers. Each number has an owner, a window and a repair. Managers can no longer hide referral losses behind held calls. Patients can see whether the pathway, not the screen, worked.
+
+The reliability number deserves its own closing emphasis. Ninety percent of scheduled consultations were held in the composite. Audio fallback rescued eighteen patients whom video alone would have lost. Connection failure still blocked twelve sessions before conversation began. A charged phone and an audio-first protocol address that loss. Small protections defend the first link of the chain.
+
+The disposition number shows sorting working as intended. Ninety-six patients were resolved without leaving the village. Twelve more stayed in follow-up through the screen. Fifty-four patients were correctly identified as needing hospital care. Sorting is a genuine clinical achievement of telemedicine. It creates obligations that the next number must honour.
+
+The completion number remains the moral centre of the audit. Thirty-eight of fifty-four referrals arrived inside their window. Sixteen patients were lost to fares, dates, escorts and weather. None of those losses required a better camera to prevent. Navigation, reminders and transport support speak directly to them. Funding those supports is funding completed care itself.
+
+Equity must stay inside the closing judgement as well. Older patients held fewer sessions than younger patients did. Interpreter-needing patients faced the widest gap of all. Far-hamlet patients still travelled, only a shorter distance. Averages that hide these groups are not neutral summaries. Publishing subgroup tables is a minimum act of fairness.
+
+Savings claims should close with their boundaries attached. Ninety avoided journeys returned 480 hours to families. Gross avoided cost reached 13,950 invented currency units. Fixed programme costs were excluded from that arithmetic. Eighteen patients gained care they would otherwise have forgone. That access gain may outweigh every fare in the ledger.
+
+Real programmes can adopt this audit without new software. Registers already record scheduling, attendance and referral letters. Adding arrival dates completes the third denominator. Monthly review of missed referrals turns percentages into names. Names can be called, reminded, escorted and transported. That human follow-through is where completion is won.
+
+Students and general readers gain a portable reading skill. Whenever a telemedicine headline celebrates held consultations, ask for referrals. Whenever savings are claimed, ask who would have travelled. Whenever averages shine, ask which subgroup sits beneath them. Those three questions reproduce this article anywhere. Denominators are small words with large civic consequences.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Flow of 180 scheduled telemedicine consultations in the invented composite programme. Source: Invented composite record stated in this article: 180 scheduled sessions over twelve weeks.}\begin{tabularx}{\linewidth}{>{\hsize=1.057\hsize\raggedright\arraybackslash}X>{\hsize=0.972\hsize\raggedright\arraybackslash}X>{\hsize=0.972\hsize\raggedright\arraybackslash}X}\toprule Outcome & Sessions & Share of scheduled \\ Completed by video & 144 & 80.0\% \\ Held by audio fallback & 18 & 10.0\% \\ Not held & 18 & 10.0\% \\ All scheduled & 180 & 100\% \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Clinical disposition of held consultations and referral completion inside the stated window. Source: Invented composite record stated in this article: 162 held consultations and 54 referrals.}\begin{tabularx}{\linewidth}{>{\hsize=0.947\hsize\raggedright\arraybackslash}X>{\hsize=0.947\hsize\raggedright\arraybackslash}X>{\hsize=0.947\hsize\raggedright\arraybackslash}X>{\hsize=1.158\hsize\raggedright\arraybackslash}X}\toprule Disposition & Patients & Share of held & Completed in window \\ Resolved locally & 96 & 59.3\% & Not applicable \\ Planned referral & 42 & 25.9\% & 27 of 42 (64.3\%) \\ Urgent transfer & 12 & 7.4\% & 11 of 12 (91.7\%) \\ Video follow-up & 12 & 7.4\% & Pending \\ All held & 162 & 100\% & 38 of 54 referrals (70.4\%) \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Held-consultation rate by subgroup in the invented composite programme. Source: Invented composite record stated in this article: subgroup counts sum to 180 scheduled and 162 held.}\begin{tabularx}{\linewidth}{>{\hsize=1.039\hsize\raggedright\arraybackslash}X>{\hsize=0.987\hsize\raggedright\arraybackslash}X>{\hsize=0.987\hsize\raggedright\arraybackslash}X>{\hsize=0.987\hsize\raggedright\arraybackslash}X}\toprule Subgroup & Scheduled & Held & Held rate \\ Age sixty or over & 54 & 45 & 83.3\% \\ Under sixty & 126 & 117 & 92.9\% \\ Interpreter needed & 36 & 27 & 75.0\% \\ No interpreter needed & 144 & 135 & 93.8\% \\ Far hamlets & 72 & 60 & 83.3\% \\ Near village & 108 & 102 & 94.4\% \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Held rate: 162 / 180 = 0.900 = 90.0 percent\end{equation}
+\begin{equation}Video share: 144 / 180 = 80.0 percent; audio fallback: 18 / 180 = 10.0 percent\end{equation}
+\begin{equation}Referral share of held: 54 / 162 = 0.333 = 33.3 percent\end{equation}
+\begin{equation}Referral completion: 38 / 54 = 0.704 = 70.4 percent; planned 27 / 42 = 64.3 percent; urgent 11 / 12 = 91.7 percent\end{equation}
+\begin{equation}Definitive disposition: (96 + 38) / 180 = 134 / 180 = 74.4 percent of scheduled\end{equation}
+\begin{equation}Interpreter gap: 93.8 - 75.0 = 18.8 percentage points\end{equation}
+\begin{equation}Avoided trips: 90 of 108 resolved or follow-up patients would have travelled\end{equation}
+\begin{equation}Time saved: 90 x (6 - 2/3) hours = 90 x 16/3 = 480 hours\end{equation}
+\begin{equation}Money saved: 90 x (180 - 25) = 90 x 155 = 13,950 currency units, fixed costs excluded\end{equation}
+\begin{equation}Repair scenario: (162 + 9) / 180 = 95.0 percent held; referral completion (38 + 10) / 54 = 88.9 percent\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; Serra do Vento, its clinic, patients, consultations, referrals and repair scenarios are invented composite teaching constructions declared as such in the text, and no real patient, nurse, doctor or health service was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the invented model counts, calculations, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} World Health Organization (2021). Global Strategy on Digital Health 2020-2025. \textit{World Health Organization}. \url{https://www.who.int/}
+\bibitem{ref2} Dorsey, E. R.; Topol, E. J. (2016). State of Telehealth. \textit{New England Journal of Medicine}. \href{https://doi.org/10.1056/NEJMra1601705}{https://doi.org/10.1056/NEJMra1601705}
+\bibitem{ref3} World Health Organization (2019). WHO Guideline: Recommendations on Digital Interventions for Health System Strengthening. \textit{World Health Organization}. \url{https://www.who.int/}
+\bibitem{ref4} Wootton, R. (2001). Recent Advances: Telemedicine. \textit{BMJ}. \href{https://doi.org/10.1136/bmj.323.7312.557}{https://doi.org/10.1136/bmj.323.7312.557}
+\bibitem{ref5} Kruse, C. S.; Karem, P.; Shifflett, K.; Vegi, L.; Ravi, K.; Brooks, M. (2018). Evaluating Barriers to Adopting Telemedicine Worldwide: A Systematic Review. \textit{Journal of Telemedicine and Telecare, SAGE Journals}. \href{https://doi.org/10.1177/1357633X16674087}{https://doi.org/10.1177/1357633X16674087}
+\bibitem{ref6} Flodgren, G.; Rachas, A.; Farmer, A. J.; Inzitari, M.; Shepperd, S. (2015). Interactive Telemedicine: Effects on Professional Practice and Health Care Outcomes. \textit{Cochrane Database of Systematic Reviews, Wiley}. \href{https://doi.org/10.1002/14651858.CD002098.pub2}{https://doi.org/10.1002/14651858.CD002098.pub2}
+\bibitem{ref7} OECD (2020). Bringing Health Care to the Patient: An Overview of the Use of Telemedicine in OECD Countries. \textit{OECD Publishing}. \url{https://www.oecd.org/}
+\bibitem{ref8} World Bank (2023). Digital-in-Health: Unlocking the Value for Everyone. \textit{World Bank}. \url{https://www.worldbank.org/}
+\end{thebibliography}
+\end{document}

@@ -1,53 +1,45 @@
 {
   "approved": [
     {
-      "slug": "nobel-prize-selection-nomination-committees-fifty-year-secrecy-ceremony",
-      "title": "How a Nobel Prize is chosen: nomination, committees, fifty year secrecy and the December ceremony",
+      "slug": "telemedicine-video-village-referral-completion-connection-drop-audit",
+      "title": "The Consultation Arrived, the Referral Did Not: Auditing Video Telemedicine Denominators in a Remote Village",
       "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
+      "bncc": "EM13CHS202",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:14:53Z",
-      "published_long": "26 December 2026, 23:14 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how Nobel Prize selection turns thousands of nominations into six annual decisions without a public vote or a published shortlist. The method reviews the will of Alfred Nobel, the statutes and nomination guidance of the awarding institutions, and research on scientific elites, awards and incentives. It then models the selection funnel with transparent arithmetic: invited nominators, eligible candidates, committee screening, expert reports, academy votes and a maximum of three laureates sharing one prize. The results show that secrecy is not an accident but a designed feature, with nomination records sealed for fifty years, while the public ceremony on 10 December supplies the visible ritual that the hidden process cannot. The conclusion is that the Nobel system trades openness for independence: confidentiality protects nominators and unsuccessful candidates, but it also delays historical accountability and concentrates judgement in small expert bodies. Therefore readers should admire the prizes without treating them as a complete ranking of human achievement. This contribution offers a clear map of who nominates, who decides, what remains secret, and where criticism can fairly be aimed.",
+      "published_at": "2026-12-27T02:15:18Z",
+      "published_long": "27 December 2026, 02:15 UTC (GMT)",
+      "abstract": "A video consultation can reach a village long before care is completed. The objective of this theoretical article is to audit that gap with explicit denominators. The method is a declared invented composite case of 180 scheduled telemedicine consultations over twelve weeks. A nurse facilitated each session in a remote village, and a doctor joined from a district hospital. Of the 180 scheduled sessions, 162 were held, or 90.0 percent. Among held consultations, 96 were resolved locally and 54 generated a referral. Only 38 of those 54 referrals were completed inside the stated window, or 70.4 percent. Planned referrals completed far less often than urgent transfers. Connection failure, transport cost and appointment confusion explain most losses. The conclusion is that telemedicine should be judged end to end. Counting held calls alone overstates access, while counting completed referrals shows where support must go. Equity gaps affected older patients, interpreter-needing patients and far-hamlet patients most. Two modest repairs, audio backup and referral navigation, recover most losses in stated scenarios.",
       "keywords": [
-        "Nobel Prize",
-        "nomination",
-        "selection committees",
-        "scientific awards",
-        "fifty year secrecy",
-        "Stockholm and Oslo"
+        "telemedicine",
+        "video consultation",
+        "referral completion",
+        "rural access",
+        "digital health",
+        "denominators"
       ],
-      "code": "dWuWYiOJJvog"
+      "code": "Y99HeUSnO4VF"
     }
   ],
   "rejected": [
     {
-      "file": "general-knowledge-culture-leisure-science-fairs-methods-and-evidence-328.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-culture-leisure-science-fairs-methods-and-evidence-328 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "general-knowledge-sport-leisure-peer-mentoring-methods-and-evidence-329.json",
+      "file": "general-knowledge-arts-leisure-community-workshops-methods-and-evidence-330.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
         "abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-sport-leisure-peer-mentoring-methods-and-evidence-329 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-arts-leisure-community-workshops-methods-and-evidence-330 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 137013,
+  "batch_inbox_bytes": 94656,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-dWuWYiOJJvog"
+    "Dragonfly-Y99HeUSnO4VF"
   ]
 }
