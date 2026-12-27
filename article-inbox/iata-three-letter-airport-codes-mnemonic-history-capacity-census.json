@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this study is to explain why some three letter IATA airport codes are instantly readable while others appear arbitrary. The method codes forty busy United States airport identifiers for first letter agreement, subsequence agreement with the city name, vowels, the letter X, personal names and earlier airfield names. The results show that twenty nine codes begin with the initial of the served city and twenty five can be read as a subsequence of that city name. Fourteen codes contain no vowel, only three contain X, and a small historical group preserves vanished field names or honours people. The theoretical capacity of the format is 17,576 strings, yet usable capacity is far smaller because uniqueness, pronunciation, legacy reservations and passenger recognition all compete. The conclusion is that mnemonic transparency is a gradient rather than a rule. Therefore the baggage tag works as a compact compromise between machine sorting, human memory, institutional history and the need to distinguish neighbouring airports within one metropolitan market.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the analysis, interpreted the results, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All numerical values are reproducible from the equations, assumptions, and tables presented in the article.",
+    "ethics": "No human participants, animals, or personal data were involved; the study analyses published sources and transparent illustrative models.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Capacity = 26^3 = 17576 possible three letter strings",
+    "First letter agreement = 29 / 40 = 0.725; subsequence agreement = 25 / 40 = 0.625"
+  ],
+  "keywords": [
+    "IATA codes",
+    "airport identifiers",
+    "mnemonic design",
+    "baggage tags",
+    "location indicators",
+    "aviation history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:14:00Z",
+  "references": [
+    {
+      "authors": "International Air Transport Association",
+      "database": "iata",
+      "doi": "",
+      "source": "International Air Transport Association",
+      "title": "IATA Code Search",
+      "url": "https://www.iata.org/en/publications/directories/code-search/",
+      "year": 2025
+    },
+    {
+      "authors": "International Civil Aviation Organization",
+      "database": "icao",
+      "doi": "",
+      "source": "International Civil Aviation Organization",
+      "title": "Location Indicators, Doc 7910",
+      "url": "https://store.icao.int/en/location-indicators-doc-7910",
+      "year": 2024
+    },
+    {
+      "authors": "Graham, Anne",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "Routledge",
+      "title": "Managing Airports: An International Perspective",
+      "url": "https://www.routledge.com/Managing-Airports-An-International-Perspective/Graham/p/book/9781138201058",
+      "year": 2018
+    },
+    {
+      "authors": "Norman, Don",
+      "database": "crossref",
+      "doi": "",
+      "source": "Basic Books",
+      "title": "The Design of Everyday Things: Revised and Expanded Edition",
+      "url": "https://www.basicbooks.com/titles/don-norman/the-design-of-everyday-things/9780465050659/",
+      "year": 2013
+    },
+    {
+      "authors": "Shannon, C. E.",
+      "database": "crossref",
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+      "source": "Bell System Technical Journal",
+      "title": "A Mathematical Theory of Communication",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "year": 1948
+    },
+    {
+      "authors": "Ashford, Norman J.; Mumayiz, Saleh; Wright, Paul H.",
+      "database": "wiley",
+      "doi": "",
+      "source": "Wiley",
+      "title": "Airport Engineering: Planning, Design, and Development of 21st Century Airports",
+      "url": "https://www.wiley.com/en-us/Airport+Engineering%3A+Planning%2C+Design%2C+and+Development+of+21st+Century+Airports-p-9780470398341",
+      "year": 2011
+    },
+    {
+      "authors": "Young, Seth B.; Wells, Alexander T.",
+      "database": "mcgraw hill",
+      "doi": "",
+      "source": "McGraw Hill Education",
+      "title": "Airport Planning and Management",
+      "url": "https://www.mheducation.com/highered/product/airport-planning-management-young-wells.html",
+      "year": 2019
+    },
+    {
+      "authors": "Federal Aviation Administration",
+      "database": "faa",
+      "doi": "",
+      "source": "Federal Aviation Administration",
+      "title": "Location Identifiers, Order JO 7350.9",
+      "url": "https://www.faa.gov/documentLibrary/media/Order/Order_JO_7350.9.pdf",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A passenger rarely asks why a suitcase bound for Chicago carries ORD, while one bound for Atlanta carries ATL. The first code looks like a riddle. The second looks almost like an abbreviation. Yet both tags pass through the same belts, scanners, transfer sheds and departure boards. Both must be read quickly by people who may be tired, hurried or working in a second language. The problem addressed here is therefore practical as well as historical. How transparent is the familiar three letter airport code, and what explains the opaque cases? The question matters because a code is not merely a label in a database. It is printed in large type, spoken over radios and telephones, typed into booking engines and remembered by frequent travellers. The International Air Transport Association maintains location identifiers for commercial aviation [1]. The International Civil Aviation Organization maintains a separate four letter system for operational location indicators [2]. The coexistence of the two systems already signals a division of labour. One speaks mainly to commerce and passengers. The other speaks mainly to flight planning, meteorology and air traffic services.\n\nThe objective is to measure mnemonic transparency in a defined sample rather than repeat airport trivia. Airport trivia is entertaining, but it often treats every strange code as an isolated anecdote. ORD is explained by Orchard Field. MCO is explained by McCoy Air Force Base. MSY is explained by Moisant Stock Yards. Those explanations are valuable, yet they do not tell us how common each pattern is. Nor do they show whether a code that fails as a city abbreviation may succeed as an airport name, a personal memorial or a metropolitan distinguisher. A census approach can separate those functions. It can also reveal simple structural facts, such as how often the first letter matches the city, how often vowels survive, and how often the supposedly filler letter X appears. Such facts are easy to overlook when each code is discussed alone.\n\nThe central claim is that three letters are enough for recognition but rarely enough for a complete name. Compression forces choices. A designer, committee or inherited practice may preserve the opening letters, select consonants, honour a person, retain an older field name or accept a nearly arbitrary string. The result is a layered archive. Some layers date from the period when airfields were named after farms, stockyards, racetracks or local landowners. Others date from the growth of multi-airport cities, where the main problem is no longer naming the city but separating its airports. Still others reflect the scarcity created by reserving letter combinations for other places. The code on a modern tag can therefore be older than the terminal, the airline and sometimes the runway layout.\n\nThis study contributes a transparent coding scheme and a small reproducible census. The contribution is original in its combination of first letter tests, subsequence tests, vowel counts and historical categories for one bounded sample. It also extends the usual discussion by comparing theoretical capacity with usable capacity. A format with 26 cubed possible strings sounds roomy. In practice, codes must be unique, stable, pronounceable enough, visually distinct and acceptable to institutions that inherit them. Changing a famous code would break tickets, timetables, software, signage, baggage systems and passenger memory. Stability is thus a feature, even when the letters no longer describe the present airport name. The same stability makes the system a museum of earlier geography.\n\nThe sample is deliberately narrow. Forty busy airports in the United States provide a common regulatory and linguistic setting. That narrowness limits global generalisation, but it makes historical comparison cleaner. It also avoids pretending that English city names behave like names in every language. The analysis asks four questions. First, how often does the code begin with the city initial? Second, how often can all three letters be found in order inside the city name? Third, what roles do vowels and X play? Fourth, which codes require a historical or personal explanation? The answers show a system that is mostly legible, partly fossilised and occasionally counterintuitive.\n\nA final introductory caution concerns the word airport. Some identifiers denote a single airport. Others can also serve as metropolitan or city codes in commercial contexts. New York, London, Paris, Tokyo and Washington illustrate the difference between a city area and one field within it. In the present sample, each code is attached to a specific airport, even when the served city is shared. That choice keeps the unit of analysis stable. It also exposes an important design tension. A code must identify a place for a passenger and a precise facility for operations, baggage and revenue accounting. When one city has several airports, those two tasks pull in different directions.\n\nConsider a departure board during a storm. Flights are retimed, gates move and passengers search for a familiar three letter string before they read the full city name. That behaviour reveals why codes deserve study. They are visual anchors under stress. A traveller may not know the airport authority, the terminal layout or the local geography, yet still recognise ATL, DEN or LAX from a ticket. Recognition is a safety feature in a crowded building. It reduces wrong queues and missed announcements. It also creates risk when two codes look similar or when a city has several airports. The same brevity that helps a confident traveller can mislead a novice who treats the code as a complete address. The study therefore sits between design and history. It asks what the letters cue, what they conceal and why institutions keep them after names change [3].\n\nThe topic also belongs to general knowledge because airport codes appear outside aviation. Weather maps, sports schedules, conference badges, luggage stickers and social media profiles use them as place shorthand. A code can become a civic nickname, a clothing logo or a test of travel experience. That cultural afterlife depends on the original identifier being short and stable. Few people wear a four letter operational indicator on a shirt. Many wear LAX, JFK or ORD. The commercial code escapes the airport and enters the city brand. Understanding its formation helps explain why some cities are known by letters that do not spell their names."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Identifiers solve a recurring problem in complex systems. Names are rich, variable and sometimes duplicated. Identifiers are short, fixed and unique within a namespace. Airport management literature treats codes as part of the information infrastructure that connects airlines, airports, ground handlers and passengers [3]. The code is small because it must move through many hands and machines. It is stable because every change propagates through reservations, schedules, operational messages and printed material. It is alphabetic because letters can carry fragments of names in a way that pure numbers usually cannot. Those three properties, brevity, stability and partial meaningfulness, explain both the success and the oddities of the system.\n\nA mnemonic identifier lowers memory load when its letters cue a known name. ATL cues Atlanta, DEN cues Denver and MIA cues Miami. Human centred design predicts that such recognition is easier than recall of an arbitrary string [4]. Yet perfect mnemonics are impossible at scale. Many cities share initials and opening syllables. San Francisco, San Diego, San Jose, San Antonio and Santa Ana cannot all be SAN. Indeed SAN belongs to San Diego, while the others use SFO, SJC, SAT and SNA. The shared element San is preserved in several cases, but the distinguishing element must come from the second part of the name or from another feature. A good code therefore balances similarity to the city with difference from competitors.\n\nInformation theory gives a useful upper bound. Three positions with 26 letters each produce 17,576 possible strings [5]. That number is large beside the number of major commercial airports, but the comparison is misleading. Not every string is equally usable. Some resemble words with unwanted meanings. Some are hard to pronounce. Some differ by one letter from a busy neighbour and invite transcription error. Some were assigned long ago to smaller places. Others are reserved or retired. The effective namespace is consequently much smaller than the arithmetic namespace. This gap between formal capacity and usable capacity appears in many naming systems, from vehicle plates to chemical symbols.\n\nHistorical institutionalism adds another layer. Once a code is embedded in tickets and software, the cost of changing it rises. The original reason may disappear while the code remains. Chicago O'Hare kept ORD from Orchard Field after the airport was renamed for Edward O'Hare. Orlando International kept MCO from McCoy Air Force Base. New Orleans kept MSY from Moisant Stock Yards, named for aviator John Moisant. Nashville kept BNA from Berry Field. Kansas City kept MCI from Mid-Continent International. These are not mistakes by modern administrators. They are fossils preserved by network effects. Every connected system rewards continuity and penalises renaming.\n\nPersonal names create a different kind of opacity. JFK honours John F. Kennedy. LGA points to Fiorello LaGuardia. DCA reflects the former Washington National name rather than a person, while IAD, outside the sample, reflects Dulles. A personal code may be meaningful to citizens who know the airport name, but it does not cue the city for a first time visitor. That trade off is not necessarily bad. Residents and repeat travellers learn the association. The code becomes a proper name in its own right. After enough exposure, ORD simply means Chicago O'Hare to millions of people, regardless of orchards. Familiarity can manufacture transparency that etymology does not provide.\n\nAirport planning also distinguishes the city market from the physical facility [6]. A metropolitan area may contain a hub airport, a downtown airport, a reliever field and airports across a state line. Passengers first choose a city, then discover that the choice among airports affects ground transport, fares and schedules. Codes help separate those facilities, but they can also conceal distance. A traveller who recognises only the city name may book the wrong airport. Clear display of the airport name beside the code is therefore essential. The code alone should not carry the whole burden of consumer information. Good interface design pairs the short identifier with the full name, terminal and city.\n\nThe literature on airport operations stresses that baggage handling depends on exact routing at transfer points [7]. A single wrong letter can send a bag to another continent. Visual distinctiveness matters because tags are read at speed and sometimes through plastic, glare or damage. Similar codes such as DAL and DFW, HOU and IAH, or MDW and ORD are meaningful within one market, but they demand attention. The system relies on barcodes and radio frequency tags for machines, while the printed letters remain a human fallback. That dual role explains why a code can be imperfect as a mnemonic yet excellent as a stable key. Machines need uniqueness. Humans need cues. History supplies constraints.\n\nNational location identifier practice shows that the three letter commercial code is only one layer in a wider ecology [8]. Pilots in the United States encounter FAA identifiers, ICAO indicators beginning with K for the contiguous states, and IATA codes on passenger documents. KORD, ORD and Chicago O'Hare refer to the same airport through different conventions. The layers reduce confusion inside each professional community, but they can confuse outsiders. A general knowledge account should therefore avoid saying that an airport has one true code. It has several identifiers, each governed by a namespace and a purpose. The baggage tag displays the layer most relevant to the passenger journey.\n\nA further theoretical distinction separates denotation from connotation. Denotation is the airport to which the code points. Connotation is the set of associations carried by the letters. JFK denotes a specific airport in Queens and connotes a president, an assassination, New York arrival and international travel. LAX denotes Los Angeles International Airport and connotes celebrity, congestion, sunshine and the entertainment industry. ORD denotes Chicago O'Hare and connotes a hub, winter disruption and a vast terminal complex. Those associations are not in the assignment rule, but they affect memory. A code with strong connotation may be remembered better than a transparent code for a smaller place. Exposure can defeat etymology.\n\nError theory also matters. Human readers confuse similar shapes, transpose letters and complete patterns from expectation. Codes that differ by one letter are unavoidable in a dense namespace, but interface design can reduce harm. Full names, city names, terminal numbers and colour cues should accompany the code at decision points [4]. Baggage tags already combine large letters with barcodes and flight numbers. Booking pages should be equally redundant. The safest system does not ask one short string to do every job. It layers identifiers so that a mistake in one layer is caught by another. That principle is familiar in medicine, railways and finance [1]. Aviation codes show it in a form every traveller can see."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a descriptive census of forty airport codes. The sample consists of busy United States airports whose codes are widely encountered in domestic travel. Selection criteria were passenger prominence, geographic spread and inclusion of multi-airport cities. The sample includes Atlanta, Los Angeles, Chicago O'Hare, Dallas Fort Worth, Denver, New York Kennedy, San Francisco, Seattle, Las Vegas and Orlando. It also includes Miami, Newark, Charlotte, Phoenix, Houston Intercontinental, Boston, Minneapolis Saint Paul, Detroit, Fort Lauderdale and New York LaGuardia. The remaining airports are Baltimore Washington, Salt Lake City, San Diego, Washington National, Chicago Midway, Tampa, Portland, Saint Louis, Austin and Nashville. Houston Hobby, Dallas Love Field, Oakland, New Orleans, Raleigh Durham, San Jose, Sacramento, Santa Ana, Kansas City and San Antonio complete the set.\n\nThe data source for code existence is the IATA code search environment [1]. The operational contrast is the ICAO location indicator system [2]. City names are the principal served city names used in ordinary passenger contexts. For Dallas Fort Worth, Minneapolis Saint Paul, Baltimore Washington, Raleigh Durham and Salt Lake City, the full multiword city label is retained. For Santa Ana, the city label is used even though the airport is widely known as John Wayne Airport in Orange County. For Washington National, the city is Washington. For New York Kennedy and LaGuardia, the city is New York. These decisions are stated openly because coding results depend on them. A different choice, such as coding JFK against Kennedy, would measure airport name transparency rather than city transparency.\n\nThe first test is first letter agreement. A code passes when its first letter equals the first letter of the served city label. The second test is subsequence agreement. A code passes when its three letters occur in order inside the city label after spaces are removed. Subsequence agreement is weaker than taking the first three letters. It allows CLT for Charlotte, PHX for Phoenix and SLC for Salt Lake City. It also allows DFW for Dallas Fort Worth, because D, F and W occur in order. It rejects ORD for Chicago, JFK for New York and MCO for Orlando. The test is intentionally mechanical. It can be replicated by any reader with the sample list. It does not judge whether a human finds the code obvious.\n\nThe third test counts vowels. A, E, I, O and U are counted as vowels, while Y is treated as a consonant for this purpose. The fourth test records whether X appears. Popular explanations often call X a filler, especially in LAX and PDX. The census checks how frequent that device is in the sample. Historical classification is then applied qualitatively. A code is classed as historical when its letters preserve an earlier airport, airfield, base or local name. It is classed as personal when the letters derive mainly from a person honoured in the airport name. It is classed as metropolitan when the chief function is to distinguish one airport from another in the same city system. Categories can overlap, so they are used for interpretation rather than forced into a single partition.\n\nThe analysis procedure has five steps. First, list the code and served city. Second, apply the first letter and subsequence tests. Third, count vowels and X letters. Fourth, inspect the historical derivation for codes that fail the mechanical tests. Fifth, compare the sample pattern with the theoretical capacity of three letters. This protocol separates measurement from storytelling. A code may fail both mechanical tests and still have a perfectly documented origin. Conversely, a code may pass a mechanical test by coincidence. The aim is not to rank airports. The aim is to describe how a naming system balances cue, uniqueness and inheritance.\n\nLimitations are explicit. The sample is not a random sample of world airports. It overrepresents large United States hubs and English names. It excludes small airports where codes may be more arbitrary. It also excludes city codes that do not correspond to one airport. Historical derivations are summarised from standard airport histories and reference sources, not from archival assignment files. Those limits are acceptable for a bounded general knowledge study, provided the conclusions stay within the sample. The comparison with global capacity is arithmetic and does not require the sample to be representative. The mnemonic percentages, however, describe these forty codes and should not be projected mechanically onto every airport on Earth.\n\nReproducibility is straightforward. The sample, city labels, tests and category definitions are given in the text and tables. A reader can recalculate the counts without proprietary data. That transparency matters because airport code lore is often repeated without a denominator. Saying that many codes are historical is vague. Saying that a defined group fails a defined test is checkable. The study therefore treats familiar examples as data points in a census, not as isolated curiosities.\n\nTwo coding decisions deserve emphasis because they affect interpretation. First, multiword city labels are treated as one label, so Salt Lake City can yield SLC and Minneapolis Saint Paul can yield MSP. Second, airport names are not substituted for city names in the mechanical tests. JFK is therefore opaque for New York even though it is transparent for Kennedy. That choice matches the passenger question: does the code cue the destination city? A separate study could code airport name transparency and would produce higher scores. Keeping the question narrow prevents a flattering but vague result. The historical classification then explains the failures instead of hiding them.\n\nThe sample also contains deliberate sibling contrasts. Chicago, New York, Houston, Dallas and Washington each contribute more than one airport or a close metropolitan alternative. Those contrasts test whether codes are designed city by city or set by set. If only one airport per city were sampled, the system would look more mnemonic than it feels to a traveller choosing between DAL and DFW. Including siblings exposes the real task. The code must separate facilities that share a market, a weather system and often a search result page. Method choices thus shape the finding in a transparent way [6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show strong but incomplete mnemonic transparency. Twenty nine of forty codes, or 72.5 percent, begin with the initial letter of the served city. Twenty five of forty, or 62.5 percent, form a subsequence of the city label. The gap between those figures is instructive. A code can start correctly and still depart from the city spelling. LAX begins with L for Los Angeles, but X does not occur in the city name. PDX begins with P for Portland, but X again breaks the subsequence. EWR passes the subsequence test for Newark, because E, W and R occur in order, even though it does not begin with N. Mechanical tests therefore capture different kinds of resemblance. First letter agreement measures the opening cue. Subsequence agreement measures whether the whole code can be traced through the name.\n\nThe transparent group contains many familiar hub codes. ATL, DEN, MIA, BOS, SAN, AUS, DAL, HOU, OAK and SAT are close to compressed city names. Others select consonants or salient letters. CLT removes vowels from Charlotte. PHX keeps the opening and closing force of Phoenix while inserting X as a strong final marker. SLC takes initials from Salt Lake City. MSP takes initials from Minneapolis Saint Paul. BWI combines Baltimore and Washington with an added I. RDU compresses Raleigh Durham into initials plus U. These examples show that transparency has several grammars. Sometimes the code is the first three letters. Sometimes it is a consonant skeleton. Sometimes it is an acronym of a multiword place. A single rule would miss that variety.\n\nFourteen codes contain no vowel. That is 35 percent of the sample. Twenty codes contain exactly one vowel, and six contain two vowels. No code in the sample contains three vowels. The pattern reflects the information value of consonants in English place names. Consonant skeletons such as CLT, MSP, SLC, BWI, FLL and STL remain recognisable to readers who know the city. They also avoid creating pronounceable words that might collide with ordinary vocabulary. Yet vowel absence can make a code harder to say as a word. Travellers then spell it letter by letter, which is acceptable for a tag but less elegant in speech. The system tolerates that cost because visual recognition and uniqueness matter more than pronounceability.\n\nOnly three codes contain X: LAX, PHX and PDX. The popular filler story is therefore real but not dominant in this sample. In LAX, the first two letters point to Los Angeles and X completes the required length. In PDX, P and D point to Portland and X again completes the form, a pattern also seen in smaller Oregon codes. PHX is different because X is the final letter of Phoenix itself. Treating all three X letters as identical fillers would erase that distinction. The census thus corrects a common simplification. X can be padding, but it can also be an authentic and memorable letter from the name. Its visual rarity makes it salient on a tag.\n\nThe opaque group is where history becomes visible. ORD preserves Orchard Field, the earlier name of the Chicago site. MCO preserves McCoy Air Force Base at Orlando. MSY preserves Moisant Stock Yards at New Orleans. BNA preserves Berry Field at Nashville. MCI preserves Mid-Continent International at Kansas City. MDW points to Midway rather than Chicago, although the airport name makes the derivation clear once known. DCA points to District of Columbia Airport in its historical naming environment, rather than simply to Washington. These codes are not random. They are dated. Their letters refer to a previous layer of the map. The passenger sees the present city, while the code remembers an older facility.\n\nPersonal and institutional names form another layer. JFK and LGA are opaque as city codes but transparent as airport names. A New Yorker does not need the letters to spell New York, because Kennedy and LaGuardia already distinguish the airports. Similarly, SNA is less obvious as Santa Ana to a visitor who knows the airport as John Wayne, yet the city based derivation is present. IAH distinguishes Houston Intercontinental from HOU, Houston Hobby. DAL distinguishes Dallas Love Field from DFW. The relevant comparison is often not code versus city, but code versus sibling airport. In a multi-airport market, a perfectly city-like code for one airport would leave the others needing secondary marks. The system instead distributes cues across the set.\n\nThat sibling effect explains several apparent anomalies. Chicago has ORD and MDW, neither of which begins with C. New York has JFK, LGA and nearby EWR, none of which begins with N. Houston has IAH and HOU, only one of which begins with H. Dallas has DFW and DAL, both beginning with D but separating the large hub from Love Field. Washington has DCA and BWI in the sample, with IAD outside it. The metropolitan system is legible as a set even when individual codes are not city abbreviations. Frequent travellers learn the set. Occasional travellers need the full airport name displayed prominently. The evidence therefore supports a design rule: never present a code alone when the cost of choosing the wrong airport is high.\n\nCapacity arithmetic adds a further result. The format permits 17,576 strings, but the sample uses only a tiny fraction. The binding constraint is not arithmetic exhaustion. It is the accumulation of assignments, reservations, similar names and historical stability. If codes were reassigned from scratch for the forty sample airports, a designer could probably make more of them city transparent. The gain would be small beside the disruption. Every database, sign, ticket, training manual and passenger habit would have to change. The rational choice is usually to keep a learned code and improve display around it. Stability is a form of usability, even when etymology is obscure.\n\nThe findings also show why first letter agreement is not enough. Eleven codes fail that test, yet several are famous and functional. JFK, LGA, ORD, MCO, MSY, BNA, MCI, DCA, MDW, EWR and IAH all fail or complicate the opening cue. Some are among the most recognised codes in the country. Recognition comes from exposure, route networks and media use, not only from spelling. A code can become a brand. LAX is used as shorthand for Los Angeles itself in popular culture. JFK evokes a specific airport and a historical person. ORD appears in weather, sports travel and business itineraries. Once a code enters ordinary language, its mnemonic origin becomes secondary.\n\nThere are risks in that branding. A famous code can make an airport seem closer to the city centre than it is. It can also hide the existence of alternatives. Search engines and booking sites therefore need to show airport names, distances and ground transport. The code should be treated as a key, not as a complete description. That conclusion aligns with human centred design: recognition aids should support, not replace, clear labels [4]. It also aligns with airport operations, where exact facility identity matters for baggage, gates and irregular operations [7]. A passenger who confuses DAL with DFW may miss a flight even though both serve Dallas. The letters are distinct, but the city cue is shared.\n\nThe study has three limitations that qualify the discussion. First, the sample is United States based and hub heavy. Second, subsequence agreement is a mechanical proxy, not a psychological experiment. Third, historical categories overlap and depend on standard summaries. Those limitations do not erase the main finding. In this sample, most codes cue the city, a substantial minority preserve older names, and multi-airport competition explains many departures. The system is best understood as a compromise among memory, uniqueness and inheritance. That compromise is visible every day on a strip of printed card attached to a suitcase handle.\n\nInternational comparisons, although outside the census, sharpen the interpretation. LHR for London Heathrow combines city and airport cues. CDG for Paris Charles de Gaulle honours a person and hides Paris from a novice. YYZ for Toronto Pearson reflects an older Canadian station code pattern in which Y marked the presence of a weather station. SIN for Singapore and HKG for Hong Kong are highly transparent. NRT for Tokyo Narita distinguishes the airport from HND for Haneda. These examples are not counted in the percentages, but they show the same forces at work: city cue, airport cue, personal name, legacy system and sibling separation. A global census would need language specific coding rules. It would also need to handle transliteration, colonial names and cities whose English spelling differs from local spelling. The United States sample avoids those complications while revealing the mechanism.\n\nThe vowel result deserves a linguistic comment. English place names often remain recognisable when vowels are removed, especially in context. CLT, PHX and SLC are readable because the consonant frame is distinctive and the traveller expects a city. The same trick would fail for names whose identity depends on vowel quality or tone. A code system designed in an alphabetic, English heavy environment carries that bias. Modern aviation is global, but its identifier layer was built through institutions and habits that privileged certain languages. Recognising the bias does not invalidate the codes. It explains why a system that feels natural in Atlanta or Denver may feel arbitrary elsewhere. General knowledge should include that institutional history, not only the clever examples.\n\nA practical implication follows for teaching geography. Airport codes can be a memorable entry point, but they should not be taught as simple abbreviations. A lesson that asks learners to guess ORD, MCO and MSY from city names alone will produce frustration. A better lesson sorts codes into transparent, consonant skeleton, initial based, personal and historical groups. Learners then discover that maps have layers. The present city, the airport name and the vanished field can all appear in one identifier. That is a richer geography lesson than memorising tags. It also builds scepticism toward neat explanations. Some codes are neat. Others are archives.\n\nFor airlines and airports, the implication is display discipline. Search results should never rely on a code when two airports serve one city. Confirmation emails should state airport name, city, terminal and ground transport warning in plain language. Baggage staff should be trained on confusable pairs in their own network. Those steps cost little beside a missed flight or a misrouted bag. The census supports them by showing that even famous codes may not cue the city. Familiarity among staff is not the same as clarity for a first time passenger [7][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to explain why some three letter IATA airport codes are readable while others appear arbitrary. The method coded forty busy United States identifiers for first letter agreement, subsequence agreement, vowels, X, personal names and earlier airfield names. The results show that twenty nine codes begin with the city initial and twenty five trace a subsequence through the city label. Fourteen codes contain no vowel, only three contain X, and the historical group preserves vanished field names or honours people. The theoretical capacity of 17,576 strings is therefore less important than usable capacity, uniqueness, pronunciation, legacy reservations and passenger recognition.\n\nMnemonic transparency therefore forms a gradient rather than obeying a single rule. Atlanta, Denver and Miami sit near the transparent end. Charlotte, Phoenix and Salt Lake City use consonant skeletons or initials. Chicago, Orlando, New Orleans, Nashville and Kansas City preserve older layers of geography. New York and Houston show how sibling airports divide cues within one metropolitan market. Therefore the baggage tag should be read as a compact compromise between machine sorting, human memory, institutional history and the need to distinguish neighbouring airports. The contribution of the census is to give those familiar examples a denominator, a reproducible test and a clear limit. Future work could compare other language regions, test passenger recognition experimentally and examine retired codes. For general knowledge, the central lesson is simple: a code is not a failed abbreviation when it remembers history. It is a stable key whose letters may cue a city, an airport, a person or a vanished field. Clear full names beside the code remain essential, because recognition should help the traveller choose the right airport, not merely admire the ingenuity of three letters.\n\nThe passenger lesson is practical. Read the three letters, then read the full airport name. Check whether the city has sibling airports. Treat a familiar code as a key to a specific facility, not as a nickname for the whole metropolitan area. That habit prevents the DAL and DFW error, the HOU and IAH error and the MDW and ORD error. It also respects the history inside the tag. Orchard Field, McCoy, Moisant, Berry Field and Mid-Continent survive because networks value continuity. Kennedy and LaGuardia survive because public memory attaches to airport names. Atlanta, Denver and Miami show the simpler path when city letters remain available. The system contains all those paths at once.\n\nFor researchers, the next step is comparison without losing the denominator. A European, Asian, African or Latin American sample should state language rules, city labels, sibling airports and historical categories before counting. Passenger recognition experiments could test whether subsequence agreement predicts memory. Operations research could examine misrouted baggage and wrong airport bookings by code similarity. Those studies would extend the present census rather than replace it. The core finding would remain a useful baseline: mnemonic transparency is common, historical opacity is systematic and metropolitan separation explains many apparent exceptions. Three letters can therefore teach information design, urban geography and institutional memory. They are small enough to print on a tag and rich enough to reward a second look.\n\nA final check for the reader is to test three codes from a recent journey. Classify each one, name the sibling airports and state whether the letters cue city, airport, person or vanished field. That small exercise turns passive recognition into analysis. It also shows why a code can be both arbitrary looking and deeply ordered. The order lies in uniqueness, stability and set separation. The apparent arbitrariness lies in history. Holding those ideas together is the aim of this study, and it is why the baggage tag remains such a compact teacher of place, memory and design."
+    }
+  ],
+  "slug": "iata-three-letter-airport-codes-mnemonic-history-capacity-census",
+  "tables": [
+    {
+      "caption": "Mnemonic census of forty United States airport codes",
+      "rows": [
+        [
+          "Measure",
+          "Count",
+          "Share",
+          "Interpretation"
+        ],
+        [
+          "First letter matches city",
+          "29",
+          "72.5%",
+          "Opening cue usually present"
+        ],
+        [
+          "Code is subsequence of city",
+          "25",
+          "62.5%",
+          "Whole code traceable through name"
+        ],
+        [
+          "No vowel",
+          "14",
+          "35.0%",
+          "Consonant skeletons are common"
+        ],
+        [
+          "Exactly one vowel",
+          "20",
+          "50.0%",
+          "Most codes keep one vowel"
+        ],
+        [
+          "Two vowels",
+          "6",
+          "15.0%",
+          "Vowel rich codes are uncommon"
+        ],
+        [
+          "Contains X",
+          "3",
+          "7.5%",
+          "LAX, PHX and PDX only"
+        ]
+      ],
+      "source": "Author coding of the sample defined in the Method section"
+    },
+    {
+      "caption": "Historical and personal derivations among opaque sample codes",
+      "rows": [
+        [
+          "Code",
+          "Airport city",
+          "Derivation",
+          "Type"
+        ],
+        [
+          "ORD",
+          "Chicago",
+          "Orchard Field",
+          "Earlier field name"
+        ],
+        [
+          "MCO",
+          "Orlando",
+          "McCoy Air Force Base",
+          "Earlier base name"
+        ],
+        [
+          "MSY",
+          "New Orleans",
+          "Moisant Stock Yards",
+          "Earlier site name"
+        ],
+        [
+          "BNA",
+          "Nashville",
+          "Berry Field",
+          "Earlier field name"
+        ],
+        [
+          "MCI",
+          "Kansas City",
+          "Mid-Continent International",
+          "Earlier airport name"
+        ],
+        [
+          "JFK",
+          "New York",
+          "John F. Kennedy",
+          "Personal name"
+        ],
+        [
+          "LGA",
+          "New York",
+          "Fiorello LaGuardia",
+          "Personal name"
+        ],
+        [
+          "MDW",
+          "Chicago",
+          "Midway Airport",
+          "Airport name"
+        ]
+      ],
+      "source": "Author summary of standard airport histories"
+    }
+  ],
+  "title": "Three letters on the baggage tag: mnemonic, historical and opaque IATA airport codes"
+}
