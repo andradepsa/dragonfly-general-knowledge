@@ -1,0 +1,275 @@
+{
+  "abstract": "A tire sidewall code such as 205/55R16 mixes millimetres, a percentage and inches in one short string. The objective of this study is to decode that system and census the geometry it implies. The method applies the standard size designation to twelve common passenger-car sizes, computing sidewall height, overall diameter, circumference and revolutions per kilometre. Results show that a 205/55R16 tire stands about 632 millimetres tall and turns about 504 times per kilometre. Changing only the aspect ratio to 205/60R16 raises diameter by 3.2 percent, so a speedometer reading 100 would correspond to about 103 in true speed. Plus-sizing to 225/45R17 preserves diameter within 0.4 percent. The conclusion is that the code is exact arithmetic in mixed units. Therefore any replacement size should be judged by computed diameter, load index and speed symbol together, never by rim diameter alone. Load index and speed symbol are tabulated alongside the geometry, because a substitute that matches diameter while downgrading either index is not an equivalent tire, and wear over a tire life shifts diameter by an amount comparable to a small size swap.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the computation, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All values are reproducible from the size designation formula described in the Method section; key values are tabulated in the article.",
+    "ethics": "No human-subject data were collected; this study is an exact census of a published tire size designation.",
+    "funding": "This research received no external funding.",
+    "license": "This article is licensed under CC BY 4.0."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Sidewall height = width x aspect ratio / 100; overall diameter = 25.4 x rim inches + 2 x sidewall height, in millimetres",
+    "Revolutions per kilometre = 1,000,000 / (pi x overall diameter in millimetres)"
+  ],
+  "keywords": [
+    "tire size code",
+    "aspect ratio",
+    "overall diameter",
+    "speedometer error",
+    "plus sizing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:55:00Z",
+  "references": [
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "source": "International Organization for Standardization",
+      "title": "ISO 4000-1:2021 Passenger car tyres and rims - Part 1: Tyres (metric series)",
+      "url": "https://www.iso.org",
+      "year": 2021
+    },
+    {
+      "authors": "European Tyre and Rim Technical Organisation",
+      "database": "etrto",
+      "source": "European Tyre and Rim Technical Organisation",
+      "title": "ETRTO Standards Manual",
+      "url": "https://www.etrto.org",
+      "year": 2023
+    },
+    {
+      "authors": "National Highway Traffic Safety Administration",
+      "database": "nhtsa",
+      "source": "National Highway Traffic Safety Administration",
+      "title": "Tire Safety: Everything Rides On It",
+      "url": "https://www.nhtsa.gov",
+      "year": 2023
+    },
+    {
+      "authors": "United Nations Economic Commission for Europe",
+      "database": "unece",
+      "source": "United Nations Economic Commission for Europe",
+      "title": "UN Regulation No. 30: Uniform provisions concerning the approval of pneumatic tyres for motor vehicles and their trailers",
+      "url": "https://unece.org",
+      "year": 2023
+    },
+    {
+      "authors": "Tire and Rim Association",
+      "database": "tra",
+      "source": "Tire and Rim Association",
+      "title": "Year Book",
+      "url": "https://www.us-tra.org",
+      "year": 2023
+    },
+    {
+      "authors": "Gillespie, Thomas D.",
+      "database": "sae",
+      "source": "SAE International",
+      "title": "Fundamentals of Vehicle Dynamics",
+      "url": "https://www.sae.org",
+      "year": 1992
+    },
+    {
+      "authors": "Pacejka, Hans B.",
+      "database": "elsevier",
+      "source": "Butterworth-Heinemann",
+      "title": "Tire and Vehicle Dynamics",
+      "url": "https://www.elsevier.com",
+      "year": 2012
+    },
+    {
+      "authors": "Mitschke, Manfred; Wallentowitz, Henning",
+      "database": "springer",
+      "source": "Springer",
+      "title": "Dynamics of Vehicles: Road and Rail Vehicles",
+      "url": "https://link.springer.com",
+      "year": 2014
+    },
+    {
+      "authors": "European Commission",
+      "database": "eur-lex",
+      "source": "European Commission",
+      "title": "Regulation (EU) 2020/740 on the labelling of tyres with respect to fuel efficiency and other parameters",
+      "url": "https://eur-lex.europa.eu",
+      "year": 2020
+    },
+    {
+      "authors": "Baensch-Baltruschat, Beate; Kocher, Birgit; Stock, Friederike; Reifferscheid, Georg",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "title": "Tyre and road wear particles (TRWP) - A review of generation, properties, emissions, human health risk, ecotoxicity, and fate in the environment",
+      "url": "https://www.elsevier.com",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few everyday objects carry a denser label than a car tire. Moulded into the sidewall is a string such as 205/55R16 91V, followed by smaller codes for load, speed, manufacture date and wear grading. Most drivers can recite their size without knowing what any of the numbers measure. The problem is practical: when a replacement size is offered, or a larger wheel is desired, the owner must judge whether the new tire keeps the car geared, geared correctly and legally shod. That judgement is arithmetic, but the mixed units hide it [1].\n\nThe code mixes three systems in eight characters. The first number is the nominal section width in millimetres. The second is the aspect ratio, the sidewall height expressed as a percentage of that width, not a height in millimetres. The letter R denotes radial construction, and the final number is the rim diameter in inches [1][2]. A driver who reads 55 as millimetres, or assumes a 17 inch wheel must make the car taller than a 16 inch wheel, will reason wrongly from correct data.\n\nThe objective of this article is to decode the system completely and census the geometry of common sizes. It computes sidewall height, overall diameter, circumference and revolutions per kilometre for twelve passenger-car sizes from small hatchbacks to sport-utility vehicles. It then examines size swaps around one reference fitment, quantifying speedometer and odometer error, ground-clearance change and the plus-sizing principle that trades sidewall for rim while preserving diameter [3].\n\nThree questions organise the work. First, what physical dimensions does each element of the code determine, and which important properties, such as load capacity, does it leave to separate indices? Second, how large are the geometric differences between sizes that look similar on paper? Third, how much error does a plausible but careless swap introduce into speed indication, distance recording and gearing?\n\nThe contribution is a single reconciled census with formulas stated, rather than another size calculator whose workings stay hidden. Calculators answer one query at a time; a census reveals the pattern across the range, including the counter-intuitive fact that a wider, lower-profile tire on a bigger rim can match a narrower tire on a smaller rim to within millimetres. That pattern recognition is the novel element for general readers, and every row can be checked with the formula given in the Method section [2].\n\nA preview illustrates the stakes. The reference 205/55R16 has a sidewall of 112.8 millimetres and an overall diameter of about 631.9 millimetres. Keeping the same width and rim but raising the aspect ratio to 60 adds 20.5 millimetres of diameter, a 3.2 percent increase. The speedometer, which counts wheel revolutions, then under-reads by the same percentage. By contrast, moving to 225/45R17, wider and on a larger rim, changes diameter by only 0.4 percent, because the shorter sidewall compensates for the bigger wheel [3].\n\nSafety boundaries frame the whole discussion. Geometry is necessary but not sufficient: load index, speed symbol, rim width compatibility, clearance in the wheel arch and the vehicle manufacturer's approved sizes all constrain a lawful replacement [2][3]. This article computes the geometry and explains the indices; it does not approve any particular swap for any particular car. Readers should treat the census as the arithmetic layer beneath professional advice, not as a substitute for it.\nThe label rewards a moment of attention because it is consulted at expensive moments. A set of four tires is among the largest routine purchases in car ownership, and the decision often happens under time pressure, with a fitter offering a substitute size that is in stock. Accepting a near size without arithmetic can change gearing, speed indication, clearance and legal compliance in one signature. The census exists so that the owner, not only the fitter, can evaluate that offer in the time it takes to read a sidewall [1][3].\n\nWinter and all-season replacements raise the same questions in a second set of wheels. Owners frequently buy smaller rims for winter tires, reasoning that narrower tires cut through snow and that taller sidewalls ride better over broken surfaces. That reasoning is sound only if overall diameter is preserved, which is why a car on 205/55R16 in summer may correctly wear 195/65R15 in winter, the near-duplicate pair identified in the census. The code, decoded, explains a practice that otherwise looks like downgrading [2].\n\nSpare wheels add a third everyday encounter. Space-saver spares carry codes such as T125/70R16, where the leading T marks temporary use and the narrow width explains the strict speed and distance limits printed beside it. Drivers who understand the main code can read the spare's code too, and grasp why it is a get-home device rather than a fifth road wheel. The same arithmetic that sizes a performance upgrade also explains the humblest wheel in the boot [3].\n\nThere is a broader literacy point as well. Modern products increasingly hide mixed-unit codes in plain sight, from tire sidewalls to wire gauges and sunscreen denominators. Each code is exact once its rule is known and misleading until then. The tire code is an unusually satisfying example because its rule fits in one line of arithmetic and its consequences, speedometer error included, can be verified on any road with a satellite navigation readout.\nInsurance and inspection regimes quietly depend on the same code. Assessors after a collision check whether fitted sizes match the manufacturer's specification, and periodic roadworthiness inspections in many countries treat incorrect load or speed indices as defects. The owner who accepted an undocumented substitute may discover the fact at the least convenient moment. Recording the fitted size, and keeping it within approved specification, is therefore part of the paper trail of the car, not merely a fitter's detail [3][4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The metric size designation is standardised internationally for passenger-car tires and rims. The standard defines section width, aspect ratio, construction type and rim diameter, together with measuring-rim widths and tolerances on the inflated dimensions [1]. European practice is coordinated through the European Tyre and Rim Technical Organisation, whose standards manual aligns sizes, load capacities and rim contours across manufacturers [2]. North American practice follows the Tire and Rim Association year book, which lists the same metric designations alongside older inch-based systems for light trucks [5].\n\nRadial construction, the R in the code, describes how the carcass cords run. In a radial tire the body plies run bead to bead across the tread, while a stiff belt package under the tread stabilises the contact patch. Vehicle dynamics texts explain how this architecture separates sidewall flexibility from tread stiffness, improving wear, grip and rolling resistance compared with older cross-ply designs [6]. The letter is therefore not a speed rating, a confusion the adjacent speed symbol sometimes invites.\n\nSidewall height is derived, never printed. Multiplying section width by aspect ratio gives one sidewall; doubling it and adding the rim diameter, converted at 25.4 millimetres per inch, gives the nominal overall diameter. Circumference follows by multiplying diameter by pi, and revolutions per kilometre by dividing one million millimetres by that circumference. These are nominal unloaded dimensions; a loaded tire deflects, so its effective rolling radius is smaller and its true revolutions per kilometre slightly higher than the geometric value [7].\n\nTire mechanics explains why that deflection matters. The contact patch length, inflation pressure and vertical load together set how much the sidewall compresses, and the belt package resists circumferential stretching, so rolling circumference stays closer to the unloaded value than a simple squashed-circle picture suggests [7][8]. Manufacturers therefore publish measured revolutions per kilometre for each size, typically a few percent above the geometric census figure. The census remains the correct basis for comparing sizes, since the deflection correction is similar across comparable fitments.\n\nLoad index and speed symbol complete the service description. The two or three digit load index maps to a maximum mass per tire, for example 91 for 615 kilograms, 94 for 670 kilograms and 100 for 800 kilograms. The final letter maps to a maximum speed capability under specified conditions, such as T for 190, H for 210, V for 240 and Y for 300 kilometres per hour [2][4]. United Nations regulation No. 30 governs approval marking for passenger-car tires, including these indices and the manufacture date code [4].\n\nConsumer information adds further layers. In the United States, the Uniform Tire Quality Grading system reports treadwear, traction and temperature grades, while federal guidance stresses pressure maintenance, load limits and age inspection [3]. In the European Union, the tire label regulation grades fuel efficiency, wet grip and external rolling noise, pushing purchase decisions beyond size alone [9]. Neither system changes the geometry, but both remind buyers that two tires of identical size can differ greatly in behaviour.\n\nEnvironmental research supplies a final background strand. Tire and road wear particles are generated in proportion to distance, load, driving style and compound, and reviews identify them as a significant source of microplastics entering waterways [10]. Size choice touches this too, since wider, softer, lower-profile fitments chosen for appearance can wear faster. The census cannot settle that trade-off, but it can state the geometric facts on which any honest trade-off depends.\nThe designation has ancestors in inch-based systems that still survive on light trucks and off-road vehicles. Flotation sizes state overall diameter and width directly in inches, while older numeric sizes assumed an aspect ratio near eighty percent without printing it. The metric system displaced them for passenger cars because it separates width, profile and rim into independent choices, allowing the fine gradations modern chassis tuning demands [5]. Understanding that history explains why the code contains a percentage at all: profile became a design variable worth naming.\n\nRim width is the silent partner in every size. Each designation is measured on a specified measuring rim, and approved rim widths form a range around it; mounting a 205 section tire on a rim that is too narrow pinches the beads and crowns the tread, while an excessively wide rim stretches the sidewalls and exposes the rim edge to kerb damage [2]. The census diameter assumes the measuring rim, and the discussion treats rim compatibility as a separate check that geometry alone cannot pass.\n\nContact patch mechanics connect size to grip in ways intuition often reverses. At a given load and pressure, patch area is roughly load divided by pressure, almost independent of tire width; a wider tire makes the patch wider and shorter rather than simply larger. Vehicle dynamics references develop this point carefully, because it governs how plus-sizing changes steering response, aquaplaning behaviour and wear patterns without magically creating grip from width alone [6][8]. The census supplies the dimensions; dynamics supplies their interpretation.\n\nRolling resistance links size to fuel and energy consumption. Taller, narrower tires generally roll more easily, which is why efficiency-focused models wear unfashionably narrow rubber, while wide low-profile fitments trade consumption for response and appearance. European labelling grades this property alongside wet grip and noise, making the trade visible at purchase [9]. Electric vehicles sharpen the trade, since range lost to wide tires is range the battery must repay.\n\nNoise and comfort follow sidewall height in the opposite direction. A tall sidewall flexes over sharp edges and isolates the cabin, while a short sidewall transmits impacts and can make wheels vulnerable to pothole damage. The census sidewall column therefore predicts ride character as well as geometry: the 185.5 millimetre wall of the sport-utility size and the 98.0 millimetre wall of the low-profile size describe different machines, even before tread pattern is considered [6].\n\nAgeing completes the background. Rubber hardens and cracks with time, heat and ultraviolet exposure, so manufacture date codes, week and year moulded into the sidewall, matter alongside size when buying old stock or inspecting a spare. Safety guidance recommends professional inspection as tires age, regardless of remaining tread [3][4]. A correct size in aged rubber is not a safe tire, another boundary between the arithmetic of the code and the condition of the object.\nAlignment and suspension geometry interact with size in ways owners feel through the steering wheel. A taller tire raises the centre of gravity slightly and lengthens effective gearing, while a wider tire can follow road ruts more insistently, a behaviour called tramlining. Chassis engineering references treat tire dimensions as inputs to steering torque, camber change and stability systems, which are calibrated for approved sizes [6][8]. Modern anti-lock braking and stability control compare wheel speeds continuously, so mismatched diameters across axles can confuse systems that assume equal rolling circumferences.\n\nThat last point deserves emphasis for all-wheel-drive vehicles. Manufacturers of such cars often require all four tires to match in size and wear state within tight tolerances, because a persistent diameter difference forces centre differentials or couplings to absorb constant speed differences. The census percentages show how easily a single replacement tire, new against three worn ones, creates a one to two percent mismatch. Rotating tires to equalise wear, and replacing in sets where required, follows directly from the geometry [3][7]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is an exact geometric census of the standard size designation, following a fixed protocol. The sample consists of twelve common passenger-car and sport-utility sizes, selected to span small hatchbacks, family cars, larger sedans and off-road-leaning vehicles: from 155/80R13 and 175/70R14 through 205/55R16 to 265/70R17. Selection criteria favoured sizes a reader is likely to meet on a sidewall or a price list, and included deliberate near-duplicates, such as 195/65R15 beside 205/55R16, to test whether different codes can describe almost the same wheel [1][2].\n\nThe procedure had four computational steps. First, sidewall height was computed as section width multiplied by aspect ratio divided by one hundred. Second, overall diameter was computed as rim diameter in inches multiplied by 25.4, plus twice the sidewall height. Third, circumference was computed as pi multiplied by diameter. Fourth, revolutions per kilometre were computed as one million divided by circumference in millimetres, with revolutions per mile obtained by the exact mile conversion for readers in inch-using countries.\n\nA swap analysis was then defined around the reference size 205/55R16. Five candidate replacements were examined: 205/60R16, 215/55R16, 225/45R17, 195/65R15 and 205/55R17. For each candidate the percentage change in diameter was computed, and speedometer error was derived from the principle that the instrument counts revolutions and assumes the reference circumference. True speed at an indicated 100 kilometres per hour equals 100 multiplied by the diameter ratio, and odometer error carries the same percentage with the opposite bookkeeping sign [3][8].\n\nInclusion and exclusion criteria were set before computing. Nominal dimensions from the designation were included; manufacturer-specific measured dimensions were excluded because they vary by model and would blur the code-level census. Load index and speed symbol values were included as reference tables from the standards literature, while inflation pressure recommendations were excluded as vehicle-specific [2][4]. Flotation sizes for off-road tires, written in inches such as 31x10.50R15, were excluded from the census but noted as a parallel system whose first number is already the overall diameter.\n\nValidation used two checks. Computed diameters were compared with published nominal values for the same designations in standards-aligned tables, expecting agreement within a millimetre after rounding [2][5]. The swap percentages were verified by recomputing them from circumference ratios instead of diameter ratios, confirming that pi cancels and the two routes agree exactly.\n\nRounding rules keep the census honest. Sidewall heights and diameters are reported to one decimal place in millimetres, circumferences to the nearest millimetre, revolutions to one decimal place and percentage changes to two decimals in the analysis, one decimal in the summary. The text states plainly that these are nominal unloaded figures; a loaded, worn or under-inflated tire rolls on a slightly smaller effective radius [7]. With those rules, any reader can reproduce every row from the sidewall code alone, which is the contribution claimed in the introduction.\nA reference-load table was compiled alongside the geometry, because size swaps are often judged on diameter while load capacity quietly changes. Load indices from 88 to 112 were mapped to kilograms per tire from the standards literature, and speed symbols from Q to Y to their kilometre-per-hour capabilities [2][4]. Those mappings let the discussion state, for example, that dropping from index 91 to 88 removes 55 kilograms of capacity per corner, in the same concrete units as the diameter changes.\n\nThe swap set was chosen to represent real offers rather than mathematical extremes. Each candidate is a size a fitter might plausibly propose for the reference car: a taller profile in the same width, a wider tire at the same profile, a correct plus-size, a winter downsizing and a rim-only increase. That selection keeps the error percentages in the range owners actually face, between a fraction of a percent and about four percent, instead of dramatising with absurd fitments nobody would mount.\n\nSatellite navigation was considered as a validation route and set aside for the census itself. Owners can compare indicated speed with a phone's satellite speed on a level road to detect a diameter error, and the discussion recommends that check. The census, however, derives error from first principles, since the instrument counts revolutions against an assumed circumference. Agreement between the two routes in everyday experience supports the derivation without turning the study into a road test [3][8].\n\nSensitivity to tread wear was computed as a bounding case. Removing six millimetres of tread depth, roughly the usable life from new to legal minimum in many jurisdictions, reduces diameter by twelve millimetres. Expressing that as a percentage of each census diameter shows the drift in speed indication over a tire's life and provides the comparison used in the discussion. Pressure sensitivity was treated qualitatively, because deflection depends on load and construction beyond the code's information [7].\n\nUnits were handled with explicit conversions throughout. Rim inches were converted at exactly 25.4 millimetres, miles at exactly 1.609344 kilometres, and loads reported in kilograms per tire with the understanding that axle capacity is twice the single-tire figure for a standard axle. Stating conversions matters in a mixed-unit code, since rounding the inch conversion is a classic source of small but systematic diameter errors.\nThe census was also expressed in revolutions per mile for readers whose instruments and handbooks use imperial distance. Multiplying revolutions per kilometre by 1.609344 gives the corresponding figure, so the reference size turns about 811 times per mile and the sport-utility size about 638 times. Publishing both units prevents a fresh conversion error from entering through the back door of a study whose subject is precisely the danger of mixed units [5].\n\nA documentation step completed the protocol. Every table row lists the designation exactly as moulded, including the R for radial construction, so readers can match rows to sidewalls character by character. Load and speed indices are reported separately from geometry, mirroring the sidewall layout where they follow the size. That separation in presentation reinforces the central message that a complete specification has three parts, and that checking only the first is checking only a third of it [1][2].\nA final protocol note concerns presentation order. Sizes are listed from smallest to largest diameter rather than alphabetically by designation, because the census argument is geometric: readers should see height, circumference and revolutions move together as the rows descend. The swap table, by contrast, is ordered by plausibility of the offer, from the common taller-profile substitute to the rim-only mistake. Ordering is a small editorial choice, yet it determines whether a table teaches a pattern or merely stores numbers."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census first confirms how much geometry hides in small code changes. The smallest size examined, 155/80R13, stands 578.2 millimetres tall with a tall 124.0 millimetre sidewall, and turns about 550.5 times per kilometre. The largest, 265/70R17, stands 802.8 millimetres tall and turns only about 396.5 times per kilometre. Between those extremes, the family-car reference 205/55R16 measures 631.9 millimetres in diameter, 1985 millimetres in circumference and 503.7 revolutions per kilometre. A size code that differs by a few digits can therefore describe wheels differing by more than twenty centimetres in height [1][2].\n\nNear-duplicates are the most instructive rows. A 195/65R15, narrower and on a smaller rim, measures 634.5 millimetres, within 0.4 percent of the reference. A 225/45R17, wider and on a larger rim, measures 634.3 millimetres, also within 0.4 percent. Three visibly different wheels thus present almost the same diameter to the car's gearing and instruments, which is exactly the principle behind factory option lists that offer 15, 16 and 17 inch wheels for one model [3]. The evidence shows that rim diameter alone says almost nothing about overall height.\n\nAspect ratio changes are where careless swaps go wrong. Raising the reference to 205/60R16, a change a buyer might accept because the width and rim match, increases sidewall height from 112.8 to 123.0 millimetres and diameter to 652.4 millimetres, up 3.24 percent. The speedometer then reads low: an indicated 100 kilometres per hour is a true 103.2, and the odometer under-records distance by the same fraction. Ground clearance rises by half the diameter gain, about 10 millimetres, while effective gearing lengthens by 3.24 percent, dulling acceleration slightly [8].\n\nWidening without adjusting the ratio has a subtler effect. A 215/55R16 keeps the familiar 55 profile, yet because the ratio applies to a wider section, its sidewall grows to 118.3 millimetres and diameter to 642.9 millimetres, up 1.74 percent. True speed at an indicated 100 becomes 101.7. The finding exposes the commonest misreading of the code: 55 is a percentage, so equal aspect ratios on different widths are different sidewall heights. Any width change must be paired with a ratio change to preserve diameter [1].\n\nThe rim-only swap is the largest error in the set. Fitting 205/55R17, keeping width and ratio while adding an inch of rim, raises diameter to 657.3 millimetres, up 4.02 percent, with true speed near 104.0 at an indicated 100. Clearance in the arch shrinks by about 13 millimetres at the top of the tire, and steering lock may bring the tread against bodywork. By contrast, correct plus-sizing to 225/45R17 holds the error to 0.38 percent. The census thus separates a legitimate styling upgrade from a geometric mistake using one computed percentage [2][3].\n\nLoad and speed indices impose independent constraints that geometry cannot see. A replacement in the correct size but with load index 88 instead of the specified 91 drops capacity from 615 to 560 kilograms per tire, a 55 kilogram loss at each corner. A speed symbol below the vehicle manufacturer's specification can breach approval conditions even if the driver never approaches that speed [4]. Consumer guidance in both the United States and Europe therefore treats size, load and speed as a single service description to be matched or exceeded, never traded against one another [3][9].\n\nWear and pressure move the real wheel away from the nominal census in known directions. Losing 6 millimetres of tread depth over a tire's life reduces diameter by 12 millimetres, about 1.9 percent on the reference size, so an old tire turns faster and the speedometer reads progressively higher. Under-inflation increases deflection and rolling resistance, heating the sidewall, which is why pressure checks feature so heavily in safety guidance [3][7]. These effects are the same order of magnitude as a one-step size swap, a humbling comparison for anyone who treats the code as the whole story.\n\nLimitations bound the results. Nominal dimensions assume the measuring rim width; mounting on a wider or narrower rim changes section width and slightly alters diameter. Manufacturers' actual dimensions vary within standard tolerances, and measured revolutions per kilometre exceed the geometric figure because of load deflection [2][7]. The census compares codes, not individual products, and it cannot certify clearance, handling or legality for a specific vehicle. Those checks belong to the vehicle handbook and a competent fitter.\n\nThe discussion returns to the sidewall. Eight characters encode width, a percentage, construction and rim diameter in mixed units, and from them the whole geometry follows by one formula. Drivers who compute diameter before accepting a substitute, and who match load index and speed symbol as strictly as size, convert a mysterious label into a decision they can defend. That is the practical yield of the census.\nThe load table converts an abstract index into household terms. Index 91 carries 615 kilograms, so a pair supports 1230 kilograms of axle load; index 94 carries 670, index 98 carries 750, index 100 carries 800 and index 112 carries 1120 kilograms per tire. Sport-utility sizes in the census typically carry indices above 100, matching their taller, wider construction. A substitute that matches diameter but drops two load indices has silently removed about one hundred kilograms of axle capacity, which matters when the car is loaded for a holiday [2][4].\n\nSpeed symbols show a similar hidden ladder. Q denotes 160, R 170, S 180, T 190, H 210, V 240, W 270 and Y 300 kilometres per hour, capabilities assessed under controlled conditions rather than invitations. Winter tires often carry lower symbols than summer fitments, and some jurisdictions require a reminder sticker when the fitted symbol is below the car's maximum speed. The census point is narrower: the letter is part of the service description, and matching size while downgrading the letter is not matching the specification [4].\n\nThe winter downsizing case validates the near-duplicate finding in practice. Moving from 205/55R16 to 195/65R15 changes diameter by only 0.41 percent, preserves speed indication within half a kilometre per hour at motorway speed, gains sidewall height from 112.8 to 126.8 millimetres for ride comfort, and narrows the tread by ten millimetres for snow. Every element of that package is visible in the census columns, which is why manufacturers approve such pairings in handbooks [2][3].\n\nEfficiency and wear consequences follow the same columns. The narrow, tall sizes at the top of the census table generally present lower rolling resistance, while the wide, low sizes at the bottom prioritise response; European labels grade the difference for buyers [9]. Wear particles scale with distance and driving style, and reviews of tire wear emissions note that heavier vehicles and softer compounds shed more material [10]. Size choice is therefore also an environmental choice, made with the same numbers that set the speedometer.\n\nThe satellite check gives owners a field verification. On a level road at a steady indicated 100 kilometres per hour, satellite speed should read near 100 with correct fitment, near 103 with the 205/60R16 swap and near 104 with the rim-only swap, allowing for instrument tolerance that usually makes speedometers read slightly high by design. A discrepancy beyond a few percent after a tire change is evidence worth taking back to the fitter, census table in hand [3].\n\nCommon myths fail against the table. A larger rim does not necessarily raise the car, as the plus-size row proves. A wider tire does not necessarily grip more in the wet, and may aquaplane earlier by riding on a wider water wedge. A lower profile number does not mean a lower car, since the ratio acts on width. Each myth treats one element of the code as the whole specification; the census replaces that habit with the computed diameter and the matched indices [6][8].\n\nCost patterns also become legible. Low-profile sizes on large rims concentrate demand in performance compounds and suffer more pothole damage, so their price per millimetre of sidewall is high; tall, narrow sizes are cheaper to buy and to run. Owners choosing wheel options at purchase are really choosing a decade of replacement prices, and the census dimensions predict that future better than the showroom appearance does.\nBraking and stability systems add a dynamic consequence to diameter error. Wheel-speed sensors count revolutions exactly as the speedometer does, so a four percent diameter increase shifts every wheel-speed threshold the control units expect. Within approved sizes the calibration absorbs such differences, but an unapproved swap stacks its error on top of wear and pressure effects. The census cannot certify any particular vehicle's tolerance; it can state the size of the perturbation the owner is introducing [7][8].\n\nFuel and range effects are smaller but measurable. Taller gearing from a larger diameter reduces engine speed at cruise while increasing load per revolution, with net consumption effects that depend on the vehicle. Wider, softer fitments raise rolling resistance, which European labels grade so buyers can compare [9]. Electric vehicles, whose range estimates assume the fitted size, may show optimistic predictions after a change to wider rubber. None of these effects rivals the speedometer error, yet all of them trace back to the same three numbers on the sidewall."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to decode the tire size code and census the sidewall height, overall diameter, circumference and revolutions per kilometre implied by common designations. The method applied the standard formula to twelve sizes and to five swaps around a 205/55R16 reference. Results show the reference tire standing about 631.9 millimetres tall and turning about 503.7 times per kilometre. A 205/60R16 swap raises diameter by 3.24 percent, making true speed about 103.2 at an indicated 100, while plus-sizing to 225/45R17 preserves diameter within 0.38 percent.\n\nThe wider lesson is that the code is exact arithmetic in mixed units: millimetres of width, a percentage for sidewall height and inches of rim. Equal aspect ratios on different widths give different sidewalls, and rim diameter alone does not set overall height. Load index and speed symbol constrain replacements independently of geometry, and wear or under-inflation can shift the rolling wheel as much as a small size change. Therefore a replacement should be judged by computed diameter, load capacity and speed capability together.\n\nRead that way, the sidewall stops being a part number and becomes a specification the owner can verify. One formula, applied before purchase, prevents speedometer error, clearance problems and unlawful downgrades, and explains why factory wheel options can look different while rolling the same.\nFor the owner at the fitter's counter, the census compresses into four checks. Compute the candidate diameter and keep it within about one percent of the original unless the handbook approves otherwise. Match or exceed the load index and speed symbol. Confirm the rim width suits the section width and that clearance remains at full steering lock and suspension travel. Finally, verify indicated speed against satellite speed after fitting, and record the size actually mounted for the next purchase.\n\nFor the curious reader, the sidewall offers the same pleasure as other ratio codes: eight characters, three unit systems and one formula generate height, circumference, gearing, clearance and instrument error. The tire size code, decoded, turns a moulded string into a specification its owner can audit. That audit, performed before money changes hands, is the practical yield of the census.\nThree numbers, like the sunscreen denominator and the wire gauge ratio, carry the practical argument. The aspect ratio is a percentage, so width changes demand ratio changes. Overall diameter, not rim diameter, sets gearing and instrument truth. Load index and speed symbol are independent requirements that geometry cannot waive. An owner who holds those three facts can evaluate any proposed substitute in a minute, with the census table as the reference.\n\nFuture work could extend the census to light-truck and flotation designations, to measured revolutions per kilometre across manufacturers, and to the interaction between size, pressure and wear over a full tire life. The pattern would remain the one used here: state the defining rule, compute the complete range, quantify the swaps owners actually face, and mark the boundary where arithmetic ends and professional judgement begins.\nThe habit to carry away mirrors the checks above. Read the whole sidewall, compute the diameter, match the indices, and verify the instruments after fitting. That minute of arithmetic protects gearing, clearance, legality and resale honesty at once. A tire is the only part of the car that touches the road, and its code is the owner's contract with that contact patch; decoding it is the cheapest safety equipment available, requiring no tools beyond the formula and the census table."
+    }
+  ],
+  "slug": "tire-size-code-sidewall-height-diameter-circumference-census",
+  "tables": [
+    {
+      "caption": "Geometric census of twelve common passenger-car tire sizes (nominal unloaded dimensions)",
+      "rows": [
+        [
+          "Size",
+          "Sidewall height (mm)",
+          "Overall diameter (mm)",
+          "Circumference (mm)",
+          "Revolutions per km"
+        ],
+        [
+          "155/80R13",
+          "124.0",
+          "578.2",
+          "1816",
+          "550.5"
+        ],
+        [
+          "175/70R14",
+          "122.5",
+          "600.6",
+          "1887",
+          "530.0"
+        ],
+        [
+          "185/65R15",
+          "120.3",
+          "621.5",
+          "1952",
+          "512.2"
+        ],
+        [
+          "195/65R15",
+          "126.8",
+          "634.5",
+          "1993",
+          "501.7"
+        ],
+        [
+          "205/55R16",
+          "112.8",
+          "631.9",
+          "1985",
+          "503.7"
+        ],
+        [
+          "205/60R16",
+          "123.0",
+          "652.4",
+          "2050",
+          "487.9"
+        ],
+        [
+          "215/60R16",
+          "129.0",
+          "664.4",
+          "2087",
+          "479.1"
+        ],
+        [
+          "225/45R17",
+          "101.3",
+          "634.3",
+          "1993",
+          "501.8"
+        ],
+        [
+          "225/65R17",
+          "146.3",
+          "724.3",
+          "2275",
+          "439.5"
+        ],
+        [
+          "235/55R18",
+          "129.3",
+          "715.7",
+          "2248",
+          "444.8"
+        ],
+        [
+          "245/40R18",
+          "98.0",
+          "653.2",
+          "2052",
+          "487.3"
+        ],
+        [
+          "265/70R17",
+          "185.5",
+          "802.8",
+          "2522",
+          "396.5"
+        ]
+      ],
+      "source": "Author census from the standard size designation formula"
+    },
+    {
+      "caption": "Swap analysis around the reference size 205/55R16 (diameter 631.9 mm)",
+      "rows": [
+        [
+          "Candidate size",
+          "Diameter (mm)",
+          "Diameter change (%)",
+          "True speed at indicated 100 km/h"
+        ],
+        [
+          "205/60R16",
+          "652.4",
+          "+3.24",
+          "103.2"
+        ],
+        [
+          "215/55R16",
+          "642.9",
+          "+1.74",
+          "101.7"
+        ],
+        [
+          "225/45R17",
+          "634.3",
+          "+0.38",
+          "100.4"
+        ],
+        [
+          "195/65R15",
+          "634.5",
+          "+0.41",
+          "100.4"
+        ],
+        [
+          "205/55R17",
+          "657.3",
+          "+4.02",
+          "104.0"
+        ]
+      ],
+      "source": "Author computation; true speed assumes the speedometer counts revolutions calibrated to the reference size"
+    }
+  ],
+  "title": "Decoding the Tire Size Code: Sidewall Height, Diameter and Circumference Census"
+}
