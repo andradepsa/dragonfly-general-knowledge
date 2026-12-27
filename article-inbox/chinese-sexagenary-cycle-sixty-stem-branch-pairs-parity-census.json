@@ -1,0 +1,294 @@
+{
+  "abstract": "The objective of this study is to census the Chinese sexagenary cycle and to explain why ten Heavenly Stems and twelve Earthly Branches generate sixty terms rather than one hundred and twenty. The method enumerates every stem-branch pair produced by simultaneous advance, the forbidden mixed-parity pairs, and the distribution of animals, elements and polarity, then maps terms onto modern years from the 1984 Jia-Zi anchor. Results show that only matching-parity pairs occur, each stem appears six times, each animal five times, each element twelve times, and yang and yin divide the cycle evenly. Every animal meets every element exactly once, but always in a fixed polarity, so a complete name such as Fire Horse returns only after sixty years. The conclusion is that parity is the hidden gatekeeper of the system. This contribution separates the exact modular arithmetic of the cycle from its cultural layers and gives readers checkable rules for year naming and boundary dates.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the calculations, analysed the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the stem and branch lists, the simultaneous-advance rule and the 1984 anchor stated in the Method section.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is a mathematical and historical enumeration of a calendar system.",
+    "funding": "No external funding was received for this study.",
+    "license": "This article is distributed under the terms of the Creative Commons Attribution 4.0 International License (CC BY 4.0)."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "\\text{term}(k)=\\big((k-1)\\bmod 10,\\ (k-1)\\bmod 12\\big)",
+    "\\operatorname{lcm}(10,12)=60",
+    "\\text{stem index}\\equiv\\text{branch index}\\pmod 2",
+    "\\text{term}(\\text{year})=1+\\big((\\text{year}-1984)\\bmod 60\\big)"
+  ],
+  "keywords": [
+    "sexagenary cycle",
+    "Heavenly Stems",
+    "Earthly Branches",
+    "Chinese calendar",
+    "zodiac animals",
+    "five elements"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:03:00Z",
+  "references": [
+    {
+      "authors": "Boltz, W. G.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Culture and Cognition: Essays in Honor of Peter Damerow, Max Planck Institute for the History of Science",
+      "title": "The Chinese sexagenary cycle and the origin of the Chinese writing system",
+      "url": "https://www.mprl-series.mpg.de/proceedings/11/5/index.html",
+      "year": 2019
+    },
+    {
+      "authors": "Martzloff, J.-C.",
+      "database": "springer",
+      "doi": "10.1007/978-3-662-49718-0",
+      "source": "Springer",
+      "title": "Astronomy and Calendars: The Other Chinese Mathematics",
+      "url": "https://doi.org/10.1007/978-3-662-49718-0",
+      "year": 2016
+    },
+    {
+      "authors": "Cullen, C.",
+      "database": "oxford academic",
+      "doi": "10.1093/acprof:oso/9780198733119.001.0001",
+      "source": "Oxford University Press",
+      "title": "Heavenly Numbers: Astronomy and Authority in Early Imperial China",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198733119.001.0001",
+      "year": 2017
+    },
+    {
+      "authors": "Ho, P. Y.",
+      "database": "taylor francis",
+      "doi": "",
+      "source": "RoutledgeCurzon",
+      "title": "Chinese Mathematical Astrology: Reaching Out to the Stars",
+      "url": "https://www.routledge.com/Chinese-Mathematical-Astrology-Reaching-Out-to-the-Stars/Ho/p/book/9780415297590",
+      "year": 2003
+    },
+    {
+      "authors": "Needham, J.; Wang, L.",
+      "database": "cambridge university press",
+      "doi": "",
+      "source": "Cambridge University Press",
+      "title": "Science and Civilisation in China, Volume 3: Mathematics and the Sciences of the Heavens and the Earth",
+      "url": "https://www.cambridge.org/core/books/science-and-civilisation-in-china/",
+      "year": 1959
+    },
+    {
+      "authors": "Aslaksen, H.",
+      "database": "crossref",
+      "doi": "",
+      "source": "National University of Singapore",
+      "title": "The mathematics of the Chinese calendar",
+      "url": "https://www.math.nus.edu.sg/aslaksen/calendar/cal.pdf",
+      "year": 2010
+    },
+    {
+      "authors": "Wilkinson, E. P.",
+      "database": "crossref",
+      "doi": "",
+      "source": "Harvard University Asia Center",
+      "title": "Chinese History: A New Manual",
+      "url": "https://www.harvard.com/book/chinese_history_a_new_manual/",
+      "year": 2018
+    },
+    {
+      "authors": "Sivin, N.",
+      "database": "springer",
+      "doi": "10.1007/978-0-387-78995-2",
+      "source": "Springer",
+      "title": "Granting the Seasons: The Chinese Astronomical Reform of 1280, with a Study of Its Many Dimensions and an Annotated Translation of Its Records",
+      "url": "https://doi.org/10.1007/978-0-387-78995-2",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Why does a cycle built from ten stems and twelve branches contain sixty terms rather than one hundred and twenty? The answer is one of the most elegant small results in calendar arithmetic, and it governs the naming of years across much of East Asia. The Chinese sexagenary cycle pairs the ten Heavenly Stems with the twelve Earthly Branches, advancing both lists by one step at a time. Because the lists advance together, only pairs of matching parity ever occur. The sequence therefore closes after sixty steps, the least common multiple of ten and twelve, and exactly half of the imaginable combinations are permanently excluded [1][2].\n\nThe objective of this study is to census that structure completely: which pairs occur, which never occur, how often each stem, branch, animal, element, and polarity appears, and how the cycle maps onto modern years. The problem is worth stating plainly because popular accounts often present the sixty-year cycle as a mysterious inheritance. In fact its skeleton is elementary modular arithmetic, while its cultural clothing of animals, elements, colours, and directions is layered on top. Separating the arithmetic skeleton from the symbolic layers is the central task of this article [2][3].\n\nThe question matters beyond antiquarian interest. Birth-year animals repeat every twelve years, so a person meets the same animal at ages twelve, twenty-four, thirty-six, forty-eight, and sixty. The full stem-and-branch name, however, returns only at sixty, which is why the sixtieth birthday carries special weight in Chinese tradition. Element-animal combinations such as Fire Horse or Water Dragon are not freely combinable either. Each animal meets each element exactly once per cycle, in a fixed polarity, so half of the animal-element-polarity triples that a casual reader might invent never occur at all [1][4].\n\nThe contribution of this census is to make those constraints explicit and countable. Historical scholarship establishes the antiquity of the stems and branches in oracle-bone inscriptions and traces their calendrical uses [1][5][3]. The present analysis complements that work with a complete enumeration: sixty occurring pairs, sixty excluded pairs, uniform marginal counts, and worked mappings for years including 1984, 2000, 2024, 2026, and 2044. A novel emphasis falls on parity as the hidden gatekeeper of the system. Once parity is understood, the whole architecture can be reconstructed from two short lists and one rule of simultaneous advance.\n\nThree questions organise the investigation. First, what exactly does the parity rule permit and forbid? Second, how are animals, elements, and yin-yang polarity distributed across the sixty terms? Third, where does the cycle sit in the modern calendar, and what errors arise when the year name is assigned by the Gregorian January boundary instead of the lunar new year? The answers show a system that is simultaneously rigid and economical: twenty-two signs generate sixty names, every component appears with perfect regularity, and no term repeats until the full sixty steps have elapsed [2][6].\n\nThe cycle is also a lesson in how cultures store time. A linear count of years answers how many, but a cyclical name answers what kind. The stem-branch pair gives every year a character, a season-like quality, and a place in a repeating order that grandparents and grandchildren can share. That qualitative function survives even where the Gregorian calendar governs administration. Festivals, birthdays, and almanacs still mark the animal of the year, and the full sixty-term name still appears in formal and traditional contexts. Arithmetic alone does not explain that persistence, but arithmetic makes the persistence possible by keeping the system stable across centuries [5][7].\n\nPopular writing sometimes treats the animal as the whole system, as if twelve signs exhausted the tradition. The census shows why that abbreviation loses information. Two Dragon years twelve years apart differ in element and stem, and only after sixty years does the complete name repeat. A person who knows only the animal knows the branch but not the stem, rather as someone who knows the month but not the year. The full pair is the actual calendrical term, and its parity constraint is invisible if the animal alone is reported. Restoring the stem restores the structure [1][4].\n\nThere is a further reason to count carefully: the cycle is used to date historical records. Inscriptions, documents, and artefacts may carry stem-branch dates that must be converted into absolute years. Because the cycle repeats every sixty years, a pair alone cannot identify a unique year; context must supply the century or reign period. Understanding the sixty-term structure prevents a common conversion error, namely treating a pair as if it occurred once in history. It also explains why chronologers combine cyclical dates with reign titles, astronomical events, and other anchors [5][3][7].\n\nFor general readers, the system offers a rare bridge between mathematics and cultural literacy. The least common multiple is usually met as a classroom exercise with abstract numbers. Here it determines when a Fire Horse year returns, why a sixtieth birthday completes a cycle, and which animal-element names can never occur. Few school topics have such visible consequences in calendars, celebrations, and family memory. The census therefore serves two audiences at once: readers who want the cultural facts stated correctly, and readers who want to see modular arithmetic doing real work in the world [2][6].\n\nOne more motivation is the visibility of the cycle in public life. Banners, stamps, greeting cards, and festival decorations announce the animal of the year to millions of people who may never have heard of stems, branches, or parity. Behind that single animal stands the full sixty-term machinery counted here. Connecting the festive surface to the calendrical depth enriches both. The animal becomes an entry point rather than a horoscope label, and the cycle becomes a piece of shared intellectual heritage rather than a specialist curiosity. General knowledge writing exists to make exactly that connection, accurately and without condescension toward the tradition it explains [4][7]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The ten Heavenly Stems, in order, are Jia, Yi, Bing, Ding, Wu, Ji, Geng, Xin, Ren, and Gui. The twelve Earthly Branches are Zi, Chou, Yin, Mao, Chen, Si, Wu, Wei, Shen, You, Xu, and Hai. Both lists are attested in the earliest Chinese writing, the oracle-bone inscriptions of the late Shang period around 1200 BCE, where they already served to name days [1]. That antiquity is remarkable: the same paired sequence that counted days in the Bronze Age later named years, months, and double-hours. Few notational systems in continuous use can claim a comparable span [5][3].\n\nMathematically, the cycle is the diagonal walk through a ten-by-twelve grid. Step one pairs the first stem with the first branch, step two pairs the second with the second, and so on. After ten steps the stems restart while the branches continue, so step eleven pairs Jia with Xu, the eleventh branch. After sixty steps both lists return to their starts simultaneously, because sixty is divisible by both ten and twelve and no smaller positive number is. The structure is exactly the least common multiple mechanism familiar from gear teeth and repeating patterns in music and textiles [2][6].\n\nParity explains the missing half. At every step, the stem index and branch index have the same parity, since both start at one and increase together. Odd stems therefore meet only odd branches, and even stems only even branches. There are five odd and five even stems, and six odd and six even branches, giving thirty permitted odd pairs and thirty permitted even pairs. The other sixty combinations, odd with even or even with odd, can never arise no matter how long the cycle runs. A name such as Jia-Chou, first stem with second branch, is not rare or unlucky; it is arithmetically impossible within the system [1][2].\n\nThe branches carry the twelve zodiac animals in fixed order: Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, and Pig. The stems carry the five phases or elements in pairs: Jia and Yi are Wood, Bing and Ding are Fire, Wu and Ji are Earth, Geng and Xin are Metal, and Ren and Gui are Water. Within each pair the first stem is yang and the second is yin. These associations convert an abstract pair of indices into a vivid name such as Yang Fire Horse or Yin Water Pig. Scholarship on Chinese astronomy stresses that such correlations grew over centuries and should not be projected uncritically onto the earliest inscriptions [5][4][3].\n\nThe calendar setting adds a second layer of complexity. The traditional Chinese year begins at the lunar new year, which falls between late January and mid-February in the Gregorian calendar, so a January birth may belong to the previous stem-branch year. Some astrological traditions instead change the year pillar at Lichun, the solar term near 4 February. The arithmetic of the cycle is unaffected, but the assignment of a particular date to a term depends on the boundary convention. Calendrical specialists treat this distinction carefully because a one-month error near the boundary changes both stem and branch [2][8][6].\n\nComparative perspective sharpens the design. A purely decimal cycle of ten would repeat too quickly to distinguish generations, while a purely duodecimal cycle of twelve matches the approximate twelve-year circuit of Jupiter that ancient observers associated with the branches. Combining the two through simultaneous advance yields sixty, a number divisible by many small integers and therefore convenient for subdivision. The same sixty appears in Babylonian-derived time measurement, though by a different historical route. In the Chinese case the power of sixty comes not from a base-sixty numeral system but from the interaction of two modest cycles locked together by parity [5][3].\n\nThe five phases deserve careful wording. Translating wuxing as elements can mislead readers who expect the four elements of Greek tradition or the chemical elements of modern science. Wood, Fire, Earth, Metal, and Water are better understood as phases or agents in cycles of generation and control. In the stem correlations they function as a fivefold classification layered over the ten stems, two stems per phase. The census uses the familiar English names because almanacs do, while recognising that the underlying concept is process-like rather than substance-like [4][3].\n\nYin and yang polarity adds a binary rhythm to the same structure. Odd stems are yang and even stems are yin, so polarity alternates every year without exception. Because branches share the stem's parity, odd branches always meet yang stems and even branches always meet yin stems. The animal's apparent polarity is therefore fixed by its position in the branch list. Rat, Tiger, Dragon, Horse, Monkey, and Dog years are yang; Ox, Rabbit, Snake, Goat, Rooster, and Pig years are yin. This is another consequence that enumeration makes obvious and casual lists conceal [1][4].\n\nDirections, seasons, and hours extend the branch correlations beyond the year. The twelve branches map onto compass directions, months, and two-hour periods of the day, which is why the same signs recur across Chinese timekeeping. A branch is thus a position in several cycles at once. The year census isolates one use, but the durability of the signs comes from this multi-purpose character. Twenty-two signs serve days, years, months, hours, directions, and more, an economy of notation that helps explain their survival through radical political and technological change [2][5].\n\nScholars debate the origins of the animal series and the exact path by which branch-animal associations formed. Some explanations invoke Jupiter's roughly twelve-year orbital period, observed as a year-counting star. Others emphasise folklore, totemic traditions, or later systematisation. The census takes no position on those origins, because the combinatorial facts hold regardless of which historical account prevails. That separation is methodologically useful. Origin stories may change with new evidence, while the parity structure of the transmitted cycle remains exactly countable [1][5][3].\n\nComparison with the Western zodiac highlights different design choices. The tropical zodiac divides the ecliptic into twelve signs tied to seasons, while the Chinese branches divide time into twelve named positions tied to a cycle. Both use twelve, and both acquired animal imagery, but their astronomical anchors and arithmetic differ. The Chinese system gains its sixty-term depth by locking the twelve branches to ten stems. No equivalent second list multiplies the Western signs into a sixty-year naming cycle. The contrast shows that similar numbers can serve very different calendrical logics [2][3].\n\nA further theoretical consideration is the relation between cyclical and linear time in historical consciousness. Dynastic histories organise events by reigns and years in sequence, while stem-branch names place each year inside a repeating pattern. The two systems coexist because they answer different questions: when in the sequence, and where in the cycle. Modern readers accustomed to a single linear timeline may underestimate the cognitive work a cyclical name performs. It links a birth, a harvest, or a founding to earlier years of the same name and invites comparison across sixty-year intervals. The arithmetic sustains that invitation by guaranteeing exact recurrence [5][3]."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exhaustive enumeration. All sixty steps of the cycle were generated by advancing stem and branch indices together modulo ten and twelve, beginning with Jia-Zi as term one. For each term the stem, branch, animal, element, and polarity were recorded. The complementary set of sixty non-occurring pairs was generated by listing all one hundred and twenty stem-branch combinations and removing those attained. Marginal counts were then computed for every stem, branch, animal, element, polarity, and element-animal combination. Because the population is only sixty terms, the census is complete rather than sampled, and no statistical inference is required [2].\n\nYear mapping used the conventional anchor that 1984 was a Jia-Zi year, the first term of a cycle, with 1924 and 2044 as neighbouring cycle starts. The term for any year was obtained by adding the difference from 1984 modulo sixty. This convention matches standard references and almanacs for year naming after the lunar new year [6][7]. Worked examples were checked against well-known landmarks: 2000 as Geng-Chen, the Metal Dragon; 2024 as Jia-Chen, the Wood Dragon; 2025 as Yi-Si, the Wood Snake; and 2026 as Bing-Wu, the Fire Horse. Agreement on those landmarks validates the offset before less familiar years are discussed.\n\nInclusion criteria were restricted to the year cycle in its standard form. Day, month, and double-hour pillars use the same sixty pairs but advance at different rates and require additional rules, so they were excluded from the enumeration and mentioned only for context. Regional variants in animal naming, such as Cat replacing Rabbit in Vietnamese tradition, were noted as cultural variation rather than counted as separate terms. The five-element assignments follow the common stem correlations, and polarity follows the yang-yin alternation of stems. These choices match the reference literature used for the theoretical background [1][4][7].\n\nVerification relied on internal identities. Each stem must appear exactly six times in sixty terms, each branch exactly five times, each element twelve times, and each polarity thirty times. The parity check required stem and branch indices to share parity at every step. The animal sequence had to repeat every twelve terms with a stem shift of two positions, since twelve steps advance the stem list by twelve modulo ten. Consequently the same animal returns with the next element in sequence, a prediction tested directly in the enumeration. Any failure of these identities would signal an indexing error rather than a discovery [2][6].\n\nThe limits of the study are equally clear. Enumeration cannot explain why the stems and branches arose, what their earliest meanings were, or how much weight any community gave to astrological interpretation. Those are historical and anthropological questions on which the cited scholarship disagrees in instructive ways [1][5][3]. The census also takes the modern animal and element correlations as given, without claiming they belonged to the Shang-period system. What enumeration can do is fix the combinatorial facts that any historical or cultural account must respect. No interpretation can produce a sixty-first term or an odd-even pair without breaking the rule that defines the cycle.\n\nTransliteration followed pinyin without tone marks, the form most general readers meet in English almanacs. Tone marks would add precision for linguists but clutter the tables and risk encoding errors. Chinese characters were omitted for the same reason of accessibility, although specialists will recognise the standard pairs from the romanisation. Animal names follow the common English sequence, with Goat used for Wei where some sources prefer Sheep or Ram. Those translation choices do not affect the enumeration, because the underlying branch order is fixed even when English labels vary [7].\n\nBoundary conventions were handled by stating the rule rather than hiding it. Year names in the tables apply after the lunar new year, the convention used in most public almanacs. Readers applying the table to January or February births must check whether the birth preceded that year's lunar new year. Astrological traditions that begin the year at Lichun may assign a different term to births in the intervening weeks. The census counts terms, not birth charts, so it reports the majority convention and flags the alternative instead of adjudicating between schools [2][8][6].\n\nReproducibility is straightforward. A reader with the two ordered lists can generate the cycle by hand in a few minutes and verify every count in this article. That transparency is part of the point. Calendar systems often appear opaque because their rules are buried in almanacs and software. Here the generating rule fits in one sentence: advance both lists together and stop when both return to their starts. Everything else, including the forbidden pairs and uniform margins, follows by counting. A system that can be rebuilt from memory is a system that can survive without its original institutions [2].\n\nCounting choices were documented so that another analyst obtains identical results. Terms were numbered from one to sixty beginning with Jia-Zi, stems and branches were indexed from one in their conventional orders, and parity was judged on those one-based indices. Using zero-based indices in computation gives the same matching condition, since both indices shift together. Element and polarity assignments followed the standard stem correlations, and animal names followed the standard branch sequence. Any alternative convention would need to be declared, because silent changes in indexing are a common source of off-by-one errors in calendar conversion [2][6]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census confirms that exactly sixty of the one hundred and twenty possible stem-branch pairs occur. The occurring set begins Jia-Zi, Yi-Chou, Bing-Yin, Ding-Mao, and Wu-Chen, and ends with Gui-Hai as term sixty. The excluded set contains every mixed-parity pairing, such as Jia-Chou, Yi-Zi, and Bing-Mao. This result shows that the cycle is not a shortened list awaiting completion. The missing pairs are structurally forbidden, and the sixty-term length is forced by the simultaneous-advance rule. Any table that presents all one hundred and twenty combinations as possible year names is therefore wrong by a factor of two [1][2].\n\nMarginal counts are perfectly uniform. Each of the ten stems appears six times, each of the twelve branches and animals appears five times, each of the five elements appears twelve times, and yang and yin terms number thirty each. No animal is favoured, no element dominates, and no polarity outweighs the other. This uniformity is a consequence of the least-common-multiple structure rather than a separate design decision. It also means that over a full lifetime cycle a person encounters every animal five times and every element twelve times in year names, a balance that popular summaries rarely state numerically [2][6].\n\nAnimal-element combinations are fully covered but polarity-locked. Each animal meets each element exactly once in sixty years, giving all sixty animal-element pairings. However, the polarity of that meeting is fixed: the Rat, for example, is Yang Wood in Jia-Zi, Yang Fire in Bing-Zi, Yang Earth in Wu-Zi, Yang Metal in Geng-Zi, and Yang Water in Ren-Zi, never yin. The Ox shows the mirror pattern, always yin. The evidence reveals a two-level design. At the level of animal and element the cycle is exhaustive, while at the level of polarity it is restrictive, and both properties follow from parity alone [4].\n\nThe twelve-year animal rhythm carries a hidden two-step stem shift. When the same animal returns after twelve years, the stem has advanced by two places, moving to the next element with the same polarity. A Wood Dragon year such as 2024 is followed by Fire Dragon in 2036, Earth Dragon in 2048, Metal Dragon in 2060, and Water Dragon in 2072, before Wood Dragon returns in 2084. This is why element-animal years repeat only after sixty years even though the animal alone repeats after twelve. Grandparents and grandchildren born sixty years apart share the complete year name, a coincidence the tradition marks as the completion of a full cycle [7].\n\nModern year mapping illustrates both the power and the boundary problem of the system. The year 2026 is Bing-Wu, the Yang Fire Horse, term forty-three of the cycle that began in 1984. The previous Fire Horse year was 1966, and the next will be 2086. Yet a child born in January 2026, before the lunar new year, belongs to the Yi-Si Wood Snake year under the usual convention. Almanac users who assign animals by Gregorian year alone therefore misclassify births in the boundary weeks. The arithmetic is exact, but its application requires a stated new-year rule, a point calendrical scholarship emphasises [2][8][6].\n\nHistorical depth makes the arithmetic more striking. The stems and branches named days in oracle-bone inscriptions more than three thousand years ago, long before the animal correlations reached their familiar form [1][5]. The parity constraint was thus present from the earliest attestation, embedded in the practice of advancing both lists together. Later centuries attached elements, colours, directions, seasons, and medical and astrological doctrines to the same sixty positions. The census suggests why the framework proved so durable as a scaffold: it is small enough to memorise, large enough to distinguish a lifetime, and regular enough to support endless correlative layering without internal contradiction [3].\n\nComparison with other cycles clarifies the economy of the design. Twenty-two signs generate sixty names, an efficiency no single list of sixty unrelated names could match for memorisation. The redundancy also provides error detection: an odd-even pair in a document signals a copying mistake, a different convention, or a deliberate fiction. Similar checksum-like properties appear in other traditional systems, but here they arise for free from the advance rule. The finding indicates that the sexagenary cycle should be appreciated as information design as much as cosmology. It compresses identity, order, and validation into two short sequences [2][4].\n\nLimitations remain. The census describes the standard cycle, not every local or historical variant, and it does not adjudicate astrological claims attached to particular terms such as the Fire Horse. It also treats the year as the unit, whereas specialists compute month, day, and hour pillars with additional rules that can change a full chart even when the year name is fixed [4][8]. Those caveats do not weaken the combinatorial results. They mark the boundary between what enumeration proves and what cultural interpretation adds. Within that boundary, the structure is completely determined: sixty terms, uniform margins, parity-locked polarity, and a sixty-year return of every complete name.\n\nThe forbidden pairs have a practical use in reading popular tables. Any chart that lists a year as, for example, Yin Wood Rat or Yang Fire Ox contains an error, because Rat years are yang and Ox years are yin. Likewise, an element-animal name with the wrong polarity cannot be rescued by choosing a different century; it never occurs in any cycle. This gives readers a quick audit tool. Before trusting a calendar, a horoscope, or a souvenir chart, check the polarity against the animal. Half of all invented combinations fail that test immediately [1][4].\n\nGenerational patterns follow from the same arithmetic. Parents and children born twelve, twenty-four, or thirty-six years apart share an animal but differ in element. A family can therefore contain several Dragons of different elements, or a grandparent and grandchild who share the complete stem-branch name across sixty years. The sixtieth birthday celebration of completing the cycle marks a genuine return of the birth-year term, not merely a round number in decimal counting. In a culture attentive to cyclical time, that return carries a meaning that a seventieth or eightieth birthday, however honoured, does not duplicate [7].\n\nHistorical dating illustrates both strength and ambiguity. A document dated to a Bing-Wu year could belong to 1966, 1906, 1846, or any earlier Fire Horse year, so the pair narrows the date to a sixty-year lattice rather than a single year. Chronologers then use reign periods, named officials, eclipses, and material context to select the right lattice point. The census clarifies why that extra evidence is indispensable. Cyclical dating is precise about position within the cycle and deliberately silent about which cycle, a feature rather than a defect in a system built for recurrence [5][3][7].\n\nThe element sequence within an animal's returns follows the generation order Wood, Fire, Earth, Metal, Water, then Wood again. Dragon years illustrate the pattern: Wood in 2024, Fire in 2036, Earth in 2048, Metal in 2060, and Water in 2072. The same rotation holds for every animal, offset according to its starting stem. Readers can therefore predict future element-animal years without a table, provided they know one anchor year and the twelve-year animal rhythm. Prediction of this kind is a good test of understanding, because it requires using the structure rather than memorising outcomes [2][6].\n\nSoftware calendars sometimes hide the boundary problem behind a single year label. An application that assigns the animal by Gregorian year will misclassify every birth between 1 January and the lunar new year, a window of up to about seven weeks. The error is systematic, not random, and it affects stem, branch, element, and polarity together. Developers and editors can avoid it by storing the lunar new year date for each year and applying the boundary explicitly. The census supplies the term sequence; correct software must also supply the turning date [8][6].\n\nCultural interpretation should be distinguished from combinatorial fact when particular years acquire reputations. The Fire Horse year has historically attracted strong beliefs in some communities, with real demographic traces in birth statistics. Enumeration neither confirms nor refutes those beliefs; it only establishes that Fire Horse is term forty-three, always yang, and separated by sixty years between occurrences. Keeping those levels separate protects both scholarship and respect. Beliefs can be studied as social facts without pretending that arithmetic endorses them, and arithmetic can be stated without mocking the traditions that carry it [4][7].\n\nThe durability of the system invites a final structural observation. Sixty is divisible by two, three, four, five, six, ten, twelve, fifteen, twenty, and thirty, so the cycle subdivides cleanly for many purposes. Half-cycles, third-cycles, and decade groupings all align with term boundaries. That divisibility, inherited from the least common multiple of ten and twelve, makes the cycle convenient for anniversaries, historical periodisation, and correlative schemes. A cycle of fifty-nine or sixty-one terms would resist such subdivision. The number sixty is therefore not only forced by the generating rule but also unusually serviceable once it exists [2][3].\n\nAn additional result is the pattern of decade groupings within the cycle. Each block of ten consecutive terms contains every stem exactly once but only ten of the twelve branches, missing the two branches whose parity and position fall outside the block. Successive decades miss different branch pairs, rotating through the branch list. After six decades every branch has been missed equally often, restoring balance. This substructure matters when historical sources group years by decade or when almanacs print the cycle in rows of ten. The visual layout of a table can suggest groupings that the arithmetic only partially supports [2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to census the Chinese sexagenary cycle and to separate its arithmetic skeleton from its symbolic layers. The method enumerated all sixty stem-branch terms, the sixty forbidden pairs, and the distribution of animals, elements, and polarity, then mapped the cycle onto modern years from the 1984 Jia-Zi anchor. The results show that simultaneous advance of ten stems and twelve branches permits only matching-parity pairs, so the cycle closes at sixty rather than one hundred and twenty. Each stem appears six times, each animal five times, each element twelve times, and yang and yin divide the cycle evenly.\n\nThe findings explain familiar facts that are often left as folklore. An animal returns every twelve years but with the next element, so the complete name such as Fire Horse returns only after sixty years, in 1966, 2026, and 2086. Every animal meets every element exactly once per cycle, yet always in one fixed polarity. Boundary rules matter in practice, because births before the lunar new year belong to the previous term even when the Gregorian year has changed. These are not decorative details; they are direct consequences of modular arithmetic and a stated calendar convention.\n\nThe contribution of the census is a compact, checkable account of a system usually described through lists and legends. Historical scholarship supplies the depth, from oracle-bone day names to imperial calendar reform, while enumeration supplies the exact constraints any account must obey. Therefore the sexagenary cycle can be understood on two levels at once: as a durable cultural scaffold carrying animals, elements, and seasons, and as an elegant piece of information design in which twenty-two signs, one advance rule, and a parity gate generate sixty names with perfect regularity. Few calendars reward counting so clearly.\n\nFor teachers and general readers, the cycle offers an accessible route into modular arithmetic, least common multiples, and the difference between a complete cross-product and a diagonal sequence. For anyone using year names, the practical rules are simple: check parity before trusting a pair, expect the element to advance when the animal returns, and confirm the new-year boundary for January and February births. Sixty terms, generated by two short lists, continue to organise memory and identity across East Asia. The arithmetic explains why the system works; the culture explains why it endures.\n\nThe census also offers a model for explaining other traditional systems without either mystification or dismissal. Begin with the generating rule, count what it permits and forbids, and only then discuss meanings attached to the positions. That order respects the intelligence of the system's makers and users. It shows that a calendar can be symbolically rich precisely because its arithmetic is disciplined. Readers who master the parity rule possess a key that unlocks the whole table, much as understanding place value unlocks long numbers. Knowledge of structure travels farther than memorised lists [1][2].\n\nFuture work could extend the enumeration to month, day, and hour pillars, where additional rules determine the starting stem for each branch. It could also compare regional animal substitutions and the calendrical practices of neighbouring cultures that adopted stem-branch counting. Historical research may refine accounts of how element and animal correlations formed. None of those extensions will alter the sixty-term skeleton counted here. They will show how much cultural and technical elaboration a simple modular structure can support over three millennia [5][4][8].\n\nIn the end, the sexagenary cycle rewards the same attention that any well-designed notation deserves. Twenty-two signs, advanced together, generate sixty names with no repetition, no favouritism among animals or elements, and a built-in check against impossible pairs. The year 2026 as Yang Fire Horse, the return of Jia-Zi in 2044, and the sixtieth-birthday completion all follow from that design. Counting the cycle does not exhaust its meaning, but it reveals the elegant mechanism that has carried meaning for so long. Few calendars make their mathematics so visible, or so worth learning.\n\nThe cycle also determines which stem-branch pairs share a term number modulo small divisors. Terms divisible by twelve, for example, end with the Pig branch and cycle through stems in steps that visit only even stems. Terms divisible by ten end with Gui and visit even branches only. Such patterns are useful checks when converting dates from tables arranged by rows and columns. They also illustrate how much structure a sixty-term cycle contains beyond its headline length. Divisibility by many small numbers makes the cycle a rich lattice for cross-referencing, not merely a ring of names [2][3].\n\nFinally, the census leaves a transferable habit of mind. Whenever two cycles run together, ask what their least common multiple is, which combinations parity forbids, and how often each component returns. Those questions illuminate gear trains, musical patterns, calendar reforms, and scheduling problems far from Chinese astronomy. The sexagenary cycle is a memorable place to learn them because the answers have names, animals, and birthdays attached. Sixty terms generated by twenty-two signs show how much order a simple rule can create, and why counting carefully is a form of respect for the systems people live by. That habit also protects readers from confident tables that invent impossible pairs, because parity can be checked in seconds before any interpretation begins."
+    }
+  ],
+  "slug": "chinese-sexagenary-cycle-sixty-stem-branch-pairs-parity-census",
+  "tables": [
+    {
+      "caption": "Table 1. The ten Heavenly Stems with element and polarity, and the twelve Earthly Branches with animals.",
+      "rows": [
+        [
+          "Stem",
+          "Element",
+          "Polarity",
+          "Branch",
+          "Animal"
+        ],
+        [
+          "Jia",
+          "Wood",
+          "Yang",
+          "Zi",
+          "Rat"
+        ],
+        [
+          "Yi",
+          "Wood",
+          "Yin",
+          "Chou",
+          "Ox"
+        ],
+        [
+          "Bing",
+          "Fire",
+          "Yang",
+          "Yin",
+          "Tiger"
+        ],
+        [
+          "Ding",
+          "Fire",
+          "Yin",
+          "Mao",
+          "Rabbit"
+        ],
+        [
+          "Wu",
+          "Earth",
+          "Yang",
+          "Chen",
+          "Dragon"
+        ],
+        [
+          "Ji",
+          "Earth",
+          "Yin",
+          "Si",
+          "Snake"
+        ],
+        [
+          "Geng",
+          "Metal",
+          "Yang",
+          "Wu",
+          "Horse"
+        ],
+        [
+          "Xin",
+          "Metal",
+          "Yin",
+          "Wei",
+          "Goat"
+        ],
+        [
+          "Ren",
+          "Water",
+          "Yang",
+          "Shen",
+          "Monkey"
+        ],
+        [
+          "Gui",
+          "Water",
+          "Yin",
+          "You",
+          "Rooster"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "Xu",
+          "Dog"
+        ],
+        [
+          "-",
+          "-",
+          "-",
+          "Hai",
+          "Pig"
+        ]
+      ],
+      "source": "Standard stem-branch correlations as summarised in the cited references; ordering follows the conventional sequence."
+    },
+    {
+      "caption": "Table 2. Selected year mappings from the 1984 Jia-Zi anchor, showing term number, stem-branch pair and element-animal name.",
+      "rows": [
+        [
+          "Year",
+          "Term",
+          "Pair",
+          "Name"
+        ],
+        [
+          "1924",
+          "1",
+          "Jia-Zi",
+          "Yang Wood Rat"
+        ],
+        [
+          "1966",
+          "43",
+          "Bing-Wu",
+          "Yang Fire Horse"
+        ],
+        [
+          "1984",
+          "1",
+          "Jia-Zi",
+          "Yang Wood Rat"
+        ],
+        [
+          "2000",
+          "17",
+          "Geng-Chen",
+          "Yang Metal Dragon"
+        ],
+        [
+          "2024",
+          "41",
+          "Jia-Chen",
+          "Yang Wood Dragon"
+        ],
+        [
+          "2025",
+          "42",
+          "Yi-Si",
+          "Yin Wood Snake"
+        ],
+        [
+          "2026",
+          "43",
+          "Bing-Wu",
+          "Yang Fire Horse"
+        ],
+        [
+          "2043",
+          "60",
+          "Gui-Hai",
+          "Yin Water Pig"
+        ],
+        [
+          "2044",
+          "1",
+          "Jia-Zi",
+          "Yang Wood Rat"
+        ]
+      ],
+      "source": "Computed for this study by adding the year difference from 1984 modulo sixty; year names apply after the lunar new year."
+    }
+  ],
+  "title": "Sixty names from twenty-two signs: a parity census of the Chinese sexagenary cycle"
+}
