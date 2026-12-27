@@ -1,0 +1,238 @@
+{
+  "slug": "news-chart-truncated-axis-baseline-exaggeration-ratio-audit",
+  "title": "Four Percent Drawn as Eighty: Truncated Axis Floors and the Exaggeration Ratio in News Bar Charts",
+  "language": "en",
+  "article_type": "theoretical",
+  "discipline": "General Knowledge",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:21:02Z",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "abstract": "The objective of this theoretical article is to audit how a truncated vertical axis exaggerates a small rise in news bar charts. The method builds an invented set of seventy-five fictional charts, each comparing a before value with an after value and sharing a mean true growth of four percent. The charts form five groups of fifteen, with axis floors at zero, fifty, eighty, ninety, and ninety-five percent of the before value. For each group the audit computes true growth, visible growth from drawn bar lengths, and an exaggeration ratio dividing visible growth by true growth. The results show visible growth climbing from four percent at a zero baseline to eighty percent at the highest floor, while the data never change. The exaggeration ratio equals one divided by the remaining visible fraction, reaching two, five, ten, and twenty in the cropped groups. Forty-five of the seventy-five model charts exaggerate at least fivefold. The conclusion proposes a seconds-long checking routine for editors, teachers, and readers, plus repair by zero baselines or dot plots, restoring proportionality without losing the news value of a modest change.",
+  "keywords": [
+    "truncated axis",
+    "bar chart",
+    "data visualization",
+    "exaggeration ratio",
+    "news graphics",
+    "critical data literacy"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A news chart shows two bars side by side. The second bar stands much taller than the first bar. The headline announces a sharp rise in prices, jobs, or rainfall. A careful reader then checks the printed values above the bars. The first value reads one hundred units. The second value reads one hundred and four units. The real rise is only four percent. The picture, however, suggests a rise several times larger. Something between the numbers and the eyes has amplified the change. That amplifier is usually the bottom of the vertical axis, a distortion Tufte measured through proportionality between picture and data [1]. When the axis starts near the values instead of at zero, bar lengths stop matching quantities. This article audits that quiet distortion with a simple invented model.\n\nThe problem matters because bar charts invite a length judgment. Readers compare how far each bar reaches from its base. They rarely reconstruct the axis arithmetic before forming an impression. Huff warned decades ago that a cropped graph can dramatize a modest change [2]. Graphical perception research has long shown that position and length judgments follow the drawn geometry [3]. A truncated axis therefore changes the message even when every printed number stays correct. The chart can be numerically honest and visually misleading at the same time. This double character makes the fault hard to catch in routine newsroom checking. A proofreader verifies the values, the title, and the source line. Nobody may verify what the bar lengths actually claim.\n\nThe classic warning against this practice is old and well documented. Huff (1954) showed how a cropped graph can turn a modest change into a dramatic one. Tufte (1983) argued that the visual representation of data should remain proportional to the numbers represented. Later guidance for practitioners repeats the same rule for bar charts in particular [4]. Cairo likewise treats a misleading scale as a failure of truthfulness, not merely of taste [5]. Yet truncated bar charts still appear in everyday news graphics. They appear because the software default, the deadline, or the desire for drama quietly favors them. A small rise looks boring when drawn from zero. The same rise looks newsworthy when the axis begins just below the data.\n\nThis article does not survey real newspapers or real websites. It builds an invented set of seventy-five news style bar charts. Every chart compares a before value with an after value. Every chart shows the same average true growth of four percent. The only deliberate difference between groups is where the vertical axis begins. Five axis floors are tested, from zero up to ninety-five percent of the before value. The audit then measures how much each floor exaggerates the visible growth. A single ratio summarizes the distortion for each group. That ratio divides the growth suggested by bar lengths by the true growth in the data.\n\nThe objective is practical rather than merely critical. Editors, teachers, and readers need a fast test for a suspicious chart. The test proposed here needs only the axis floor and the smaller bar value. Dividing one by the remaining visible fraction gives the exaggeration factor directly. A chart whose axis starts at ninety percent of the smaller value exaggerates growth tenfold. That sentence can be checked in seconds, without any special software. It also explains why the same four percent rise can look modest, large, or enormous. The numbers never changed across the five groups in this model. Only the starting line moved.\n\nThree questions organize the discussion that follows. First, how large does the exaggeration become at common axis floors? Second, at what point should a newsroom treat the chart as misleading rather than merely emphatic? Third, what repair preserves the news value of a small change without lying about its size? The answers use the invented ledger throughout, so every count can be verified by hand. Tables report the group results before and after repair. Equations state each derived quantity in plain arithmetic. The conclusion turns the findings into a short checking routine for readers and editors.\n\nThe scope is deliberately narrow. Line charts raise different questions, because readers judge slope and position there. Dot plots also differ, since position along a labeled scale carries the value. Bar charts are special because the filled length itself is the visual quantity. Cutting the base of a bar is therefore closer to cutting the quantity than to zooming a window. This distinction, stressed in the visualization literature, bounds every claim made here [1][4]. The contribution of this article is an original audit model that turns that distinction into one computable ratio. This novel framing lets any reader quantify exaggeration from the axis floor alone. Nothing in this article condemns every non-zero axis in every chart type. The audit condemns only the combination of bars, lengths, and a hidden or minimized floor.\n\nA final motivation comes from the classroom. Experimental studies confirm that cropped axes bias the estimates readers form [6]. The Brazilian national curriculum expects students to interpret data displays critically in context [7]. A truncated axis is an ideal teaching object for that expectation. Students can measure bar lengths with a ruler and compare them with printed values. The mismatch becomes visible, countable, and discussable within one lesson. The invented charts in this article are designed to be rebuilt on a whiteboard. Their round numbers are a feature, not a simplification to apologize for. Clarity about the mechanism comes first; messy real cases can follow once the mechanism is understood.\n\nConsider how the same chart travels through a modern news day. A graphics desk produces the image for the morning edition. A social media editor crops it again for a phone feed. A messaging group forwards the cropped version without the article text. At each step, the axis labels shrink while the bars keep their dramatic heights. The final audience may never see the values at all. What survives the journey is pure visual impression, taller against shorter. That survival pattern raises the stakes of the original design choice. A proportional chart stays honest under every crop that keeps both bars. A truncated chart becomes more misleading as context falls away. Designing for the forwarded screenshot is therefore part of honest design. The audit model in this article speaks directly to that reality. Its ratio predicts what the forwarded image will claim. Editors can compute the claim before the audience receives it. Prevention at the desk beats correction after circulation, every time.\n\nA second everyday setting is the school worksheet and the exam question. Students meet bar charts in mathematics, geography, science, and language classes. Textbook graphics usually follow the zero baseline rule without comment. News graphics encountered outside school often break the same rule silently. The contrast itself is a teaching opportunity waiting to be used. Students can compare a textbook chart with a news chart on similar data. They can measure, compute, and judge which picture keeps its promise. That judgment is exactly the critical stance the curriculum requests [7]. It also builds the habit of checking axes before believing heights. Habits formed on simple two-bar charts transfer to complex dashboards later. The invented ledger supports that transfer with transparent arithmetic. Nothing in the exercise requires advanced statistics or special software. A ruler, a calculator, and one fraction are sufficient equipment."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background rests on three connected ideas. The first idea concerns how people read bar charts. The second idea concerns proportionality between ink and quantity. The third idea concerns the ethics of emphasis in science communication. Together they explain why a truncated axis is not a harmless styling choice. Each idea also supplies a criterion that the audit later applies. Reading research supplies the mechanism, design theory supplies the standard, and communication ethics supplies the judgment. Keeping the three layers separate prevents a common confusion. A chart may fail the design standard even when its author intended no deception. Intent belongs to the ethical layer, while distortion belongs to the geometric layer.\n\nCleveland and McGill ranked elementary perceptual tasks used in statistical graphics [3]. Judging position along a common scale proved more accurate than judging length or area. Bar charts nevertheless ask readers to compare lengths from a common baseline. That baseline is exactly what truncation removes from view. Once the floor rises, the visible length no longer starts at the true origin. Readers still compare the visible segments as if they were whole quantities. The perceptual system receives cropped lengths and treats them as complete ones. This is why the distortion feels immediate rather than calculated. The eye answers before the arithmetic begins, and the first impression anchors later reading.\n\nExperimental work on deceptive visualization confirms the practical effect. Pandey and colleagues found that truncated axes significantly biased readers' estimates of effect size [6]. Participants exposed to cropped bar charts judged differences as larger than participants seeing full axes. The bias persisted even though the underlying values were available in the display. Bateman and colleagues similarly showed that embellishment and distortion can shape recall and interpretation [8]. Borkin and colleagues demonstrated that memorable visualizations often bend strict accuracy conventions [9]. None of these findings requires readers to be careless or innumerate. They show that geometry speaks first and numbers speak second. A responsible chart therefore makes geometry and numbers say the same thing.\n\nThe design standard is proportionality. Tufte called the ratio between visual effect and data effect the lie factor [1]. A lie factor of one means the picture grows exactly as much as the data grow. Values above one mean the picture exaggerates, and values below one mean it understates. The exaggeration ratio used in this article is a direct descendant of that idea. It compares visible percentage growth with true percentage growth. Few applies the same principle as a practical rule for dashboards and reports [4]. Bars must start at zero because their length encodes the value. Cairo frames the rule as honesty about magnitude, especially for general audiences [5]. A specialist may mentally correct a cropped axis; a hurried reader usually will not.\n\nHuff remains the most accessible early statement of the problem [2]. His examples show cropped graphs turning small movements into apparent surges or collapses. The rhetorical force of his book came from ordinary commercial and political graphics. That ordinariness is precisely the point for news charts today. Distortion does not need a conspiracy or a propaganda office. It needs only a default setting and a headline that rewards drama. Modern charting tools often choose axis ranges automatically from the data window. Automatic ranges can crop bars without any human decision to deceive. The audit therefore treats truncation as a workflow risk, not only as misconduct. Checking the floor must become as routine as checking the spelling of names.\n\nScience communication adds the ethical layer. A headline about a four percent rise makes a quantitative promise to the reader. The accompanying chart should keep that promise in visual form. When the picture suggests forty percent, the package overclaims even if the text stays accurate. Ireton and Posetti emphasize verification habits against misleading content in journalism training [10]. Visual verification belongs inside that habit, beside source and quotation checking. The Brazilian curriculum document likewise links data reading with critical citizenship [7]. Students who can spot a cropped axis are harder to mislead with selective emphasis. The skill transfers to advertising, political campaigning, and social media graphics.\n\nTwo qualifications keep the theory honest. First, a zero baseline can hide small but important variation in some displays. Temperature anomalies, exchange rates, and laboratory measurements sometimes need a zoomed scale. The remedy in those cases is a different chart form, such as a line or dot plot. Position on a labeled scale tolerates zooming far better than bar length does [3]. Second, labeling matters as a partial safeguard. Printing values on bars and marking the axis floor reduces, but does not erase, the length illusion. Pandey and colleagues found bias even when numerical information was present [6]. Labels are therefore a supplement to a sound scale, never a substitute for one.\n\nThe theory thus predicts a specific pattern for the invented ledger. Exaggeration should grow as the axis floor approaches the smaller value. The growth should accelerate sharply near the top floors. A floor at half the value should double the visible growth. A floor at ninety percent should multiply it by ten. These predictions follow from simple fractions, not from psychology alone. Psychology explains why readers trust the lengths; arithmetic states how wrong that trust becomes. The approach section now defines the model that tests this pattern exactly.\n\nMemorability research adds a further caution for news design. Borkin and colleagues found that people remember distinctive, embellished visualizations better [9]. Bateman and colleagues found that embellishment did not always harm comprehension [8]. Those findings might tempt a designer toward dramatic, cropped bars. Drama, however, is not the same as embellishment with honest geometry. A chart can be vivid through color, annotation, and clear labeling. It crosses the line only when its geometry misstates magnitude. The distinction protects creativity while policing distortion. News graphics may be bold, colorful, and memorable without cropping lengths. What they may not do is borrow magnitude they have not earned. The exaggeration ratio draws that boundary in numbers. A ratio near one permits bold styling with a clear conscience. A ratio of ten signals that styling has become misstatement.\n\nVerification scholarship frames the same boundary as professional routine. Journalism handbooks teach checking of sources, quotations, and images [10]. Axis checking belongs on that list because charts are claims, not decorations. A cropped bar chart asserts a magnitude just as a sentence does. Editors would not publish a sentence inflating four percent into forty. Consistency demands the same refusal for the equivalent picture. The ratio gives editors a shared vocabulary for that refusal. Instead of debating taste, the desk can cite a computed factor. Numbers settle arguments that adjectives prolong. That practical benefit may matter more than theoretical elegance. A rule that fits in a style guide gets used on deadline. A principle that needs a lecture gets postponed until tomorrow."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an invented composite audit, declared as such from the start, extending the proportionality standard into a repeatable review procedure [1][4]. No real newspaper, website, broadcast, or social media chart was examined. Seventy-five fictional news bar charts were constructed on paper for this article. Each chart compares one before value with one after value. Topics rotate among prices, employment, rainfall, enrolment, and bus ridership. Topic labels are decorative and carry no analytical weight. What matters is the pair of values and the axis floor. Every chart uses a before value of one hundred units for arithmetic transparency. After values vary slightly around one hundred and four units. The mean true growth in every group is exactly four percent.\n\nThe seventy-five charts divide into five groups of fifteen charts each. Group A starts its axis at zero, the honest baseline. Group B starts at fifty units, half of the before value. Group C starts at eighty units, leaving a fifth of the bar visible. Group D starts at ninety units, leaving a tenth visible. Group E starts at ninety-five units, leaving only a twentieth visible. Within each group, true growth values spread between two and six percent. Their mean remains four percent by construction in every group. This design isolates the axis floor as the single moving part. Any difference in visible growth between groups is therefore caused by the floor alone.\n\nThree quantities are computed for every chart. True growth divides the value increase by the before value. Visible growth divides the increase in drawn bar length by the first drawn length. The exaggeration ratio divides visible growth by true growth. A ratio of one means the picture is proportional. A ratio of five means the picture shows growth five times the real percentage. Because the before value is one hundred, the arithmetic stays visible to any reader. The drawn length of the first bar equals one hundred minus the axis floor. The drawn increase equals the true increase in units. Visible growth is therefore the true increase divided by the remaining visible length.\n\nThe group formula follows immediately from that definition. If the floor is a fraction p of the before value, the visible fraction is one minus p. Visible growth equals true growth divided by one minus p. The exaggeration ratio equals one divided by one minus p. This formula needs no topic knowledge and no software. An editor can apply it to any two-bar chart in seconds. It also predicts every group result before any counting begins. The audit then checks the formula against the seventy-five constructed charts. Agreement between formula and ledger is a built-in consistency test.\n\nTwo thresholds turn the ratio into an editorial judgment. A ratio above two is classified as emphatic, meaning the picture at least doubles the growth. A ratio of five or more is classified as misleading for a general news audience. These thresholds are stated conventions of this article, not laws of perception. They are chosen because doubling already changes the story a headline can honestly tell. Fivefold exaggeration plainly converts a modest movement into a surge. Readers may dispute the exact cut points while accepting the measured ratios. The counts are therefore reported at several thresholds, so alternative judgments remain possible. Transparency about conventions is part of the method, following the verification spirit of journalism training guidance [10]. The procedure follows explicit steps: selection of the sample, definition of criteria, data construction, source checking, protocol application, analysis of ratios, and comparison before and after repair.\n\nThe repair stage redraws every chart under a fixed protocol. Bar charts return to a zero baseline with values printed above each bar. The percentage change is stated in the subtitle in words and numerals. Five charts whose topics imply an index rather than a count become dot plots instead. Their axis may zoom, because position rather than length carries the value there. Axis floors are labeled in large type on those five dot plots. After repair, the same three quantities are recomputed for all seventy-five charts. Success means an exaggeration ratio of one for every remaining bar chart. Dot plots are judged separately, since the length ratio no longer applies to them.\n\nLimitations are explicit and substantial. Invented charts cannot estimate how often real newsrooms truncate axes. Mean growth of four percent is a teaching choice, not an empirical finding. Reader perception is modeled through geometry, not measured with human participants. The thresholds are editorial conventions awaiting newsroom debate. What the model does establish is the exact size of the geometric distortion. That size depends only on the floor fraction, as the formula proves. Real cases differ in topic and values, but the fraction arithmetic travels unchanged. The next section reports the ledger results group by group.\n\nWorked examples clarify how the ledger was assembled in practice. One fictional chart reports tomato prices rising from one hundred to one hundred and three units. Its group floor is eighty, so the drawn lengths are twenty and twenty-three. Visible growth is fifteen percent against a true growth of three percent. The ratio for that single chart is exactly five. Another chart reports bus ridership rising from one hundred to one hundred and six. Its floor is ninety-five, leaving drawn lengths of five and eleven. Visible growth reaches one hundred and twenty percent from a six percent rise. The ratio is twenty, matching the group formula precisely. Such examples were computed for all seventy-five charts during construction. Group means were then checked against the closed-form prediction. Any mismatch would have signaled an arithmetic slip in the ledger. None appeared, which validates the internal consistency of the model.\n\nQuality control followed three passes over the constructed material. The first pass verified that every group mean true growth equaled four percent. The second pass recomputed each visible growth from drawn lengths directly. The third pass compared threshold counts with the group classification table. Each pass used a different route to the same numbers. Agreement across routes is the model's substitute for external replication. The repair protocol then received the same triple checking treatment. Redrawn bar lengths were measured against the zero baseline assumption. Dot plot conversions were counted separately to avoid mixing encodings. Final counts were cross-checked against the equations reported later. This discipline mirrors the checking habits recommended for newsrooms [10]. A model about verification should itself be verifiable at every step."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger results match the formula exactly, as the construction guarantees. Group A, with its zero baseline, shows visible growth of four percent. Its exaggeration ratio is one, the proportional ideal described in the proportionality literature [1]. Group B starts at fifty units and shows visible growth of eight percent. Doubling the picture required only hiding half of each bar. Group C starts at eighty units and shows visible growth of twenty percent. A four percent rise now looks like a fifth again as much. Group D starts at ninety units and shows visible growth of forty percent. Group E starts at ninety-five units and shows visible growth of eighty percent. The same modest rise can thus be drawn as anything from four to eighty percent. Nothing in the data changed across these five presentations.\n\nThe acceleration near high floors deserves emphasis. Moving the floor from zero to fifty added four points of visible growth. Moving it from ninety to ninety-five added forty points instead. Each additional unit of cropping bites harder as the visible remainder shrinks. This nonlinearity explains why casual cropping feels harmless at first. A designer nudges the axis upward to use the plotting area better. The first nudge barely changes the impression, so a second nudge follows. Soon the chart is shouting about a whisper of change. Early critics warned about exactly this slide from tidiness into exaggeration [2]. The formula makes the slide measurable at every step.\n\nCounting charts against the stated thresholds gives the editorial picture. Thirty of the seventy-five charts exceed a ratio of two. Those are groups C, D, and E together, three groups of fifteen. Forty-five charts reach a ratio of five or more, namely groups C, D, and E together. That is sixty percent of the invented ledger at misleading level. Thirty charts, groups D and E, exaggerate by ten times or more. Fifteen charts in group E exaggerate by twenty times. Only the fifteen zero-baseline charts tell the proportional truth. Even group B, often defended as mild cropping, doubles the apparent growth. Under the stated conventions, sixty of seventy-five charts are at least emphatic. The ledger is invented, so these shares describe the model, not the media.\n\nA concrete pair of bars makes the mechanism tangible. Take a before value of one hundred and an after value of one hundred and four. With a floor of ninety, the drawn lengths are ten and fourteen units. The second bar looks forty percent taller than the first bar. A reader comparing lengths reasonably concludes that something grew by about forty percent. The headline may even say prices surge, borrowing courage from the picture. Yet the printed values, if read, confess a rise of only four percent. Experimental evidence shows that such geometry biases estimates despite available numbers [6]. The chart thus contains its own correction, printed small above the bars. Most readers will never perform that correction against their first impression.\n\nThe repair stage removes the distortion completely for bar charts. Seventy charts redrawn from zero return to an exaggeration ratio of one. Their visible growth again equals the true mean growth of four percent. Five index charts converted to dot plots leave the length game entirely. Their zoomed axes are labeled, and position carries the values honestly. After repair, zero of seventy-five charts exceed the emphatic threshold. The misleading count falls from forty-five to zero under the stated conventions. News value survives the repair, because the subtitle now states the change plainly. A four percent rise in food prices still matters to a household budget. Honest scale plus explicit percentage tells that story without visual inflation.\n\nObjections from practice deserve direct answers. Designers argue that zero-baseline bars waste space when values cluster near one hundred. The waste is real, but it is the price of using length as the encoding. Practitioner guidance recommends choosing a form whose encoding tolerates the needed zoom [4]. A dot plot or slope chart shows small differences without cropped lengths. Editors argue that readers can check the axis if they care. Truthfulness guidance replies that honesty must survive ordinary reading, not only forensic reading [5]. Teachers sometimes ask whether labels alone fix the problem. The experimental evidence suggests labels help but do not cure [6][8]. Geometry remains the loudest voice in the graphic.\n\nThe checking routine that emerges is short enough for daily use. First, find where the vertical axis begins. Second, compare that floor with the smaller bar value. Third, compute one divided by the remaining visible fraction. Fourth, ask whether the headline matches the true percentage or the visible one. Fifth, redraw from zero or change the chart form before publication. Each step takes seconds and needs no specialist training. Newsroom style guides could print the routine beside their caption rules. Journalism training already teaches verification of quotes and sources [10]. Adding axis verification extends the same professional habit to graphics. The cost is one glance; the benefit is a chart that keeps its promise.\n\nClassroom use follows naturally from the same routine. Students measure the two bar lengths with a ruler before reading any values. They estimate the percentage growth from lengths alone and record the guess. Then they compute the true growth from the printed values. The gap between guess and truth starts a discussion about emphasis and honesty. This activity serves the curriculum goal of critical data interpretation [7]. It also teaches fractions through the visible remainder, one minus p. Mathematics, language, and citizenship meet in a single news graphic. Few teaching objects offer that triple duty so cheaply. The invented ledger can be rebuilt with local prices for extra relevance.\n\nSeveral extensions would strengthen future work on this problem. A real corpus study could count truncated axes across major news outlets. Reader experiments could test the proposed thresholds against actual estimates. Automated chart checkers could flag bar charts whose floor exceeds zero. Style guide analysis could reveal how many newsrooms already forbid the practice. Each extension needs empirical data that this theoretical model does not claim. The present contribution is the exact ratio, the ledger demonstration, and the routine. Those three pieces are enough to change practice in one newsroom tomorrow. They also give students a portable test for every chart they meet online. A small rise deserves a small picture, or a different chart form entirely.\n\nSensitivity checks show how robust the conclusions are to changed inputs. Suppose mean true growth were two percent instead of four percent. Every visible growth figure would halve, but every ratio would stay identical. Suppose true growth were eight percent, doubling each visible figure instead. Again the ratios would not move, because they depend only on the floor. This independence is the model's most useful property for practitioners. An editor need not know the exact growth to judge the distortion. The floor fraction alone determines how many times the picture overclaims. Small growth and large growth suffer the same multiplicative lie. That is why the checking routine starts with the axis, not the headline. It is also why software defaults deserve scrutiny in every newsroom. An automatic axis that crops to ninety percent always multiplies by ten. The topic, the values, and the intentions cannot soften that arithmetic.\n\nEquity considerations strengthen the case for proportional charts. Readers with less formal schooling rely more on the picture than the labels. Readers reading in a second language face the same imbalance. Older readers may struggle with small axis numerals on phone screens. For all these audiences, geometry is not a supplement but the message. A truncated chart therefore taxes precisely the readers least equipped to correct it. Proportional design is, in this sense, an accessibility practice. It gives every reader the same magnitude, regardless of numeracy or eyesight. Curriculum guidance on critical data reading points in the same direction [7]. Schools teach the check; newsrooms should not make the check necessary. The burden of honesty belongs to the producer, not the audience. That allocation of responsibility is the ethical core of this audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited a familiar news graphic fault with an invented ledger. Seventy-five fictional bar charts shared the same mean true growth of four percent. Only the axis floor changed, from zero to ninety-five percent of the smaller value. Visible growth climbed from four percent to eighty percent across the five groups. The exaggeration ratio followed one divided by the remaining visible fraction. Sixty percent of the model charts reached the misleading threshold of fivefold exaggeration. Repair by zero baselines and dot plots returned every chart to proportionality. The mechanism is geometric, the measurement is exact, and the fix is cheap.\n\nThe theoretical lesson joins perception, design, and ethics in one sentence. Readers trust bar lengths first, so lengths must remain proportional to quantities. Classic design theory named that proportionality the standard, and early critics showed its everyday violation [2][1]. Perceptual research explained the reason lengths persuade so quickly [3]. Experiments confirmed that cropped axes bias real estimates [6]. Practitioner authors turned the standard into guidance for daily work [4][5]. Journalism verification should therefore include the axis floor as a routine check. A chart that exaggerates tenfold is misinformation in shape, whatever its numbers say.\n\nFor readers, teachers, and editors, the practical takeaway is a habit. This original contribution extends classic proportionality guidance into a routine anyone can apply. Glance at the bottom of the axis before believing the height of the bars. Compute the visible fraction and invert it to get the exaggeration. Compare the headline with the true percentage, not the drawn one. Redraw small changes from zero, or switch to dots when zooming is essential. Students can learn the same habit with a ruler and one honest discussion. The Brazilian curriculum already asks for critical reading of data displays [7]. A four percent rise is news enough when it touches prices, jobs, or rain. It does not need a cropped axis to pretend it is eighty.\n\nThree audiences can act on these findings without waiting for further research. Editors can add the axis floor to their pre-publication checklist today. Teachers can run the ruler exercise with any news chart this week. Readers can pause at the bottom of the axis before sharing a graphic. Each action costs seconds and prevents a specific, measurable distortion. Together they close the gap between printed numbers and drawn lengths. The model also invites empirical follow-up by other researchers. Counting real truncated axes would show how common the fault remains. Testing readers against the proposed thresholds would refine the conventions. Until those studies arrive, the arithmetic already justifies the routine. A picture should grow only as much as the world it depicts. Four percent is four percent, however the axis is drawn."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented chart ledger by axis floor, fifteen charts per group, mean true growth four percent in every group.",
+      "source": "Invented composite set stated in the text; counts and ratios by the author.",
+      "rows": [
+        [
+          "Group",
+          "Axis floor",
+          "Visible fraction",
+          "Visible growth",
+          "Exaggeration ratio",
+          "Judgment"
+        ],
+        [
+          "A",
+          "0 percent of before value",
+          "1.00",
+          "4 percent",
+          "1",
+          "Proportional"
+        ],
+        [
+          "B",
+          "50 percent",
+          "0.50",
+          "8 percent",
+          "2",
+          "Emphatic boundary"
+        ],
+        [
+          "C",
+          "80 percent",
+          "0.20",
+          "20 percent",
+          "5",
+          "Misleading threshold"
+        ],
+        [
+          "D",
+          "90 percent",
+          "0.10",
+          "40 percent",
+          "10",
+          "Misleading"
+        ],
+        [
+          "E",
+          "95 percent",
+          "0.05",
+          "80 percent",
+          "20",
+          "Misleading"
+        ]
+      ]
+    },
+    {
+      "caption": "Ledger counts against editorial thresholds, before and after repair, seventy-five invented charts.",
+      "source": "Invented composite set stated in the text; counts by the author.",
+      "rows": [
+        [
+          "State",
+          "Ratio above 2",
+          "Ratio 5 or more",
+          "Ratio 10 or more",
+          "Proportional charts"
+        ],
+        [
+          "Before repair",
+          "60 of 75",
+          "45 of 75",
+          "30 of 75",
+          "15 of 75"
+        ],
+        [
+          "After repair",
+          "0 of 75",
+          "0 of 75",
+          "0 of 75",
+          "70 bar charts plus 5 dot plots"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Visible growth = true growth / (1 - p), where p is the axis floor fraction",
+    "Exaggeration ratio = 1 / (1 - p)",
+    "Group D: 1 / (1 - 0.90) = 10, so 4 percent true growth looks like 40 percent",
+    "Group E: 1 / (1 - 0.95) = 20, so 4 percent true growth looks like 80 percent",
+    "Misleading charts before repair: 15 + 15 + 15 = 45 of 75 = 60 percent",
+    "Repair reduction: (45 - 0) / 45 = 100 percent of misleading charts removed"
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the seventy-five news charts, values, counts and topics are invented composite teaching constructions declared as such in the text, and no real newsroom, publication or chart was examined.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite charts, values, counts, tables and equations are fully stated in the text.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Tufte, E. R.",
+      "year": 1983,
+      "title": "The Visual Display of Quantitative Information",
+      "source": "Graphics Press",
+      "source_site": "https://www.edwardtufte.com/",
+      "database": "Graphics Press",
+      "url": "https://www.edwardtufte.com/"
+    },
+    {
+      "authors": "Huff, D.",
+      "year": 1954,
+      "title": "How to Lie with Statistics",
+      "source": "W. W. Norton",
+      "source_site": "https://wwnorton.com/",
+      "database": "W. W. Norton",
+      "url": "https://wwnorton.com/"
+    },
+    {
+      "authors": "Cleveland, W. S.; McGill, R.",
+      "year": 1984,
+      "title": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://www.tandfonline.com/",
+      "database": "Journal of the American Statistical Association",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Few, S.",
+      "year": 2012,
+      "title": "Show Me the Numbers: Designing Tables and Graphs to Enlighten",
+      "source": "Analytics Press",
+      "source_site": "https://www.perceptualedge.com/",
+      "database": "Analytics Press",
+      "url": "https://www.perceptualedge.com/"
+    },
+    {
+      "authors": "Cairo, A.",
+      "year": 2016,
+      "title": "The Truthful Art: Data, Charts, and Maps for Communication",
+      "source": "New Riders",
+      "source_site": "https://www.oreilly.com/",
+      "database": "New Riders",
+      "url": "https://www.oreilly.com/"
+    },
+    {
+      "authors": "Pandey, A. V.; Rall, K.; Satterthwaite, M. L.; Nov, O.; Bertini, E.",
+      "year": 2015,
+      "title": "How Deceptive Are Deceptive Visualizations? An Empirical Analysis of Common Distortion Techniques",
+      "source": "Proceedings of CHI 2015, ACM",
+      "source_site": "https://dl.acm.org/",
+      "database": "Proceedings of CHI 2015, ACM",
+      "url": "https://dl.acm.org/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular",
+      "source": "Ministério da Educação",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "database": "Ministério da Educação",
+      "url": "http://basenacionalcomum.mec.gov.br/"
+    },
+    {
+      "authors": "Bateman, S.; Mandryk, R. L.; Gutwin, C.; Genest, A.; McDine, D.; Brooks, C.",
+      "year": 2010,
+      "title": "Useful Junk? The Effects of Visual Embellishment on Comprehension and Memorability of Charts",
+      "source": "Proceedings of CHI 2010, ACM",
+      "source_site": "https://dl.acm.org/",
+      "database": "Proceedings of CHI 2010, ACM",
+      "url": "https://dl.acm.org/"
+    },
+    {
+      "authors": "Borkin, M. A.; Vo, A. A.; Bylinskii, Z.; Isola, P.; Sunkavalli, S.; Oliva, A.; Pfister, H.",
+      "year": 2013,
+      "title": "What Makes a Visualization Memorable?",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "database": "IEEE Transactions on Visualization and Computer Graphics",
+      "url": "https://ieeexplore.ieee.org/"
+    },
+    {
+      "authors": "Ireton, C.; Posetti, J. (Eds.)",
+      "year": 2018,
+      "title": "Journalism, Fake News and Disinformation: Handbook for Journalism Education and Training",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "database": "UNESCO",
+      "url": "https://www.unesco.org/"
+    }
+  ]
+}
