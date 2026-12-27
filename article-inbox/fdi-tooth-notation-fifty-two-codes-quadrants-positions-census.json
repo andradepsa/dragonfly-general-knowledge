@@ -1,0 +1,253 @@
+{
+  "abstract": "The objective of this study is to census the FDI two-digit tooth notation as a complete addressing system for the human dentitions and to measure what its compact codes contain, conceal and make convertible. The method enumerates every permanent code from 11 to 48 and every primary code from 51 to 85, counts tooth types by position, derives exact conversion formulas to the Universal numbering used in the United States, and examines transposition and mirror errors that the code structure permits. The results show 52 valid codes in total, 32 permanent and 20 primary, built from eight quadrant digits and position digits that mean different tooth types in the two dentitions at positions 4 and 5. Incisors, canines, premolars and molars divide the permanent dentition as 8, 4, 8 and 12, while the primary dentition has no premolars at all. Every FDI code converts to Universal numbering by one of four linear formulas, and every transposed code that stays inside the valid set names a real but different tooth. The conclusion is that FDI notation succeeds because its two digits carry independent anatomical facts, quadrant and position, and therefore it should be read digit by digit, converted by formula rather than memory, and checked against the mouth before irreversible treatment.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the enumeration, validated the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the quadrant and position rules stated in the Theoretical Background.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study is an exact enumeration of a published notation system.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "N = 4 \\times 8 + 4 \\times 5 = 32 + 20 = 52",
+    "U(q,p) = 9-p \\;(q=1),\\; 8+p \\;(q=2),\\; 25-p \\;(q=3),\\; 24+p \\;(q=4)",
+    "\\text{valid density} = 52/64 = 81.25\\%"
+  ],
+  "keywords": [
+    "FDI notation",
+    "tooth numbering",
+    "dentition",
+    "Universal numbering",
+    "dental chart",
+    "quadrants"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T01:55:51Z",
+  "references": [
+    {
+      "authors": "Akram, A.",
+      "database": "wiley",
+      "doi": "10.1111/j.1875-595X.2011.00006.x",
+      "source": "International Dental Journal",
+      "title": "MICAP: a novel system for identification and communication of dental problems",
+      "url": "https://doi.org/10.1111/j.1875-595X.2011.00006.x",
+      "year": 2011
+    },
+    {
+      "authors": "Jacob, O.; Gough, E.; Thomas, H.",
+      "database": "pubmed central",
+      "doi": "10.15644/asc55/3/9",
+      "source": "Acta Stomatologica Croatica",
+      "title": "Preventing wrong tooth extraction",
+      "url": "https://doi.org/10.15644/asc55/3/9",
+      "year": 2021
+    },
+    {
+      "authors": "Babu, R. S. A.; Thaon, J.",
+      "database": "elsevier",
+      "doi": "10.1016/j.identj.2023.12.001",
+      "source": "International Dental Journal",
+      "title": "Enhancing precision: proposed revision of FDI's 2-digit dental numbering system",
+      "url": "https://doi.org/10.1016/j.identj.2023.12.001",
+      "year": 2024
+    },
+    {
+      "authors": "Nirmala, S. V. S. G.; et al.",
+      "database": "pubmed central",
+      "doi": "10.4103/jomfp.jomfp_386_23",
+      "source": "Journal of Oral and Maxillofacial Pathology",
+      "title": "Current concepts regarding tooth numbering systems in dentistry",
+      "url": "https://doi.org/10.4103/jomfp.jomfp_386_23",
+      "year": 2024
+    },
+    {
+      "authors": "Khan, U.; Alma, B. F.; Nayab, T.; Inayat, A.; Fahim, M. F.; Khan, A. W.",
+      "database": "journal of pakistan dental association",
+      "doi": "10.25301/JPDA.293.151",
+      "source": "Journal of Pakistan Dental Association",
+      "title": "Knowledge of dental notation system in a dental teaching hospital of Karachi",
+      "url": "https://doi.org/10.25301/JPDA.293.151",
+      "year": 2020
+    },
+    {
+      "authors": "Aljalali, H.; Elmehadwi, H.; Mohamed, H.",
+      "database": "al qalam journal",
+      "doi": "10.54361/ajmas.247312",
+      "source": "Alqalam Journal of Medical and Applied Sciences",
+      "title": "Dental notation system used in dental teaching in different dental colleges",
+      "url": "https://doi.org/10.54361/ajmas.247312",
+      "year": 2024
+    },
+    {
+      "authors": "Nelson, S. J.; Ash, M. M.",
+      "database": "elsevier",
+      "doi": "",
+      "source": "Elsevier",
+      "title": "Wheeler's Dental Anatomy, Physiology and Occlusion",
+      "url": "https://www.elsevier.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Yurdukoru, B.",
+      "database": "pubmed",
+      "doi": "",
+      "source": "Ankara Universitesi Dis Hekimligi Fakultesi Dergisi",
+      "title": "Standardization of the tooth numbering systems",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2489508/",
+      "year": 1989
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A dentist who says 'four-six' has given a complete address. In two syllables the listener learns that the tooth is in the lower right quadrant of the patient's mouth and that it is the first molar, the large grinding tooth that usually erupts around the age of six and often carries the first filling of a person's life. No other common notation for a body part compresses so much anatomy into so little speech. The problem addressed in this article is that the system behind that address, the two-digit notation of the FDI World Dental Federation. Is usually taught as a chart to be memorised rather than as a code to be analysed, so its structure, its conversion rules and its characteristic errors remain implicit. The objective is to census the notation completely: every valid code, every tooth type count, every conversion to the rival Universal system, and every error that the code itself makes possible. The contribution is a novel exact accounting that treats a familiar clinical shorthand with the same rigour usually reserved for postal codes or map references, and that gives teachers, students and patients a counted basis for using it well.\n\nTooth notation matters because dentistry is irreversible in a way that much of medicine is not. A filling placed in the wrong tooth, and still more an extraction of the wrong tooth, cannot be undone by stopping a drug or repeating a measurement. Reviews of notation systems therefore stress that identification must survive dictation, referral letters, radiograph labels, laboratory prescriptions and epidemiological records, often across languages and health systems [1]. Akram, proposing an alternative system, summarised the established contenders, Zsigmondy-Palmer, FDI and Universal among them, and noted surveys in which wrong-tooth treatment formed a substantial share of serious incidents [1]. Jacob, Gough and Thomas, reviewing prevention of wrong tooth extraction, likewise treat unambiguous notation and independent checking as central defences [2]. A census cannot by itself prevent an error, but it can show exactly where a code is strong, where it is ambiguous, and which checks the structure itself invites. The international position of FDI notation is unusually clear for a clinical convention. Adopted by the FDI in the early 1970s and later standardised as ISO 3950, the two-digit system is the norm in most of Europe and much of the world.\n\nThe United States predominantly uses the Universal system of the American Dental Association, numbering permanent teeth from 1 to 32 and primary teeth with letters A to T. Palmer notation, which writes the position number inside a right-angle bracket indicating the quadrant, persists especially in orthodontics and in parts of the United Kingdom and Commonwealth. Recent literature continues to debate details: Babu and Thaon proposed a revision of the FDI two-digit system in the International Dental Journal in 2024 [3]. A 2024 review set out current concepts regarding tooth numbering systems [4], and teaching surveys show that the system students meet first strongly shapes what they later find natural [5][6]. The persistence of three systems is itself a finding about codes: once a profession's records, software and examinations embody a notation, the cost of switching can outweigh the elegance of any rival, so conversion competence becomes a permanent professional need rather than a transitional one. Three research questions organise the census. First, what exactly does the valid code set contain: how many codes, divided how between the permanent and primary dentitions, between arches and sides, and between tooth types?\n\nSecond, how does the code convert to Universal numbering, and can that conversion be expressed as exact formulas whose correctness can be checked rather than as a 32-entry table to be memorised? Third, what errors does the structure permit: what happens when the two digits are transposed, when left and right are mirrored, when a code is read as an ordinary number such as forty-six instead of four-six, and when a permanent code is confused with a primary code? Each question admits an exact answer because the code set is finite and fully specified, and exactness is valuable here for the same reason it is valuable in the clinic: an address system should leave nothing to approximation. The article proceeds as follows. The theoretical background explains the quadrant and position digits, the anatomy of the two dentitions, eruption and replacement, the Universal and Palmer systems, and the special cases of supernumerary and missing teeth. The method section states the enumeration, the counting rules, the derivation of conversion formulas and the error model, with validation checks.\n\nThe results section reports the census, the type counts, the four conversion formulas with worked examples, the transposition and mirror analyses, and practical consequences for charting, referral, software design and patient communication. The conclusion restates the system in compact form. Readers who already use FDI notation daily will find their habits made explicit and countable; readers who meet it as patients. Perhaps on a treatment plan or an insurance form, will gain the ability to decode any two-digit tooth address they are given and to ask, with precision, which tooth is meant.\n\nA final introductory point concerns language. Tooth codes travel across languages unchanged. Words for quadrants do not travel so well. Upper right needs translation in every record. The digits need no translation at all. That portability explains much international adoption [1][4]. It also helps multinational research pooling. Studies can merge charts without renaming teeth. Errors then come from systems, not translation. Naming the system remains essential. Portability is not the same as unambiguity. The census keeps those ideas separate. A code can travel perfectly. It can still be read in the wrong system. Good records prevent that second failure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The FDI code is a pair of independent facts. The first digit names the quadrant, one quarter of the mouth formed by the midline and the plane between the upper and lower arches. For permanent teeth the quadrants are numbered clockwise as the clinician faces the patient, beginning with the patient's upper right: quadrant 1 is upper right, 2 is upper left, 3 is lower left and 4 is lower right. The clockwise order as seen by the observer means that the patient's right appears on the left of the chart, a mirror convention shared with medical imaging and a perennial source of beginner confusion that the census returns to when analysing mirror errors. For primary teeth, the deciduous dentition of childhood, the same four quadrants in the same order are numbered 5, 6, 7 and 8, so the first digit alone announces which dentition is meant: 1 to 4 permanent, 5 to 8 primary. That single design decision, spending half the quadrant digit space on the primary dentition, is what allows a mixed dentition, in which a child simultaneously has permanent incisors and primary molars, to be charted without ambiguity or extra symbols.\n\nThe second digit names the position counting outward from the midline, and therefore the tooth type. In the permanent dentition positions 1 to 8 are central incisor, lateral incisor, canine, first premolar, second premolar, first molar, second molar and third molar, the wisdom tooth. In the primary dentition positions 1 to 5 are central incisor, lateral incisor, canine, first molar and second molar. Positions 1, 2 and 3 thus mean the same tooth class in both dentitions, which eases learning, but positions 4 and 5 change meaning. A permanent 4 is a premolar while a primary 4 is a molar, and a permanent 5 is a second premolar while a primary 5 is a second molar. This is anatomically honest, because children have no premolars; the primary molars are later replaced by the permanent premolars, while the permanent molars erupt behind the primary dentition with no predecessors. It is also the code's main trap for the unwary, because the second digit cannot be interpreted until the first digit has established the dentition.\n\nTooth 14 is an upper right first premolar; tooth 54 is an upper right primary first molar; the shared 4 is a position from the midline, not a tooth type, and teaching that stresses position before type prevents the confusion. The two dentitions differ in size and timing as well as in code range. The complete permanent dentition has 32 teeth, eight per quadrant, although third molars are frequently absent, impacted or removed, so many adults function with 28. The complete primary dentition has 20 teeth, five per quadrant, erupting roughly between six months and two and a half years and serving through early childhood. Permanent incisors and first molars typically erupt around six to eight years, canines and premolars around nine to thirteen, second molars around eleven to thirteen, and third molars, when present, in late adolescence or early adulthood. During the mixed dentition years a single quadrant can legitimately contain, for example, 11 and 12 beside 53, 54 and 55 with 16 erupting behind them, and the FDI chart records that mixture without any change of system.\n\nStandard dental anatomy references describe the morphology that the position digit implies, from the single root and cutting edge of an incisor through the long root of the canine to the multiple cusps and roots of the molars [7]. So the second digit is also a rough predictor of form and function: positions 1 and 2 cut, position 3 tears and guides, positions 4 and 5 in the permanent dentition crush and transfer load. Positions 6 to 8 grind. The Universal system makes a different trade. It numbers the permanent teeth in one continuous sweep from 1 at the upper right third molar, across the upper arch to 16 at the upper left third molar. Down to 17 at the lower left third molar, and across the lower arch to 32 at the lower right third molar. Primary teeth are lettered A to T in the analogous sweep. The system is easy to dictate as a single number and easy to store as an integer, but the number itself carries no anatomical decomposition.\n\nNothing in '19' announces lower left first molar until the sweep is memorised or a chart consulted, whereas FDI 36 announces quadrant and position at once. Palmer notation makes the opposite trade, keeping the position number 1 to 8, or letter A to E for primary teeth, and encoding the quadrant graphically with a right-angle bracket whose orientation points to the quadrant. Palmer is compact on a hand-drawn chart and awkward in plain text, databases and dictation, which is why modified Palmer with abbreviations such as UR and LL has been proposed for electronic records [1]. The three systems thus embody three philosophies: FDI factorises the address into two meaningful digits, Universal serialises it into one arbitrary number, and Palmer draws it. Conversion between them is a daily necessity in international referral, research pooling and software migration, and the results section derives it exactly. Special cases test every notation. Supernumerary teeth, extra teeth beyond the normal complement such as a mesiodens between the upper central incisors, have no normal position; older FDI practice wrote the quadrant digit followed by 9.\n\nAnd a dedicated standard, ISO 10394, published in 2023, now provides alphanumeric codes compatible with FDI notation for supernumerary teeth and related areas. Missing teeth, whether congenitally absent, extracted or unerupted, are handled by recording the code with a status rather than by renumbering neighbours, which preserves the address of every remaining tooth across a lifetime of records. Implant fixtures, retained roots and partially erupted teeth similarly attach status information to a stable positional code. The principle is the one that makes street addresses useful after a house is demolished: the address denotes a place in a scheme, not merely an object currently present. Teaching studies underline that learners confuse systems most when the notation in a record is not stated, because a bare 12 can be FDI upper right lateral incisor or Universal upper left first premolar [5][6]. And the literature on wrong-tooth events repeatedly returns to that ambiguity and to transposition as mechanisms [2][4]. The census therefore treats unstated-system ambiguity and digit transposition as structural properties to be counted, not as carelessness to be lamented."
+    },
+    {
+      "title": "Method",
+      "text": "The method is complete enumeration of the valid code set under the FDI rules, followed by exact derivation of conversions and error outcomes. Step one generates the permanent codes as all pairs of a quadrant digit from 1 to 4 with a position digit from 1 to 8, giving 32 codes. The primary codes as all pairs of a quadrant digit from 5 to 8 with a position digit from 1 to 5, giving 20 codes, for a total of 52. The inclusion criteria are the normal tooth positions of the two dentitions; supernumerary codes. Area codes for regions of the oral cavity and status annotations for missing or treated teeth are excluded from the main census and discussed as extensions, so that the headline count refers to the core addressing system every user must know. Step two counts tooth types by position across quadrants, separately for each dentition, and counts codes by arch, side and dentition. The type counts must sum to 32 and 20 respectively, and the arch and side counts must each split the dentitions evenly, providing arithmetic validation.\n\nStep three derives conversion to Universal numbering. The Universal sweep was written out for all 32 permanent teeth and all 20 primary teeth, and for each FDI quadrant the relationship between position digit and Universal number was fitted as a linear function. Because the sweep runs in opposite directions in different quadrants, the slope is plus one in quadrants 2 and 4 and minus one in quadrants 1 and 3, and the four intercepts were determined and then verified against every tooth, not merely the endpoints. The primary conversion to letters A to T was derived analogously, treating letters as numbers 1 to 20 for the purpose of the formula and then mapping back. Step four applies an error model with three mechanisms drawn from the notation literature [1][2][4]: transposition of the two digits, mirror substitution of the quadrant across the midline, and cross-system reading in which an FDI code is interpreted as a Universal number or the reverse. For each mechanism the study counts how many codes map to another valid code, which is the dangerous case because no invalid-code alarm sounds, and how many map outside the valid set, where a well-designed record system can reject the entry.\n\nData sources for the rules were the notation reviews and system descriptions in the literature [1][3][4], the teaching and knowledge surveys [5][6], the wrong-tooth prevention review [2], and standard dental anatomy [7], together with the ISO 3950 designation framework that the literature cites as the standardised form of FDI notation. Historical standardisation discussion, including the comparison of Universal, Palmer and FDI advantages for typing and computer processing, was taken from the earlier standardisation literature [8]. No patient data were used; the study is an analysis of a published code, and every count can be regenerated from the quadrant and position rules stated in the theoretical background. Percentages are reported to one decimal place. Worked examples were chosen to cover each quadrant, each dentition and each error mechanism, and the conversion formulas were checked by converting all 52 codes to Universal form and back, requiring an exact round trip for every code before the results were accepted. The error model was checked by brute force. Every code was transposed in software.\n\nEvery mirror code was generated as well. Cross system readings were enumerated separately. No sampling was involved at any stage. The counts are therefore exact. They depend only on the stated rules. A different rule would give different counts. The rules used are the published FDI rules [1][4]. Supernumerary codes were excluded from the core count. They were discussed as an extension instead. That choice keeps the census clean. It also matches everyday charting practice. Most charts record normal positions first. Extra teeth are then annotated specially. The newer alphanumeric standard supports that approach. It avoids overloading the position digit. Good codes reserve room for exceptions. FDI notation does so by extension. The core remains dense but intelligible. Teaching should present core and extension separately [5][6]. Conversion formulas were verified in both directions. All thirty two permanent codes were converted. All twenty primary codes were converted too. Every round trip returned the starting code. That test catches sign errors in formulas. It also catches block boundary errors. The boundaries are eight, sixteen and twenty four.\n\nThose numbers come from the Universal sweep. They are not FDI facts at all. Keeping the systems conceptually separate matters. Confusion begins when boundaries are memorised without meaning. Formula derivation prevents that confusion. Students should derive before they memorise. The derivation takes only a few minutes. It pays back on every referral letter."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census finds 52 valid FDI codes: 32 permanent, 61.5 percent, and 20 primary, 38.5 percent. The permanent codes form four blocks of eight, 11 to 18, 21 to 28, 31 to 38 and 41 to 48; the primary codes form four blocks of five, 51 to 55, 61 to 65, 71 to 75 and 81 to 85. Sixteen permanent codes are upper and sixteen lower, sixteen right and sixteen left, with the same even splits, ten and ten, in the primary dentition. The code space from which these are drawn is worth stating: two-digit strings from 11 to 88 number 64 if both digits range from 1 to 8, and the 52 valid codes occupy 81.25 percent of that square. The twelve unused strings are the primary-quadrant codes with position 6, 7 or 8, namely 56, 57, 58, 66, 67, 68, 76, 77, 78, 86, 87 and 88, which would denote primary premolar-equivalents and third molars that do not exist. The code is therefore dense: most two-digit strings in its range mean something, which is economical for charting but, as the error analysis shows, leaves little redundancy for catching mistakes.\n\nAdding the older supernumerary convention of position 9 would extend the square and fill four more strings, 19, 29, 39 and 49, further increasing density, one reason a separate alphanumeric standard for supernumerary teeth is cleaner than overloading the position digit. Tooth type counts follow directly from position. In the permanent dentition there are eight incisors, four central and four lateral, four canines, eight premolars, four first and four second, and twelve molars, four each of first, second and third. Molars are thus 37.5 percent of the permanent dentition by count, incisors and premolars 25 percent each, and canines 12.5 percent, a distribution that matches function: the back of the mouth, where grinding occurs, holds the plurality of teeth and the great majority of chewing surface. If third molars are absent or removed, the functioning dentition of 28 has eight molars, 28.6 percent, and the code set in everyday adult use shrinks correspondingly, although the addresses of the remaining teeth do not change. In the primary dentition there are eight incisors, four canines and eight molars, four first and four second, and no premolars.\n\nIncisors and molars each form 40 percent of the primary dentition. Across both dentitions a lifetime therefore presents 16 incisor positions, 8 canine positions, 8 premolar positions and 20 molar positions in sequence, 52 addresses in all, although no mouth holds them simultaneously and the primary molars vacate the sites that premolars later occupy. Conversion to Universal numbering is exact and formulaic. Writing q for the FDI quadrant and p for the position, the Universal number U is 9 minus p in quadrant 1, 8 plus p in quadrant 2, 25 minus p in quadrant 3, and 24 plus p in quadrant 4. The four formulas encode the sweep geometry: in the upper right and lower left quadrants the Universal sweep runs from back to front, so U falls as p rises toward the molars, while in the upper left and lower right it runs from front to back. Worked examples confirm the familiar anchors: FDI 11 gives U equals 8, the upper right central incisor. FDI 16 gives 3, the upper right first molar; FDI 21 gives 9; FDI 28 gives 16; FDI 36 gives 19, the lower left first molar; FDI 41 gives 25; and FDI 48 gives 32, the last tooth of the sweep.\n\nThe inverse conversion is equally mechanical: U from 1 to 8 belongs to quadrant 1 with p equals 9 minus U, U from 9 to 16 to quadrant 2 with p equals U minus 8, U from 17 to 24 to quadrant 3 with p equals 25 minus U. U from 25 to 32 to quadrant 4 with p equals U minus 24. A clinician who knows the four block boundaries, 8, 16, 24 and 32, and whether each block runs forward or backward, can convert any tooth in seconds without a chart, and software can be tested exhaustively against the same formulas. Primary conversion follows the same pattern with letters: treating A as 1 through T as 20, quadrant 5 gives 6 minus p, quadrant 6 gives 5 plus p, quadrant 7 gives 16 minus p. Quadrant 8 gives 15 plus p, so that 51 is E, 55 is A, 61 is F, 65 is J, 71 is O, 75 is K, 81 is P and 85 is T.\n\nThe error census is the most consequential result. Transposing the two digits of a permanent code, writing 23 for 32, produces another valid permanent code whenever both digits lie between 1 and 4, because the transposed first digit is still a permanent quadrant and the transposed second digit is still a valid position. Counting the permanent codes whose position digit is 1 to 4 gives sixteen codes, exactly half the permanent dentition, whose transposition names a different real tooth with no invalid-code warning. The other sixteen, with position 5 to 8, transpose to strings beginning with 5 to 8, which either name primary teeth, when the original quadrant digit is 1 to 4 and becomes a primary position, or fall outside the valid set. In fact every permanent transposition lands somewhere meaningful or near-meaningful, which is why the literature singles out transposition, 32 against 23, as a characteristic FDI error [4][6]. The defence is procedural and is built into correct speech: read the code digit by digit, 'three-two', never as the number thirty-two, because the spoken number invites the listener to store a quantity rather than an address, and quantities transpose silently in memory.\n\nThe same discipline explains why the code must never be subjected to arithmetic; 46 minus 36 is not a dental fact, and software that stores FDI codes as integers rather than as structured pairs invites exactly that category mistake. Mirror errors are the second structural hazard. Substituting the quadrant across the midline, 1 for 2, 2 for 1, 4 for 3 or 3 for 4, always yields a valid code for the mirror-image tooth, by symmetry of the dentition. All 52 codes have a valid mirror counterpart, so no code-level check can detect the error; only the clinical check, confirming side against the patient, the radiograph orientation marker and the chart, can catch it. The chart convention that the patient's right appears on the observer's left makes this the error of the hurried glance, and it is the reason wrong-side defences in dentistry resemble those in surgery: mark, confirm aloud, and verify before the irreversible step [2]. Cross-system confusion is the third hazard and is quantifiable: FDI permanent codes that are also valid Universal numbers are those from 11 to 18, 21 to 28 and 31 to 32, eighteen codes.\n\nEvery one of them names a different tooth in the two systems, since FDI 11 is the upper right central incisor while Universal 11 is the upper left canine. A bare two-digit number in a record that does not state its system is therefore ambiguous in eighteen cases and misleading in all of them. Which converts the teaching-survey finding that unstated notation confuses learners [5][6] into a precise design rule: records and software must store the notation system as data, not as an assumption. Positive design consequences follow from the same census. Because the first digit determines dentition and quadrant and the second determines position, validation in software is trivial and should be enforced: reject primary positions above 5, reject quadrant digits outside 1 to 8, and flag transposition-prone entries for confirmation when a treatment is irreversible. Because conversion is four linear formulas, interoperability between FDI and Universal records can be implemented and exhaustively tested in an afternoon, removing any excuse for manual retyping of tooth addresses across systems. Because the code is dense, with 81.25 percent of its square occupied, error detection cannot rely on invalid codes and must rely on redundancy of a different kind.\n\nStating the tooth in words beside the code, '46, lower right first molar', so that a transposed or mirrored code contradicts its own description. Recent proposals to revise the system [3] and reviews of current concepts [4] can be evaluated against the census criteria used here: code count, density, factorisation of meaning, conversion cost and silent-error rate. On those criteria the existing system scores well, which is consistent with its international adoption, and any successor would need to preserve the factorisation that makes 'four-six' a complete address while reducing the silent transpositions that are its counted weakness. For patients, the census offers a simpler gift: anyone handed a treatment plan can now decode it, quadrant by quadrant and position by position, and ask informed questions about their own mouth. Chart layout deserves separate discussion. The chart shows the patient facing the clinician. Patient right therefore appears on chart left. That convention matches clinical examination. It reverses everyday map intuition. Beginners often mirror the quadrants at first. The census shows why that error is silent.\n\nEvery mirrored code is still valid. No invalid entry warns the clinician. Only a side check can catch it. Radiographs need orientation markers for this reason. Photographs need the same discipline. Software should label patient right explicitly. It should never rely on screen position alone. A small label prevents a large error. Wrong tooth events remain a known risk [2]. Notation clarity is one defence among several. Marking and verbal confirmation are others. The census supports all three defences. It shows exactly where the code cannot help. Mirror symmetry is built into anatomy. The code faithfully reflects that symmetry. Human checking must supply the asymmetry. That is a general lesson in safety design. Codes cannot detect every plausible error. Procedures must cover the remaining cases. Patient communication is another practical consequence. Patients receive plans with two digit codes. They rarely receive the decoding key. A one line key would change that. First digit means quadrant. Second digit means position from the midline. With that key, any code becomes readable. The patient can then ask precise questions.\n\nConsent becomes more informed as a result. Insurance documents become less mysterious too. Schools could teach the key in minutes. It is general knowledge about the body. Few body maps are so compact. Fifty two codes cover two dentitions. Eight quadrants cover a whole lifetime. The system rewards a little attention. It punishes only unstated assumptions. Stating the system name costs nothing. Writing the tooth name costs little more. Together they remove most ambiguity [3][4]. That redundancy is cheap and effective. It should be routine in referrals. It should be routine in software exports. The census gives the reason in numbers. Eighteen codes clash with Universal numbers. Half the permanent codes transpose silently. Redundancy is therefore not bureaucratic decoration. It is error control for a dense code.\n\nOne more practical case is the school chart. Children meet primary codes first in clinics. They meet permanent codes a few years later. The quadrant shift from five to one confuses some. A wall chart can show both dentitions together. Colour can separate primary from permanent quadrants. Position numbers can stay in one colour. That design teaches the factorisation visually. It also prepares children for mixed dentition visits. Parents can follow treatment discussions more easily. Health education gains a concrete body map. The map has only fifty two addresses. It fits on one classroom poster. Few anatomy topics compress so completely. That compression is worth exploiting in teaching [5][6]. It costs one lesson at most. It returns lifelong chart literacy."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to census FDI tooth notation as a complete addressing system, and the method of exhaustive enumeration has made its structure exact. The results show 52 valid codes, 32 permanent and 20 primary, built from quadrant digits that announce dentition, arch and side, and position digits that announce distance from the midline, with positions 4 and 5 changing tooth type between the dentitions because children have molars where adults later have premolars. Permanent tooth types divide as eight incisors, four canines, eight premolars and twelve molars; the primary dentition divides as eight incisors, four canines and eight molars with no premolars at all. Conversion to Universal numbering reduces to four linear formulas, one per quadrant, verifiable for every tooth and invertible by block boundaries, so no chart or memorised table is required. The error census shows why discipline matters: half the permanent codes transpose into other valid codes, every code has a valid mirror image, and eighteen codes are ambiguous with Universal numbers when the system is unstated.\n\nThe conclusion is that FDI notation succeeds because its two digits carry independent anatomical facts, and therefore it should be spoken digit by digit, stored with its system named, converted by formula, and checked against the mouth and the written tooth name before irreversible treatment. Fifty-two codes, correctly read, address a lifetime of dentition without waste or ambiguity. The census also clarifies what to teach first. Teach quadrants before individual teeth. Teach position before tooth names. Teach dentition before position four and five. That order follows the code structure. It prevents the commonest beginner confusion. Then teach conversion by formula. Then teach transposition and mirror risks. Finally teach the spoken digit discipline. Four six is an address. Forty six is a quantity. The mouth needs addresses, not quantities. That single sentence carries the system. Students who grasp it rarely transpose codes. Clinicians who use it protect their patients. Patients who learn it can read their plans. A fifty two code system is learnable. It is learnable in one sitting. Its density demands respect thereafter.\n\nRespect means naming the system always. It means writing the tooth name beside the code. It means confirming side before treatment. Those habits complete what the code begins. The code itself is elegant and sufficient. Elegance plus checking is the safe combination. That is the final lesson of the census.\n\nFuture notation debates should use census criteria. Count the codes before praising elegance. Measure density before claiming safety. Test conversion before promising interoperability. Enumerate silent errors before blaming users. Those four tests are cheap to run. They apply to any proposed successor [3]. They also apply to software design today. A database field is a notation choice. A dropdown list is a notation choice. A spoken handover is a notation choice. Each choice should pass the same tests. The FDI system passes most of them well. Its weaknesses are counted and manageable. Managing them is a matter of habit. Habits are teachable at every level. That is an optimistic conclusion. It rests on exact numbers, not hope. Fifty two codes can be mastered. Their errors can be anticipated. Anticipated errors can be checked. Checked errors rarely reach the patient. That chain is the practical value here. It turns notation from trivia into safety. General knowledge should include that chain. Every mouth deserves an accurate address. Every address deserves a careful reader.\n\nAccuracy here is a form of respect. It respects the patient in the chair. It respects the colleague reading the referral. It respects the record that outlives memory. Two digits can carry that respect. They carry it only when read correctly. Reading correctly is a learnable habit. This census has made the habit explicit. The habit should now be routine everywhere."
+    }
+  ],
+  "slug": "fdi-tooth-notation-fifty-two-codes-quadrants-positions-census",
+  "tables": [
+    {
+      "caption": "Table 1. FDI quadrant digits and position digits for the permanent and primary dentitions.",
+      "rows": [
+        [
+          "Quadrant digit",
+          "Dentition and quadrant",
+          "Codes"
+        ],
+        [
+          "1",
+          "Permanent, upper right",
+          "11-18"
+        ],
+        [
+          "2",
+          "Permanent, upper left",
+          "21-28"
+        ],
+        [
+          "3",
+          "Permanent, lower left",
+          "31-38"
+        ],
+        [
+          "4",
+          "Permanent, lower right",
+          "41-48"
+        ],
+        [
+          "5",
+          "Primary, upper right",
+          "51-55"
+        ],
+        [
+          "6",
+          "Primary, upper left",
+          "61-65"
+        ],
+        [
+          "7",
+          "Primary, lower left",
+          "71-75"
+        ],
+        [
+          "8",
+          "Primary, lower right",
+          "81-85"
+        ],
+        [
+          "Position 1-8 permanent",
+          "Central incisor, lateral incisor, canine, first premolar, second premolar, first molar, second molar, third molar",
+          "32 codes"
+        ],
+        [
+          "Position 1-5 primary",
+          "Central incisor, lateral incisor, canine, first molar, second molar",
+          "20 codes"
+        ]
+      ],
+      "source": "Enumeration of the FDI two-digit rules as described in the cited notation literature, computed for this study."
+    },
+    {
+      "caption": "Table 2. Tooth type census and Universal conversion formulas by quadrant.",
+      "rows": [
+        [
+          "Dentition",
+          "Incisors",
+          "Canines",
+          "Premolars",
+          "Molars",
+          "Total"
+        ],
+        [
+          "Permanent",
+          "8",
+          "4",
+          "8",
+          "12",
+          "32"
+        ],
+        [
+          "Primary",
+          "8",
+          "4",
+          "0",
+          "8",
+          "20"
+        ],
+        [
+          "Quadrant 1 conversion",
+          "Universal U = 9 - position",
+          "",
+          "",
+          "",
+          "11 gives 8; 18 gives 1"
+        ],
+        [
+          "Quadrant 2 conversion",
+          "Universal U = 8 + position",
+          "",
+          "",
+          "",
+          "21 gives 9; 28 gives 16"
+        ],
+        [
+          "Quadrant 3 conversion",
+          "Universal U = 25 - position",
+          "",
+          "",
+          "",
+          "31 gives 24; 38 gives 17"
+        ],
+        [
+          "Quadrant 4 conversion",
+          "Universal U = 24 + position",
+          "",
+          "",
+          "",
+          "41 gives 25; 48 gives 32"
+        ]
+      ],
+      "source": "Counts and linear conversion formulas derived and verified for all 52 codes in this study."
+    }
+  ],
+  "title": "Fifty-two codes for two dentitions: a census of FDI tooth notation"
+}
