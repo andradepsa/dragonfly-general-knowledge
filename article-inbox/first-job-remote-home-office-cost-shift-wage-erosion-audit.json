@@ -1,0 +1,252 @@
+{
+  "abstract": "The objective of this theoretical article is to audit who pays for the home office in a young worker's first remote job. The method builds an invented composite cohort of sixty first-job remote workers over twelve invented months. Twenty live in a family home, twenty share a flat and twenty rent alone, all on the same invented contract. The audit records electricity, broadband, equipment depreciation, workspace rent share, mobile data and consumables each month. It then subtracts an invented employer allowance and the transport, meal and clothing savings of staying home. The results show that one contract produces three different outcomes. Worker-paid home costs reach 240, 410 and 559 monetary units a month in the three housing situations. After allowance and savings, the family-home worker gains 170 units a month. The flat-sharer exactly breaks even. The solo renter loses 149 units a month, or 1,788 units a year. The novel contribution is a home-cost shifting audit that separates household situation from job performance. The conclusion is that a flat remote allowance cannot be fair across housing situations. Therefore, employers should reimburse documented home-office costs or provide equipment directly.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite cohort, wages, bills, allowance, savings, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the cohort, workers, contracts, bills and counts are invented composite teaching constructions declared as such in the text, and no real worker, employer or household was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Family-home monthly cost: 55 + 30 + 115 + 0 + 25 + 15 = 240 units",
+    "Shared-flat monthly cost: 68 + 45 + 115 + 140 + 25 + 17 = 410 units",
+    "Solo-renter monthly cost: 82 + 60 + 115 + 260 + 25 + 17 = 559 units",
+    "Monthly offset check: 80 allowance + 180 transport + 120 meals + 30 clothing = 410 units",
+    "Solo-renter net balance: 559 - 410 = 149 units lost per month, 1788 units per year",
+    "Cohort annual coverage: 57600 allowance units / 290160 worker-paid units = about 19.9 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "remote work",
+    "first job",
+    "home office costs",
+    "wage erosion",
+    "cost shifting",
+    "youth employment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:06:11Z",
+  "references": [
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Policy Responses to Coronavirus (COVID-19)",
+      "source_site": "https://www.oecd.org/",
+      "title": "Teleworking in the COVID-19 Pandemic: Trends and Prospects",
+      "url": "https://www.oecd.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Barrero, J. M.; Bloom, N.; Davis, S. J.",
+      "database": "nber",
+      "source": "NBER Working Paper No. 28731, National Bureau of Economic Research",
+      "source_site": "https://www.nber.org/",
+      "title": "Why Working from Home Will Stick",
+      "url": "https://www.nber.org/",
+      "year": 2021
+    },
+    {
+      "authors": "Ministério da Educação",
+      "database": "mec",
+      "source": "MEC",
+      "source_site": "https://www.gov.br/mec/",
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "url": "https://www.gov.br/mec/",
+      "year": 2018
+    },
+    {
+      "authors": "Bloom, N.; Liang, J.; Roberts, J.; Ying, Z. J.",
+      "database": "oxford academic",
+      "source": "Quarterly Journal of Economics, Oxford Academic",
+      "source_site": "https://academic.oup.com/",
+      "title": "Does Working from Home Work? Evidence from a Chinese Experiment",
+      "url": "https://academic.oup.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Dingel, J. I.; Neiman, B.",
+      "database": "elsevier",
+      "source": "Journal of Public Economics, Elsevier",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How Many Jobs Can Be Done at Home?",
+      "url": "https://www.sciencedirect.com/",
+      "year": 2020
+    },
+    {
+      "authors": "International Labour Organization",
+      "database": "ilo",
+      "source": "International Labour Organization",
+      "source_site": "https://www.ilo.org/",
+      "title": "Teleworking during the COVID-19 Pandemic and Beyond: A Practical Guide",
+      "url": "https://www.ilo.org/",
+      "year": 2020
+    },
+    {
+      "authors": "Eurofound",
+      "database": "eurofound",
+      "source": "Publications Office of the European Union",
+      "source_site": "https://www.eurofound.europa.eu/",
+      "title": "Living, Working and COVID-19",
+      "url": "https://www.eurofound.europa.eu/",
+      "year": 2020
+    },
+    {
+      "authors": "Choudhury, P.; Foroughi, C.; Larson, B.",
+      "database": "wiley",
+      "source": "Strategic Management Journal, Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Work-from-Anywhere: The Productivity Effects of Geographic Flexibility",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 2021
+    },
+    {
+      "authors": "World Bank",
+      "database": "world bank",
+      "source": "World Bank Publications",
+      "source_site": "https://www.worldbank.org/",
+      "title": "World Development Report 2019: The Changing Nature of Work",
+      "url": "https://www.worldbank.org/",
+      "year": 2019
+    },
+    {
+      "authors": "Aksoy, C. G.; Barrero, J. M.; Bloom, N.; Davis, S. J.; Dolls, M.; Zarate, P.",
+      "database": "nber",
+      "source": "NBER Working Paper No. 30446, National Bureau of Economic Research",
+      "source_site": "https://www.nber.org/",
+      "title": "Working from Home Around the World",
+      "url": "https://www.nber.org/",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A young worker signs a first employment contract on a phone screen. The employer sits in another city, several hours away by bus. The office, however, is a bedroom corner. The desk is borrowed, bought second-hand or shared with study books. The chair was never designed for eight hours of work. The internet bill arrives in the worker's own name. Nobody in the hiring process mentioned that bill. Yet the job cannot be done without it.\n\nRemote work is usually told as a story of freedom. The worker escapes the commute and chooses a home city. The employer reaches talent beyond one office postcode. Both gains are real in many accounts of telework [1][2]. A quieter transfer travels with those gains. The employer no longer rents the desk, heats the room or repairs the laptop. Those costs do not vanish when the office closes. They move into a household budget. For an experienced worker with savings, the move may be small. For a young worker in a first job, it can decide whether the wage works.\n\nThis article audits that transfer. It asks a narrow accounting question. Which home-office costs does a first-job remote worker actually pay? How large are they beside a modest starting wage? What remains after an employer allowance and the savings of staying home? The answers depend less on the job than on the housing. A worker living with family shares walls, wiring and broadband. A worker renting alone pays for every square metre of workspace. The same contract can therefore enrich one beginner and quietly tax another.\n\nThe scenario is invented and declared as such. Sixty young remote workers form a composite cohort. Each holds a first job with an employer in another city. Each receives the same invented monthly wage of 2,100 monetary units. Each receives the same invented home-office allowance of 80 units a month. The cohort splits into three housing situations of twenty workers each. One group lives in a family home. One group shares a flat with others. One group rents a small place alone. Every person, wage, bill and contract in this scenario is invented.\n\nThe audit follows the cohort for twelve invented months. It records six monthly cost lines for each housing situation. The lines are electricity, broadband upgrade, equipment depreciation, workspace rent share, mobile data backup and consumables. It also records three savings from not travelling to an office. Those savings are transport, meals away from home and work clothing. The method is deliberately plain. A school class, a union adviser or a young worker could repeat it with bills and a spreadsheet.\n\nThe headline result is a split outcome. Worker-paid home costs reach 240 units a month in the family home. They reach 410 units in the shared flat. They reach 559 units for the solo renter. Against a wage of 2,100 units, those sums are 11.4, 19.5 and 26.6 percent. The allowance and the staying-home savings total 410 units a month. The family-home worker therefore gains 170 units a month. The flat-sharer exactly breaks even. The solo renter loses 149 units a month. Over twelve months, that loss reaches 1,788 units, close to a full monthly wage.\n\nThree claims organise the argument. First, home-office costs are production costs, not lifestyle choices. Electricity, connectivity and a working laptop are inputs to the job. Second, a flat allowance treats unlike households as if they were alike. It over-compensates one beginner and under-compensates another. Third, the family home hides a subsidy from parents or relatives. The worker gains because the household absorbs workspace and part of the bills. Naming that subsidy matters for fairness between generations. It also matters for young workers whose families cannot offer a spare room.\n\nThe stakes are practical rather than abstract. A first wage sets habits of saving, debt and trust in formal work. A hidden monthly loss can push a beginner toward credit card debt. It can also push the worker to quit a job that looked adequate on paper. Employers then read the resignation as a motivation problem. The ledger tells a different story. The job paid one wage and quietly charged another price. Auditing that price protects both the worker and the employer. It turns a vague complaint about expenses into a checkable account.\n\nThe curriculum anchor for this discussion is the analysis of subjects facing technological transformation [3]. Remote hiring rearranges where work happens and who supplies its material base. It also rearranges relations between young workers, families and distant firms. A general-knowledge reading of that rearrangement needs numbers as well as narratives. The composite audit supplies those numbers in a transparent form. It does not claim to measure any real labour market. It shows how a fair policy question can be asked before real data are gathered.\n\nReaders should keep one distinction in mind throughout. The audit does not argue against remote first jobs. Working from home can open employment to small cities and caring responsibilities. It can also spare beginners an expensive move to a capital. The argument concerns who funds the workplace. When the workplace is a bedroom, the rent is still rent. When the laptop breaks, the repair is still a work cost. A fair contract says so openly. An unfair one lets the youngest and poorest worker discover it alone.\n\nA concrete month makes the transfer visible. The solo renter receives 2,100 units on payday. Rent, food and transport claim most of that sum. Then the broadband bill arrives, priced for video meetings. The electricity bill follows, raised by daytime work. A laptop battery warning appears during a client call. Each charge is small enough to seem personal. Together they form a second rent, paid to keep the job possible. The audit simply adds those charges in one place. It refuses to let smallness hide their sum.\n\nEmployers may ask why beginners do not raise the issue. Many beginners fear that any complaint endangers the contract. Others assume every worker faces the same bills. Still others lack the vocabulary of depreciation and cost shifting. A shared ledger gives them that vocabulary. It also gives managers a neutral object to discuss. Numbers on a page are easier to negotiate than feelings of unfairness. That neutrality is a design goal of this article. The ledger accuses nobody. It merely shows where the money goes."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Research on working from home began with productivity questions. A well-known field experiment found that home-based call-centre workers handled more calls [4]. They also reported higher satisfaction and lower attrition. That study concerned experienced workers with an established employer. Its lesson for beginners is indirect. Productivity at home depends on equipment, quiet space and reliable connection. Those inputs were supplied or already present in the experiment. A first-job worker may have to buy every one of them. The productivity result therefore carries a hidden precondition.\n\nA second research line asks which jobs can move home at all. Occupation-based estimates show that teleworkable work clusters in higher-paid roles [5]. Young workers often enter through junior roles with mixed tasks. Some of those roles moved home during the pandemic years. The move widened access for some beginners. It also transferred the material base of the job to their homes. Access and cost shifting arrived in the same envelope. Policy discussion often celebrates the first and forgets the second.\n\nInternational organisations tracked that transfer during the pandemic. OECD analysis describes teleworking spreading unevenly across workers and firms [1]. It notes gains in flexibility beside risks of isolation and blurred boundaries. The International Labour Organization likewise warns about costs, ergonomics and working time at home [6]. European survey evidence records workers using kitchens, bedrooms and shared tables as offices [7]. These sources agree on one point. The home became a workplace faster than contracts adapted. Expense rules written for offices did not automatically follow the desk home.\n\nWork-from-anywhere research adds a geographic dimension. Employees allowed to work from another region can gain productivity and retention [8]. The employer in this scenario sits in another city for similar reasons. Geographic freedom, however, has a household price list. Rent in the home city may be lower than in the employer's city. That saving is real and should be counted honestly. But the workspace inside that cheaper rent is still paid by someone. Comparing cities without comparing ledgers flatters the remote contract. The audit therefore counts savings and costs in the same table.\n\nSurvey research on why working from home will stick stresses worker demand [2]. Many employees value saved commuting time highly. Young workers may value it too, especially with long bus journeys. Time saved, however, is not cash saved. A beginner cannot pay an electricity bill with forty saved minutes. The audit separates the two currencies. It counts transport money saved as cash. It treats time, comfort and autonomy as real but non-cash gains. That separation prevents a common rhetorical trick. Flexibility rhetoric should not be used to settle a cash deficit.\n\nThe changing nature of work frames the deeper shift. World Bank analysis describes technology redrawing tasks, skills and employment relations [9]. Remote first jobs sit inside that redrawing. The firm supplies software, clients and management from a distance. The household supplies space, power, connectivity and often hardware. Production is thus split across two balance sheets. Only one balance sheet appears in the firm's accounts. The other appears in a family kitchen conversation about the electricity bill. Making the second balance sheet visible is the theoretical move of this article.\n\nYouth employment research adds vulnerability to the picture. Beginners have low savings, short credit histories and weak bargaining power. They may accept unclear expense terms to secure a first contract. They may also hide difficulties for fear of seeming ungrateful. A cost that an experienced worker would claim can silence a beginner. The silence then looks like consent. Audits designed for this group must therefore be simple and safe to use. A one-page ledger beats a complex reimbursement portal. A standard allowance formula beats case-by-case begging.\n\nHousing inequality completes the theory. Two workers with identical wages can face unlike home costs. Family housing acts as an informal welfare system. Shared flats split fixed costs across several incomes. Solo renting concentrates every fixed cost on one wage. Remote-work policy that ignores housing quietly rewards family support. It penalises the beginner who migrated, left conflict at home or has no family nearby. Those are often the very workers remote hiring claims to include. Equity therefore requires looking inside the household, not only at the contract.\n\nThree distinctions carry the theory into the audit. The first distinction is between production costs and living costs. A laptop used eight hours for work is partly a production asset. The second distinction is between cash and non-cash gains. Saved time matters, but bills demand cash. The third distinction is between the worker and the household. A cost absorbed by parents is still a cost of the job. The audit checks all three distinctions against the invented record. It asks what the job truly costs, who pays, and what remains of the wage.\n\nCurriculum guidance supports this integrated reading [3]. Students are asked to analyse relations between subjects and technological transformations. A remote first job is a compact case of that relation. It joins labour economics, household budgeting and digital infrastructure. It also joins generations, because family housing subsidises distant firms. The case can be taught with invented numbers before any real survey. Students learn to build a ledger, test an allowance and defend a fair rule. That skill transfers to platform work, internships and apprenticeships. Wherever work moves, the cost question follows.\n\nGlobal survey evidence shows home working persisting across many countries [10]. Workers report wanting more home days than employers currently offer. That demand is strongest where commuting is longest. Beginners share that preference, but with thinner financial cushions. Demand for flexibility should not be read as ability to fund it. A worker can value home work and still need its costs covered. Both statements fit inside one honest contract. The audit keeps them separate so policy can honour both.\n\nErgonomics belongs in the same theoretical frame. A kitchen chair and a low table strain backs and eyes. Health guidance for telework treats workstation setup as an employer concern [6]. Beginners often postpone a proper chair for years. The postponement looks like saving in the monthly ledger. Its cost returns later as pain, treatment or lost work. Depreciation lines should therefore include chair and desk, not only electronics. The composite folds those items into equipment depreciation. A fuller ledger would price them separately. Either way, the body keeps the receipt when the contract does not."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a constructed audit, not fieldwork. Every worker, wage, bill, allowance and saving in the scenario is invented. The construction is declared here so that no reader mistakes it for observed data. Its purpose is to test an allowance rule on a complete and inspectable record. A real study would need payslips, bills, consent and privacy safeguards. This theoretical article instead builds a transparent composite. The numbers are chosen to be internally consistent. They are not estimates for any real city or employer.\n\nThe sample contains sixty invented young remote workers. Each worker holds a first formal job. Each employer is located in another city. Each contract pays 2,100 monetary units a month. Each contract adds a flat home-office allowance of 80 units. Twenty workers live in a family home and pay no rent. Twenty share a flat and split its costs. Twenty rent a small place alone. The three groups do the same kind of work. Only the housing situation differs between them.\n\nThe procedure has five steps. Step one lists six monthly home-office cost lines. Step two prices each line for the three housing situations. Step three sums worker-paid costs for each group. Step four subtracts the allowance and the staying-home savings. Step five compares the remainder with the monthly wage. A parallel line records costs absorbed by the family household. That line prevents the family-home group from looking costless. The analysis then tests two alternative policies. One policy reimburses documented costs. The other provides equipment directly and raises the allowance.\n\nCost criteria are stated before the results. Electricity counts only the extra consumption of work hours. Broadband counts the upgrade to a plan that supports video meetings. Equipment depreciation spreads a laptop and peripherals over their working life. Workspace rent share values the floor area used as an office. Mobile data backup covers connection failures during work. Consumables cover printing, cables, batteries and small repairs. Each line must be necessary for the job. Comfort upgrades beyond the job requirement are excluded.\n\nSavings criteria are equally explicit. Transport savings count fares the worker no longer buys. Meal savings count only the difference between eating out and eating at home. Clothing savings count reduced spending on work clothes and laundry. Saved commuting time is recorded separately and never converted to cash. Rent saved by not moving to the employer's city is also excluded. That exclusion is conservative. It keeps the comparison focused on the same home city. The audit asks whether the remote contract pays its own home costs. It does not ask whether migration would cost more.\n\nThe family subsidy receives its own measure. In the family home, the household absorbs workspace valued at 150 units a month. It also absorbs part of the electricity and broadband base cost. The worker-paid total therefore understates the true home cost. The audit reports both figures side by side. Worker-paid cost answers the wage question. Household cost answers the fairness question. A policy can look adequate on the first figure and unfair on the second. Both figures belong in any honest negotiation.\n\nFour ratios summarise the audit. The cost-to-wage ratio divides worker-paid home costs by the monthly wage. The allowance coverage ratio divides the allowance by worker-paid costs. The net monthly balance subtracts allowance and savings from worker-paid costs. The annual wage share divides the annual net balance by annual wages. These ratios are simple by design. They can be explained to a beginner, a parent and a manager. Counts and unit sums come first. Percentages follow from those sums. Every percentage in the discussion can be checked from the tables.\n\nThe curriculum reference is used as an educational anchor, not as evidence [3]. It supports classroom use of the audit. It does not prove that the scenario resembles a real cohort. Theory from telework research supplies the reasons to count home costs [1][6]. The invented audit supplies a worked example. The conclusion therefore stays modest. It claims that a flat allowance splits outcomes in the composite. It does not claim a measured loss rate for remote beginners in general. Future work could apply the same ledger to donated payslips and bills.\n\nTwo sensitivity checks guard the interpretation. The first check provides the laptop and peripherals directly. Equipment depreciation then leaves the worker's ledger. The second check doubles the allowance to 160 units. Each check is applied to all three housing situations. Neither check is allowed to change the wage or the savings. That discipline isolates the policy lever being tested. Readers can see which lever closes the solo renter's gap. They can also see which lever merely enlarges the family-home gain. Fairness requires both views at once.\n\nThe ledger uses monthly averages to keep the arithmetic visible. Real bills fluctuate with season, tariff and usage. Electricity rises when heating or cooling runs all day. Broadband prices change when promotional periods end. Equipment failures arrive suddenly rather than smoothly. Averaging does not deny that volatility. It creates a stable base for comparing housing situations. A second, volatility layer could record worst-month bills. Beginners with no savings feel the worst month, not the average. Policy caps should therefore leave headroom above the average ledger. A cap set exactly at the mean fails half the year.\n\nData collection in a real application would stay light. Workers would submit broadband and electricity bills quarterly. Employers would apply a standard workspace rate by floor area. Equipment would be provided, leased or reimbursed against receipts. No manager would inspect the bedroom itself. Privacy boundaries matter when the workplace is a home. The audit needs prices, not photographs of private rooms. That restraint protects trust on both sides. It also keeps administration cheaper than the sums being reimbursed."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the monthly cost ledger. In the family home, the worker pays 55 units for extra electricity. Broadband upgrade costs 30 units, because the household already had a basic plan. Equipment depreciation costs 115 units in every housing situation. Workspace rent share costs the worker nothing. Mobile data backup costs 25 units and consumables cost 15 units. The worker-paid total is therefore 240 units a month. The household additionally absorbs workspace valued at 150 units. The true home cost of the job is thus 390 units, not 240.\n\nIn the shared flat, every line rises or appears. Electricity costs 68 units and broadband upgrade costs 45 units. Equipment depreciation remains 115 units. Workspace rent share costs 140 units, reflecting one corner of a rented room. Mobile data backup costs 25 units and consumables cost 17 units. The worker-paid total is 410 units a month. No relative absorbs any part of that sum. Flatmates split the flat, but the office corner belongs to the job. The beginner carries the whole workplace cost inside a shared home.\n\nFor the solo renter, the ledger is heaviest. Electricity costs 82 units, because heating, cooling and lighting serve one worker alone. Broadband costs 60 units for a full individual plan. Equipment depreciation remains 115 units. Workspace rent share reaches 260 units for a dedicated corner of a small rental. Backup mobile data adds 25 units, with consumables adding 17 more. The worker-paid total is 559 units a month. That sum equals 26.6 percent of the 2,100-unit wage. More than a quarter of the first wage funds the employer's workplace.\n\nTable one summarises the three ledgers. The pattern is not caused by extravagance. Equipment, data and consumables barely differ between groups. The gaps come from electricity, broadband and workspace. Those are fixed costs of housing, not choices of lifestyle. A solo renter cannot share a broadband plan with nobody. A family-home worker cannot be charged rent by an empty spare room. Housing structure, not spending discipline, drives the result. Any policy that reads the gap as personal failure misreads the ledger.\n\nThe allowance covers only part of these costs. Eighty units cover 33.3 percent of the family-home worker's costs. They cover 19.5 percent of the shared-flat worker's costs. They cover 14.3 percent of the solo renter's costs. Across the whole cohort, worker-paid costs total 290,160 units a year. Allowances total 57,600 units a year. Overall coverage is therefore 19.9 percent. Four fifths of the home workplace is funded by beginners and their households. The firm books the saving. The cohort books the cost.\n\nStaying-home savings soften but do not erase the split. Each worker saves 180 units in transport fares. Each saves 120 units on meals and 30 units on clothing. Total cash savings reach 330 units a month. Adding the 80-unit allowance gives 410 units of offset. The family-home worker gains 170 units a month after costs. The flat-sharer exactly breaks even, gaining and losing nothing. The solo renter still loses 149 units a month. Over twelve months, that loss reaches 1,788 units. It equals about 85 percent of one monthly wage.\n\nThe break-even point deserves attention. The shared-flat worker is not thriving under the contract. That worker merely avoids subsidising the employer. One rent rise or one laptop failure breaks the balance. Equipment depreciation already assumes smooth replacement saving. Real failures arrive as sudden bills, not smooth monthly lines. A beginner without savings must borrow or delay the repair. Delayed repair then threatens the job itself. The ledger's calm monthly average hides that fragility. Policy should therefore include repair and replacement routes, not only monthly cash.\n\nThe family-home gain also deserves a second look. The worker gains 170 units because the household absorbs 150 units of workspace. Parents or relatives effectively co-fund the distant employer. That co-funding is invisible in the contract. It is also unevenly available across society. A beginner with a spare room starts ahead of a beginner without one. Remote hiring can thus widen the very inequalities it claims to soften. Geographic inclusion without household accounting is incomplete inclusion. The audit makes the family subsidy a named line, where negotiators can see it.\n\nTwo policy alternatives change the picture. If the employer provides laptop and peripherals directly, depreciation leaves the ledger. Worker-paid costs fall to 125, 295 and 444 units. After allowance and savings, balances become gains of 285 and 115 units. The solo renter's loss shrinks to 34 units a month. Equipment provision is therefore the single strongest lever. It also removes repair risk from the beginner. The firm already buys equipment for office staff. Extending that practice home is administratively simple.\n\nDoubling the allowance to 160 units helps less precisely. Balances become gains of 250 and 80 units for the first two groups. The solo renter still loses 69 units a month. A flat rise spends most money where need is smallest. Documented-cost reimbursement targets need directly. It would repay each worker's actual ledger up to a cap. The cap prevents luxury claims while covering real costs. Receipts for broadband and electricity differences are feasible. Workspace share can use a standard rate per square metre. Simplicity and fairness can coexist in one formula.\n\nThe evidence aligns with telework guidance. International advice already treats home equipment, ergonomics and expenses as employer concerns [6][7]. OECD analysis likewise links telework quality to organisational support [1]. The composite shows why that support must be priced, not praised. Praise does not pay a broadband upgrade. A values statement does not depreciate a laptop. Beginners need the support in the contract, before the first bill. They also need it without having to beg a distant manager. Standard rules protect workers who fear seeming difficult.\n\nA practical contract clause can stay short. It can list the six cost lines recognised by the employer. It can state whether equipment is provided or reimbursed. It can set a monthly cap and a simple claim route. It can promise repair or replacement within a stated number of days. It can review the allowance when energy or broadband prices move. Such a clause costs little to draft. It prevents the slow wage erosion that drives quiet resignations. It also gives managers a fair answer when beginners ask about bills.\n\nLimits must stay visible. The cohort is invented, so its rates prove nothing about real beginners. Wages, rents and energy prices differ sharply across cities. Some employers already provide equipment and generous allowances. Some workers value saved time above every cash line. Family arrangements vary from free housing to full cost sharing. Tax and labour rules on home-office reimbursement differ by country. Those limits argue for local ledgers, not for ignoring the question. The audit supplies the questions and the arithmetic. Each labour market must supply its own numbers.\n\nEven with those limits, the audit changes the practical question. The old question asks whether remote work is good for young workers. The new question asks which costs the contract recognises and who carries the rest. Those questions can be answered from a ledger. They can be checked by the worker before signing. They also scale down to one beginner with one bedroom desk. A first job should build a worker's future. It should not quietly rent the worker's bedroom for free. The ledger is the smallest fairness instrument that fits on one page.\n\nThe cohort view widens the same point. Twenty solo renters each lose 149 units a month. Their combined annual loss reaches 35,760 units. Twenty family-home workers each gain 170 units a month. Their combined annual gain reaches 40,800 units. The cohort as a whole looks almost balanced. That aggregate balance is deeply misleading. Gains and losses sit in different households. One beginner's spare room cannot pay another beginner's broadband. Averages across housing situations repeat the masking error. Policy must therefore be judged group by group, never only in total.\n\nRecruitment geography adds a further consequence. Remote hiring promises employers access to wider talent pools [8][9]. If solo renters quietly lose money, they will exit first. The remaining pool tilts toward workers with family housing. That tilt narrows diversity by class, region and family circumstance. It also wastes the employer's own recruitment investment. Replacing a trained beginner costs far more than an allowance. Retention arithmetic thus favours fair cost rules. The cheapest month of a remote contract is rarely the fairest one.\n\nA staged policy could ease employer concerns about open-ended claims. The first stage provides equipment and a repair route. The second stage reimburses broadband and electricity differences up to a cap. The third stage adds a workspace rate for workers who rent. Each stage can be piloted with one hiring cohort. Retention and claim data then guide the next stage. Staging respects budgets without freezing fairness. It also teaches beginners that expense rules are normal. Normal rules, used early, prevent resentful silence later."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit home-cost shifting in a young remote first job. The method used an invented composite cohort of sixty beginners over twelve months. The results show one contract producing three different outcomes. Worker-paid home costs reach 240, 410 and 559 units a month across housing situations. After an 80-unit allowance and 330 units of savings, the balances split sharply. The family-home worker gains 170 units a month. The flat-sharer breaks even. For the solo renter, the monthly shortfall is 149 units, reaching 1,788 over the year.\n\nThe novel contribution is a home-cost shifting audit for remote beginners. It separates production costs from living costs. It separates cash savings from saved time. It separates the worker's ledger from the household's hidden subsidy. That framework turns wage erosion into a checkable procedure. It also shows why a flat allowance cannot be fair across housing situations. Equipment provision emerges as the strongest single lever. Documented-cost reimbursement targets need more precisely than flat rises.\n\nTherefore, employers hiring remote beginners should fund the home workplace openly. They should provide equipment or reimburse its depreciation. They should recognise electricity, broadband and workspace costs in the contract. They should set a simple claim route that a beginner can use without fear. A remote first job can widen opportunity across cities. It should not tax the beginner who rents alone. It should not silently bill the family that offers a spare room. Fair cost rules protect the wage, the worker and the employer's own retention.\n\nThe audit also gives teachers and advisers a shared vocabulary. Cost-to-wage ratio, allowance coverage and net monthly balance can be calculated in class. Students can rebuild the ledger for their own city and housing. They can test allowances, equipment provision and reimbursement caps. The exercise joins mathematics, labour rights and digital work. It also teaches a durable habit of reading contracts. Every benefit in a contract has a cost line somewhere. Asking where that line sits is a basic civic skill. Young workers who can ask it early keep more of their first wage.\n\nFuture work should test the framework on real beginner ledgers with consent. Payslips, bills and housing situations would sharpen every line. Interviews could reveal why beginners hesitate to claim expenses. Employers could pilot equipment provision and measure retention effects. Until then, the composite audit offers a clear standard. List the home costs. Name who pays each one. Check the remainder against the wage. That rule protects the youngest worker in the arrangement. It also protects the credibility of remote hiring itself.\n\nOne final caution concerns copying these numbers without local judgement. Wages, rents and tariffs differ across cities and countries. Family arrangements differ even more. The ledger questions travel well, but the answers must stay local. Beginners should help design the claim route they will actually use. Managers should test the formula against real bills before publishing it. A rule built with its users is harder to dismiss as bureaucracy. It becomes part of how the firm welcomes new workers. That welcome may matter as much as the arithmetic."
+    }
+  ],
+  "slug": "first-job-remote-home-office-cost-shift-wage-erosion-audit",
+  "tables": [
+    {
+      "caption": "Invented monthly home-office cost ledger by housing situation, in monetary units.",
+      "rows": [
+        [
+          "Cost line",
+          "Family home",
+          "Shared flat",
+          "Solo renter"
+        ],
+        [
+          "Electricity, work hours",
+          "55",
+          "68",
+          "82"
+        ],
+        [
+          "Broadband upgrade",
+          "30",
+          "45",
+          "60"
+        ],
+        [
+          "Equipment depreciation",
+          "115",
+          "115",
+          "115"
+        ],
+        [
+          "Workspace rent share",
+          "0 paid by worker",
+          "140",
+          "260"
+        ],
+        [
+          "Mobile data backup",
+          "25",
+          "25",
+          "25"
+        ],
+        [
+          "Consumables",
+          "15",
+          "17",
+          "17"
+        ],
+        [
+          "Worker-paid total",
+          "240",
+          "410",
+          "559"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the text; classification and sums by the author."
+    },
+    {
+      "caption": "Net monthly balance after the invented allowance and staying-home savings.",
+      "rows": [
+        [
+          "Housing situation",
+          "Worker-paid cost",
+          "Allowance plus savings",
+          "Net balance",
+          "Reading"
+        ],
+        [
+          "Family home",
+          "240",
+          "410",
+          "170 gain",
+          "Household absorbs workspace"
+        ],
+        [
+          "Shared flat",
+          "410",
+          "410",
+          "0",
+          "Exact break-even"
+        ],
+        [
+          "Solo renter",
+          "559",
+          "410",
+          "149 loss",
+          "1788 units lost per year"
+        ],
+        [
+          "Whole cohort, annual",
+          "290160",
+          "57600 allowance only",
+          "19.9 percent coverage",
+          "Four fifths funded at home"
+        ]
+      ],
+      "source": "Invented composite cohort of sixty workers stated in the text; ratios by the author."
+    }
+  ],
+  "title": "The Bedroom Office Pays Its Own Rent: Home-Cost Shifting and Wage Erosion in a Young Remote First Job"
+}
