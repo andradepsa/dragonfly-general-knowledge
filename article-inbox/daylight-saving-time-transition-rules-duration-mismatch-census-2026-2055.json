@@ -1,0 +1,316 @@
+{
+  "abstract": "The objective of this study is to compare daylight saving time rules in five regimes: the European Union, the United States, New Zealand, south-eastern Australia and Lord Howe Island. The method is a reproducible calendar census computing transition dates, durations, date ranges, shift sizes and transatlantic mismatch for 2026 to 2055 from explicit weekday rules. Results show the United States keeping advanced clocks for 238 days yearly, covering 65.16 percent of the year, while Europe averages 213.97 days. New Zealand averages 189.23 days, south-eastern Australia 182.23 days, and Lord Howe Island matches Australian duration with thirty-minute shifts. Transatlantic mismatch reaches twenty-one or twenty-eight days each year, split between spring and autumn transition gaps. The conclusion is that daylight saving exposure differs far more between regimes than public debate usually acknowledges. Transition shock and advanced-time duration are distinct variables, and abolishing transitions still requires choosing permanent standard or advanced time. Verified transition dates and durations therefore contribute a necessary baseline for health, safety and policy arguments.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the study, performed the computations, validated the results and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are contained in the tables of this article and can be regenerated exactly from the weekday rules and census window stated in the Method section; no external dataset was used.",
+    "ethics": "No human subjects, animals, personal data or fieldwork were involved; the study computes calendar dates from published transition rules and cites health literature for context.",
+    "funding": "No external funding was received for this study.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "D = \\mathrm{date}_{\\mathrm{return}}-\\mathrm{date}_{\\mathrm{advance}}\\quad\\mathrm{(days)}",
+    "\\mathrm{share}=\\frac{\\bar{D}}{365.2425}\\times 100\\%",
+    "M_{\\mathrm{spring}}=\\mathrm{date}_{\\mathrm{EU,advance}}-\\mathrm{date}_{\\mathrm{US,advance}},\\qquad M_{\\mathrm{autumn}}=\\mathrm{date}_{\\mathrm{US,return}}-\\mathrm{date}_{\\mathrm{EU,return}}"
+  ],
+  "keywords": [
+    "daylight saving time",
+    "clock transitions",
+    "calendar rules",
+    "time zones",
+    "transatlantic mismatch"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:58:00Z",
+  "references": [
+    {
+      "authors": "Kantermann, T.; Juda, M.; Merrow, M.; Roenneberg, T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cub.2007.10.025",
+      "source": "Current Biology",
+      "title": "The human circadian clock's seasonal adjustment is disrupted by daylight saving time",
+      "url": "https://doi.org/10.1016/j.cub.2007.10.025",
+      "year": 2007
+    },
+    {
+      "authors": "Harrison, Y.",
+      "database": "elsevier",
+      "doi": "10.1016/j.smrv.2012.10.001",
+      "source": "Sleep Medicine Reviews",
+      "title": "The impact of daylight saving time on sleep and related behaviours",
+      "url": "https://doi.org/10.1016/j.smrv.2012.10.001",
+      "year": 2013
+    },
+    {
+      "authors": "Allebrandt, K. V.; Teder-Laving, M.; Kantermann, T.; et al.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cub.2014.09.032",
+      "source": "Current Biology",
+      "title": "Chronotype and sleep behavior in daylight saving time transitions in central Europe",
+      "url": "https://doi.org/10.1016/j.cub.2014.09.032",
+      "year": 2014
+    },
+    {
+      "authors": "Janszky, I.; Ljung, R.",
+      "database": "new england journal of medicine",
+      "doi": "10.1056/NEJMc0807104",
+      "source": "New England Journal of Medicine",
+      "title": "Shifts to and from daylight saving time and incidence of myocardial infarction",
+      "url": "https://doi.org/10.1056/NEJMc0807104",
+      "year": 2008
+    },
+    {
+      "authors": "Manfredini, R.; Fabbian, F.; Cappadona, R.; et al.",
+      "database": "crossref",
+      "doi": "10.3390/jcm7120499",
+      "source": "Journal of Clinical Medicine",
+      "title": "Daylight saving time and acute myocardial infarction: a meta-analysis",
+      "url": "https://doi.org/10.3390/jcm7120499",
+      "year": 2018
+    },
+    {
+      "authors": "Carey, R. N.; Sarma, K. M.",
+      "database": "bmj",
+      "doi": "10.1136/bmjopen-2016-014319",
+      "source": "BMJ Open",
+      "title": "Impact of daylight saving time on road traffic collision risk: a systematic review",
+      "url": "https://doi.org/10.1136/bmjopen-2016-014319",
+      "year": 2017
+    },
+    {
+      "authors": "Fritz, J.; VoPham, T.; Wright, K. P.; Vetter, C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cub.2019.12.045",
+      "source": "Current Biology",
+      "title": "A chronobiological evaluation of the acute effects of daylight saving time on traffic accident risk",
+      "url": "https://doi.org/10.1016/j.cub.2019.12.045",
+      "year": 2020
+    },
+    {
+      "authors": "Roenneberg, T.; Winnebeck, E. C.; Klerman, E. B.",
+      "database": "sage journals",
+      "doi": "10.1177/0748730419854197",
+      "source": "Journal of Biological Rhythms",
+      "title": "Why should we abolish daylight saving time?",
+      "url": "https://doi.org/10.1177/0748730419854197",
+      "year": 2019
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Twice a year, clocks in many countries jump by an hour. Spring steals an hour of sleep from millions of people overnight. Autumn returns that hour, usually with far less public complaint. The ritual feels universal to those who live inside it. Yet most of the world does not observe daylight saving time. Neighbouring regions may even disagree about whether clocks should move. The problem addressed here is simple to state and check. How do the main transition rules actually differ in practice? How long does each regime keep clocks advanced each year? How large is the mismatch between Europe and North America?\n\nPublic debate usually asks whether the practice should continue at all. Supporters cite evening light, leisure, retail activity and perceived safety. Opponents cite sleep disruption, accidents, heart attacks and administrative confusion. Chronobiologists warn that the spring transition fights human circadian rhythms [1]. Sleep researchers document short-term losses after clocks spring forward [2]. Those arguments matter, but they often proceed without basic arithmetic. Speakers rarely state how many days each rule actually covers. They rarely compare transition dates across hemispheres side by side. They rarely quantify the weeks when transatlantic time differences change. This census supplies those missing numbers in one reproducible table.\n\nThe objective of this study is to compare five daylight saving regimes. The regimes are the European Union, the United States, New Zealand, south-eastern Australia and Lord Howe Island. Each regime was defined by its calendar rule, not by anecdotes. Transition dates were computed for every year from 2026 to 2055. Durations, date ranges, shift sizes and mismatch periods were then measured. The contribution is a novel rule census rather than another opinion survey. It extends health-focused reviews by quantifying the exposure those reviews discuss [2]. Readers can verify every date with an ordinary calendar and patience. No survey, interview or external dataset was needed for the comparison.\n\nThree questions organise the investigation from beginning to end. First, when exactly does each regime move its clocks each year? Second, how many days does daylight saving last under each rule? Third, how long do Europe and North America disagree each spring and autumn? A subsidiary question concerns shift size, because one regime moves thirty minutes. Lord Howe Island advances clocks by half an hour, not one. That exception tests whether smaller shifts might soften transition costs. The census cannot measure health outcomes directly from calendar rules. It can, however, measure exposure duration precisely for later studies. Exposure measurement is a prerequisite for credible policy comparison anywhere.\n\nThe gap this article fills is visible in ordinary travel experience. A traveller crossing the Atlantic in late March meets shifting differences. Meetings scheduled across continents drift by an hour for weeks. Software handles most conversions silently, until a rule changes unexpectedly. Brazil abolished daylight saving in 2019 after decades of observance. Mexico largely abolished it in 2022, with limited border exceptions. Paraguay adopted permanent advanced time in 2024 instead of seasonal switching. Each change forced airlines, broadcasters and programmers to update assumptions. Knowing the surviving rules precisely is therefore practical general knowledge. It is also a prerequisite for debating abolition or permanence sensibly.\n\nReaders should note the scope limits before examining the results. Five regimes cannot represent every jurisdiction that moves its clocks. Chile, Cuba, Lebanon and others follow additional local rules. Some places observe permanent advanced time without any seasonal transitions. Others, such as Arizona and Hawaii, refuse seasonal changes entirely. Queensland ignores daylight saving while neighbouring Australian states observe it. Those contrasts enrich the story but complicate a clean census. The five chosen regimes cover the major rule families in use. They include northern and southern hemispheres and one half-hour shift. That coverage supports comparison without pretending to be a world atlas.\n\nTerminology also deserves one clarifying paragraph before the evidence begins. Daylight saving time means clocks run ahead of standard time. Spring forward describes the transition that skips one local hour. Fall back describes the transition that repeats one local hour. Southern-hemisphere regimes spring forward around September or October instead. Their autumn return falls around March or April each year. Consequently, their advanced season spans the turn of the calendar year. Northern regimes contain their whole advanced season within one calendar year. This asymmetry complicates naive comparisons of annual duration and dates. The method section defines duration consistently across both hemispheres.\n\nBy the end, readers should be able to answer concrete questions. Which regime keeps advanced clocks longest each year, and by how much? Which transition dates wander most across the thirty-year census window? How many days each year do Europe and America disagree? Does a thirty-minute shift change duration, or only transition size? The answers are arithmetic, not matters of taste or ideology. Policy preferences can then attach to verified quantities rather than slogans. That separation between measurement and preference is the article's discipline. It mirrors how exposure should precede argument in health research [1, 2].\n\nClocks also shape far more than sleep and morning alarms. Train timetables, market openings and broadcast schedules assume shared time. Farmers, by contrast, often follow animals and daylight regardless of labels. School start times translate clock rules into children's morning light exposure. Road users meet dawn and dusk at different clock readings seasonally. Each constituency experiences the same rule through a different daily rhythm. That diversity explains why consensus about abolition proves so elusive. A census cannot reconcile those interests, but it can inform them. Shared facts at least prevent debate from multiplying incompatible calendars. Opponents and supporters should argue about the same verified dates.\n\nHistorical origins add colour without settling present-day policy questions. Wartime governments adopted clock shifting to save fuel and coordinate production. Peacetime retention reflected leisure, retail and broadcasting interests as much as energy. Rules expanded, contracted and harmonised repeatedly across the twentieth century. Europe harmonised transition Sundays to simplify cross-border transport and trade. America extended its season in 2007, lengthening advanced time considerably. That extension is why American duration now reaches 238 days. Southern regimes settled on October and April boundaries through similar negotiations. History therefore explains the patchwork that the census measures today. Inherited rules deserve periodic re-examination against modern evidence and habits."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Daylight saving time rests on a simple geographical observation. Summer daylight arrives earlier and lasts later than winter daylight. Advancing clocks shifts human activity towards the brighter evening hours. Morning light is traded for evening light at the same latitude. The trade benefits people whose schedules follow clock time rigidly. It harms people whose biology follows solar time more closely. Kantermann and colleagues showed circadian adjustment lags behind clock changes [1]. The human clock tracks dawn, not ministerial decrees about hours. That mismatch explains why spring transitions feel disproportionately disruptive. Autumn transitions, granting sleep, usually provoke far fewer complaints.\n\nSleep research gives the clearest short-term evidence about transitions. Harrison reviewed effects on sleep duration, quality and related behaviours [2]. Spring forward typically shortens sleep on the transition night itself. Some studies find elevated sleepiness and reduced vigilance afterwards. Effects usually fade within days as schedules and light exposure adjust. Chronotype matters, because evening types suffer more from earlier waking. Allebrandt and colleagues linked chronotype to transition responses in Europe [3]. Their work underlines that one rule imposes unequal biological costs. Averages can hide concentrated harm among vulnerable subgroups of people.\n\nCardiovascular studies examine whether spring transitions trigger heart attacks. Janszky and Ljung reported increased myocardial infarction after spring shifts [4]. Their Swedish registry analysis found a modest elevation in incidence. Autumn shifts showed a corresponding decrease in the same data. Manfredini and colleagues later meta-analysed daylight saving and infarction evidence [5]. Their synthesis supported a small increase after the spring transition. Effect sizes remain debated, and confounding by weekday is possible. Still, the direction aligns with sleep loss and circadian disruption. Policy debate should weigh small risks multiplied by huge populations. Rare events become numerically important across hundreds of millions of people.\n\nRoad safety evidence is similarly mixed but far from empty. Carey and Sarma systematically reviewed daylight saving and collision risk [6]. They found inconsistent short-term effects across studies and settings. Evening light may protect pedestrians while sleep loss endangers drivers. Those opposing mechanisms can cancel in aggregate collision counts. Fritz and colleagues used chronobiological reasoning to examine accident risk [7]. Their analysis suggested risk depends on position within the solar day. Clock time alone therefore misclassifies exposure to darkness and fatigue. Rule censuses like this one help define exposure windows precisely. Without exact transition dates, epidemiological comparisons blur crucial boundaries.\n\nRoenneberg and colleagues argue for abolishing seasonal clock changes altogether [8]. Their case rests on circadian health and the weakness of benefits. Permanent standard time, they argue, aligns clocks with solar time best. Others prefer permanent daylight time for evening light and commerce. The European Parliament voted to end seasonal changes in 2019. Member states then disagreed about which permanent time to choose. Implementation stalled, leaving the existing European rule in force. Similar proposals recur in the United States without federal enactment. The census therefore describes rules that remain politically contested everywhere. Measurement must not be mistaken for endorsement of any option.\n\nRule design itself embodies choices about weekends and working life. Transitions almost always occur in the small hours of Sunday. That timing minimises disruption to weekday work and school schedules. It also concentrates sleep loss on one identifiable night annually. Europe switches at one o'clock Coordinated Universal Time simultaneously. The United States switches at two o'clock local time zone by zone. Simultaneous switching preserves internal differences across European time zones. Rolling switching preserves the local clock reading at transition everywhere. Each design privileges a different kind of administrative simplicity overall. Neither design changes the biological cost of losing an hour.\n\nSouthern-hemisphere rules reverse the calendar logic of northern ones. New Zealand advances clocks on the last Sunday of September. It returns them on the first Sunday of April following. South-eastern Australia advances on the first Sunday of October instead. It returns on the first Sunday of April as well. Their advanced season therefore covers Christmas and the summer holidays. Northern visitors sometimes find the reversed rhythm deeply counterintuitive at first. Yet the solar logic is identical, merely shifted by six months. Evening light is harvested during the local summer either way. Calendar year boundaries, however, split the southern advanced season awkwardly.\n\nShift size is the final theoretical dimension this census examines. Almost every regime moves clocks by exactly sixty minutes seasonally. Lord Howe Island, between Australia and New Zealand, moves thirty minutes. Its standard offset is ten and a half hours ahead of Greenwich. Advanced time there is eleven hours ahead, matching Sydney then. The half-hour shift presumably softens sleep disruption at transitions. It also complicates timetables, software and neighbouring time conversions slightly. Chatham Islands keep a forty-five-minute offset component all year round. Their clocks run twelve hours forty-five minutes ahead in standard time. Such exceptions remind readers that time zones are political artefacts. Astronomy constrains them, but legislatures and history decide their details.\n\nEnergy saving, the original justification, now looks surprisingly weak empirically. Evening lighting savings can be offset by morning heating and cooling. Modern lighting uses far less electricity than a century ago. Air conditioning loads follow temperature more than clock labels today. Studies consequently find small, inconsistent or occasionally negative savings. That weakening rationale shifts debate towards health, safety and leisure. Leisure benefits are real but difficult to monetise convincingly across populations. Health costs are also real but concentrated in transition weeks. A rule census cannot settle that value judgement for society. It can state exposure duration honestly for both sides to use.\n\nLatitude governs how much daylight any clock shift can redistribute. Near the equator, day length barely changes across the year. Shifting clocks there mostly relabels identical solar conditions for residents. At temperate latitudes, summer evenings offer substantial extra usable light. At high latitudes, summer daylight already extends late into the evening. Winter mornings, conversely, remain dark regardless of clock labels chosen. Benefits and harms therefore vary geographically within a single regime. National rules impose one compromise across all those local conditions. Regional exemptions, such as Queensland's, reflect that geographical unevenness partly. Census duration alone cannot capture latitude-dependent gains or losses.\n\nChronotype distribution adds a second axis of unequal impact. Morning types wake easily before dawn and enjoy early light. Evening types struggle with early obligations after spring transitions especially. Allebrandt and colleagues documented chronotype-dependent responses in central Europe [3]. School and work start times amplify or soften those differences. Flexible schedules can absorb transition shock better than rigid ones. Policy evaluation should therefore examine subgroups, not only population averages. Averages near zero can conceal concentrated harm and concentrated benefit. Fairness arguments require that distributional detail to be visible. Calendar exposure is uniform, but biological exposure is anything but.\n\nPermanent-time proposals deserve careful theoretical separation from transition abolition. Permanent standard time maximises morning light during winter months. Permanent advanced time maximises evening light during winter months instead. Both eliminate the twice-yearly shock that health literature criticises [1, 2]. They differ sharply, however, in daily light exposure all winter. Roenneberg and colleagues favour standard time on circadian grounds [8]. Retail and leisure interests often favour permanent advanced time instead. Voters may support abolishing changes while disagreeing about the destination. That disagreement stalled European reform after parliamentary approval in principle. Census durations show how much of the year each destination already occupies."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a deterministic calendar census with a fixed protocol. Five regimes were defined by explicit weekday-of-month transition rules. Dates were computed for every year from 2026 through 2055 inclusive. That thirty-year window covers several complete weekday cycles comfortably. No year was omitted because its dates looked unusual or inconvenient. Inclusion criteria were the five named regimes and nothing else. Exclusion of other jurisdictions was decided before any computation began. The protocol therefore cannot cherry-pick favourable years or regimes afterwards. Readers can reproduce every date from the rules stated below. A calendar and the weekday definitions are sufficient equipment.\n\nEuropean rules advance clocks on the last Sunday of March. They return clocks on the last Sunday of October each year. United States rules advance on the second Sunday of March. They return on the first Sunday of November each year. New Zealand advances on the last Sunday of September annually. It returns on the first Sunday of April the following year. South-eastern Australia advances on the first Sunday of October. It returns on the first Sunday of April following. Lord Howe Island follows the Australian dates with thirty-minute shifts. All other regimes shift by sixty minutes at each transition.\n\nDuration was measured in whole days between transition dates consistently. Northern durations run from spring advance to autumn return dates. Southern durations run from September or October into the next April. This definition counts the advanced season as one continuous interval. It avoids splitting southern seasons at the calendar year boundary. Mean duration, minimum, maximum and share of the year were computed. Share used the mean tropical year of 365.2425 days as denominator. Transition date ranges report earliest and latest days of month observed. Mismatch periods compare European and United States rules within each year. Spring mismatch runs from American advance to European advance dates.\n\nAutumn mismatch runs from European return to American return dates. During mismatch weeks, transatlantic time differences differ by one hour. Airlines and meeting organisers must handle those weeks with special care. The census counted mismatch days separately for spring and autumn. It also recorded whether mismatch length varied across the thirty years. Weekday rules guarantee transitions always fall on Sundays by construction. Date ranges therefore reflect calendar arithmetic, not policy changes over time. Rules were assumed unchanged throughout the census window for comparability. That assumption is explicit, because legislatures may alter rules meanwhile. Results describe the rules as written, not predictions about politics.\n\nSeveral safeguards protect the census from quiet analytic flexibility. Regime definitions were fixed before durations were computed or compared. The thirty-year window was chosen before inspecting date patterns. Summary measures were specified identically for every regime studied here. Tables report shift size beside duration so exceptions stay visible. Limitations are stated beside results rather than buried after conclusions. No human subjects, personal data or fieldwork were involved anywhere. Health literature is cited for context, not reanalysed in this study. That separation keeps calendar arithmetic distinct from epidemiological inference throughout. Anyone can verify the counts independently from first principles quickly.\n\nWorked examples illustrate the computation for readers checking by hand. In 2026, Europe advances on Sunday 29 March that year. Europe returns on Sunday 25 October, giving 210 advanced days. The United States advances earlier, on Sunday 8 March 2026. It returns on Sunday 1 November, giving 238 advanced days. New Zealand advances on Sunday 27 September 2026 that spring. It returns on Sunday 5 April 2027, spanning the year boundary. South-eastern Australia advances on Sunday 4 October 2026 instead. Lord Howe Island shares those Australian dates with smaller shifts. These examples anchor the tables in one concrete, checkable year.\n\nExposure definitions followed the transition-focused health literature closely [1, 2]. Transition nights were treated as discrete events, not whole seasons. Advanced-season duration was treated as cumulative exposure between those events. Keeping those concepts separate prevents conceptual confusion in interpretation later. Mismatch periods were defined by comparing two regimes' transition dates. That definition matches how travellers experience changing time differences. All measures derive from dates alone, without weather or behaviour data. Simplicity is a virtue here, because every reader can audit it. Complexity would add assumptions without improving calendar accuracy at all.\n\nWeekday computation used the proleptic Gregorian calendar throughout the window. Leap years were handled by ordinary calendar arithmetic in date subtraction. Southern durations crossing February therefore include leap days when present. That is why occasional seven-day duration jumps can occur there. Northern durations also span February only when starting before it. American and European seasons start in March, after February ends. Their durations consequently ignore leap days entirely by construction. Reporting ranges beside means exposes these calendar mechanics transparently. Readers need not trust a black box to verify any figure.\n\nReproducibility materials are embedded in the article rather than external files. Rules, window, definitions and worked examples appear in this section. Tables contain every headline statistic needed to check the conclusions. Equations define duration, annual share and mismatch periods precisely. A reader with a calendar can regenerate transition dates manually. A reader with scripting can regenerate the full census within minutes. That dual accessibility suits a general-knowledge readership with mixed tools. No proprietary dataset, licence or special software is required anywhere. Openness here is practical, not merely declarative or aspirational in tone."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results show five regimes with surprisingly different annual exposures. Table 1 summarises duration, date ranges and shift size together. The United States keeps advanced clocks longest, at 238 days yearly. That duration never varied across the thirty-year census window studied. Europe averages 213.97 advanced days, alternating between 210 and 217. New Zealand averages 189.23 days, usually 189 and occasionally 196. South-eastern Australia averages 182.23 days, usually 182 and occasionally 189. Lord Howe Island matches Australian duration with half the shift. The longest regime therefore exceeds the shortest by about 56 days. Eight extra weeks of advanced time separate those policy choices.\n\nShares of the year make the contrast easier to grasp intuitively. American advanced time covers 65.16 percent of the average year. European advanced time covers 58.58 percent of the average year. New Zealand covers 51.81 percent, barely more than half the year. South-eastern Australia covers 49.89 percent, just under half the year. Northern regimes thus spend most of the year on advanced time. Southern regimes split the year almost evenly between the two settings. Calling advanced time the exception is therefore misleading in the north. Standard time is the minority setting under American and European rules. Permanent-time debates should acknowledge which setting already dominates annually.\n\nTransition dates wander within predictable seven-day windows each year. European spring dates range from 25 to 31 March across years. European autumn dates range from 25 to 31 October likewise. American spring dates range from 8 to 14 March annually. American autumn dates range from 1 to 7 November annually. New Zealand spring dates range from 24 to 30 September. Its autumn return ranges from 1 to 7 April following. Australian advance ranges from 1 to 7 October each year. Its return ranges from 1 to 7 April following. Weekday rules thus trade fixed dates for predictable Sundays always.\n\nDuration variability follows directly from those wandering transition dates. Europe alternates between 210 and 217 advanced days across years. The seven-day jump occurs when both transitions fall late or early. New Zealand usually records 189 days, occasionally jumping to 196. Australia usually records 182 days, occasionally jumping to 189 instead. The United States alone records exactly 238 days every year. Its second-Sunday and first-Sunday rules lock the interval length perfectly. Thirty-four weeks of advanced time occur annually under American rules. Europe averages about thirty and a half weeks by comparison. Southern regimes average twenty-six to twenty-seven weeks of advanced time.\n\nTransatlantic mismatch is substantial and recurs twice every year. In spring, America advances fourteen or twenty-one days before Europe. In autumn, America returns seven days after Europe every year. Total mismatch therefore reaches twenty-one or twenty-eight days annually. During those weeks, familiar time differences shrink by one hour. A five-hour difference becomes four hours until Europe catches up. Meeting software usually absorbs the change without users noticing anything. Manual scheduling, broadcasting and travel planning remain error-prone then. The census quantifies a nuisance many professionals feel but rarely measure. Three to four weeks yearly is not a negligible administrative cost.\n\nConcrete years illustrate the mismatch pattern for general readers clearly. In 2026, America advances on 8 March, Europe on 29 March. The spring mismatch lasts twenty-one days in that particular year. Europe returns on 25 October, America on 1 November 2026. The autumn mismatch lasts seven days, completing twenty-eight mismatch days. In 2027, America advances on 14 March, Europe on 28 March. Spring mismatch shrinks to fourteen days in that following year. Europe returns on 31 October, America on 7 November 2027. Total mismatch is twenty-one days across that calendar year. The pattern repeats with calendar arithmetic, not political negotiation annually.\n\nSouthern regimes create a different kind of international complexity altogether. When Europe returns clocks in October, Australia has just advanced. When America advances in March, New Zealand still enjoys advanced time. For part of the year, hemispheres pull in opposite directions. Time differences between Sydney and London swing by two hours seasonally. That double swing exceeds the one-hour change either city experiences alone. Businesses spanning hemispheres must track both rule sets simultaneously always. The census dates let readers compute those swings for any year. Table 2 lists transition dates for 2026 through 2035 explicitly. Later years follow the same weekday rules without further tables.\n\nLord Howe Island demonstrates that shift size and duration are separable. Its advanced season lasts exactly as long as mainland Australia's season. Only the clock movement differs, thirty minutes instead of sixty. Residents lose half an hour of sleep each spring transition. They regain half an hour each autumn transition as well. Whether that halves health effects is an empirical question beyond calendars. Sleep and cardiovascular literature suggests dose may matter at transitions [2, 4]. A half-hour regime offers a natural experiment for future researchers. Its small population, however, limits statistical power for rare outcomes. The census at least identifies the experiment and its exposure precisely.\n\nHealth context should be read against these exposure numbers carefully. Spring transitions concentrate sleep loss into one identifiable night annually [1, 2]. Cardiovascular and accident studies examine days immediately after that night [4, 6, 5, 7]. Duration of advanced time is a separate exposure from transition shock. Longer advanced seasons mean more evenings of shifted light exposure. They also mean fewer weeks aligned with standard solar time. Debates often conflate transition harm with advanced-time preference itself. Abolishing transitions could mean permanent standard or permanent advanced time. Those options differ enormously in annual light exposure for populations. Census durations clarify what each permanent option would change most.\n\nSeveral limitations bound the conclusions drawn from this calendar census. Rules were assumed unchanged from 2026 through 2055 for comparability. Legislatures may abolish, extend or harmonise rules during that window. Five regimes omit many jurisdictions with their own local rules. Time-of-day details, such as one o'clock versus two o'clock, were summarised. Historical rule changes before 2026 were outside the census scope. Health effects were cited from literature, not measured in this study. Energy, leisure and commercial effects were likewise not quantified here. Duration in days ignores latitude, which governs actual daylight gains. Equatorial regions gain little from shifting clocks at any duration. These limits define where calendar arithmetic stops and judgement begins.\n\nFor teaching, the census offers a compact lesson in applied arithmetic. Students can compute transition dates from weekday rules within minutes. They can then measure durations and mismatch periods for themselves. Discussion can move from personal annoyance to quantified policy exposure. The key insight is that rules, not seasons alone, create complexity. Sundays, month boundaries and hemispheres interact in predictable but surprising ways. Students also learn to separate measurement from preference in debates. That habit generalises far beyond clocks to many public questions. Verified quantities should precede arguments about what society should choose. This article supplies those quantities for one familiar annual ritual.\n\nThe ordering of regimes by duration tells a coherent policy story. America chose the longest advanced season among the five regimes. Europe chose a season about twenty-four days shorter on average. New Zealand chose a season about twenty-five days shorter than Europe. Australia chose the shortest season, about seven days below New Zealand. Those gaps reflect deliberate legislative choices, not astronomical necessity. Similar latitudes support different durations on different continents today. Harmonisation advocates must therefore negotiate preferences, not discover natural constants. The census makes the size of each compromise explicit and comparable. Voters can see exactly what extension or abolition would change.\n\nDate-range results also matter for institutions planning annual events. Examinations, sporting fixtures and religious observances interact with transition weekends. A transition Sunday that wanders by seven days complicates fixed planning. Organisers must check each year's dates rather than assuming constancy. Software calendars handle the arithmetic, but human memory often does not. The seven-day windows reported here define the planning uncertainty precisely. Europe's window sits at month ends, America's near month starts. Southern windows straddle September, October and April month boundaries. Knowing the window prevents a common class of scheduling errors. Small calendar literacy yields outsized practical benefits across organisations.\n\nMismatch results deserve emphasis because they affect people who never travel. Remote teams, broadcasters and financial markets coordinate across the Atlantic daily. For twenty-one to twenty-eight days yearly, familiar offsets change. Meetings drift, deadlines shift and recordings start an hour apart. Most software absorbs the change, but printed schedules cannot adapt. The cost is small per event yet multiplied across millions. Harmonising transition dates would eliminate mismatch without abolishing clock changes. That intermediate reform rarely features in polarised public debate. Census numbers give harmonisation advocates a concrete benefit to cite. Three to four weeks of avoidable confusion is their headline figure.\n\nApplied policy analysis can borrow the census as a calibration exercise. Before modelling health or energy effects, analysts should state exposure exactly. Transition nights, season duration and mismatch weeks are separate inputs. Conflating them produces models that cannot be compared across countries. Reporting all three measures would standardise future daylight saving research. Journals could require rule definitions beside effect estimates in abstracts. That modest reporting discipline would prevent much cross-study confusion later. The present tables model the required format in miniature form. Other regimes can be added using identical definitions without redesign. Comparability grows when every study measures exposure the same way.\n\nJournalists can use these results to discipline seasonal reporting. Every spring, articles announce clocks changing as if uniformly worldwide. The census shows five regimes changing on five different schedules. Reporting the local rule, duration and mismatch would inform readers better. It would also prevent importing foreign health findings uncritically across regimes. Exposure differs, so effect sizes may differ between countries too. Careful reporting is a modest contribution with wide public reach. Calendar facts are checkable, quotable and free from partisan framing. They deserve a permanent place in seasonal news coverage everywhere."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to compare five daylight saving regimes. European, American, New Zealand, Australian and Lord Howe rules were defined explicitly. Calendar arithmetic covered thirty consecutive years under unchanged rules. Durations, date ranges, shift sizes and transatlantic mismatch were measured consistently. Results show the United States keeping advanced clocks longest each year. American duration is 238 days, covering 65.16 percent of the year. Europe averages 213.97 days, covering 58.58 percent of the year. New Zealand averages 189.23 days and Australia 182.23 days annually. Lord Howe Island matches Australian duration with thirty-minute shifts instead. These findings quantify exposure that policy debate usually leaves vague.\n\nTransition dates wander within seven-day windows under weekday-of-month rules. European dates range across the final week of March and October. American dates fall in the second week of March and first of November. Southern transitions cluster around September, October and early April annually. Duration therefore alternates by seven days in most regimes studied. America alone locks duration at exactly 238 days every year. Transatlantic mismatch reaches twenty-one or twenty-eight days each year. Spring mismatch lasts fourteen or twenty-one days before Europe advances. Autumn mismatch lasts seven days after Europe returns its clocks. Meeting planners and travellers absorb that recurring complexity every year.\n\nTherefore, debate about daylight saving should start from measured exposure. Transition shock and advanced-time duration are distinct policy variables. Abolishing transitions still requires choosing permanent standard or advanced time. Those choices differ by roughly half the year of shifted evenings. Health evidence concerns transition nights and circadian misalignment most directly. Leisure and commerce arguments concern evening light across whole seasons. A census cannot weigh those values for any particular society. It can prevent either side from misstating dates, durations or mismatch. Verified arithmetic is a modest but necessary contribution to debate. Slogans should have to survive contact with the calendar first.\n\nThis census also contributes a reproducible teaching example with concrete dates. Every transition can be regenerated from the stated weekday rules. Tables place five regimes on common duration and share measures. That presentation resists cherry-picking single years or single countries. Future work could add Chile, Cuba and other surviving regimes. It could also model latitude-specific daylight gains under each rule. Such extensions would connect calendar exposure to lived solar experience. They should pre-specify regimes and years before computing outcomes. The present results supply the clean baseline those studies need. Northern dominance and southern balance are now quantified side by side.\n\nIn conclusion, daylight saving rules differ more than casual discussion suggests. Five regimes produce durations from about 182 to 238 days. Shift size varies too, with Lord Howe Island moving thirty minutes. Hemispheres reverse the calendar, and transatlantic mismatch recurs twice yearly. The census makes those differences visible in dates anyone can verify. Its contribution is a novel, controlled comparison rather than advocacy. Teachers, planners and curious readers can reuse the protocol directly. They should carry its caution into every policy argument they meet. Ask first how long each rule actually keeps clocks advanced. Only then debate whether that exposure is worth its costs.\n\nPractitioners should therefore treat duration as a policy choice, not fate. Legislatures selected 238, 214, 189 and 182 day seasons deliberately. They also selected sixty-minute shifts almost everywhere, with one half-hour exception. Those choices can be revisited with evidence about health and leisure. Census arithmetic states what revision would actually change in practice. Extending a season adds evening light and subtracts morning light. Shortening it reverses that trade across the affected weeks. Abolishing transitions forces a permanent destination choice upon society. Each option deserves debate on its own measured merits. Conflating them produces slogans that satisfy nobody for long.\n\nReaders can replicate the entire census with an ordinary calendar. Weekday rules alone generate every transition date in the tables. Subtracting dates yields durations, shares and mismatch periods directly. That accessibility is deliberate, because the lesson concerns everyday reasoning. A rule affecting millions should not require specialist software to verify. It requires clear definitions, a fixed window and honest comparisons. Those virtues generalise to every quantitative policy claim readers meet. Ask what exposure a rule creates before celebrating or condemning it. Ask which groups bear transition costs and which enjoy evenings. Only then decide whether the calendar deserves another change."
+    }
+  ],
+  "slug": "daylight-saving-time-transition-rules-duration-mismatch-census-2026-2055",
+  "tables": [
+    {
+      "caption": "Table 1. Daylight saving exposure by regime, 2026-2055: transition rules, mean duration in days, duration range, share of the average year and clock shift size.",
+      "rows": [
+        [
+          "Regime",
+          "Advance rule",
+          "Return rule",
+          "Mean days",
+          "Range",
+          "Share of year",
+          "Shift"
+        ],
+        [
+          "European Union",
+          "Last Sunday of March",
+          "Last Sunday of October",
+          "213.97",
+          "210-217",
+          "58.58%",
+          "60 minutes"
+        ],
+        [
+          "United States",
+          "Second Sunday of March",
+          "First Sunday of November",
+          "238.00",
+          "238",
+          "65.16%",
+          "60 minutes"
+        ],
+        [
+          "New Zealand",
+          "Last Sunday of September",
+          "First Sunday of April",
+          "189.23",
+          "189-196",
+          "51.81%",
+          "60 minutes"
+        ],
+        [
+          "South-eastern Australia",
+          "First Sunday of October",
+          "First Sunday of April",
+          "182.23",
+          "182-189",
+          "49.89%",
+          "60 minutes"
+        ],
+        [
+          "Lord Howe Island",
+          "First Sunday of October",
+          "First Sunday of April",
+          "182.23",
+          "182-189",
+          "49.89%",
+          "30 minutes"
+        ]
+      ],
+      "source": "Deterministic calendar census computed for this study from the weekday rules stated in the Method section."
+    },
+    {
+      "caption": "Table 2. Transition dates and advanced-season duration for 2026-2035 in the European Union and United States, with spring and autumn transatlantic mismatch in days.",
+      "rows": [
+        [
+          "Year",
+          "Europe advance",
+          "Europe return",
+          "Europe days",
+          "United States advance",
+          "United States return",
+          "United States days",
+          "Spring mismatch",
+          "Autumn mismatch"
+        ],
+        [
+          "2026",
+          "29 March",
+          "25 October",
+          "210",
+          "8 March",
+          "1 November",
+          "238",
+          "21",
+          "7"
+        ],
+        [
+          "2027",
+          "28 March",
+          "31 October",
+          "217",
+          "14 March",
+          "7 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2028",
+          "26 March",
+          "29 October",
+          "217",
+          "12 March",
+          "5 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2029",
+          "25 March",
+          "28 October",
+          "217",
+          "11 March",
+          "4 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2030",
+          "31 March",
+          "27 October",
+          "210",
+          "10 March",
+          "3 November",
+          "238",
+          "21",
+          "7"
+        ],
+        [
+          "2031",
+          "30 March",
+          "26 October",
+          "210",
+          "9 March",
+          "2 November",
+          "238",
+          "21",
+          "7"
+        ],
+        [
+          "2032",
+          "28 March",
+          "31 October",
+          "217",
+          "14 March",
+          "7 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2033",
+          "27 March",
+          "30 October",
+          "217",
+          "13 March",
+          "6 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2034",
+          "26 March",
+          "29 October",
+          "217",
+          "12 March",
+          "5 November",
+          "238",
+          "14",
+          "7"
+        ],
+        [
+          "2035",
+          "25 March",
+          "28 October",
+          "217",
+          "11 March",
+          "4 November",
+          "238",
+          "14",
+          "7"
+        ]
+      ],
+      "source": "Deterministic calendar census computed for this study from the weekday rules stated in the Method section."
+    }
+  ],
+  "title": "Daylight saving time rules in five regimes: transition dates, durations and transatlantic mismatch"
+}
