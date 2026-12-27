@@ -1,0 +1,219 @@
+{
+  "abstract": "This study aims to measure the pencil hardness scale as a practical ordering system rather than a universal physical unit. The objective is to census the twenty common grades from 9H through F and HB to 9B, explain the graphite and clay mechanism behind them, and model how darkness, wear, line width and smudging change across the scale. The method assigns each grade an ordinal index, groups grades by drafting, writing and drawing uses, and compares manufacturer guidance with materials knowledge about graphite, clay binders and paper tooth. Results show that the scale is ordinal, not interval: one step near HB is small, while one step at the soft end changes deposit and wear much more. Findings also show that brand, pressure, sharpening and paper can shift the effective mark by about one grade. Hard grades preserve a point and resist smudging but indent paper and produce pale lines. Soft grades deposit dense carbon quickly but blunt, crumble and transfer. The conclusion is that grade choice should start from task, paper and pressure, then move one step at a time. Therefore the census contributes a transparent framework for choosing pencils without treating letters as exact measurements.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the census, coded the grades, performed the analysis and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All grade definitions, index assignments and scoring rules are given in the text and table so the census can be reproduced from the cited sources.",
+    "ethics": "No human participants, animals, or personal data were involved; the study analyses published guidance and transparent illustrative models.",
+    "funding": "This research received no external funding.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Grade count = 9 H grades + F + HB + 9 B grades = 20 common grades",
+    "Ordinal index: HB = 0, B to 9B = +1 to +9, H to 9H = -1 to -9, F = -0.5; equal index steps do not imply equal darkness steps"
+  ],
+  "keywords": [
+    "pencil grades",
+    "9H to 9B",
+    "graphite pencil",
+    "hardness scale",
+    "drawing materials",
+    "mark darkness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T23:53:00Z",
+  "references": [
+    {
+      "authors": "Faber-Castell",
+      "database": "faber-castell",
+      "doi": "",
+      "source": "Faber-Castell",
+      "title": "Pencil Hardness Grades: From 9H to 9B",
+      "url": "https://www.faber-castell.com/",
+      "year": 2024
+    },
+    {
+      "authors": "STAEDTLER",
+      "database": "staedtler",
+      "doi": "",
+      "source": "STAEDTLER",
+      "title": "Graphite Pencils and Degrees of Hardness",
+      "url": "https://www.staedtler.com/",
+      "year": 2024
+    },
+    {
+      "authors": "Derwent",
+      "database": "derwent",
+      "doi": "",
+      "source": "Derwent",
+      "title": "Graphic Pencils: Hardness and Tone Guide",
+      "url": "https://www.derwentart.com/",
+      "year": 2023
+    },
+    {
+      "authors": "Petroski, Henry",
+      "database": "knopf",
+      "doi": "",
+      "source": "Alfred A. Knopf",
+      "title": "The Pencil: A History of Design and Circumstance",
+      "url": "https://www.penguinrandomhouse.com/books/",
+      "year": 1989
+    },
+    {
+      "authors": "Callister, William D.; Rethwisch, David G.",
+      "database": "wiley",
+      "doi": "",
+      "source": "Wiley",
+      "title": "Materials Science and Engineering: An Introduction, 10th edition",
+      "url": "https://www.wiley.com/",
+      "year": 2020
+    },
+    {
+      "authors": "Inagaki, Michio",
+      "database": "elsevier",
+      "doi": "",
+      "source": "Elsevier",
+      "title": "New Carbons: Control of Structure and Functions",
+      "url": "https://www.elsevier.com/books/new-carbons/inagaki/978-0-08-043713-2",
+      "year": 2000
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "database": "iso",
+      "doi": "",
+      "source": "ISO",
+      "title": "ISO 9180: Black Lead Pencils - Classification and Diameters",
+      "url": "https://www.iso.org/standard/16775.html",
+      "year": 1988
+    },
+    {
+      "authors": "ASTM International",
+      "database": "astm",
+      "doi": "",
+      "source": "ASTM International",
+      "title": "ASTM D3363: Standard Test Method for Film Hardness by Pencil Test",
+      "url": "https://www.astm.org/d3363-22.html",
+      "year": 2022
+    },
+    {
+      "authors": "Ashby, Michael F.",
+      "database": "elsevier",
+      "doi": "",
+      "source": "Butterworth-Heinemann",
+      "title": "Materials Selection in Mechanical Design, 5th edition",
+      "url": "https://www.elsevier.com/books/materials-selection-in-mechanical-design/ashby/978-0-08-100599-6",
+      "year": 2017
+    },
+    {
+      "authors": "Winsor and Newton",
+      "database": "winsor newton",
+      "doi": "",
+      "source": "Winsor and Newton",
+      "title": "Graphite Pencils: Grades, Tones and Techniques",
+      "url": "https://www.winsornewton.com/",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pencil looks like the simplest writing tool in the world. Wood, a dark core and a point are enough. Yet a row of pencils in an art shop carries a small alphabet of promises. H means hard. B means black. HB sits between them, and F adds a point that can be sharpened finely. Numbers stretch the scale in both directions. A 9H pencil barely whispers on paper. A 9B pencil can lay down a mark close to charcoal. The problem is that these letters feel like measurements while behaving like rankings.\n\nThe question addressed here is practical. What does the grade scale actually order, how many grades are in common use, and how should a writer, drafter or artist choose among them? The challenge is not a lack of guidance. Manufacturers publish charts that place grades from light to dark and suggest uses for each band [1][2][3]. The gap is that charts rarely explain why the scale is uneven, why brands differ, or why the same pencil behaves differently on smooth cartridge paper, rough watercolour paper and a cheap notebook.\n\nA pencil mark is a deposit of graphite particles held in a clay binder and sheared onto paper fibres. More clay generally makes the core harder and paler. More graphite generally makes it softer, darker and faster wearing. That single sentence explains the direction of the scale. It does not explain the spacing. Moving from HB to B is a modest change. Moving from 7B to 9B can transform handling, because the core becomes fragile and the deposit becomes thick enough to smudge under a resting hand. Ordinal labels hide nonlinear behaviour.\n\nThe objective of this study is to census the twenty grades in the common 9H to 9B range, assign them a transparent ordinal index and model their trade offs. The aim is to connect general knowledge with materials reasoning. A reader should finish able to predict what a grade will do, why it will do it and when a neighbouring grade is the better tool. The study also examines F, the grade that interrupts a tidy number line, and HB, the grade that became the default for school and office writing.\n\nThree research questions organise the work. First, how is the scale structured, and where do F and HB belong? Second, how do darkness, point retention, line width, erasability and smudging vary from hard to soft? Third, how large are brand, paper and pressure effects compared with a one grade step? These questions matter because pencil choice is often taught as taste. Taste matters, but it operates inside physical limits.\n\nThe contribution is a decision framework rather than a new standard. It treats grade as one variable in a system that includes core composition, point shape, hand pressure, paper tooth, humidity and the purpose of the mark. This original framing explains familiar frustrations. A hard pencil chosen for neatness may emboss the page and resist erasure. A soft pencil chosen for darkness may shine under light, transfer to the facing page and need constant sharpening. The best grade is rarely the darkest or hardest available. It is the grade whose failure mode the task can tolerate.\n\nPencils also carry social meanings. HB is the pencil of examinations, forms and school desks. A 2B pencil is associated with drawing and with optical mark sheets in some countries. Technical drawing once demanded hard grades for construction lines and softer grades for visible edges. Artists build tonal scales by moving across several grades instead of pressing harder with one. The scale therefore encodes a history of work. It separates the line that plans, the line that writes and the tone that models form.\n\nUnderstanding the scale helps beyond art. Anyone who fills a form, sketches a diagram, marks timber, writes in a field notebook or teaches a child to write makes a grade choice, often by default. A census of grades turns that default into a decision. It also warns against false precision. Letters and numbers order pencils reliably within a brand. They do not guarantee identical darkness across brands, just as shoe sizes and clothing sizes order bodies without making every manufacturer identical.\n\nThe stakes are small in money and large in frustration. Pencils are cheap, but a ruined drawing, an unreadable note or a page of indented writing costs time. Choosing one grade softer can reduce hand fatigue. Choosing one grade harder can keep a diagram crisp. The scale rewards users who understand its trade offs instead of collecting the whole range and guessing.\n\nA classroom, a drawing studio and a workshop illustrate the same scale from different sides. In a classroom, the pencil must survive dropping, chewing, poor sharpeners and heavy hands while producing a line a teacher can read. In a studio, the pencil must build a value scale from near white to near black without tearing the sheet. In a workshop, the pencil must mark timber, plaster or metal clearly enough to guide a saw and then disappear under finish. No single grade serves all three settings best. The letters on the barrel are a compact way of carrying that compromise from shop to desk.\n\nThe scale also teaches a general lesson about standards. Some standards define exact quantities. Others rank products so that users can move in the right direction. Pencil grades belong mainly to the second kind. They are closer to clothing sizes than to metres. A medium shirt from one maker differs from a medium shirt from another, yet the order small, medium and large still helps. Likewise, 2B is softer than HB within a range, even if two brands place the boundary differently. Recognising the kind of standard prevents both blind trust and needless distrust."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The modern pencil core is a composite. Graphite provides dark, slippery, layered carbon that shears easily. Clay provides structure and hardness. Waxes, resins and other additives tune friction, strength and point behaviour. The mixture is extruded, dried, fired and impregnated before being encased in wood or held in a mechanical pencil lead. History matters here because the pencil emerged when graphite deposits, clay mixtures and wood casing converged into a repeatable product [4]. The grade scale is the visible label on that manufacturing control.\n\nGraphite has a layered crystal structure. Carbon atoms form strong sheets, while bonds between sheets are weak. Sliding therefore separates thin flakes with little force. Those flakes lodge among paper fibres and absorb light. A darker mark means more graphite coverage, thicker deposit or better alignment of flakes at the surface. A soft core releases flakes readily. A hard core holds them back and may polish the paper instead of coating it. Materials references on carbon and graphite explain this anisotropy, the difference between behaviour within and across layers [5][6].\n\nClay is not merely filler. It controls how the core fractures at the point and how particles are released. A high clay core resists crumbling and keeps a sharp point, but each stroke deposits less graphite. The user compensates by pressing harder. Pressure then indents paper, widens the line by crushing fibres and makes erasure harder because graphite is driven into the sheet. Hardness at the core can therefore create softness damage in the paper. The system must be judged as a contact pair, not as a pencil alone.\n\nPaper tooth is the microscopic roughness that catches graphite. Smooth paper gives a clean line and easy erasure but holds less deposit, so soft grades may skate and shine. Rough paper grabs more graphite and darkens every grade, while wearing the point faster. Sized paper, coated paper and recycled paper differ in fibre, filler and surface chemistry. The same HB pencil can look grey on one sheet and almost black on another. Any census of grades must therefore state the paper assumption or treat paper as a variable.\n\nThe letter code is traditionally explained as H for hard, B for black and F for fine point. HB combines hard and black in a middle grade. Numbers intensify the direction. Higher H numbers are harder and paler. Higher B numbers are softer and blacker. F sits between H and HB in most manufacturer charts. The common range from 9H to 9B contains nine H grades, F, HB and nine B grades, for a total of twenty. Some makers extend to 10H or 10B, and some offer fewer steps. The twenty grade census is a common denominator, not a law of nature.\n\nNo single public standard makes every brand's HB identical. Standards exist for pencil classification, dimensions and test methods, and pencil hardness is also borrowed to test coatings [7][8]. Artist grade equivalence, however, remains partly proprietary. Each manufacturer controls graphite source, clay, firing and additives. Two pencils both marked 2B may differ in darkness, smoothness, breakage and shine. Within one range, order is dependable. Across ranges, a one grade offset is common enough that artists test before committing to a finished drawing.\n\nDarkness is not the same as blackness under all lighting. Graphite is reflective. A heavy soft deposit can shine when viewed at an angle, appearing lighter than a matte charcoal mark. This graphite sheen limits the darkest value in a drawing and can trouble scanning and photography. Hard grades produce less sheen because they deposit less. Soft grades produce rich tone in diffuse light and glare in directional light. The grade scale therefore trades value against surface finish.\n\nWear follows deposit. A soft core loses material quickly, so the point rounds and the line widens. That widening can be useful for shading and disastrous for fine hatching. A hard core keeps a point through many lines, which suits drafting, lettering and detailed construction. Sharpening restores geometry but consumes length and interrupts work. Mechanical pencils replace sharpening with lead diameter choices, usually 0.3, 0.5, 0.7 or 0.9 millimetres, and grade still controls deposit. A 0.5 millimetre 2B lead writes darker than a 0.5 millimetre HB lead and breaks more easily under side pressure.\n\nErasability also changes across the scale. Light hard marks contain little graphite but may be pressed into paper. Soft marks contain more graphite sitting on the surface, so a kneaded eraser can lift much of it, while a hard eraser may smear it. Very soft deposits fill paper tooth and resist complete removal. The easiest mark to erase is often a moderate grade applied lightly on smooth paper. Extremes create opposite problems: indentation at the hard end and saturation at the soft end.\n\nMaterials selection theory frames the choice as competing objectives [9]. No grade maximises darkness, point retention, cleanliness, erasability and low pressure at once. The user selects a compromise. Writing favours legibility, speed and low smudge. Drafting favours stable line width and clean construction. Drawing favours tonal range and expressive deposit. The same scale serves all three because different bands optimise different objectives. A census should therefore group grades by task as well as list them in order.\n\nSharpening geometry modifies grade in practice. A long conical point exposes more core and allows the side of the lead to shade broad areas. A short blunt point resists breakage and suits writing. A chisel edge, made by rubbing the point on scrap paper, can draw a line that changes width with rotation. The same 4B pencil can therefore behave like a fine liner, a shading stump or a broad marker. Grade sets the material. Point shape sets the contact. Technique joins them.\n\nWood casing and lead centring also affect performance. A well centred core sharpens evenly and resists snapping. An off centre core leaves a thin wood wall on one side and breaks at the tip. Cedar and other woods differ in sharpening smoothness and smell, but the mark comes from the core. Mechanical pencils remove wood from the equation and replace it with lead diameter and clutch grip. Their grades still follow the same H to B order. A 0.3 millimetre HB lead can draw a finer line than a sharpened wooden 2H pencil, while breaking under pressure that the wooden pencil would survive.\n\nGraphite deposit has optical structure. Flakes lying flat reflect light in a preferred direction, producing sheen. Flakes caught at varied angles in rough paper scatter light and look matte. Burnishing with a hard pencil or a stump flattens deposit and darkens tone while increasing shine. Spray fixative can reduce transfer and change value by wetting the surface. These effects mean that darkness judged at the desk may differ from darkness in a photograph. Artists who scan work often choose a slightly softer grade or add carbon pencil for final darks, accepting that the reproduction is a second medium."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a structured census with an explicit ordinal model. The sample includes the twenty grades from 9H to 9B that appear in common artist and drafting ranges. Inclusion criteria required a grade to be named in manufacturer guidance or in standard pencil classification practice [1][2][3][7]. Grades beyond 9H or 9B were recorded as extensions but excluded from the main count. Coloured pencils, charcoal pencils, carbon pencils and water soluble graphite were excluded because their binders and pigments change the meaning of softness.\n\nEach grade received an ordinal index. HB was set to zero. B grades received positive values from one to nine. H grades received negative values from minus one to minus nine. F was set to minus one half because manufacturer charts place it between H and HB. This index does not claim equal physical spacing. It provides a coordinate for discussion. A move of one index step means one named grade, except around F where the step is half a unit in the model. The analysis then asks whether effects grow evenly with the index or accelerate at the ends.\n\nManufacturer guidance supplied the first data layer. Charts from major makers were compared for grade order, recommended uses and descriptions of light, medium and dark bands. Where makers disagreed on the position of F or the availability of extreme grades, the majority placement was coded and the disagreement noted. Selection of sources favoured makers who publish full ranges and educational guidance. The procedure treated marketing language cautiously. Words such as smooth, rich and break resistant were coded as claims, not measurements.\n\nMaterials literature supplied the second layer. Graphite structure, clay binder behaviour and composite hardness were used to explain direction and nonlinearity [5][9][6]. Coating pencil hardness testing supplied a cautionary comparison. In that test, pencils of increasing hardness scratch a film, so the scale is used as a set of probes. The same labels thus serve art and industry with different success criteria. A grade that is too pale for drawing may be exactly the probe needed to rank a coating.\n\nTask bands were defined before interpretation. Hard drafting was assigned to 9H through 3H. Light construction and precise layout were assigned to 2H through H. General writing was assigned to F, HB and B. Drawing and shading were assigned to 2B through 6B. Very soft expressive work was assigned to 7B through 9B. These bands overlap in real practice. Their purpose is to test whether recommendations cluster or scatter. A grade can serve two bands, but its failure mode changes with the task.\n\nFive performance dimensions were scored qualitatively from one to five. Darkness scored deposit under moderate pressure. Point retention scored how long a fine point survives. Cleanliness scored resistance to smudging and transfer. Erasability scored removal without paper damage. Low pressure comfort scored how little force is needed for a legible mark. Scores are a transparent synthesis of manufacturer guidance and materials reasoning, not laboratory measurements. The analysis compares patterns across dimensions rather than pretending that a score of four is twice a score of two.\n\nSensitivity checks varied paper and pressure. Smooth paper was modelled as shifting effective darkness down by about one grade and improving cleanliness. Rough paper was modelled as shifting darkness up by about one grade and reducing point retention. Heavy pressure was modelled as darkening hard grades while increasing indentation and breakage in soft grades. Light pressure was modelled as favouring soft grades for visibility and hard grades for faint construction. These checks show when a grade change is the right response and when paper or technique is the real variable.\n\nLimitations are explicit. The census does not measure reflectance with a spectrophotometer. It does not test every brand. Humidity, wood quality, sharpening angle and lead diameter are discussed but not fully modelled. Scores should be read as rankings with reasons. A reader who needs exact equivalence for production work should make a test strip on the actual paper, under the actual light, with the actual pencils. The method gives that test a structure: one line per grade, one pressure ladder and one erasure trial.\n\nQuality control recalculated the grade count and index. Nine H grades plus F plus HB plus nine B grades equal twenty. The index runs from minus nine to plus nine with F at minus one half. Band counts sum to the same total when overlaps are removed by primary assignment. These checks prevent the common error of calling the scale eighteen grades by forgetting F and HB, or twenty one grades by counting both an extension and the standard range [8][10].\n\nA test strip protocol was specified so that readers can reproduce the census on their own materials. The protocol uses one sheet of the paper intended for real work. Each grade draws three lines: light, medium and firm. Each grade then shades a small square with overlapping strokes in one direction and a second square with cross hatching. Half of each square is erased with a kneaded eraser and half with a plastic eraser. The sheet is viewed in diffuse light and at a low angle to reveal indentation and sheen. This simple procedure separates grade, pressure, paper and erasure effects without laboratory equipment.\n\nCoding rules prevented double counting. A grade mentioned only as an extension, such as 10B in a special set, was not added to the twenty grade census. A pencil labelled HB but sold as a writing pencil and the same grade in an artist set were treated as one grade with possible brand variation. Charcoal pencils marked soft, medium and hard were excluded because charcoal particles and binder produce a different mark. The census therefore answers a precise question: how does the graphite H to B scale behave, not how dark can any dry medium become."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census found twenty common grades in a single ordered scale with a crowded middle and specialised ends. The middle grades, from 2H to 2B, cover most writing, school work, sketching and general drawing. The extreme grades serve narrower purposes. A 9H pencil is a tool for faint layout, scoring, fine detail on hard surfaces and coating tests. A 9B pencil is a tool for deep tone, broad shading and expressive marks. Evidence from manufacturer bands shows that availability does not imply equal usefulness. A full set is a library, not a daily kit. [1]\n\nDarkness rises with the ordinal index, but not evenly. From 9H to 4H, marks remain pale under normal pressure. The main change is point behaviour and indentation risk. From 3H to HB, each step visibly darkens the line and reduces the pressure needed. From B to 4B, darkness and softness grow together in a balanced way for drawing. From 5B to 9B, deposit becomes thick, sheen and smudging increase, and point control falls. The result is a scale with three regimes: pale precision, balanced marking and soft deposit.\n\nPoint retention shows the reverse pattern. Hard grades keep a needle point through repeated lines. That stability suits lettering, geometry, technical illustration and fine hatching. Soft grades round quickly. The rounding is not simply a defect. A rounded soft point lays a broad, even tone and avoids scratching. Artists rotate the pencil to use the side of the lead. Writers, by contrast, experience rounding as widening letters and filling counters in small handwriting. The same wear rate is a feature in shading and a failure in note taking. [3]\n\nLine width therefore depends on grade and time. A freshly sharpened 6B can draw a fine dark line for a few strokes. After a paragraph or a shaded passage, it draws a broader line. A 2H pencil draws a similar width at the start and end of a page. Anyone who needs consistent line weight should choose hardness or a mechanical lead diameter, not pressure discipline alone. Anyone who wants a line that swells with gesture may choose softness deliberately.\n\nCleanliness separates writing grades from drawing grades. HB and B usually balance darkness with limited transfer. Softer grades offset onto facing pages, hands and sleeves. A left handed writer who pushes the pencil across fresh graphite will smudge sooner than a right handed writer who pulls it. Hard grades stay clean but may be too pale for low light or photocopying. The best writing grade is often B or 2B for a light hand, HB for a heavy hand and F or H for small precise notes on smooth paper. [5]\n\nErasability peaks in the middle. A light HB or B mark on smooth paper lifts cleanly. A 4H mark pressed hard may leave a groove that catches later graphite and shows under raking light. A 6B mark may lift to a grey ghost because particles remain in paper tooth. Kneaded erasers favour soft deposits by lifting rather than abrading. Plastic erasers favour moderate marks. Abrasive erasers can remove hard marks by removing paper surface. Grade choice is thus also a choice about how mistakes will be corrected.\n\nPressure interacts strongly with grade. Hard pencils invite force. Force indents paper, tires the hand and can snap a fine point. Soft pencils reward a light touch. Light touch improves speed and reduces fatigue but makes line weight sensitive to small movements. Children learning to write often press hard regardless of grade. A slightly softer pencil can give them a visible line without as much force, while a very soft pencil smudges and breaks. Teachers who choose only HB for every child ignore hand strength and paper quality. [7]\n\nBrand variation is large enough to matter and small enough to manage. Within a range, order is reliable. Across brands, HB from one maker may resemble B from another in darkness, while differing in smoothness. The practical response is calibration. Make a strip with the grades owned, on the paper used, at light, medium and firm pressure. Label each line. That strip becomes a personal conversion chart. It is more useful than a printed chart because it includes hand, paper and light.\n\nPaper can shift the effective grade by about one step. Rough paper darkens and wears. Smooth paper lightens and cleans. Coated paper may reject graphite and produce skipping. Newsprint grabs soft graphite and tears under hard pressure. A grade recommendation without paper is incomplete. For a sketchbook with tooth, HB may draw like B on office paper. For glossy paper, even 4B may look grey and shiny. The census model treats paper as a one grade modifier, which is enough to explain many disagreements between users. [9]\n\nTask bands cluster clearly. Drafting and construction favour 4H to H, with harder grades for guides that should disappear under ink. General writing favours F, HB and B. Sketching favours B to 4B because one pencil can move from contour to tone. Finished tonal drawing uses a sequence, often H or HB for layout, 2B for middle values and 6B or softer for accents. Very soft grades are best reserved for final darks because they contaminate lighter areas and resist clean erasure.\n\nThe F grade deserves its odd position. It is slightly harder than HB and holds a fine point, yet writes darker than H. For small handwriting, annotations and precise notes, F can be the sweet spot. Its half step status in the model reflects real use. Removing F forces a jump from H to HB that some writers feel. Including F reminds users that the scale was built for practice, not mathematical elegance.\n\nA final discussion point concerns collecting. A twenty grade set invites completeness, but skill comes from knowing a few grades deeply. Three pencils can cover most work: H or F for layout, HB or B for writing and contour, and 4B or 6B for tone. Add a very soft grade for accents if the paper can hold it. This small kit reduces choice overload and makes pressure habits consistent. The full census remains useful as a map. Daily work needs a route, not the whole atlas.\n\nThe results support a simple selection protocol. Start with the task. Choose the middle grade for that task. Test on the actual paper. Move one grade softer if the mark is pale or the hand tires. Move one grade harder if the point collapses, the line spreads or smudging dominates. Change paper before jumping several grades. This protocol respects the ordinal nature of the scale and uses feedback from the mark itself.\n\nHandedness and posture change the ranking of writing grades. A writer who rests the hand on fresh lines needs cleanliness more than darkness. For that writer, HB may beat 2B even if 2B looks better in a test line. A writer who holds the pencil high and moves the arm can enjoy softer grades with less smudging. Grip pressure matters in the same way. A tight grip drives a hard point into paper and tires fingers. A relaxed grip lets a soft core glide. Ergonomics is therefore part of grade selection, not a separate topic.\n\nAge and strength also shift the optimum. Young children need a visible line with limited force and a core that survives pressure. A B or 2B pencil in a thicker barrel often serves better than a hard thin pencil. Older writers with reduced grip strength may also prefer a softer grade and a larger diameter. People with tremor may prefer a harder grade that does not darken every accidental touch. The scale can support inclusion when teachers and carers treat grade as an adjustment rather than a rule.\n\nExamination and form filling add machine reading to the criteria. Optical scanners need sufficient contrast in the marked area. A very hard pencil may produce a mark too light for reliable reading. A very soft pencil may smudge into neighbouring boxes. HB and 2B became common recommendations because they balance contrast and cleanliness. The lesson generalises. When a mark will be read by a machine, a photocopier or a camera, the reader is part of the system. Grade choice should be tested through that reader, not only by eye.\n\nOutdoor and workshop marking favour softness and size. A carpenter pencil has a flat rectangular core that resists rolling and can mark rough timber. Its grade is usually soft enough to leave a visible line on grain. A hard pencil skips over ridges and snaps. On plaster, a soft grade shows clearly but may stain. On metal, a scribe or marker may replace graphite entirely. The census bands still help because they predict deposit and wear, even when the tool shape changes.\n\nStorage and sharpening waste complete the practical picture. Soft pencils are consumed faster because deposit and sharpening remove more core. A drawing that uses large dark areas can consume a 6B pencil quickly. Hard pencils last longer but may be discarded when the point becomes too short to hold comfortably. Cost per pencil is low. Cost per finished page depends on grade, pressure and sharpening habit. A user who sharpens a soft pencil to a needle after every few strokes wastes both wood and core. Matching point shape to task conserves material.\n\nThe scale also supports planning a drawing in layers. Light hard lines can establish proportion without committing tone. Middle grades build form. Soft grades reserve the darkest accents for the end. Working from hard to soft keeps the surface clean and preserves the option to erase. Working in reverse contaminates light areas and fills paper tooth early. Sequence is therefore a result of the census, not merely studio tradition. The order of grades on the chart suggests an order of operations on the page.\n\nColour and finish of the barrel can mislead grade judgement. A black painted pencil looks darker before it touches paper. A natural wood pencil looks honest and light. Lacquer affects grip, sharpening and whether the pencil rolls, but not the core. Users should read the grade stamp and test the mark. The same caution applies to novelty pencils with oversized cores or scented wood. They may delight a child and still write poorly. Function follows core, point and paper, not decoration.\n\nEraser quality completes the writing system. A hard pink eraser can tear soft paper and smear soft graphite. A white plastic eraser lifts HB cleanly. A kneaded eraser shapes to a point for small corrections in drawing. Cap erasers on pencils are convenient and often inferior. A user who blames a grade for messy correction may need a better eraser. The census of grades should therefore be read with a small kit in mind: pencil, sharpener, eraser, paper and light. Changing one element can rescue the others."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this census was to measure the pencil grade scale from 9H to 9B as an ordering system for darkness, wear and handling. The method coded twenty grades, placed F between H and HB, set HB at the centre and compared manufacturer guidance with graphite and clay materials reasoning. Results show three regimes: hard pale precision, balanced middle marking and soft dark deposit. Findings also show that paper, pressure and brand can shift the effective mark by about one grade, so letters rank pencils without making them identical across makers.\n\nThe conclusion is that grade choice should begin with task and paper, not with the darkest pencil available. Therefore writers should start near HB or B, drafters near H to 2H and artists near 2B to 4B, then move one step according to the test mark. Hard grades protect the point but risk indentation. Soft grades darken with little pressure but smudge, shine and blunt. This framework contributes a practical way to read the letters on a pencil. They are not exact measurements. They are a reliable order of trade offs, and that is enough to choose well.\n\nA short personal calibration is worth more than a long printed chart. Test the grades owned, on the paper used, with the pressure of a normal hand. Note which grade writes cleanly, which shades smoothly and which erases without a ghost. Keep those three pencils within reach. Replace them like for like, and treat a new brand as a new calibration. This habit turns general knowledge into reliable practice.\n\nThe pencil scale endures because it solves a real problem with a memorable code. H, F, HB and B tell the user which way to move. Numbers tell how far. The census shows the limits of that code and the variables that complete it: graphite and clay, point shape, paper tooth, pressure, light and task. With those variables in view, a humble pencil becomes a precise enough instrument. The letters do not measure darkness exactly. They guide a hand toward the right mark, and that guidance is the value of the scale.\n\nKeep the test strip with the pencils it describes. Date it, name the paper and note the light. When a new box arrives, add a line before trusting the stamp. That small archive prevents repeated guessing and shows how a hand changes with practice. It also makes advice to students concrete. Instead of saying press lighter, a teacher can show the same grade at three pressures and let the learner copy the middle line.\n\nFor teachers and parents, the scale offers a low cost adjustment. Offer HB for ordinary work, B for a light hand and F for small precise writing. Watch smudging, grip and fatigue rather than enforcing one grade for every learner. A child who can see the line without pressing through the page is learning control, not cheating. The right grade supports handwriting while motor skill develops.\n\nFor artists, the census supports restraint. A small set used in sequence, from layout to accent, produces cleaner tone than a large set used at random. Test strips on the actual paper remain the final authority. Brand, pressure and tooth move the effective grade, and the strip captures all three. The letters guide the choice. The mark confirms it. That partnership between label and evidence is the proper use of an ordinal scale.\n\nOne last check protects the drawing or page. Photograph or scan a test line beside the intended final line and view both at reading distance. Screen contrast reveals pale hard marks and smudged soft marks that close inspection forgives. If the mark survives reproduction, it will survive ordinary reading. If it fails, move one grade and test again. This small loop joins hand, paper and audience. It prevents the common error of choosing a grade that feels pleasant to hold but disappears for the person who must read it."
+    }
+  ],
+  "slug": "pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census",
+  "tables": [
+    {
+      "caption": "Pencil grade census from 9H to 9B: ordinal index, character and primary use",
+      "rows": [
+        [
+          "Grade",
+          "Index",
+          "Character",
+          "Primary use"
+        ],
+        [
+          "9H to 7H",
+          "-9 to -7",
+          "Very hard, very pale",
+          "Faint layout, scoring, coating tests"
+        ],
+        [
+          "6H to 4H",
+          "-6 to -4",
+          "Hard, pale",
+          "Construction lines, precise drafting"
+        ],
+        [
+          "3H to 2H",
+          "-3 to -2",
+          "Hard, light",
+          "Technical drawing, guides"
+        ],
+        [
+          "H",
+          "-1",
+          "Firm, light grey",
+          "Layout, lettering"
+        ],
+        [
+          "F",
+          "-0.5",
+          "Fine point, mid light",
+          "Small writing, annotation"
+        ],
+        [
+          "HB",
+          "0",
+          "Balanced middle",
+          "School, office, general writing"
+        ],
+        [
+          "B",
+          "1",
+          "Slightly soft, darker",
+          "Writing, sketch contour"
+        ],
+        [
+          "2B to 3B",
+          "2 to 3",
+          "Soft, dark",
+          "Drawing, shading, exams"
+        ],
+        [
+          "4B to 6B",
+          "4 to 6",
+          "Very soft, rich tone",
+          "Tonal drawing, accents"
+        ],
+        [
+          "7B to 9B",
+          "7 to 9",
+          "Extremely soft, fragile",
+          "Deep tone, expressive marks"
+        ]
+      ],
+      "source": "Author coding from manufacturer grade charts and materials references cited in the text"
+    }
+  ],
+  "title": "From 9H to 9B: pencil hardness grades, graphite and clay, mark darkness and wear"
+}
