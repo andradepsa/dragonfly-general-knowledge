@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "olympic-medal-table-ranking-gold-first-total-medals-lexicographic-order",
-      "title": "Gold first or most medals: Olympic medal table ranking, lexicographic order and weighted points",
+      "slug": "nobel-prize-selection-nomination-committees-fifty-year-secrecy-ceremony",
+      "title": "How a Nobel Prize is chosen: nomination, committees, fifty year secrecy and the December ceremony",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "research",
@@ -10,71 +10,44 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T23:14:53Z",
       "published_long": "26 December 2026, 23:14 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how Olympic medal table ranking changes when gold first lexicographic order is compared with total medals and weighted points. The method takes the ten leading delegations at Paris 2024 and recomputes their order under four transparent rules: gold, then silver, then bronze; total medals; three points for gold, two for silver and one for bronze; and five, three and one points. The results show that the first two places are stable, while Japan falls from third to sixth and Great Britain rises from seventh to third or fourth when depth is rewarded. The Spearman correlation between gold first and total medal ranks in this group is 0.76, so the rules agree broadly but not where public argument usually concentrates. The conclusion is that no ranking is neutral: lexicographic order treats one extra gold as worth more than any number of silver medals, whereas totals treat colours as equal. Therefore broadcasters and schools should publish the rule beside the table, show gold and total columns together, and avoid calling any single order the official verdict on national sporting success. This contribution gives readers a small audit they can repeat for any Games.",
+      "abstract": "The objective of this study is to explain how Nobel Prize selection turns thousands of nominations into six annual decisions without a public vote or a published shortlist. The method reviews the will of Alfred Nobel, the statutes and nomination guidance of the awarding institutions, and research on scientific elites, awards and incentives. It then models the selection funnel with transparent arithmetic: invited nominators, eligible candidates, committee screening, expert reports, academy votes and a maximum of three laureates sharing one prize. The results show that secrecy is not an accident but a designed feature, with nomination records sealed for fifty years, while the public ceremony on 10 December supplies the visible ritual that the hidden process cannot. The conclusion is that the Nobel system trades openness for independence: confidentiality protects nominators and unsuccessful candidates, but it also delays historical accountability and concentrates judgement in small expert bodies. Therefore readers should admire the prizes without treating them as a complete ranking of human achievement. This contribution offers a clear map of who nominates, who decides, what remains secret, and where criticism can fairly be aimed.",
       "keywords": [
-        "Olympic medal table",
-        "lexicographic ranking",
-        "gold medals",
-        "weighted points",
-        "Paris 2024",
-        "sport statistics"
+        "Nobel Prize",
+        "nomination",
+        "selection committees",
+        "scientific awards",
+        "fifty year secrecy",
+        "Stockholm and Oslo"
       ],
-      "code": "Lby6nZ5GTI3H"
-    },
-    {
-      "slug": "quote-reporting-verb-stance-said-claimed-admitted-credibility-audit",
-      "title": "Said, Claimed, Admitted: Auditing Reporting-Verb Stance Around Quoted Voices",
-      "discipline": "General Knowledge",
-      "bncc": "EM13LP002",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T02:06:00Z",
-      "published_long": "27 December 2026, 02:06 UTC (GMT)",
-      "abstract": "Quotation marks promise that the words inside them belong to somebody else. The verb outside the marks, however, belongs to the reporter. The objective of this theoretical article is to audit that small verb as a carrier of stance. The method is a declared invented composite case with sixty quoted statements. Four speaker groups contribute fifteen statements each, and every statement has a transcript record. Each published quotation is coded by its reporting verb. Results show that only twenty-eight of sixty verbs are neutral, or 46.7 percent. Residents receive distancing verbs such as claimed in 46.7 percent of their quotations. Officials receive such verbs in only 6.7 percent of theirs. Nineteen of thirty-two non-neutral verbs lack support in the invented transcripts. Replacing those nineteen verbs with said raises neutral reporting to 78.3 percent. The conclusion is that quotation separates voices only when the framing verb stays honest. Counting reporting verbs turns a vague suspicion of bias into a checkable editorial claim.",
-      "keywords": [
-        "reporting verbs",
-        "quotation",
-        "stance",
-        "media literacy",
-        "source criticism",
-        "editorial fairness"
-      ],
-      "code": "xAoowIX9jy4E"
-    },
-    {
-      "slug": "roundabout-entry-capacity-circulating-flow-deflection-safety",
-      "title": "Yield to the circle: roundabout entry capacity, circulating flow, deflection and safety",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:01:58Z",
-      "published_long": "26 December 2026, 23:01 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how roundabout entry capacity, circulating flow, deflection, and safety interact at an ordinary junction. The method reviews design guidance and safety research, then applies the exponential entry-capacity model used in highway capacity practice. It also estimates circulating speed from path radius and compares conflict points with a conventional four-arm crossroads. The results show that a single entry lane facing 400 vehicles per hour of circulating flow can accept about 757 vehicles per hour. At 800 circulating vehicles per hour, capacity falls to roughly 508, so a demand of 700 would overload the entry. Deflection that holds circulating speed near 25 to 30 kilometres per hour is central to the safety benefit. Evidence from conversions shows large reductions in severe crashes, although cyclist outcomes depend strongly on design details. The conclusion is that a roundabout is a negotiated system, not a magic circle. Capacity, geometry, and courtesy must be designed together, because each entry depends on flow already circulating past it. This contribution gives general readers a calculable framework for judging proposals in their own towns.",
-      "keywords": [
-        "roundabout",
-        "entry capacity",
-        "circulating flow",
-        "deflection",
-        "road safety",
-        "junction design"
-      ],
-      "code": "hlq58f7sKGu2"
+      "code": "dWuWYiOJJvog"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "general-knowledge-culture-leisure-science-fairs-methods-and-evidence-328.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-culture-leisure-science-fairs-methods-and-evidence-328 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-sport-leisure-peer-mentoring-methods-and-evidence-329.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-sport-leisure-peer-mentoring-methods-and-evidence-329 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/14 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-tourism-citizenship-youth-programmes-methods-and-evidence-74' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 130590,
+  "batch_inbox_bytes": 137013,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Lby6nZ5GTI3H",
-    "Dragonfly-xAoowIX9jy4E",
-    "Dragonfly-hlq58f7sKGu2"
+    "Dragonfly-dWuWYiOJJvog"
   ]
 }
