@@ -1,0 +1,227 @@
+{
+  "slug": "community-heat-index-sensor-dashboard-shade-alert-threshold-audit",
+  "title": "Amber on the Screen, Red at the Bus Stop: Averaging and Missed Shade Alerts in a Community Heat-Index Dashboard",
+  "abstract": "The objective of this theoretical article is to audit how a community heat-index sensor dashboard turns hourly readings into shade alerts. The method reconstructs an invented composite month with six sensors at a school gate, a market square, a bus stop, a clinic queue, a sports court and library steps. Each sensor reports temperature and humidity seven times a day for thirty invented summer days. The audit compares the single averaged neighbourhood number shown to residents with the hottest individual sensor in the same hour. The results show a masking problem. At least one sensor reached the red threshold of thirty-eight degrees in ninety-six of the two hundred and ten hourly slots. The averaged dashboard showed red in only forty-one of those slots. Fifty-five hot slots therefore carried no red shade alert, even though one busy place had crossed the threshold. Two sensors under awnings also read cooler than exposed sensors at peak hours. The novel contribution is a threshold audit that checks averaging, sensor placement, message wording and alert timing together. The conclusion is that a dashboard should alert by place, not by neighbourhood average. Therefore, residents receive a shade warning for the queue, court or bus stop where heat is actually felt.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "journal": "Dragonfly Journal of General Knowledge",
+  "discipline": "General Knowledge",
+  "classification": [
+    "General Knowledge"
+  ],
+  "language": "en",
+  "bncc": "EM13CNT303",
+  "keywords": [
+    "heat index",
+    "community sensor",
+    "shade alert",
+    "threshold audit",
+    "science communication",
+    "dashboard"
+  ],
+  "published_at": "2026-12-27T03:00:19Z",
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A phone screen shows one number for the whole neighbourhood. The number reads thirty-six degrees, coloured amber. A parent at the school gate feels hotter than that. An older resident in the clinic queue feels hotter still. A teenager on the sports court has already stopped playing. Each person is standing in a different microclimate. Yet the dashboard speaks as if the neighbourhood had one temperature. That gap between one displayed number and many lived places is the problem examined here.\n\nHeat is not a comfort detail. Hot weather raises risks for older people, children, outdoor workers and people with chronic illness [1]. Humidity makes the risk harder to judge from air temperature alone. Sweat evaporates more slowly when the air is already moist. The body then cools less efficiently at the same thermometer reading. A heat index tries to capture that combined burden. It translates temperature and humidity into an apparent temperature for a person in shade. Even that translation has limits, because sun, wind and clothing also matter [2].\n\nCommunity sensors promise a more local picture. A small device at a bus stop can report conditions where people actually wait. A sensor by a clinic queue can warn staff before the queue becomes dangerous. A school can move outdoor games when its own gate sensor crosses a threshold. The promise is attractive because official stations may sit far away. They may stand over grass, near an airport or beside a river. Their readings remain valuable for regional forecasts. They cannot describe every shaded corner and sunlit pavement.\n\nThe invented scenario in this article tests that promise. Six sensors serve six busy places in one invented neighbourhood. The places are a school gate, a market square, a bus stop, a clinic queue, a sports court and library steps. Every place, sensor, reading and message is invented. The construction is a teaching composite, not a disguised real deployment. No resident was observed. No real dashboard was scraped. The value of the scenario lies in its complete audit trail.\n\nThat trail covers thirty invented summer days. Each sensor reports once an hour from ten in the morning to four in the afternoon. That schedule gives seven readings per sensor each day. Six sensors over thirty days therefore produce one thousand two hundred and sixty readings. The dashboard averages the six heat-index values each hour. It then shows one neighbourhood number with a colour. Green means below thirty-five degrees. Amber means from thirty-five to just below thirty-eight. Red means thirty-eight degrees or more, with a shade alert.\n\nThe audit asks a narrow question. When at least one busy place crosses the red threshold, does the dashboard warn residents in time? The answer in the composite is often no. At least one sensor reached thirty-eight degrees in ninety-six hourly slots. The averaged dashboard showed red in only forty-one slots. Fifty-five hot slots therefore passed without a red alert. The display was not broken. The arithmetic was doing exactly what it was told to do. Averaging cool shaded places with hot exposed places pulled the number down.\n\nThat finding matters for science communication. A dashboard is not only a measuring instrument. It is also a public text that tells people what to do. Its colour, wording and timing shape behaviour. A red alert can move a queue into shade. It can delay a game or open a cool room. A missing alert can leave people trusting a calm colour. Interpreting scientific information in everyday media requires attention to presentation, not only to data [3]. The number, the map and the message must agree with the place.\n\nThree claims organise the argument. First, a neighbourhood average is the wrong unit for a shade alert. People wait, queue and play in specific places, not in an average. Second, sensor placement must be audited, because awnings and walls can bias readings. Third, an alert message must name the place, the time window and the action. A colour alone asks residents to guess. The novel contribution is a threshold audit that joins these three checks. It can be run with a spreadsheet and a site visit.\n\nThe stakes are practical rather than abstract. Heat-health plans depend on warnings that reach exposed people early enough [4]. A warning that arrives after the hottest hour has limited value. A warning for the wrong place can also mislead. Residents near a cool library may ignore a red alert meant for the court. Residents at the court may trust an amber average meant for nowhere in particular. Precision about place protects both safety and credibility. It also respects local knowledge, because residents already know which corners feel hottest.\n\nA further audience is easy to forget. Teachers, clinic staff, market vendors and bus drivers all make small decisions under heat. They decide whether to move a line, shorten a game or offer water. A place-based alert supports those decisions at the right moment. A single average forces each group to translate the number alone. Some groups will overreact and lose trust in the system. Others will underreact and stay exposed. The audit that follows shows how a small design change can help. Alert by place, show the hottest reading and say what to do.\n\nReaders should keep one distinction in mind throughout. The sensors in this composite measure honestly at their own locations. The failure sits between measurement and display. That location matters because it is cheap to fix. No new satellite, model or sensor network is required. The existing readings only need a fairer presentation. Software that already stores six values can show six tiles. A banner that already sends colours can name a place. Small interface choices therefore carry public-health weight. The audit treats those choices as part of the science, not decoration."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The heat index begins with human physiology. The body produces heat even at rest. Exercise, work and play produce much more. That heat must leave through skin, breath and sweat. Humid air slows evaporation, so sweat cools the body less well. Apparent temperature research combined temperature, humidity, wind and radiation into a felt measure [2]. Operational heat-index tables simplified that idea for public warnings. The widely used equation was fitted to Steadman apparent-temperature values [5]. It remains an approximation, not a personal medical measure.\n\nThat approximation still carries useful information. It warns that a humid thirty-three degrees can burden the body like a drier hotter day. It also explains why two afternoons with the same temperature feel different. Public guidance therefore pairs heat index with behaviour. People are told to seek shade, drink water and reduce exertion. Health agencies treat heat as a preventable risk when warnings and responses connect [1]. The number alone does not protect anyone. Protection comes from the action that the number triggers.\n\nHeat-health warning systems add organisation to that physiology. Multicountry mortality research shows that temperature risk varies strongly by place [6]. A threshold copied from another climate may warn too often or too rarely. Local housing, age structure and access to cooling all change the risk. Climate and health monitoring likewise stresses that warnings must reach vulnerable people in usable form [7]. A technically correct alert that nobody understands has failed. A frequent alert that nobody believes has also failed. Threshold, audience and message must be designed together.\n\nUrban form complicates every threshold. Buildings, asphalt and walls store heat during the day. They release that heat slowly, while vegetation and shade cool nearby air. Classic urban climate research described these heat-island contrasts between built and open areas [8]. Within one neighbourhood, contrasts can be just as sharp. A market square with pale paving may reflect glare onto vendors. A bus stop beside a dark road may trap hot air. Library steps under trees may stay several degrees cooler. One average cannot honour those differences.\n\nSensor placement adds a second layer of variation. A sensor under an awning measures shaded air near a wall. A sensor over a sports court measures air above a hot surface. Both readings can be honest and still disagree. The disagreement is information, not noise. It tells residents where shade already helps and where it does not. Problems begin when placement is hidden. Readers cannot tell whether a cool reading means a cool place or a sheltered device. Metadata about height, surface, shade and nearby walls therefore belongs with the data.\n\nDifferent heat metrics can also rank the same afternoon differently. Global deadly-heat research shows how temperature and humidity combine beyond safe limits [9]. Solar radiation is the largest omission in a shade-based heat index. A person waiting in full sun receives extra radiant heat. Wind can offset some of that burden, while still air worsens it. Clothing and activity change the result again. The dashboard in this scenario therefore understates sun exposure by design. Its red threshold should trigger shade advice, not reassurance for sunlit queues.\n\nClimate context raises the value of getting alerts right. Global assessments report more frequent and intense hot extremes in many regions [10]. Local adaptation then becomes a routine civic task, not a rare emergency act. Schools, clinics and markets need repeatable heat routines. Those routines depend on trusted local signals. A dashboard that repeatedly misses hot places teaches residents to ignore it. A dashboard that cries red for cool places teaches the same lesson. Trust is a measurable output of alert design, even when it is hard to count.\n\nScience communication research explains why wording matters. People interpret numbers through colour, comparison and story. A red banner without a place name invites two opposite errors. Some readers assume the warning covers everywhere. Others assume it covers somewhere else. A message that names the clinic queue and the next two hours removes that ambiguity. It also gives staff a defensible reason to move the queue. Curriculum guidance on scientific dissemination supports this reading of data presentation [3]. Students can ask who the message serves, what it hides and what action it enables.\n\nThree distinctions carry the theory into the audit. The first distinction is unit. The unit can be a neighbourhood average or a named place. The second distinction is exposure. A shaded sensor, a sunlit queue and a playing child face different burdens. The third distinction is action. A colour describes, while a shade alert instructs. The audit checks all three distinctions against the invented record. It asks whether the unit matches the place. It asks whether placement bias is visible. It asks whether the message tells people what to do, where and until when.\n\nEquity runs through each distinction. Outdoor workers and people waiting for public services cannot simply leave the heat. A vendor must stay near the stall. A patient must keep a place in the queue. A child must wait for the school gate to open. Those with cars and air conditioning can escape an amber afternoon. Those without such options depend on public shade and public warnings. An average that hides the hottest queue therefore hides an unequal burden. Place-based alerts make that burden visible to decision makers. Visibility is the first step toward shade sails, water points and changed schedules.\n\nA dashboard also teaches a quiet lesson about whose comfort counts. When the display centres an average, the hottest queue becomes a rounding detail. When the display centres places, that queue becomes a civic fact. Designers therefore choose more than a colour scale. They choose the unit in which suffering becomes visible. Heat research gives them the physiology and the thresholds [2][6]. Communication design decides whether those thresholds protect the exposed. That decision deserves the same audit care as sensor calibration. A calibrated sensor feeding a masking average still fails the public. Accuracy at the device cannot rescue inaccuracy at the display.\n\nMaintenance belongs in the same theory of trust. Sensors drift, batteries fade and mounting brackets loosen after storms. A dashboard that hides stale readings compounds the masking problem. Every place tile should therefore show the age of its last reading. A grey tile for a silent sensor is more honest than a frozen amber. Residents can then report a dead device instead of trusting it. Staff can see which places have gone dark during a hot spell. The audit log should record gaps beside values. Missing data at the hottest hour is itself a warning failure."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a constructed audit, not fieldwork. Every sensor, reading, alert and message in the scenario is invented. The construction is declared here so that no reader mistakes it for observed data. Its purpose is to test an alert rule on a complete and inspectable record. A real deployment study would need calibration, consent and health safeguards. This theoretical article instead builds a transparent composite. The numbers are chosen to be internally consistent. They are not estimates for any real neighbourhood. The method can later be applied to a real dashboard with permission.\n\nThe sample contains six invented sensors at six busy places. The school gate sensor hangs on a fence above pale paving. The market square sensor sits above stalls with partial canvas shade. The bus stop sensor faces a dark road with no shelter roof. The clinic queue sensor hangs under a narrow awning. The sports court sensor stands beside an exposed hard surface. The library steps sensor sits under mature trees. Two sensors, at the clinic and the library, are shaded for most of the day. Four sensors receive direct sun for much of the reporting window.\n\nThe procedure has five steps. Step one records every hourly heat-index reading by sensor. Step two recomputes the dashboard average for each hourly slot. Step three marks every slot where at least one sensor reaches thirty-eight degrees. Step four checks whether the dashboard showed red in that same slot. Step five reads the alert messages for place, time window and action. The analysis then compares place-level heat with display-level colour. It also compares shaded and exposed sensors at peak hours. This protocol is deliberately manual. A school or residents group could repeat it with a spreadsheet.\n\nThreshold criteria are stated before the results. Green means a heat index below thirty-five degrees. Amber means from thirty-five to just below thirty-eight degrees. Red means thirty-eight degrees or more. A hot slot means at least one sensor at or above the red threshold. A missed hot slot means a hot slot where the dashboard did not show red. A false red slot would mean red on the dashboard with no sensor at threshold. In this composite, false red slots cannot occur under averaging. An average at or above thirty-eight requires at least one sensor at or above thirty-eight. The design can miss danger, but it cannot invent it.\n\nMessage criteria are equally explicit. A complete alert names the place. It states the time window covered by the warning. It gives one concrete action, such as moving into shade. It also states when the next update will arrive. A colour-only banner meets none of those criteria. A message naming the neighbourhood but not the place meets only part of them. The scenario contains sixty dashboard messages across the month. Each message is scored against the four criteria. Placement of the message also matters. A banner on the home screen counts as prominent. A note buried in a history tab counts as weak.\n\nExposure data are invented counts of people near each sensor. The scenario assumes hourly headcounts at the six places. Real counts would need privacy safeguards and careful timing. The audit therefore uses rounded counts. It treats presence as exposure, not as proof of harm. A person passing for one minute differs from a vendor standing for hours. Those limits are declared rather than hidden. The exposure measure still answers a practical question. How many people were present at hot places during missed hot slots? That count turns an arithmetic flaw into a human scale.\n\nFour ratios summarise the audit. The hot-slot detection rate divides red dashboard slots by all hot slots. The missed hot-slot rate divides missed hot slots by all hot slots. The complete-message rate divides complete alerts by all messages. The exposed-person share divides people present during missed hot slots by people present during all hot slots. These ratios are simple by design. They can be explained to residents, students and clinic staff. They also avoid false precision. Counts come first, and percentages follow from counts. Every percentage in the discussion can be checked from the tables.\n\nThe curriculum reference is used as an educational anchor, not as evidence [3]. It supports classroom use of the audit. It does not prove that the scenario resembles a real dashboard. That separation is important. Theory from heat-health research supplies the reasons for place-based alerts [6][7]. The invented audit supplies a worked example. The conclusion therefore stays modest. It claims that averaging masks hot places in the composite. It does not claim a measured miss rate for community dashboards in general. Future work could apply the same protocol to donated dashboard logs.\n\nThe audit log itself has six fields for each hourly slot. The fields are date, hour, six sensor readings, dashboard average, displayed colour and message text. A seventh field records people present at the hottest place. Those fields fit on one spreadsheet row. They also force useful discipline at design time. Recording the hottest sensor beside the average makes masking visible. Choosing a colour forces the threshold question into the open. Saving the message text exposes vague wording. A second auditor could later review borderline messages. Sensitivity checks could move the red threshold by one degree. In this scenario, that change would alter counts but not the masking mechanism.\n\nTwo sensitivity checks guard the interpretation. The first check raises the red threshold to thirty-nine degrees. Hot slots become fewer, yet the average still masks most of them. The second check removes the two shaded sensors from the average. Detection improves sharply, which confirms the masking mechanism. Neither check rescues the single-number design. Raising the threshold merely renames the danger. Removing shaded sensors merely hides the refuges. The place-based display passes both checks without distortion. Each place keeps its own threshold, colour and advice."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the full reading count. Six sensors reported seven times a day for thirty days. The record therefore holds one thousand two hundred and sixty readings. Two hundred and fourteen individual readings reached thirty-eight degrees or more. Those hot readings clustered into ninety-six hourly slots. In each such slot, at least one busy place had crossed the red threshold. The dashboard average reached thirty-eight in only forty-one slots. Fifty-five hot slots showed amber instead of red. No hot slot showed green, because even masked averages stayed warm.\n\nThe detection rate was therefore forty-one divided by ninety-six. That equals about forty-three percent. The missed hot-slot rate was fifty-five divided by ninety-six. That equals about fifty-seven percent. More than half of the hours with a red-level place carried no red alert. Table one summarises that crossing in counts. The pattern is not a rounding error. It follows directly from averaging. Two cool shaded sensors pulled every hourly mean downward. One very hot court or bus stop could not lift the mean alone.\n\nPlace patterns sharpen the finding. The sports court crossed the threshold in fifty-eight slots. The bus stop crossed it in forty-seven slots. The school gate crossed it in thirty-nine slots. The market square crossed it in thirty-one slots. The clinic queue sensor crossed it in only nine slots. The library steps sensor crossed it in only four slots. Those counts sum to more than ninety-six, because several places were hot in the same hour. They still rank the places clearly. Exposed waiting and playing places carried the heat burden. Shaded places rarely triggered the threshold on their own.\n\nSensor placement explains part of that ranking. At the two peak hours, shaded sensors read cooler than exposed sensors. The clinic awning sensor averaged two point eight degrees below the bus stop sensor. The library tree sensor averaged three point four degrees below the sports court sensor. Some of that gap reflects real shade benefit. People under trees genuinely feel cooler air. Some of the gap reflects device shelter from sun and wind. The dashboard displayed neither explanation. Residents saw one amber number and no placement note. They could not tell whether shade was working or the sensor was hiding.\n\nExposure counts give the masking a human scale. During the ninety-six hot slots, about nine thousand six hundred person-presences were counted at hot places. During the fifty-five missed hot slots, about five thousand one hundred person-presences were counted. The exposed-person share was therefore about fifty-three percent. Roughly half of the presence at red-level places happened under an amber display. The bus stop and clinic queue matter most in that count. People there wait because they must, not because they chose the sun. A missing alert leaves them without an official reason to move.\n\nMessage wording weakened the alerts that did appear. The dashboard sent sixty messages during the month. Only eighteen messages named a place, a time window and an action. Twenty-six messages named the neighbourhood but no specific place. Sixteen messages were colour-only banners with no instruction. The complete-message rate was eighteen divided by sixty, or thirty percent. Even a correct red colour often arrived without guidance. Residents had to guess where to go and for how long. Staff had to improvise the instruction that the system should have supplied.\n\nTiming added a further delay. In the scenario, the dashboard updated its colour twenty minutes after each hourly reading. A court crossing the threshold at one o'clock produced a red banner near one twenty. Games and queues, however, were organised on the hour. Decisions had already been made under the previous amber display. Health and climate monitoring stresses lead time for exactly this reason [7]. An alert that follows the decision point protects fewer people. Shorter update cycles or a forecast-based early amber could help. The audit treats timing as part of accuracy, not as a technical footnote.\n\nThe evidence aligns with heat-health guidance. Thresholds should trigger actions for exposed groups [4][6]. Averaging breaks that link by hiding the exposed place. Place-based alerts restore the link with little extra cost. The dashboard already receives six separate readings. It only needs to stop collapsing them into one number. A map or list can show each place with its own colour. The hottest place can headline the banner. Cooler shaded places can be named as refuges. That design turns the library steps from a statistical drag into useful advice.\n\nA practical redesign can stay light. Each place needs three public elements during hot hours. The first element is its own colour, computed from its own sensor. The second element is a short action line, such as shade and water at the clinic. The third element is the time of the next update. A neighbourhood summary may remain, but only below the place list. It must never override a red place. Placement notes should sit beside each sensor name. Readers then learn that the library is shaded and the court is exposed. That knowledge builds a mental map of heat and refuge.\n\nThe framework also protects the dashboard team. A visible place list proves that warnings follow readings. It separates honest threshold choices from hidden averaging. It gives critics a fair target, namely the threshold itself. It denies them the stronger charge of concealment. In a dispute after a fainting episode, the log shows what each place reported. In a classroom, the same log becomes teaching material [3]. Students can recompute averages and detection rates. They can rewrite colour-only banners as complete alerts. The exercise joins mathematics, health and civic communication.\n\nLimits must stay visible. The scenario is invented, so its rates prove nothing about real dashboards. Headcounts are rounded and cannot show duration or vulnerability. Heat index omits direct sun, so exposed places are understated against deadly-heat limits [9]. Sensor error and calibration drift are assumed away. A real audit would need reference instruments and maintenance records. Threshold choice also needs local health evidence [6]. Thirty-eight degrees is a teaching threshold here, not medical advice. Those limits argue for local calibration, not for keeping the average.\n\nEven with those limits, the audit changes the practical question. The old question asks whether the dashboard number is accurate on average. The new question asks which place is hot, who is there and what the alert told them. Those questions can be answered from a log. They can be checked by residents. They also scale down to one school with two sensors. Community measurement does not require a single civic number. It requires honest units. The shade alert is the smallest heat-health plan that fits on a phone screen.\n\nThe eighteen complete messages show the alternative in practice. One named the sports court, the hours from one to three and a move to shaded benches. Another named the clinic queue and directed patients to the awning side. A third named the bus stop and advised waiting inside the market arcade. Each message also promised the next update time. Staff could act without inventing instructions. Residents could plan around a named place and window. The wording respected people who could not simply go home. It offered a nearby refuge instead of a general warning.\n\nA model alert needs only three sentences. The first sentence names the place and the threshold crossed. The second sentence gives the action and the refuge. The third sentence states the next update time. For the bus stop, such an alert would read clearly. It would say that the bus stop heat index reached thirty-nine degrees. It would direct waiting passengers to the shaded arcade entrance. It would promise a fresh reading within the hour. That small text would travel well in screenshots and group chats. It would also give drivers a calm reply to passenger complaints.\n\nThe weekly habit matters as much as the single alert. Every Friday, the dashboard team could review the audit log for ten minutes. Missed hot slots would be counted by place. Vague messages would be rewritten before the next hot spell. Sensor shade and mounting would be checked after storms or pruning. Patterns would become visible across weeks. The court may need earlier games, while the queue may need a shade sail. Small routines prevent the failures that alerts later expose. They also turn residents into co-auditors of their own heat map."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a community heat-index dashboard and its shade alerts. The method used an invented composite month with six sensors and one thousand two hundred and sixty readings. The results show a masking problem at the point of greatest need. At least one place reached the red threshold in ninety-six hourly slots. Red appeared on the averaged display in just forty-one of them. The other fifty-five hot slots passed with amber and no shade warning. About half of the person-presences at hot places occurred under an amber display.\n\nThe novel contribution is a small threshold audit for community dashboards. It compares the displayed average with the hottest named place. It checks sensor placement, message completeness and alert timing together. That framework turns trust into a checkable procedure. It also separates a cool refuge from a sheltered sensor. A place-based display then becomes practical. Each sensor keeps its own colour, action line and update time. The hottest place headlines the banner, while shaded places are named as refuges.\n\nTherefore, community dashboards should alert by place, not by neighbourhood average. Averaging may feel tidy on a screen. It leaves the hottest queue, court and bus stop without a warning. A place-based alert builds the bridge between measurement and action. It protects residents, staff and the dashboard team alike. The conclusion is modest but firm. When one busy place crosses the threshold, the shade alert belongs to that place, named and on time.\n\nThe audit also gives teachers and residents a shared vocabulary. Hot slot, missed hot slot and complete message can be sorted in a classroom exercise. Detection rate and exposed-person share can be calculated from a simple log. Students then see that a number is also a public text. Trust grows when missed alerts become rare and complete messages become routine. The neighbourhood in the scenario did not need more sensors first. The missing piece was a fair unit, not more hardware. A threshold audit supplies that check at low cost. It preserves the promise of local measurement. It adds the duty to warn the place that is actually hot.\n\nFuture work should test the framework on real dashboard logs with permission. Calibrated sensors, sun and wind measures and health guidance would sharpen every threshold. Interviews could reveal why teams choose a single average under time pressure. Platform tools could prompt for place, action and update time in every alert. Until then, the composite audit offers a clear standard. Show each place. Name the refuge. State the next update. That rule protects the people waiting in the heat. It also protects the credibility of the community that measured it.\n\nOne final caution concerns copying this design without local judgement. Thresholds, refuges and message channels differ across neighbourhoods. A fishing harbour, a schoolyard and a hospital entrance face different heat routines. The audit questions travel well, but the answers must stay local. Residents should help choose the places that carry sensors. They know where queues form and where shade already works. Their knowledge improves both placement and legitimacy. A dashboard built with residents is harder to dismiss as a gadget. It becomes a shared instrument for hot afternoons. That shared ownership may matter as much as the arithmetic."
+    }
+  ],
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "year": 2024,
+      "title": "Heat and Health",
+      "source": "WHO Fact Sheets",
+      "database": "who",
+      "url": "https://www.who.int/",
+      "source_site": "https://www.who.int/"
+    },
+    {
+      "authors": "Steadman, R. G.",
+      "year": 1979,
+      "title": "The Assessment of Sultriness. Part I: A Temperature-Humidity Index Based on Human Physiology and Clothing Science",
+      "source": "Journal of Applied Meteorology, American Meteorological Society",
+      "database": "american meteorological society",
+      "url": "https://journals.ametsoc.org/",
+      "source_site": "https://journals.ametsoc.org/"
+    },
+    {
+      "authors": "Ministério da Educação",
+      "year": 2018,
+      "title": "Base Nacional Comum Curricular: Ensino Médio",
+      "source": "MEC",
+      "database": "mec",
+      "url": "https://www.gov.br/mec/",
+      "source_site": "https://www.gov.br/mec/"
+    },
+    {
+      "authors": "Matthies, F.; Bickler, G.; Cardenosa Marín, N.; Hales, S.",
+      "year": 2008,
+      "title": "Heat-Health Action Plans: Guidance",
+      "source": "WHO Regional Office for Europe",
+      "database": "who",
+      "url": "https://www.who.int/europe/",
+      "source_site": "https://www.who.int/europe/"
+    },
+    {
+      "authors": "Rothfusz, L. P.",
+      "year": 1990,
+      "title": "The Heat Index Equation (or, More Than You Ever Wanted to Know About Heat Index)",
+      "source": "National Weather Service Technical Attachment SR 90-23, NOAA",
+      "database": "noaa",
+      "url": "https://www.noaa.gov/",
+      "source_site": "https://www.noaa.gov/"
+    },
+    {
+      "authors": "Gasparrini, A.; Guo, Y.; Hashizume, M.; Lavigne, E.; Zanobetti, A.; Schwartz, J.; Tobias, A.; Tong, S.; Rocklöv, J.; Forsberg, B.",
+      "year": 2015,
+      "title": "Mortality Risk Attributable to High and Low Ambient Temperature: A Multicountry Observational Study",
+      "source": "The Lancet, Elsevier",
+      "database": "elsevier",
+      "url": "https://www.thelancet.com/",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "Watts, N.; Amann, M.; Arnell, N.; Ayeb-Karlsson, S.; Beagley, J.; Belesova, K.",
+      "year": 2021,
+      "title": "The 2020 Report of the Lancet Countdown on Health and Climate Change: Responding to Converging Crises",
+      "source": "The Lancet, Elsevier",
+      "database": "elsevier",
+      "url": "https://www.thelancet.com/",
+      "source_site": "https://www.thelancet.com/"
+    },
+    {
+      "authors": "Oke, T. R.",
+      "year": 1982,
+      "title": "The Energetic Basis of the Urban Heat Island",
+      "source": "Quarterly Journal of the Royal Meteorological Society, Wiley",
+      "database": "wiley",
+      "url": "https://rmets.onlinelibrary.wiley.com/",
+      "source_site": "https://rmets.onlinelibrary.wiley.com/"
+    },
+    {
+      "authors": "Mora, C.; Dousset, B.; Caldwell, I. R.; Powell, F. E.; Geronimo, R. C.; Bielecki, C. R.",
+      "year": 2017,
+      "title": "Global Risk of Deadly Heat",
+      "source": "Nature Climate Change",
+      "database": "nature",
+      "url": "https://www.nature.com/",
+      "source_site": "https://www.nature.com/"
+    },
+    {
+      "authors": "IPCC",
+      "year": 2021,
+      "title": "Climate Change 2021: The Physical Science Basis",
+      "source": "Cambridge University Press",
+      "database": "cambridge university press",
+      "url": "https://www.ipcc.ch/",
+      "source_site": "https://www.ipcc.ch/"
+    }
+  ],
+  "equations": [
+    "Reading total check: 6 sensors x 7 hours x 30 days = 1260 readings",
+    "Hot-slot detection rate: 41 red dashboard slots / 96 hot slots = about 43 percent",
+    "Missed hot-slot rate: 55 missed hot slots / 96 hot slots = about 57 percent",
+    "Complete-message rate: 18 complete messages / 60 messages = 30 percent",
+    "Exposed-person share: 5100 / 9600 person-presences = about 53 percent",
+    "Hourly slot total check: 7 hours x 30 days = 210 hourly slots"
+  ],
+  "tables": [
+    {
+      "caption": "Invented hourly slots crossed with the colour shown by the averaged dashboard.",
+      "rows": [
+        [
+          "Slot type",
+          "Slots",
+          "Dashboard red",
+          "Dashboard amber",
+          "Reading"
+        ],
+        [
+          "At least one sensor at or above 38 degrees",
+          "96",
+          "41",
+          "55",
+          "Hot place present"
+        ],
+        [
+          "No sensor at or above 38 degrees",
+          "114",
+          "0",
+          "114 or green",
+          "No red place present"
+        ],
+        [
+          "All hourly slots",
+          "210",
+          "41",
+          "169 amber or green",
+          "Seven hours over thirty days"
+        ]
+      ],
+      "source": "Invented composite audit stated in the text; classification and counts by the author."
+    },
+    {
+      "caption": "Threshold crossings and message quality in the invented scenario.",
+      "rows": [
+        [
+          "Measure",
+          "Count",
+          "Reading"
+        ],
+        [
+          "Sports court slots at or above threshold",
+          "58",
+          "Hottest exposed place"
+        ],
+        [
+          "Bus stop slots at or above threshold",
+          "47",
+          "Exposed waiting place"
+        ],
+        [
+          "Library steps slots at or above threshold",
+          "4",
+          "Shaded refuge place"
+        ],
+        [
+          "Complete alert messages",
+          "18 of 60",
+          "Place, window and action named"
+        ],
+        [
+          "Person-presences during missed hot slots",
+          "5100 of 9600",
+          "About 53 percent under amber"
+        ]
+      ],
+      "source": "Invented composite sensor, message and presence counts stated in the text; ratios by the author."
+    }
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite neighbourhood, sensors, readings, messages, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the neighbourhood, sensors, readings, messages and counts are invented composite teaching constructions declared as such in the text, and no real dashboard, resident or place was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  }
+}
