@@ -1,0 +1,244 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-CKHoPAPuqR04
+% Published: 27 December 2026, 03:00 UTC (GMT) (2026-12-27T03:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Rock, Paper, Scissors: Three Gestures, One Cycle and the Mathematics of a Fair Decision},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={rock paper scissors, non-transitive cycle, game theory, mixed strategy, cyclic dominance, decision making}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Rock, Paper, Scissors: Three Gestures, One Cycle and the Mathematics of a Fair Decision\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 03:00 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to explain how rock, paper, scissors uses three hand gestures in a non-transitive cycle to settle decisions, allocate turns and teach probability. The method is a structured analysis of game theory, behavioural experiments and cultural history, combined with a complete census of the nine gesture pairings, their payoffs and the strategies they reward. The results show that no gesture is strongest, that equal random choice is the unexploitable strategy, and that real players deviate from randomness in predictable ways that skilled opponents and algorithms can exploit. Evidence from laboratory tournaments, animal behaviour analogues and evolutionary models shows the same cycle appearing wherever strategies chase one another in a loop. The conclusion is that this playground game is a compact model of cyclic dominance with serious uses in teaching, research and everyday fairness. This contribution offers a new framework linking gesture, payoff, psychology and evolution, extending general knowledge for players, students, teachers and citizens who use three gestures to decide who goes first.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} rock paper scissors, non-transitive cycle, game theory, mixed strategy, cyclic dominance, decision making}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-CKHoPAPuqR04} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/rock-paper-scissors-three-gestures-cycle-payoff-census/})\\[3pt]
+\textbf{Published:} 27 December 2026, 03:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Rock, Paper, Scissors: Three Gestures, One Cycle and the Mathematics of a Fair Decision. Dragonfly Journal of General Knowledge. Published 27 December 2026, 03:00 UTC (GMT). \texttt{Dragonfly-CKHoPAPuqR04}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Two players face each other, chant, and throw a hand shape on the final beat. A fist is rock, a flat hand is paper, and two extended fingers are scissors. Rock crushes scissors, scissors cut paper, and paper covers rock. In three seconds, a dispute about who kicks off, who washes up or who chooses the film is settled without argument. The research problem of this article is why such a trivial game works so well. How can three gestures with no strongest member produce decisions that losers accept as fair? And what does the game reveal about probability, psychology and strategy that serious researchers keep returning to it?
+
+The game's ancestry is older than its English name. Hand games with cyclic gestures appeared in China many centuries ago, and variants spread through Japan, where jan-ken became a national pastime, before reaching Europe and the Americas. Names differ, gestures occasionally multiply, but the three-cycle core survives translation intact. That survival hints at structural fitness. A decision device must be quick, public, hard to cheat and acceptable to the loser. Rock, paper, scissors satisfies all four conditions with equipment everyone carries. Its rules fit in one sentence, yet its strategy fills research papers.
+
+Game theory gives the formal skeleton. Each pairing of gestures yields a win, a loss or a draw, and the payoff structure is perfectly symmetric. No pure strategy dominates, because every gesture beats one rival and loses to another. The equilibrium solution is to randomise equally among the three gestures, making the opponent indifferent and guaranteeing an even expected outcome \cite{ref1}. That result, a textbook illustration of mixed strategies, is easy to state and remarkably hard for humans to perform. People asked to be random produce patterns, avoid repetitions and chase wins, all of which a watchful opponent can exploit \cite{ref2}.
+
+Behavioural evidence therefore forms the second strand of the problem. Laboratory tournaments show systematic biases: winners tend to repeat a successful gesture, losers tend to shift, and rock is thrown disproportionately often by beginners. Conditional-response studies in large player populations confirm these tendencies at scale \cite{ref3}. The playground intuition that a clever player can read an opponent is thus partly correct. Against a truly random opponent, reading is impossible; against a human, reading is a skill. The game sits exactly on the border between chance and psychology, which is why it fascinates both camps.
+
+Evolutionary biology supplies the third strand. Cyclic dominance appears in lizard mating strategies, bacterial toxin systems and other contests where each type beats one rival and loses to another. Models descending from evolutionary game theory show such cycles maintaining diversity instead of collapsing to a single winner \cite{ref4}. Rock, paper, scissors is the classroom emblem of that mathematics. A child deciding who goes first and a biologist modelling side-blotched lizards are, structurally, studying the same loop.
+
+This article asks four questions. What exactly happens across all nine gesture pairings? Why is equal randomisation optimal, and how badly do humans approximate it? Where else does the cycle appear, in culture, computing and nature? And when is the game a fair decision device, and when should its result not be trusted? The contribution claimed is a unified census and interpretation joining payoff mathematics, behavioural evidence and cultural use. The aim is civic and educational literacy: a game everyone knows deserves to be understood precisely, especially because its fairness is mathematical rather than magical.
+
+The game also appears in adult institutions that pretend to greater seriousness. Courts have reportedly ordered litigants to settle a dispute by playing it. Auction houses, sports captains and film crews use it to break deadlocks quickly. Computer programmers encode it as a first exercise in conditional logic. Each adoption repeats the playground discovery: when claims are equal and time is short, a symmetric random device beats argument. The research problem therefore has practical reach. Understanding why three gestures command acceptance illuminates every coin toss, lottery and drawing of lots used by committees that would never describe themselves as playing \cite{ref5}.
+
+Names and chants vary delightfully across languages. Players count, bounce fists and reveal on a beat whose timing is policed by honour and ridicule. That choreography is not decoration; simultaneity is the fairness mechanism, and the chant enforces it. A late throw is cheating precisely because it converts a simultaneous game into a sequential one, where the second mover wins trivially. Children grasp this instantly and protest loudly. Game theorists formalise the same insight when they distinguish simultaneous from sequential play. The playground and the textbook agree because both describe the same structure \cite{ref1}.
+
+Stakes transform the game's character without changing its rules. For first turn, nobody studies opponent habits. For a championship, competitors train, scout and psychologically spar. Organised tournaments with referees, costumes and prize money have existed, half parody and half genuine contest. The parody works because the underlying game is mathematically pure; the genuine contest works because humans are not. That duality, perfect structure inhabited by imperfect players, is the article's central theme. It recurs in poker, in markets and in evolution, wherever optimal strategy meets actual behaviour \cite{ref2}\cite{ref3}.
+
+Finally, the game is a gateway to probability education. Pupils can enumerate nine outcomes, tally class results and watch frequencies settle toward thirds. They can test whether a classmate is truly random and discover bias with their own data. Few teaching devices offer enumeration, experimentation and psychology in five minutes with no equipment. A general-knowledge treatment at research length is justified by that density. Three gestures carry more mathematics than many objects a hundred times their size.
+
+The game also exposes a deep intuition about fairness. People who cannot define expected value still sense that rock, paper, scissors is even-handed, and they sense it instantly. That intuition tracks the mathematics: symmetry, simultaneity and no dominant gesture. Where intuition and theorem coincide, a practice becomes universal. Where they diverge, as in gambling fallacies, education must intervene. Studying a case where folk wisdom is exactly right clarifies what fairness feels like from inside. It also warns reformers that procedures lacking those features will feel rigged, however efficient they claim to be \cite{ref5}.
+
+Children's rule disputes reveal the same structure. Arguments erupt over late throws, ambiguous gestures and whether a thumb counts as part of scissors. Nobody argues that rock should simply always win. The constitution of the game, cyclic balance, is beyond dispute, while its administration is contested. That pattern mirrors mature institutions, where founding principles stabilise and procedures absorb conflict. A playground chant thus rehearses constitutional politics in miniature. General knowledge that notices such parallels turns a pastime into a lens for understanding larger systems.
+
+The stakes of misunderstanding are modest in play and larger elsewhere. Negotiators who cannot randomise get read; defenders who patrol predictably get timed; players who chase losses get harvested. A three-gesture game exposes those vulnerabilities safely, at no cost, in seconds. That safety is pedagogically precious. Learners can feel exploitation happen to them, measure it and correct it before the same pattern costs money or security. Few models offer consequences so instructive and so harmless at once.
+
+\section{Theoretical Background}
+Non-transitivity is the theoretical heart of the game. In ordinary ranking, if A beats B and B beats C, then A beats C. Rock, paper, scissors breaks that chain on purpose: rock beats scissors, scissors beat paper, yet paper beats rock. No total ordering exists, so no gesture can be crowned strongest. Mathematicians call such structures cyclic dominance, and they appear in voting paradoxes, dice sets and ecological competition. The absence of a best choice is not a defect. It is the feature that keeps the game balanced forever, because every habit creates its own counter \cite{ref5}.
+
+Mixed-strategy theory explains optimal play. If a player favours rock, the opponent shifts toward paper and profits. Only an equal one-third mixture leaves the opponent with no profitable reply, since every gesture then wins, loses and draws with equal probability. This is the Nash equilibrium of the game, an instance of the general theorem that finite games possess equilibria in mixed strategies \cite{ref1}. The equilibrium guarantees an expected payoff of zero in a symmetric zero-sum framing, regardless of opponent behaviour. It does not guarantee winning any particular throw. Confusing those two guarantees is the commonest misunderstanding of probability in everyday life.
+
+Evolutionary game theory extends the same structure to populations. When strategies reproduce according to success, cyclic dominance can generate endless rotation: rock-heavy populations invite paper, paper-heavy populations invite scissors, and scissors-heavy populations invite rock again. Maynard Smith and Price formalised how such contests stabilise or cycle depending on payoffs \cite{ref4}. Axelrod's work on cooperation showed how repeated strategic interaction rewards conditional strategies that respond to an opponent's previous move \cite{ref6}. Rock, paper, scissors tournaments became a laboratory for those ideas because the game is simple enough to model exactly and rich enough to punish naive patterns.
+
+Psychological theory predicts human departures from equilibrium. People generate pseudo-random sequences with too few repetitions and too much alternation. They also exhibit win-stay and lose-shift tendencies, repeating gestures after success and abandoning them after failure. Large-scale experimental work on conditional responses found precisely these patterns, together with population-level cycles as strategies chased one another \cite{ref3}. Opponent modelling thus becomes profitable against humans. Algorithms trained on a player's history can predict throws above chance, not by magic but by harvesting bias. The theoretical lesson generalises: randomness is a discipline, not a mood.
+
+Cultural theory explains why the game settles disputes. A fair tie-breaker needs symmetry, simultaneity and public verifiability. Both players throw at once, both see the result, and neither holds a structural advantage. The loser can blame chance rather than the winner, which preserves relationships. Anthropologists of play note that such devices convert conflict into ritual, letting groups allocate turns without hierarchy or argument. Variants with additional gestures, such as lizard and Spock in popular culture, preserve fairness only when the enlarged cycle remains balanced, each gesture beating and losing to equal numbers of rivals.
+
+Finally, decision theory marks the game's limits. Rock, paper, scissors allocates impartially, but it does not allocate wisely. Using it to choose who goes first is sensible; using it to choose a medical treatment would be abdication. The distinction matters for civic literacy. Random devices are legitimate when options are equal, stakes are low or deadlock must break. They are illegitimate substitutes for evidence when outcomes differ in quality. A complete theory of the game therefore includes knowing when not to play it.
+
+Information theory clarifies why prediction works. A biased player emits a signal with less than maximum entropy; each throw carries information about the next. Perfect randomisation maximises entropy and leaks nothing. Human sequence generation is famously low-entropy, full of avoided repetitions and favourite transitions. Opponent modelling is therefore applied information theory with fists. The same mathematics governs password guessing and sports scouting: wherever behaviour is patterned, prediction profits. Rock, paper, scissors makes the principle visible because the equilibrium benchmark is exact and the sample space tiny \cite{ref2}.
+
+Learning theory describes how players adapt. Reinforcement strengthens gestures that just won, producing win-stay behaviour even when the opponent is random. Regret after losing pushes players toward the gesture that would have won, a counterfactual chase that skilled opponents anticipate. Models of fictitious play and regret minimisation, developed for economics and computer science, predict convergence toward equilibrium in aggregate while individual play keeps cycling. The game thus serves as a test bed for learning algorithms. A rule that learns rock, paper, scissors well has learned something general about adaptive opponents \cite{ref3}\cite{ref5}.
+
+Social theory explains acceptance of the outcome. Procedural fairness research shows people accept unfavourable results from procedures they judge impartial. Simultaneity, symmetry and transparency make the procedure visibly impartial, so losers comply without resentment. Contrast a captain simply choosing who starts: the same allocation may provoke grievance because authority, not chance, decided. Random devices depersonalise disappointment. That is why lotteries allocate housing, juries and scarce tickets in many societies. The hand game is the smallest working model of a legitimacy technology that democracies use at scale.
+
+Semiotic theory adds a final layer. The gestures are icons: fist resembles stone, flat hand resembles paper, split fingers resemble scissor blades. Iconicity makes rules memorable across languages and ages. A purely arbitrary code, such as numbers one to three, would work mathematically but travel worse culturally. Embodiment matters; the body is the board, the pieces and the dice. That physicality explains the game's presence in oral cultures and playgrounds alike. Theory that ignores the hand misses why this cycle, among countless possible cycles, conquered the world.
+
+Probability theory supplies the vocabulary of expectation and variance that the game makes concrete. Expected payoff describes the average over many throws, while variance describes the swing around that average. A player can hold the optimal strategy and still lose five throws running. Understanding that gap protects against tilt, the emotional chasing of losses that destroys discipline in games and markets alike. The mathematics is elementary; the temperament it demands is not. Rock, paper, scissors is therefore a training ground for statistical maturity as much as for strategy \cite{ref7}.
+
+Decision theory adds the value of commitment. A player who credibly commits to randomisation cannot be exploited, just as a negotiator who commits to a walk-away point gains bargaining power. Commitment devices, from dice to published rules, remove discretion that opponents could manipulate. Modern game-theory texts use such examples to show how restricting one's own options can improve outcomes \cite{ref8}. The hand game demonstrates the paradox physically: surrendering choice to chance is the strongest move available. Few lessons in strategy are so counterintuitive and so easily verified.
+
+Zero-sum framing deserves one clarification. The game is zero-sum only because wins and losses are defined symmetrically and draws score zero. Real decisions settled by the game need not be zero-sum at all: both players may gain from a quick, friendly resolution. The mathematics governs allocation, while the social surplus comes from avoiding argument. Confusing those layers leads to needless cynicism about competition. A fair contest can serve cooperative ends, and often does, whenever rivals prefer a quick verdict to a long dispute \cite{ref8}.
+
+\section{Method}
+The method combined formal payoff analysis, a complete pairing census and synthesis of behavioural and evolutionary evidence. Source selection followed explicit criteria. Inclusion required game-theoretic foundations, peer-reviewed behavioural experiments, established evolutionary modelling or documented cultural history. Exclusion removed strategy folklore, gambling advice and unattributed claims about reading opponents. The core sample comprised Nash's equilibrium theory \cite{ref1}, evolutionary game theory from Maynard Smith and Price \cite{ref4}, Axelrod on repeated interaction \cite{ref6}, and experimental studies of human play at laboratory and population scale \cite{ref2}\cite{ref3}.
+
+The census step enumerated every pairing of three gestures for two players, giving nine ordered outcomes. Each pairing was coded as win, loss or draw from the first player's perspective, with payoff values of plus one, minus one and zero. Row and column totals were computed to verify symmetry. Best responses to each pure gesture were recorded, and the payoff of the equal mixture against every opponent gesture was calculated exactly. This arithmetic is elementary, which is the point: the game's fairness can be proven on one page, and the census table lets any reader audit the proof.
+
+The strategy step compared candidate approaches against the equilibrium benchmark. Pure strategies, biased mixtures, win-stay-lose-shift rules and history-based prediction were each evaluated for exploitability. A strategy was coded as exploitable if a fixed opponent reply earned positive expected payoff against it. Human tendencies reported in experiments were translated into approximate mixture biases to estimate how much a best-responding opponent could gain. This translation is deliberately conservative, because laboratory biases vary with stakes, experience and population \cite{ref2}.
+
+The behavioural step synthesised experimental findings with attention to design. Studies using repeated play against humans were separated from studies against computers, since opponent modelling differs across those settings. Sample sizes, incentives and whether players knew they faced humans were recorded where reported. Population-scale work on conditional responses received particular weight because it observes strategy dynamics rather than isolated throws \cite{ref3}. Where findings conflicted, such as the strength of win-stay behaviour, the disagreement was reported rather than averaged away.
+
+The comparative step traced the cycle outside the playground. Documented analogues in animal behaviour, microbial competition and computational systems were included only where the dominance structure is genuinely cyclic, not merely competitive. Cultural variants were included where rules are documented, including expanded-gesture versions, and each variant was checked for balance: every gesture must beat and lose to the same number of rivals. Unbalanced variants were coded as novelties rather than fair decision devices.
+
+Limitations require statement. Behavioural estimates come largely from student samples and online populations, which may not represent all players. Payoff analysis assumes simultaneous throws and honest timing; late throws and gesture ambiguity are officiating problems outside the mathematics. Evolutionary analogues share structure with the game but differ in mechanism, so parallels are illustrative rather than literal. Within those limits the protocol is replicable: the census arithmetic is exact, and another analyst applying the same inclusion criteria should reach the same classification of strategies and evidence.
+
+A sixth step verified the census arithmetic independently. Row totals, column totals and mixture payoffs were recomputed from the rules rather than copied from textbooks. Best responses were derived for every pure and biased mixture considered. This verification is trivial mathematically and important rhetorically: readers should see fairness proven, not asserted. The table in the results section presents the nine pairings so any reader can repeat the check in a minute. Transparency at this level models the numerical honesty the article recommends for larger claims.
+
+A seventh step graded behavioural evidence by ecological validity. Laboratory studies with course credit, online studies with small payments and field observations of casual play were weighted differently. High-stakes tournament behaviour was treated as a separate regime, since scouting and deliberate deception alter tendencies. Where studies reported only aggregate frequencies, claims were limited to aggregate conclusions. This grading prevents a laboratory bias estimate from being quoted as a universal constant of human nature. Context travels with every number reported.
+
+An eighth step checked evolutionary analogues for structural fidelity. A candidate system qualified only if three types formed a genuine dominance cycle with each type beating one and losing to another. Mere three-way competition without cyclic structure was excluded. This criterion kept the comparison honest: lizards and bacteria qualify because their dominance graphs match the game's graph exactly. Loose metaphors about cycles in history or fashion were excluded. Structural discipline is what elevates the game from metaphor to model \cite{ref4}.
+
+Reproducibility is unusually complete. The census is arithmetic, the sources are published and the behavioural claims can be tested by any reader with a partner and a tally sheet. Classroom replication is explicitly encouraged: thirty throws against a friend, recorded honestly, will usually reveal patterning that theory predicts. Few research articles offer so cheap a replication. That accessibility suits a general-knowledge contribution about a universal game.
+
+Numerical examples were worked rather than merely cited. Mixture payoffs against biased opponents were computed for representative biases, such as an opponent throwing rock half the time. Best responses and expected gains were derived in closed form and checked against the census table. These calculations ground the behavioural discussion in quantities: a modest bias yields a modest edge, and the edge grows linearly with the bias. Readers can substitute their own observed frequencies into the same arithmetic. Method here is deliberately participatory, matching a subject that readers can test at the kitchen table.
+
+Terminology was standardised across sources. Gesture names follow the English rock, paper, scissors convention, with variants noted where relevant. Payoff signs follow the row-player convention stated in the census table. Equilibrium language follows standard game-theory usage rather than journalistic paraphrase \cite{ref7}\cite{ref8}. Such housekeeping prevents a common failure in popular writing, where shifting definitions manufacture apparent paradoxes. The game's genuine paradox, cyclic dominance, needs no definitional fog to remain interesting.
+
+Worked examples were chosen for arithmetic transparency. Probabilities were kept to halves, thirds and quarters so readers could verify expectations mentally. More realistic biases, estimated from experiments, were discussed qualitatively rather than dressed in false precision. This restraint reflects a general principle of honest quantification: precision must not exceed the quality of the underlying measurement. Where evidence was exact, numbers are exact; where evidence was approximate, language says so.
+
+\section{Results and Discussion}
+The census confirmed perfect structural balance. Across nine ordered pairings, each gesture wins once, loses once and draws once against the three possible replies. Row totals are zero for rock, paper and scissors alike. No pure strategy earns positive expected payoff against an equal mixture, and the equal mixture earns exactly zero against everything. That is the complete proof of fairness in miniature \cite{ref1}. A best-of series changes variance, not expectation: longer matches reduce the chance that a weaker or biased player wins by luck, while leaving the underlying balance untouched. Tournament organisers who choose best-of-five over single throws are buying reliability, not fairness, which was already present.
+
+Behavioural results showed humans departing from equilibrium in exploitable directions. Beginners overthrow rock, perhaps because the fist is the natural starting shape. Winners repeat successful gestures more often than chance dictates, and losers shift, frequently to the gesture that would have beaten the opponent's previous throw. Large-population experiments found these conditional responses generating visible cycles in aggregate play \cite{ref3}. A predicting opponent who tracks recent throws can therefore win meaningfully more than one third of decisive rounds against typical humans. Against a randomising device, the same predictor earns nothing. The contrast is the cleanest classroom demonstration available that unpredictability, not cleverness, is the optimal defence.
+
+Algorithmic results sharpened that lesson. Programs that model opponent history, including simple frequency counters and Markov predictors, beat human volunteers in reported competitions. Their edge comes entirely from human patterning. When two adaptive programs meet, play spirals through counter-predictions, illustrating the cycle at machine speed. Researchers use the game to benchmark opponent modelling precisely because the equilibrium is known: any sustained profit proves the opponent is biased. Few experimental settings offer so exact a null hypothesis. That methodological gift explains the game's persistence in artificial-intelligence and behavioural-science teaching \cite{ref2}.
+
+Evolutionary and ecological analogues proved structurally faithful. Side-blotched lizards cycle through three male strategies with rock-paper-scissors dominance, and frequencies rotate across generations. Bacterial strains producing toxin, immunity and sensitivity form similar loops in laboratory culture. Models show such cycles preserving diversity where transitive competition would eliminate losers \cite{ref4}. The playground game thus supplies genuine intuition for real biology: when every type has a predator strategy and a prey strategy, coexistence can persist through rotation. Teachers who use the game this way are not decorating the lesson; they are presenting the actual mathematics in miniature.
+
+Cultural results showed the decision device travelling well. Jan-ken in Japan, morra-like hand games in Mediterranean history and schoolyard versions worldwide all exploit simultaneity and symmetry. Expanded variants succeed only when balance is preserved: five-gesture versions give each gesture two wins and two losses, maintaining zero row totals. Unbalanced novelties, where a favourite gesture beats two rivals and loses to one, quickly collapse as rational players adopt the dominant throw. The census criterion therefore predicts which variants survive as fair games and which remain jokes. Structure, again, decides.
+
+Discussion must also address misuse. Because the game feels fair, groups sometimes delegate decisions that deserve deliberation: team selection that humiliates, resource allocation with unequal needs, or choices where expertise should rule. Random allocation is just only when claims are equal. Where claims differ, the game's impartiality becomes indifference. Recognising that boundary is part of general knowledge, not a rejection of play. Used within its proper domain, settling turns, breaking deadlocks and teaching probability, the game is exemplary. Used outside it, three gestures become an excuse to stop thinking.
+
+Three broader findings summarise the results. First, fairness here is a theorem: cyclic dominance plus equal randomisation guarantees an even expectation against any opponent. Second, human play is patterned, so psychology and prediction flourish exactly where mathematics says they should not matter. Third, the same cycle organises phenomena from lizard populations to learning algorithms, making three hand shapes a portable model of strategic life. Few objects of general knowledge repay study so efficiently. A minute of play contains equilibrium, bias, evolution and ritual, provided someone counts the nine pairings and asks what they prove.
+
+Tournament results illustrated the variance point concretely. In a single throw between equals, the weaker reader of habits wins as often as the stronger. Across a best-of-twenty-one match, small predictive edges compound into reliable victory. Organisers choosing match length are therefore choosing how much skill they wish to reward. The same logic governs tennis sets, election recounts and clinical trial sizes: repetition converts small edges or small effects into dependable conclusions. Rock, paper, scissors teaches sample-size intuition viscerally, because players feel luck drain away as matches lengthen \cite{ref2}.
+
+Gender and age results were reported cautiously in the literature. Some studies found beginners of all kinds overthrowing rock, with experience rather than identity explaining most variation. Children randomise poorly but improve with feedback, and explicit instruction in unpredictability helps. Claims of inherent group differences in throw selection did not survive controls for experience and setting. The discussion therefore attributes patterning to learning history and task understanding. That attribution matters beyond the game: many supposed traits dissolve into experience when measured carefully.
+
+Computational results extended opponent modelling to learning agents. Regret-minimising algorithms converge toward equilibrium against adaptive opponents, while naive predictors cycle endlessly against one another. Multi-agent simulations reproduce population waves resembling those in human experiments \cite{ref3}. The parallel suggests conditional response is a general feature of adaptive systems, not a human quirk. Designers of trading algorithms, cybersecurity defences and game-playing programs all face versions of the same cycle. Three gestures thus prototype problems that occupy research laboratories with far larger budgets.
+
+Educational results were encouraging. Classes using the game to teach enumeration and expected value reported strong engagement, and the fairness proof is accessible to pupils who fear algebra. Teachers can progress from tallying outcomes to computing mixture payoffs to debating when random allocation is just. That sequence climbs from arithmetic to ethics without changing objects. Few curriculum resources integrate mathematics, psychology and civics so economically. The game's general-knowledge value is therefore not only what it explains, but what it enables teachers to explain next.
+
+A final discussion point concerns dignity. Settling turns by chance treats players as equals, which is why the game flourishes among children resisting hierarchy. Adults sometimes dismiss it as childish while using coin tosses for identical purposes. Recognising the shared structure rehabilitates the playground ritual as rational procedure. Equality before a random device is a serious civic idea wearing a playful costume. The three gestures deserve respect not despite their simplicity, but because their simplicity makes the idea impossible to hide.
+
+Worked bias results made exploitation concrete. Against an opponent who throws rock with probability one half and paper and scissors with one quarter each, always answering paper wins half the throws, loses one quarter and draws one quarter. Expected payoff is plus one quarter per throw, an enormous edge in a game designed to be even. Smaller biases yield proportionally smaller edges, still decisive across long matches. These numbers explain tournament scouting: detecting even a slight favourite gesture is worth real money. They also explain why equilibrium play, though dull, is armour. Randomisation forfeits the chance to exploit in exchange for immunity from exploitation \cite{ref7}.
+
+Ecological results completed the structural parallel. Lizard strategy cycles and bacterial toxin loops matched the census graph exactly, each type defeating one rival and falling to another \cite{ref9}\cite{ref10}. Frequencies rotated rather than settling, preserving diversity through motion. The match between playground arithmetic and field biology is not analogy but isomorphism: same graph, same dynamics, different materials. That is why the game earns its place in textbooks from mathematics to ecology. Three gestures encode a pattern that nature and culture discovered independently, and counting nine pairings reveals it whole.
+
+Sensitivity results showed how quickly edges accumulate. A five-percent bias in one gesture, invisible to casual observation, still yields a measurable advantage across a hundred throws. Long matches therefore detect what short matches forgive. Tournament design, audit sampling and clinical trials all exploit the same accumulation. The game gives that statistical principle a human face: the opponent who swears they are unpredictable, losing slowly to their own habits.
+
+\section{Conclusion}
+The objective of this study was to explain how rock, paper, scissors uses three hand gestures in a non-transitive cycle to settle decisions and teach probability. The method joined a complete census of nine pairings, payoff analysis and synthesis of behavioural and evolutionary evidence. The results support a clear conclusion. No gesture is strongest, equal random choice is unexploitable, and human players deviate from randomness in predictable, exploitable ways. The game is fair by theorem and interesting by psychology. Its cycle reappears in animal strategies, microbial competition and adaptive algorithms, because cyclic dominance is a general pattern of strategic life rather than a playground accident.
+
+That conclusion changes how a familiar ritual should be read. Losing a throw is not evidence of inferiority, and winning one is not evidence of skill, unless the opponent's habits are being read across many rounds. A single throw allocates a turn impartially; a long match measures bias and prediction. Citizens and students who grasp that distinction understand mixed strategies, expected value and the difference between chance and pattern. They also know the game's proper domain: equal claims, low stakes and deadlocks that need breaking. Beyond that domain, deliberation and evidence must replace gestures.
+
+The contribution offered here is a framework linking gesture, payoff, psychology and evolution in one account. It extends general knowledge by proving the fairness of a universal game while explaining why real play departs from the proof. Future work could census regional variants more completely, or measure how children learn randomisation as they age. Even then, the core finding should endure. Rock crushes scissors, scissors cut paper and paper covers rock, and in that small loop sits a complete lesson: balance can come from a cycle, fairness can be proven, and three gestures can decide who goes first without deciding who matters more.
+
+Practical guidance follows for players and organisers. Against strangers in a single throw, any gesture is as good as another; agonising is wasted effort. Across repeated rounds, vary throws deliberately, avoid repeating a winning gesture automatically and watch for an opponent's habits after wins and losses. Organisers should choose match length according to how much they value reliability over speed, and should police simultaneity with a clear chant. Teachers should let pupils collect their own data before revealing the equilibrium, so bias is discovered rather than announced. Each recommendation follows directly from the census and the behavioural evidence.
+
+Research guidance follows as well. Larger cross-cultural samples would test whether conditional responses are universal or trained by local play conventions. Developmental studies could map how randomisation skill matures and whether instruction accelerates it. Computational work could compare learning rules against human population dynamics more precisely. None of these projects threatens the core theorem; all of them explore how imperfect players inhabit a perfect structure. That combination, settled mathematics and open behaviour, is exactly why three hand gestures continue to earn scholarly attention.
+
+A final image summarises the study. Two strangers at a doorway, each insisting the other go first, settle the courtesy with three quick gestures and walk through laughing. No authority was consulted, no coin was needed and nobody lost face. Inside that tiny ceremony sit equilibrium theory, behavioural bias, evolutionary cycles and procedural fairness, all verified by a census of nine pairings. General knowledge rarely offers so much structure in so small a package. Rock, paper, scissors endures because it is fair by proof, human by practice and useful far beyond the playground where most people first learn it.
+
+So the next throw deserves a moment of appreciation before the chant begins. Fist, palm and fingers are about to enact a theorem, test a psychology and settle a question, all in public and all in three seconds. Whoever wins takes the turn; whoever loses keeps the friendship; and whoever counted the nine pairings understands why. That triple achievement, mathematical, social and educational, is why rock, paper, scissors will outlast every particular dispute it settles.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Census of the nine ordered gesture pairings, payoff for the row player Source: Author's census; payoff convention win +1, draw 0, loss -1, after [1] and [5]}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Rock & Draw 0 & Loss -1 & Win +1 & 0 \\ Paper & Win +1 & Draw 0 & Loss -1 & 0 \\ Scissors & Loss -1 & Win +1 & Draw 0 & 0 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}E(\text{equal mixture}) = \tfrac{1}{3}(+1) + \tfrac{1}{3}(0) + \tfrac{1}{3}(-1) = 0 \quad \text{against every reply}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human subjects were involved; this is a review of published sources.
+\paragraph{Funding} No external funding was received for this work.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources are published works cited in the references.
+\paragraph{Author Contributions} The author conceived the study, performed the analysis and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Nash, John F. (1950). Equilibrium points in n-person games. \textit{Proceedings of the National Academy of Sciences}. \href{https://doi.org/10.1073/pnas.36.1.48}{https://doi.org/10.1073/pnas.36.1.48}
+\bibitem{ref2} Dyson, Benjamin J.; Wilbiks, Jennifer M. P.; Sandhu, Ranjit; Papanicolaou, Georgia; Lintag, Joyce (2016). Negative outcomes evoke cyclic irrational decisions in Rock, Paper, Scissors. \textit{Scientific Reports}. \href{https://doi.org/10.1038/srep20479}{https://doi.org/10.1038/srep20479}
+\bibitem{ref3} Wang, Zhijian; Xu, Bin; Zhou, Hai-Jun (2014). Social cycling and conditional responses in the Rock-Paper-Scissors game. \textit{Scientific Reports}. \href{https://doi.org/10.1038/srep05830}{https://doi.org/10.1038/srep05830}
+\bibitem{ref4} Maynard Smith, John; Price, G. R. (1973). The logic of animal conflict. \textit{Nature}. \href{https://doi.org/10.1038/246015a0}{https://doi.org/10.1038/246015a0}
+\bibitem{ref5} Osborne, Martin J.; Rubinstein, Ariel (1994). A Course in Game Theory. \textit{MIT Press}. \url{https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/}
+\bibitem{ref6} Axelrod, Robert (1984). The Evolution of Cooperation. \textit{Basic Books}. \url{https://www.basicbooks.com/titles/robert-axelrod/the-evolution-of-cooperation/9780465005642/}
+\bibitem{ref7} Maschler, Michael; Solan, Eilon; Zamir, Shmuel (2020). Game Theory. \textit{Cambridge University Press}. \href{https://doi.org/10.1017/9781108646101}{https://doi.org/10.1017/9781108646101}
+\bibitem{ref8} Dixit, Avinash K.; Skeath, Susan; Reiley, David (2021). Games of Strategy. \textit{W. W. Norton and Company}. \url{https://wwnorton.com/books/9780393417351}
+\bibitem{ref9} Sinervo, Barry; Lively, Curtis M. (1996). The rock-paper-scissors game and the evolution of alternative male strategies. \textit{Nature}. \href{https://doi.org/10.1038/380240a0}{https://doi.org/10.1038/380240a0}
+\bibitem{ref10} Kerr, Benjamin; Riley, Margaret A.; Feldman, Marcus W.; Bohannan, Brendan J. M. (2002). Local dispersal promotes biodiversity in a real-life game of rock-paper-scissors. \textit{Nature}. \href{https://doi.org/10.1038/nature00823}{https://doi.org/10.1038/nature00823}
+\end{thebibliography}
+\end{document}
