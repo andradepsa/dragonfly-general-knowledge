@@ -1,0 +1,258 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-XXBOHJBynfUf
+% Published: 27 December 2026, 02:33 UTC (GMT) (2026-12-27T02:33:19Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Köppen-Geiger Climate Classification as a Threshold Census: Five Major Classes, Thirty Subclasses and Borders Drawn from Monthly Means},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={Köppen-Geiger, climate classification, threshold census, monthly temperature, precipitation seasonality}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Köppen-Geiger Climate Classification as a Threshold Census: Five Major Classes, Thirty Subclasses and Borders Drawn from Monthly Means\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 27 December 2026, 02:33 UTC (GMT)\par}
+
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this study is to examine the Köppen-Geiger climate classification as a threshold census of five major classes and thirty subclasses. The method reconstructs the decision logic from monthly temperature and precipitation, counts subclasses by major class and compares classic criteria with modern one-kilometre maps for historical and future periods. Results show an uneven census: tropical contains three subclasses, arid four, temperate nine, cold twelve and polar two. Small changes near thresholds, such as the coldest-month boundary between temperate and cold climates or the aridity limit set by precipitation seasonality, can move a place into a different named class without a sudden change in lived weather. Evidence from updated global maps shows about five percent of land changing major class between early and recent historical periods, with larger future transitions under high emissions. The contribution is a transparent audit of how continuous climate fields become discrete map colours. The conclusion is that Köppen-Geiger remains powerful for comparison and teaching when its borders are read as decision rules, not as natural walls.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} Köppen-Geiger, climate classification, threshold census, monthly temperature, precipitation seasonality}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-XXBOHJBynfUf} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/koppen-geiger-climate-classification-five-major-classes-thirty-subclasses-threshold-census/})\\[3pt]
+\textbf{Published:} 27 December 2026, 02:33 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Köppen-Geiger Climate Classification as a Threshold Census: Five Major Classes, Thirty Subclasses and Borders Drawn from Monthly Means. Dragonfly Journal of General Knowledge. Published 27 December 2026, 02:33 UTC (GMT). \texttt{Dragonfly-XXBOHJBynfUf}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A climate map invites a simple reading. One colour means tropical rainforest, another means desert, another means humid continental winter. The colours look like discoveries, as if the Earth had been divided into natural provinces with sharp edges. The Köppen-Geiger classification is more interesting than that. It is a set of decision rules applied to monthly temperature and precipitation means, producing five major classes and thirty subclasses whose borders move when the input climate, the reference period or the threshold convention changes \cite{ref1}\cite{ref2}\cite{ref3}.
+
+Wladimir Köppen, a Russian-German climatologist and botanist, developed the system from the late nineteenth century onward, linking climate to vegetation zones. Rudolf Geiger later refined and popularised the scheme, giving the combined name now used for the classification and its maps \cite{ref1}\cite{ref4}. The original insight was ecological. Plants integrate temperature, water availability and seasonality, so vegetation boundaries could guide climate boundaries. Modern versions keep the letters and thresholds while replacing hand-drawn zones with gridded climatologies and model projections \cite{ref2}\cite{ref3}.
+
+The problem addressed here is reification, the habit of treating a class label as a physical object. A city does not wake up transformed because its coldest month crosses zero degrees Celsius and its label changes from cold to temperate, or because a revised aridity formula moves it from steppe to humid. Yet maps, textbooks, property descriptions, ecological models and climate-change stories often speak as if class change were itself the event. The underlying event is gradual change in monthly means, extremes, water balance and ecosystems. The label is a compressed report.
+
+The research question is how the classification works as a threshold census. How are thirty subclasses distributed among five major classes? Which thresholds do the decisive work? Where are borders sensitive to small changes, seasonality rules or choice of reference period? What do modern high-resolution maps show about historical and projected class transitions? Counting subclasses and thresholds is a way to inspect the instrument before interpreting any particular map.
+
+The objective is threefold. First, the article reconstructs the decision order: aridity is tested, then tropical, temperate, cold and polar conditions, with precipitation seasonality and summer warmth adding later letters. Second, it counts subclasses by major class and explains why the census is uneven. Third, it relates classic criteria to updated global maps, including Beck and colleagues' one-kilometre historical and future Köppen-Geiger products \cite{ref2}\cite{ref3}. The contribution is a new audit framework that separates continuous climate, threshold rules and named classes.
+
+A census is useful because the classification is finite and inspectable. Thirty subclasses can be listed. Their letters can be decoded. Their criteria can be compared. Unlike a statistical clustering with many dimensions, Köppen-Geiger exposes its rules in a table. That transparency explains its durability in teaching. Students can classify a station from twelve monthly temperatures and twelve monthly precipitation values, then argue about borderline cases. The argument is the education.
+
+The same transparency can mislead when maps are printed without criteria. Colour boundaries at one-kilometre resolution look precise, but they inherit uncertainty from station density, interpolation, elevation correction, precipitation measurement and model bias correction \cite{ref2}\cite{ref3}. A sharp line on a map may represent a smooth gradient crossed by a threshold, not a cliff in nature. In mountains, a short walk can cross classes because temperature falls with altitude. In plains, a class border may drift across farmland as means warm.
+
+General knowledge needs both sides. Köppen-Geiger is one of the most successful scientific classifications ever made, because it compresses global climate into memorable letters linked to vegetation and seasonality. It is also a human rule system with conventions, variants and sensitive edges. Reading it well means enjoying the compression while remembering the thresholds that produced it. The classification also shapes imagination. Mediterranean summers, Siberian winters, Saharan dryness and Amazonian rain become portable ideas through letters such as Csa, Dfd, BWh and Af. Portability helps a reader compare places never visited. It can also flatten them. Two Cfb cities on different continents may differ in ocean currents, altitude, humidity, storm tracks and urban heat, while sharing a label that suggests sameness. The census asks what the label guarantees and what it merely suggests.
+
+Climate change has given the old system a new public role. Future maps coloured by Köppen-Geiger class make warming visible as expanding arid and tropical zones and shrinking polar zones. That visibility is valuable, but it raises the stakes of threshold literacy. If a border moves because a model crosses a line, audiences should know which line, under which scenario and with what uncertainty. Otherwise a teaching map becomes a fortune-telling device.
+
+\section{Theoretical Background}
+The five major classes are A for tropical, B for arid, C for temperate, D for cold or continental and E for polar \cite{ref1}\cite{ref2}. The letters are not a temperature ranking from hot to cold in simple order, because B aridity can occur in hot deserts and cold steppes, and because the decision procedure tests dryness before assigning some thermal classes. A place is not first asked whether it is tropical or temperate and only later whether it is dry. If precipitation is low enough relative to temperature and seasonality, it enters B even when summers are hot.
+
+Class A requires the coldest month to average at least eighteen degrees Celsius and excludes places already classified as arid. Its subclasses distinguish rainforest, monsoon and savanna by dry-season precipitation. Af has no true dry season, Am has a short dry season compensated by heavy rain in other months, and Aw or As has a pronounced dry winter or dry summer. The tropical census therefore contains three subclasses, organised mainly by the timing and severity of dryness within persistent warmth \cite{ref1}\cite{ref2}.
+
+Class B is defined by an aridity threshold that depends on mean annual temperature and on whether precipitation falls mainly in summer, mainly in winter or evenly through the year. Desert BW and steppe BS are separated by a lower precipitation limit, and hot or cold variants add h or k. The four subclasses are BWh, BWk, BSh and BSk. This structure encodes a water-balance intuition: the same annual rainfall means different dryness in a hot climate with high evaporation and in a cold climate with low evaporation \cite{ref1}\cite{ref4}.
+
+Class C, temperate, requires the coldest month to be below eighteen degrees but above a lower boundary, commonly zero degrees in the widely used Peel, Finlayson and McMahon formulation, while some traditions use minus three degrees. The warmest month must exceed ten degrees. Precipitation seasonality gives Cf for no dry season, Cw for dry winter and Cs for dry summer. Summer warmth gives a for hot summer, b for warm summer and c for cool summer. The temperate census contains nine subclasses in the standard thirty-class table \cite{ref2}.
+
+Class D, cold or continental, requires the coldest month to fall at or below the temperate boundary and the warmest month to exceed ten degrees. It shares f, w and s precipitation letters and a, b, c and d summer or winter severity letters. The d variant marks very cold winters, with the coldest month at or below minus thirty-eight degrees in standard criteria. D contains twelve subclasses, the largest share of the census, because continental interiors combine strong seasonality, varied precipitation timing and a wide range of winter severity \cite{ref1}\cite{ref2}.
+
+Class E, polar, contains two subclasses in the thirty-class legend and requires the warmest month to remain below ten degrees. ET is tundra, where the warmest month is above zero but below ten, and EF is ice cap, where even the warmest month is at or below zero. Some tables add highland H as a separate label, but the thirty-subclass Köppen-Geiger census in Beck and colleagues counts five major classes and thirty subclasses without treating H as one of the thirty \cite{ref2}\cite{ref3}. The polar census is small because the thermal rule is severe and precipitation seasonality is not subdivided in the same way.
+
+The uneven census is theoretically informative. In the Beck legend, the thirty subclasses are Af, Am and Aw; BWh, BWk, BSh and BSk; nine temperate combinations of s, w and f with a, b and c; twelve cold combinations of s, w and f with a, b, c and d; and ET and EF \cite{ref2}\cite{ref3}. Other presentations may add As, highland H or local variants, so the exact legend must be stated before counts are compared. The point is not numerology. It is that the classification spends its distinctions where midlatitude and continental seasonality create many combinations.
+
+Threshold choice has history. The zero-degree versus minus-three-degree boundary between C and D reflects different ideas about snow cover, vegetation and the freezing line. Using minus three expands temperate climates into colder continental areas; using zero makes the boundary follow the freezing isotherm more closely. Peel, Finlayson and McMahon adopted zero degrees in their updated world map, while other authors retained minus three \cite{ref1}. Two maps can therefore disagree on a class without disagreeing on the underlying monthly means.
+
+Precipitation thresholds are equally consequential. Dry-season definitions compare driest-month rainfall with wettest-month rainfall and with fixed limits such as sixty millimetres in tropical classes or forty millimetres and one-third ratios in temperate and cold classes. A small change in a dry month can flip f to w or s. Monsoon Am depends on compensation by annual rainfall, so the same driest month may be classified differently in a wetter climate. Seasonality is relational, not a single monthly value \cite{ref1}\cite{ref2}.
+
+Modern mapping changed the scale of application. Kottek and colleagues produced a world map from station data and gridded climatology \cite{ref4}. Peel, Finlayson and McMahon updated the map using long-term monthly climatologies and explicit criteria \cite{ref1}. Beck and colleagues later produced one-kilometre maps for present and future climates, then a version two covering historical periods from 1901 to 2020 and future periods to 2099 using constrained CMIP6 projections \cite{ref2}\cite{ref3}. The letters remained stable while the data machinery became far more powerful, a continuity also visible in textbook treatments of climate classification \cite{ref5}.
+
+That stability is a virtue for comparison and a risk for interpretation. A class transition between 1901-1930 and 1991-2020 can be mapped because the rule is fixed. Beck and colleagues estimate that about five percent of global land excluding Antarctica changed major class over that interval, with future major-class transitions by 2071-2099 ranging from about five percent under a low-emissions pathway to thirteen percent under a high-emissions pathway \cite{ref3}. Those percentages describe threshold crossings under stated data and scenarios. They do not mean that five or thirteen percent of land became unrecognisable overnight.
+
+Ecology remains the bridge between rule and meaning. Vegetation responds to frost, growing-season length, water deficit and disturbance, not to letters. Yet letters summarise combinations that matter to plants, agriculture and human settlement. A shift from D to C may signal fewer severe winters and a longer growing season. A shift from C to B may signal water stress. A shift from E to D may signal tundra giving way to boreal conditions. The label is useful when it points back to those mechanisms \cite{ref1}\cite{ref3}\cite{ref6}.
+
+Critics note that monthly means hide extremes. Two places with the same monthly means can differ in heatwaves, cold snaps, rainfall intensity, snowpack, humidity, wind and soil. Köppen-Geiger does not directly classify those hazards. It also treats a thirty-year normal as if climate were stationary within the period. In a warming world, the choice of reference period becomes part of the result. A map for 1961-1990 and a map for 1991-2020 may classify the same town differently because the climate input changed, not because the rule changed \cite{ref2}\cite{ref3}.
+
+The theoretical claim is that Köppen-Geiger is a many-to-one threshold function from continuous monthly climate fields to named classes. Its power comes from compression and ecological resonance. Its danger comes from forgetting compression. Counting subclasses, thresholds and transitions makes the function visible. Vegetation was the original calibration, but vegetation is not a passive thermometer. Plants respond to soil depth, fire, grazing, competition, dispersal and human land use. Köppen used plant distributions to choose thresholds that separated broadly different floras, yet a forest boundary may lag climate by decades. Modern maps classify climate directly from temperature and precipitation, then invite ecological interpretation. The arrow of inference has reversed since the nineteenth century, even though the letters look unchanged.
+
+Oceanity and continentality hide inside the letters. Cfb climates often reflect maritime moderation, while Dfb climates reflect continental winters, but the classification does not name distance from ocean. Altitude can produce cool summers and cold winters in the tropics, creating highland climates that resemble temperate or polar regimes in monthly means while day length and radiation remain tropical. Some traditions add H for highland to avoid that confusion. The thirty-subclass census excludes H, so mountain pixels must be read with elevation in mind.
+
+Precipitation measurement adds another layer. Rain gauges undercatch snow and wind-blown rain, stations cluster near settlements and gridded products interpolate across mountains and deserts. A dry-season ratio can therefore reflect data construction as well as climate. Beck and colleagues combine observation-based climatologies, topographic correction and model constraints to reduce these problems, but no gridding method creates observations where none exist \cite{ref2}\cite{ref3}. Border uncertainty is geographical as well as mathematical.
+
+The classification's monthly grain is both strength and limit. Twelve temperatures and twelve precipitation totals are available for many stations and models, making global comparison feasible. Daily extremes, humidity, cloudiness, wind and soil moisture are excluded. A place with gentle rain through a month and a place with one destructive flood can share monthly precipitation. A place with mild mean winter temperature can still suffer a lethal cold snap. Köppen-Geiger describes climatic regime, not weather risk in full.
+
+\section{Method}
+The method is a rule census combined with map-product comparison. The primary criteria are taken from Peel, Finlayson and McMahon for an updated world map and from Beck and colleagues for one-kilometre present, historical and future maps \cite{ref1}\cite{ref2}\cite{ref3}. Kottek and colleagues provide an earlier global-map formulation, and classic Köppen and Geiger sources provide historical grounding \cite{ref4}\cite{ref7}\cite{ref8}. The census states which variant is being counted before interpreting subclass numbers.
+
+The first step reconstructs decision order. A location is tested for aridity using annual precipitation, mean annual temperature and precipitation seasonality. If not arid, it is assigned by thermal criteria to tropical, temperate, cold or polar classes. Additional letters then encode dry-season timing and summer warmth or winter severity. This order matters because a hot dry place is BWh rather than a tropical class, and a cold dry place may be BSk rather than D. Letters are read as outcomes of a procedure, not as independent adjectives.
+
+The second step counts subclasses by major class in the thirty-subclass legend used by Beck and colleagues \cite{ref2}\cite{ref3}. The count is three for A, four for B, nine for C, twelve for D and two for E, summing to thirty. Shares are calculated as percentages of thirty. The count is checked against the legend rather than derived by multiplying all possible letter combinations, because not every combination is used. For example, precipitation and temperature letters do not combine freely in every major class.
+
+The third step identifies sensitive thresholds. Inclusion criteria are that a threshold must be capable of changing major class or subclass when monthly means move by a small amount. The selected thresholds are the eighteen-degree coldest-month limit for tropical climates, the zero or minus-three-degree boundary between temperate and cold climates, the ten-degree warmest-month limit for polar climates, the aridity limit for B climates and dry-season ratios for f, w and s. Exclusion criteria remove local weather events, because classification uses monthly climatological means rather than individual storms.
+
+Literature selection follows relevance to rules, maps and transitions. Foundational sources establish origin and vegetation logic \cite{ref7}\cite{ref8}. Updated-map sources establish criteria and global application \cite{ref1}\cite{ref4}. High-resolution map sources establish historical and future transitions, accuracy and scenario dependence \cite{ref2}\cite{ref3}. Quantification studies and textbook treatments clarify standard criteria and change detection, but they do not substitute for primary map papers \cite{ref9}\cite{ref5}. No new gridded dataset is classified in this article, because the object is the instrument and its published transitions.
+
+Data extraction is numeric where the instrument is numeric. Subclass counts, threshold temperatures, dry-season limits and transition percentages are extracted with their reference periods and scenario labels. Beck and colleagues' version-two estimates are reported as major-class transitions for global land excluding Antarctica, not as subclass transitions or population exposure \cite{ref3}. Accuracy figures are treated as validation against station classifications, not as proof that every one-kilometre pixel is correct.
+
+Several checks protect the census. Subclass counts must sum to thirty. Shares must sum to one hundred percent within rounding. Decision order must place aridity before thermal assignment where criteria require it. The C and D boundary variant must be named whenever temperate and cold classes are compared. Future transitions must carry scenario and period labels, because a percentage without pathway and dates is not a result.
+
+Boundary cases are examined explicitly. A station with coldest month exactly at zero degrees sits on the C and D edge in the zero-degree convention. A station with warmest month just below ten degrees is polar, while just above ten it may enter C or D if other criteria are met. A dry place near the aridity threshold can move between BS and C or D when rainfall seasonality changes the threshold itself. These cases show why class borders should be reported with distance to threshold when decisions matter.
+
+Limitations are clear. The census does not classify individual stations or pixels. It does not estimate ecological impact from label change alone. It does not resolve variant differences among all Köppen traditions, including highland labels and alternative C and D boundaries. It focuses on the widely used thirty-subclass Köppen-Geiger framework in modern global maps, because that framework supports comparison across historical and future periods \cite{ref1}\cite{ref2}\cite{ref3}.
+
+Reproducibility is high for counting and rule reconstruction. Readers can list subclasses, verify the sum and apply criteria to monthly means. Interpretation of transitions depends on published datasets and scenarios, so sources and periods are cited. The method mirrors the classification itself: explicit thresholds, stated order and no hidden step between climate input and named output. A further analytical step compares label change with variable change. For each sensitive threshold, the article asks which monthly quantity must move, by how much in principle and whether seasonality can move the threshold itself. Aridity is the clearest case, because the limit depends on temperature and rainfall timing. Warming can therefore make a place more arid in classification even if annual precipitation stays constant, by raising the precipitation required to escape B. That interaction is central to interpreting future arid expansion.
+
+Source criticism distinguishes criteria papers, map products and scenario projections. Peel and colleagues define an updated map from climatological means \cite{ref1}. Beck and colleagues provide gridded historical and future products with validation and confidence information \cite{ref2}\cite{ref3}. A projected transition inherits model, scenario, downscaling and bias-correction choices. It should never be quoted with the same certainty as a station normal, and a station normal should never be quoted without its period.
+
+\section{Results and Discussion}
+The first result is the uneven subclass census. Of thirty subclasses, A contains three, B contains four, C contains nine, D contains twelve and E contains two. In percentage terms, cold climates receive 40.0 percent of the named distinctions, temperate climates 30.0 percent, arid climates about 13.3 percent, tropical climates 10.0 percent and polar climates about 6.7 percent. The classification therefore spends seventy percent of its vocabulary on temperate and cold seasonal climates. That allocation reflects the letter combinations generated by precipitation timing and summer warmth in those classes \cite{ref1}\cite{ref2}.
+
+The imbalance should not be read as a claim that cold climates cover two-thirds of land or matter twice as much as tropics. Subclass count measures descriptive resolution, not area, population or ecological importance. Tropical rainforest may occupy vast and biologically rich regions while receiving one subclass, Af. Polar ice may dominate an ice sheet while receiving EF. A census of names is not a census of hectares. Confusing vocabulary share with land share would repeat the reification error in numerical form.
+
+The second result is that aridity has procedural priority. A hot place with very low rainfall is BWh, not a tropical savanna, and a cold steppe is BSk rather than a cold continental class. The B threshold depends on temperature and rainfall seasonality, so dryness is relative to evaporative demand and timing. This is one of the classification's most ecological features. It recognises that fifty millimetres of rain in a cool winter regime and fifty millimetres in a hot summer regime do not support the same vegetation or agriculture \cite{ref1}\cite{ref4}.
+
+Seasonality rules create further sensitivity. In C and D classes, a dry summer Cs or Ds requires the driest summer month to be below forty millimetres and below one-third of the wettest winter month in standard criteria. A dry winter Cw or Dw requires the driest winter month to be below one-tenth of the wettest summer month. Small changes in one month can therefore flip the second letter even when annual precipitation barely changes. The class name records timing, and timing can cross a ratio threshold abruptly \cite{ref1}\cite{ref2}.
+
+Summer-warmth letters add another layer. The a, b and c distinctions depend on warmest-month temperature and the number of months above ten degrees. A place can move from Cfb to Cfa when summers warm past the hot-summer threshold, even if winters and rainfall remain similar. That change may matter for crops, heat stress and vegetation, but it is still a threshold crossing. Reporting only the new label without the temperature change exaggerates discontinuity. Reporting the distance to threshold preserves the gradient.
+
+The C and D boundary is the most politically and pedagogically sensitive threshold. Under a zero-degree coldest-month boundary, many places with slightly below-freezing winters are D. Under minus three degrees, some become C. Peel, Finlayson and McMahon used zero degrees, while other traditions retained minus three \cite{ref1}. A map comparison that ignores this convention may manufacture climate change where only definition changed. Conversely, real warming can move a station across either boundary, and the date of crossing depends on the chosen line.
+
+Polar thresholds show a different kind of sensitivity. The ten-degree warmest-month limit separates tundra from climates capable of supporting trees in the classic ecological logic. As Arctic and high-mountain areas warm, ET can become D or C where other criteria allow. That transition signals potential vegetation change, but soils, permafrost, day length, disturbance and species migration lag behind temperature. A new letter does not plant a forest. It indicates that one thermal constraint has relaxed \cite{ref3}\cite{ref6}.
+
+Modern maps quantify transitions at scale. Beck and colleagues estimate that about five percent of global land excluding Antarctica changed major Köppen-Geiger class from 1901-1930 to 1991-2020. For 2071-2099 relative to 1991-2020, projected major-class change is about five percent under SSP1-2.6, eight percent under SSP2-4.5 and thirteen percent under SSP5-8.5 \cite{ref3}. These figures are powerful because the rule is fixed and the periods are stated. They are also easy to misuse if quoted without scenario, baseline or the distinction between major class and subclass.
+
+Accuracy limits accompany the maps. Beck and colleagues report classification accuracy against station observations ranging roughly from seventy-nine to eighty-six percent for subclasses in version two, with higher accuracy for major classes \cite{ref3}. That is not a failure unique to Köppen-Geiger. It reflects sparse stations, complex terrain, precipitation uncertainty and the fact that a one-kilometre pixel may contain slopes and microclimates. A coloured pixel should be read as an estimate with confidence, not as a surveyed legal boundary.
+
+Reference period choice is a result in itself. A classification based on 1961-1990 describes a cooler world than one based on 1991-2020. Neither is timeless. Textbooks that print a single world map without dates freeze a moving target. Climate services should date maps as carefully as they date observations. When a town changes class between map editions, the first questions should be which period, which dataset, which threshold variant and how far the monthly means moved.
+
+Agriculture illustrates both value and limit. Köppen-Geiger classes help compare broad growing environments, select analogue regions and teach seasonality. But crop success depends on frost dates, heat during flowering, soil water, pests, irrigation and extreme rainfall, none of which is fully captured by monthly means. A shift from Dfb to Cfb does not guarantee a new crop, and remaining in Csa does not guarantee water security. The label should start agronomic inquiry, not end it.
+
+Urban planning faces a similar issue. A city reclassified from cold to temperate may still face damaging cold snaps, freeze-thaw cycles and snow loads. A city moving toward arid classification may need water planning long before the B threshold is crossed. Design standards should use extremes, return periods and local exposure rather than class letters. The census warns planners not to let a memorable label substitute for hazard analysis.
+
+Ecology and conservation need the same caution. Species distributions respond to microclimate, habitat connectivity and biotic interactions. A reserve that changes from ET to Dfc on a map may experience shrub expansion, permafrost thaw and altered fire risk over decades. Another reserve may keep its label while losing snowpack reliability. Class stability can hide ecological change, just as class change can exaggerate abruptness. Threshold distance and underlying variables should accompany labels in serious work \cite{ref3}\cite{ref6}.
+
+Teaching is where the census has immediate value. Students can be given monthly data for two nearby stations that fall into different classes and asked whether the lived climates differ as sharply as the names suggest. They can move one monthly mean by half a degree and watch a label flip. They can compare zero and minus-three conventions. Such exercises teach classification as modelling, not memorisation. The letters become tools for argument rather than facts to recite.
+
+Communication of climate change also benefits. Saying that a region is projected to move from temperate to arid, or from polar to cold, can make abstract warming tangible. The statement becomes responsible when it includes period, scenario, threshold and mechanism. Without those details, a colour change on a future map may be heard as prophecy. With them, it becomes a conditional summary of model output and decision rules \cite{ref2}\cite{ref3}.
+
+Future classification work could preserve Köppen-Geiger letters while adding uncertainty and distance-to-threshold layers. Maps could show where a pixel is near a boundary, where models disagree and which variable drives a projected transition. Station products could report the margin by which criteria are met. Such additions would not weaken the classic system. They would make its compression honest for a century in which borders move.
+
+Alternative classifications, including Holdridge life zones, Thornthwaite water-balance schemes and data-driven clustering, answer different questions. Köppen-Geiger endures because it is teachable, global and linked to vegetation. The census does not argue for replacing it with a more complex system for every purpose. It argues for matching the tool to the question and for remembering that thirty names cannot contain the full climate system.
+
+The strongest interpretation is balanced. Five major classes and thirty subclasses compress monthly temperature and precipitation into a durable global language \cite{ref1}\cite{ref2}\cite{ref3}. The language is ecologically resonant and historically comparable. It is also threshold-sensitive, variant-dependent and blind to many extremes. Those properties do not cancel its value. They define how its maps should be read. A station illustration clarifies threshold distance. Imagine two towns with identical rainfall and summers, one with a coldest month of minus zero point four degrees and the other with plus zero point four degrees. Under the zero-degree convention, the first is cold D and the second is temperate C, assuming other criteria match. Their winter heating needs, snow persistence and plant hardiness may differ slightly, but not by a categorical chasm. A responsible report would give both monthly means and note that the border runs between near neighbours.
+
+Aridity provides a stronger illustration because the threshold moves. Imagine annual precipitation fixed while mean temperature rises and rainfall shifts toward summer. The precipitation required to avoid B classification can rise, so a steppe border may advance without any decline in annual rain. Public language that says only that desert is expanding may hide the mechanism. The fuller statement is that evaporative demand and seasonality changed the water-balance test that the place must pass.
+
+Subclass transitions can matter even when major class stays fixed. A move from Cfb to Cfa signals hotter summers. A move from Dfc to Dfb signals a longer or warmer summer. A move from Af to Am or Aw signals a more pronounced dry season in the tropics. Major-class percentages therefore understate the full amount of label change. Analysts should report subclass transitions and underlying variables when local adaptation is the question, rather than relying only on the five-colour headline.
+
+\section{Conclusion}
+The objective of this study was to examine Köppen-Geiger as a threshold census, and the method counted subclasses, reconstructed decision order and compared classic criteria with modern global maps. The main result is an uneven vocabulary: three tropical, four arid, nine temperate, twelve cold and two polar subclasses make thirty named climates. Temperate and cold classes receive most distinctions because seasonality and summer warmth combine there, not because they dominate land area or importance.
+
+Results show that aridity is tested through a temperature- and seasonality-dependent threshold, that dry-season letters can flip on monthly ratios and that the temperate-cold boundary depends on a zero or minus-three-degree convention. Warmest-month and coldest-month limits separate polar, temperate, cold and tropical regimes. Small movements in monthly means can therefore change a label while lived weather changes gradually. Distance to threshold is part of the result and should be reported when decisions matter.
+
+Evidence from one-kilometre maps shows that major-class transitions are already measurable between historical periods and are projected to expand under higher emissions. Those transitions are meaningful because the rule is fixed, the periods are dated and scenarios are named. They become misleading when quoted as sudden transformations, when subclass and major-class changes are confused or when accuracy and reference period are omitted.
+
+The contribution is a transparent audit for teachers, map readers and analysts. Date every map, state the threshold variant, name the driving variable and show uncertainty near borders. Use class change to open inquiry into water balance, growing season, frost and ecosystems, not to close it. Keep the letters for comparison, but keep monthly means and extremes beside them.
+
+The conclusion is that Köppen-Geiger remains a powerful climate language precisely because its rules can be inspected. Five classes and thirty subclasses turn continuous fields into colours that students and scientists can share. The census behind those colours should stay visible. A border on the map is a decision rule crossed, not a wall in nature.
+
+For general knowledge, Köppen-Geiger is a model of successful scientific compression. It survived because letters are memorable, criteria are teachable and maps can be updated without abandoning the language. A student can learn Af, BWh, Csa, Dfb and ET in an afternoon and immediately read a world map with new eyes. That achievement should not be underestimated in a field where data are vast and public understanding is fragile.
+
+The same success creates responsibility. Every map should carry its period, dataset, threshold variant and scenario where relevant. Every claim of class change should name the variable that crossed the line and the distance travelled. Every ecological or agricultural inference should return from letters to frost, water, heat, soil and extremes. Those habits preserve the classification's clarity without letting colours harden into destiny.
+
+Borders will continue to move as climate warms, stations improve and models are constrained by observations. Movement is not a defect in the system. It is the system reporting that monthly means have crossed rules designed more than a century ago to summarise vegetation-relevant climate. Read with threshold literacy, a moving border is information. Read without it, a moving border is theatre.
+
+The final rule is simple. Trust the letters as a shared language, verify the thresholds behind them and never mistake a named class for the whole climate. Five major classes and thirty subclasses are enough to start a conversation about any place on Earth. They are not enough to finish one.
+
+That discipline also protects comparison across time. When a place keeps the same label for a century, the stability may hide warming that has not yet crossed a threshold. When it changes label in one map edition, the change may reflect a new reference period rather than a sudden local transformation. Threshold census thinking asks for the margin in both cases. How close was the place to the border before, how close is it now and which monthly mean carried it across? Those three answers turn a colour change into evidence that readers can judge.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Köppen-Geiger subclass census by major class Source: Thirty-subclass legend in Beck et al. 2018 and Beck et al. 2023}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule A & Tropical & 3 & 10.0 \\ B & Arid & 4 & 13.3 \\ C & Temperate & 9 & 30.0 \\ D & Cold & 12 & 40.0 \\ E & Polar & 2 & 6.7 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitive Köppen-Geiger thresholds Source: Criteria in Peel et al. 2007 and Beck et al. 2023}\begin{tabularx}{\linewidth}{>{\hsize=0.704\hsize\raggedright\arraybackslash}X>{\hsize=1.428\hsize\raggedright\arraybackslash}X>{\hsize=0.868\hsize\raggedright\arraybackslash}X}\toprule Tropical A & Coldest-month mean temperature & At least 18 °C \\ Temperate C / Cold D & Coldest-month mean temperature & 0 °C or -3 °C by convention \\ Polar E & Warmest-month mean temperature & Below 10 °C \\ Arid B & Annual precipitation versus temperature and seasonality & Aridity limit \\ Dry season s/w & Driest-month precipitation ratios & Fixed and ratio limits \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}3 + 4 + 9 + 12 + 2 = 30\end{equation}
+\begin{equation}S_D = 12 / 30 = 0.400\end{equation}
+\begin{equation}T_{cold} >= 18 \Rightarrow A \text{ if not arid}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or fieldwork were involved; this is a classification census and literature synthesis.
+\paragraph{Funding} No external funding was received for this work.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All data are derived from the cited published sources and the exact counts reported in the tables.
+\paragraph{Author Contributions} The author conceived the census, performed the calculations and wrote the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Peel, M.C., Finlayson, B.L. and McMahon, T.A. (2007). Updated world map of the Köppen-Geiger climate classification. \textit{Hydrology and Earth System Sciences}. \href{https://doi.org/10.5194/hess-11-1633-2007}{https://doi.org/10.5194/hess-11-1633-2007}
+\bibitem{ref2} Beck, H.E., Zimmermann, N.E., McVicar, T.R., Vergopolan, N., Berg, A. and Wood, E.F. (2018). Present and future Köppen-Geiger climate classification maps at 1-km resolution. \textit{Scientific Data}. \href{https://doi.org/10.1038/s41597-018-0258-6}{https://doi.org/10.1038/s41597-018-0258-6}
+\bibitem{ref3} Beck, H.E., McVicar, T.R., Vergopolan, N., Berg, A., Lutsko, N.J., Dufour, A., Zeng, Z., Jiang, X., van Dijk, A.I.J.M. and Miralles, D.G. (2023). High-resolution (1 km) Köppen-Geiger maps for 1901-2099 based on constrained CMIP6 projections. \textit{Scientific Data}. \href{https://doi.org/10.1038/s41597-023-02549-6}{https://doi.org/10.1038/s41597-023-02549-6}
+\bibitem{ref4} Kottek, M., Grieser, J., Beck, C., Rudolf, B. and Rubel, F. (2006). World map of the Köppen-Geiger climate classification updated. \textit{Meteorologische Zeitschrift}. \href{https://doi.org/10.1127/0941-2948/2006/0130}{https://doi.org/10.1127/0941-2948/2006/0130}
+\bibitem{ref5} Trewartha, G.T. and Horn, L.H. (1980). An Introduction to Climate. \textit{McGraw-Hill}. \url{https://www.mheducation.com/}
+\bibitem{ref6} Rubel, F. and Kottek, M. (2010). Observed and projected climate shifts 1901-2100 depicted by world maps of the Köppen-Geiger climate classification. \textit{Meteorologische Zeitschrift}. \href{https://doi.org/10.1127/0941-2948/2010/0430}{https://doi.org/10.1127/0941-2948/2010/0430}
+\bibitem{ref7} Köppen, W. (1931). Grundriss der Klimakunde. \textit{Walter de Gruyter}. \url{https://www.degruyter.com/}
+\bibitem{ref8} Köppen, W. and Geiger, R. (1936). Das geographische System der Klimate. \textit{Handbuch der Klimatologie, Gebrüder Borntraeger}. \url{https://link.springer.com/}
+\bibitem{ref9} Chen, D. and Chen, H.W. (2013). Using the Köppen classification to quantify climate variation and change: an example for 1901-2010. \textit{Environmental Development}. \href{https://doi.org/10.1016/j.envdev.2013.03.007}{https://doi.org/10.1016/j.envdev.2013.03.007}
+\end{thebibliography}
+\end{document}
