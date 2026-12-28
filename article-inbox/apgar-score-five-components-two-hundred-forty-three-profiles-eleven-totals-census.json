@@ -1,0 +1,251 @@
+{
+  "abstract": "The objective of this study is to examine the Apgar score as a five-component census rather than only as a familiar total from zero to ten. The method enumerates every possible profile formed by heart rate, respiratory effort, muscle tone, reflex irritability and colour, each scored zero, one or two. Results show 243 profiles distributed across eleven totals, with a single profile at each extreme and 51 profiles producing the middle total of five. The same total can therefore describe infants whose clinical patterns differ sharply, including profiles dominated by absent respiration and profiles with points spread evenly. Evidence from large cohorts links lower five-minute and ten-minute scores with higher mortality, yet guidance warns against treating the score as a diagnosis of asphyxia or as a stand-alone prediction for an individual child. The contribution is a transparent counting framework that separates arithmetic multiplicity from clinical meaning. It supports reporting component patterns beside totals, especially in research datasets, audits and teaching. The conclusion is that addition makes the Apgar score portable, but the census reveals why portability has a cost: many distinct newborn states are compressed into one small integer.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "declarations": {
+    "author_contributions": "The author conceived the census, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All data are derived from the cited published sources and the exact counts reported in the tables.",
+    "ethics": "No human participants, animals or identifiable records were studied; this is an exact enumeration and literature synthesis.",
+    "funding": "No external funding was received for this work.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "N = 3^5 = 243",
+    "(1 + x + x^2)^5 = 1 + 5x + 15x^2 + 30x^3 + 45x^4 + 51x^5 + 45x^6 + 30x^7 + 15x^8 + 5x^9 + x^{10}",
+    "P(a,b,c) = 5! / (a! b! c!)"
+  ],
+  "keywords": [
+    "Apgar score",
+    "newborn assessment",
+    "profile census",
+    "ordinal scale",
+    "neonatal prognosis"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T02:33:19Z",
+  "references": [
+    {
+      "authors": "Apgar, V.",
+      "database": "pubmed",
+      "source": "Current Researches in Anesthesia and Analgesia",
+      "title": "A proposal for a new method of evaluation of the newborn infant",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Apgar+1953+proposal+new+method+evaluation+newborn+infant",
+      "year": 1953
+    },
+    {
+      "authors": "Apgar, V., Holaday, D.A., James, L.S., Weisbrot, I.M. and Berrien, C.",
+      "database": "jama",
+      "source": "Journal of the American Medical Association",
+      "title": "Evaluation of the newborn infant: second report",
+      "url": "https://jamanetwork.com/journals/jama",
+      "year": 1958
+    },
+    {
+      "authors": "American Academy of Pediatrics Committee on Fetus and Newborn and American College of Obstetricians and Gynecologists Committee on Obstetric Practice",
+      "database": "pubmed",
+      "doi": "10.1542/peds.2015-2651",
+      "source": "Pediatrics",
+      "title": "The Apgar score",
+      "url": "https://doi.org/10.1542/peds.2015-2651",
+      "year": 2015
+    },
+    {
+      "authors": "Casey, B.M., McIntire, D.D. and Leveno, K.J.",
+      "database": "new england journal of medicine",
+      "doi": "10.1056/NEJM200102153440701",
+      "source": "New England Journal of Medicine",
+      "title": "The continuing value of the Apgar score for the assessment of newborn infants",
+      "url": "https://doi.org/10.1056/NEJM200102153440701",
+      "year": 2001
+    },
+    {
+      "authors": "Iliodromiti, S., Mackay, D.F., Smith, G.C.S., Pell, J.P. and Nelson, S.M.",
+      "database": "lancet",
+      "source": "The Lancet",
+      "title": "Apgar score and the risk of cause-specific infant mortality: a population-based cohort study",
+      "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(14)61132-9/fulltext",
+      "year": 2014
+    },
+    {
+      "authors": "Li, F., Wu, T., Lei, X., Zhang, H., Mao, M. and Zhang, J.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "title": "The Apgar score and infant mortality",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0069074",
+      "year": 2013
+    },
+    {
+      "authors": "Persson, M., Razaz, N., Tedroff, K., Joseph, K.S. and Cnattingius, S.",
+      "database": "bmj",
+      "doi": "10.1136/bmj.k948",
+      "source": "BMJ",
+      "title": "Five and 10 minute Apgar scores and risks of cerebral palsy and epilepsy: population based cohort study in Sweden",
+      "url": "https://doi.org/10.1136/bmj.k948",
+      "year": 2018
+    },
+    {
+      "authors": "Cnattingius, S., Johansson, S. and Razaz, N.",
+      "database": "new england journal of medicine",
+      "doi": "10.1056/NEJMoa1915075",
+      "source": "New England Journal of Medicine",
+      "title": "Apgar score and risk of neonatal death among preterm infants",
+      "url": "https://doi.org/10.1056/NEJMoa1915075",
+      "year": 2020
+    },
+    {
+      "authors": "Ehrenstein, V.",
+      "database": "pubmed",
+      "doi": "10.2147/CLEP.S4782",
+      "source": "Clinical Epidemiology",
+      "title": "Association of Apgar scores with death and neurologic disability",
+      "url": "https://doi.org/10.2147/CLEP.S4782",
+      "year": 2009
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Few numbers in medicine are announced as routinely as the Apgar score. A newborn is delivered, the clock starts, and at one minute and again at five minutes a clinician assigns points for heart rate, respiratory effort, muscle tone, reflex irritability and colour [1]. The five judgments are added, and the resulting integer enters the record, the conversation with parents and, in aggregate, the statistics of hospitals and nations. Its familiarity can hide a basic problem. The total is easy to repeat, but it is not the observation itself. The observation is a pattern across five different signs, and many patterns can yield the same sum.\n\nVirginia Apgar proposed the method in 1953 to standardise evaluation of the newborn infant and to make the effects of obstetric practice easier to compare [1]. A second report extended the experience and helped establish the score in routine delivery-room practice [2]. The invention was practical rather than theoretical. It asked busy staff to look at the same five things, at the same times, using the same coarse grades. That discipline mattered in an era when descriptions of newborn condition could be impressionistic and difficult to audit.\n\nThe research question of this article is deliberately narrow. How many distinct component profiles stand behind each Apgar total, and what does that multiplicity imply for interpretation? The question is a census question, not a clinical trial question. It does not ask whether resuscitation should start at a particular score, because modern guidance is clear that resuscitation decisions should not wait for a one-minute score [3]. It also does not ask whether a low score proves birth asphyxia, because the score alone cannot establish that diagnosis [3]. Instead, it asks what information addition discards.\n\nThat gap matters because totals are often analysed as if equal totals were equal states. A total of five could arise from strong heart rate and respiration with poor tone, reflex and colour. It could also arise from weak signs everywhere. Those infants may need different attention, and their trajectories over the next minutes may differ. Large studies show that lower scores are associated with higher risks of death and later disability at population level [4][5][6]. Yet population association does not make every profile with the same total clinically interchangeable.\n\nThe objective is therefore threefold. First, the article enumerates all profiles generated by five components with three grades each. Second, it classifies those profiles by total and by the counts of zeros, ones and twos. Third, it relates the arithmetic census to evidence on prognosis, prematurity, resuscitation and the limits stated in professional guidance [3][7][8]. The contribution is a new framework for reading an old score: keep the total for communication, but remember the profile for meaning.\n\nA census is useful precisely because it is complete. Sampling cannot miss a rare combination, and no statistical model is needed to prove that 51 profiles sum to five. Completeness also exposes asymmetry. The extremes are unique, because zero requires five zeros and ten requires five twos. The middle is crowded, because many routes lead there. This shape resembles a bell, but it is not a probability distribution. Real newborns are not random draws from equally likely profiles. Most term infants cluster near the top, while severely compromised infants occupy a small and clinically urgent region.\n\nThe distinction between possible profiles and observed frequency runs through the article. Counting possibilities tells us about the instrument. Counting babies tells us about a population. Confusing the two would be a serious error. If all 243 profiles were equally common, the mean total would be five, which plainly does not describe ordinary births. The census instead measures the resolving power and the compression of the scoring rule before any population is introduced.\n\nGeneral knowledge benefits from such instrument audits. A scale can be famous, useful and still misunderstood. The Apgar score survives because it is fast, memorable and comparable across settings. The census shows why those virtues coexist with ambiguity. Eleven totals are easy to transmit by voice, write on a chart and aggregate in a registry. Two hundred forty-three profiles are harder to transmit, but they preserve which physiological signs earned or lost points.\n\nThe article proceeds from history and physiology to enumeration, then to evidence and interpretation. It treats the score neither as obsolete nor as magical. The aim is to give readers a precise mental image: a small integer at the front, and behind it a structured set of possible newborn patterns whose differences matter.\nThe score also travels across languages and health systems with unusual ease. A midwife in a rural clinic, an obstetrician in a tertiary hospital and a registrar analysing national data can all use the same eleven totals. That portability is a genuine achievement, and any critique that ignores it will fail. The census approach preserves the achievement while asking a second question. What exactly is being carried when the number travels, and what is left behind at the bedside where the components were seen?\n\nParents encounter the same compression in a more personal form. They may be told that their baby scored seven, then nine, without hearing which signs changed. Improvement sounds like a single substance rising, when in fact breathing may have started, colour may have pinked, or tone may have strengthened after stimulation. Naming the changing component can make the story intelligible. It can also prevent a harmless colour point from sounding like a defect in the baby."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The five components were chosen to capture immediate adaptation after birth. Heart rate reflects circulation and is graded absent, below 100 beats per minute, or at least 100. Respiratory effort ranges from absent to slow or irregular to a good cry. Muscle tone ranges from limp to some flexion to active motion. Reflex irritability is tested by response to stimulation, from no response to grimace to cry, cough or sneeze. Colour ranges from blue or pale all over, to a pink body with blue extremities, to completely pink [1][3]. Each component receives zero, one or two points.\n\nThese signs are related, but they are not copies of one another. A baby may have a strong heart rate and weak respiratory effort. Another may breathe but remain hypotonic after maternal medication, prematurity or neurological depression. Colour is especially dependent on circulation, haemoglobin, lighting and skin pigmentation, and it is often the component that prevents an otherwise vigorous infant from receiving ten. The score therefore mixes cardiorespiratory signs, neurological signs and a visible perfusion sign in one sum.\n\nThat mixture explains both strength and weakness. In the first minutes, a global impression is valuable because several systems must transition together. Lungs aerate, pulmonary blood flow rises, heart rate stabilises and tone and reflexes declare themselves. A low total warns that transition is not proceeding smoothly. Yet the sum does not identify which system is failing. For action, the components and direct assessment of breathing and heart rate matter more than the arithmetic result [3].\n\nTiming is part of the theory. The one-minute score describes condition shortly after birth and the initial response to any support. The five-minute score is more closely associated with later outcomes in cohort studies, and scores may be repeated at ten, fifteen and twenty minutes when resuscitation continues or the five-minute score is low [3]. A trajectory can therefore carry information that a single value lacks. Improvement between five and ten minutes has been associated with lower neonatal mortality among preterm infants than a stable low score [8].\n\nProfessional guidance has repeatedly narrowed what the score should be taken to mean. The American Academy of Pediatrics and the American College of Obstetricians and Gynecologists state that the Apgar score does not diagnose asphyxia, does not by itself predict individual neurological outcome and should not delay resuscitation [3]. Those cautions are sometimes heard as dismissal. They are better read as boundary setting. A screening and communication tool is being protected from uses that require blood gases, placental evidence, neurological examination and time.\n\nCohort evidence nevertheless shows a strong gradient. Casey and colleagues found that five-minute scores were associated with neonatal mortality in term and preterm infants, and that the score retained value in the era of modern obstetric and neonatal care [4]. Iliodromiti and colleagues linked low scores with cause-specific infant mortality in a large population cohort [5]. Li and colleagues examined the association between Apgar score and infant mortality and likewise found higher risk at lower scores [6]. These studies justify taking low totals seriously without treating them as fate.\n\nPrematurity complicates interpretation because immature infants may score lower for tone, reflex and respiratory effort even without an acute insult. Cnattingius, Johansson and Razaz studied 113,300 preterm infants in Sweden and found that lower five-minute and ten-minute scores were associated with higher neonatal mortality within gestational-age strata [8]. That finding is important for the census argument. Gestational age changes the expected profile, so the same total can have different context at 24 weeks and at 39 weeks. Context is not an optional decoration around the number.\n\nLonger-term outcomes show a similar pattern of association without determinism. Persson and colleagues reported that five-minute and ten-minute scores were associated with risks of cerebral palsy and epilepsy in a Swedish population cohort [7]. Ehrenstein reviewed associations with death and neurological disability and emphasised that most children with low scores do not develop cerebral palsy, while risk rises as scores fall and remain low [9]. The score is thus a risk marker embedded in a causal web, not a verdict.\n\nThe ordinal nature of the components also deserves attention. A move from zero to one in heart rate is not physiologically equal to a move from one to two in colour. Addition treats them as equal increments. That simplification is acceptable for a rapid summary, but it is not a measurement model with interval properties. A total of eight is not twice as good as a total of four in any meaningful physiological unit. The census makes the simplification visible by counting how many unlike patterns are forced into equivalence classes.\n\nColour illustrates the social and technical limits of a component. Acrocyanosis is common in healthy newborns, so a score of nine often means four twos and one one for colour. Subjectivity in judging pinkness can also vary with observer and infant skin tone. If colour is the least reliable component, then profiles differing only in colour may be less distinct in practice than the census suggests. Conversely, heart-rate and respiratory differences are more consequential than a one-point colour difference, even though arithmetic weighs them equally.\n\nExpanded and combined scores have been proposed to record resuscitation interventions alongside the conventional components. Such forms try to separate the infant's condition from the support being given, because a baby receiving ventilation may have a heart rate maintained by treatment. The need for expansion reinforces the central point. A total recorded without context can mislead when interventions, gestation, maternal drugs, congenital anomalies or infection shape the components.\n\nThe theoretical claim of this article is modest. The Apgar total is a many-to-one function from profiles to integers. Its usefulness comes from compression, and its danger comes from forgetting compression. A census of the function is therefore a legitimate object of general knowledge, connecting bedside practice, combinatorics and epidemiology.\nHistorical context helps explain why addition was attractive. In the early 1950s, obstetric anaesthesia, maternal sedation and operative delivery could depress newborns, and Apgar wanted a method that would reveal the effects of practice rather than hide them in adjectives [1][2]. A numerical score created accountability. If a technique repeatedly produced limp, apnoeic infants, the totals would show it. The components identified where depression appeared, while the total made comparison across cases and practitioners possible.\n\nThe score later entered a different world of neonatal intensive care, antenatal steroids, surfactant, therapeutic hypothermia and sophisticated monitoring. In that world, a five-minute total is only one signal among cord gases, blood pressure, oxygen saturation, glucose, temperature and neurological examination. Yet the score persists in records because it is universal and timestamped. Registries can compare decades precisely because the old instrument remained stable while surrounding care changed [4][5].\n\nStability has a cost when knowledge moves on. Colour assessment, for example, was designed before modern attention to equity in visual assessment across skin tones. A component that depends on judged pinkness may not perform identically for all infants or under all lighting. If colour points vary systematically, totals may encode observer and context as well as physiology. Component-level data would make such patterns visible. Total-only data would bury them inside apparently comparable integers.\n\nResuscitation practice also changed around the score. Modern algorithms emphasise ventilation for the apnoeic or gasping infant and chest compressions when heart rate remains very low despite effective ventilation [3]. Those actions are triggered by breathing and heart rate, not by waiting for a total. The profile therefore aligns more closely with action than the sum does. A zero or one for respiratory effort points toward airway and ventilation. A low heart rate points toward oxygenation and circulation. Tone and reflex inform neurological impression but do not replace those priorities.\n\nThe distinction between condition and treatment is equally important. A baby who scores seven while receiving positive-pressure ventilation is not in the same situation as a baby who scores seven breathing unaided. Expanded recording attempts to capture interventions, because treatment can raise components while underlying transition remains fragile. Without that context, comparisons between units may reward or penalise practice unfairly. The census of profiles is only the first layer; context is the second.\n\nEpidemiology adds a third layer. Risk rises steeply at very low scores, but absolute risk depends on gestation, birthweight, anomalies and the population baseline [4][6][8]. A five-minute score of three in a term infant is uncommon and alarming. The same score in an extremely preterm infant may reflect immaturity as well as compromise, although Swedish data show that it still carries prognostic information within gestational strata [8]. Interpretation must therefore be conditional, not merely numerical.\n\nThese layers explain why simple bands can mislead. Labels such as reassuring, moderately abnormal and low are convenient, but a band boundary does not create a biological cliff. A baby scoring six with no zero component differs from a baby scoring six with absent respiration. A baby scoring seven at five minutes and nine at ten differs from a baby fixed at seven. Theory should keep profile, trajectory and context together, even when a headline total is reported first."
+    },
+    {
+      "title": "Method",
+      "text": "The method is exact enumeration. Each of the five components is treated as a variable taking values zero, one or two. A profile is an ordered five-tuple in the fixed order heart rate, respiratory effort, muscle tone, reflex irritability and colour. Order matters because a zero for respiration is not the same observation as a zero for colour. The total number of profiles is three to the fifth power, which equals 243. Every profile is assigned to a total from zero to ten by addition.\n\nThe first analysis counts profiles by total. This is the coefficient distribution of the polynomial one plus x plus x squared, raised to the fifth power. The coefficient of x to the k gives the number of profiles summing to k. The counts are symmetric because replacing each component value v by two minus v maps a total of k to a total of ten minus k. Symmetry is a check on enumeration, not a claim about clinical symmetry. A profile and its mirror image may have very different meanings.\n\nThe second analysis classifies profiles by composition, meaning how many components score zero, one and two. For a profile with a zeros, b ones and c twos, the constraints are a plus b plus c equals five and b plus two c equals the total. The number of ordered profiles for a given composition is five factorial divided by a factorial b factorial c factorial. This step separates concentration from spread. For example, a total of six can be three twos and two zeros, or two twos, two ones and one zero, or one two and four ones.\n\nThe third analysis examines clinically salient subsets. One subset contains profiles with respiratory effort equal to zero, because absent respiration demands immediate attention regardless of points elsewhere. Another contains profiles with heart rate equal to zero. A third contains profiles with no zero component, which indicate that every sign earned at least one point. A fourth contains profiles with at least three twos, which indicate several strong signs even if the total is pulled down by zeros. These subsets are defined before interpretation to avoid cherry-picking dramatic examples.\n\nInclusion criteria are purely formal. All mathematically possible profiles are included, even if some are physiologically rare or transient. Exclusion criteria are also formal. No profile is removed because it seems unlikely, because the object of study is the scoring instrument. This choice is stated explicitly so that census counts are never mistaken for incidence. A profile can be possible in the notation and almost never observed in a delivery room.\n\nThe literature component uses source selection rather than a systematic review protocol. Foundational sources establish the original method and its intended use [1][2]. Guidance from paediatric and obstetric bodies establishes current boundaries [3]. Large cohort studies establish prognostic associations at five and ten minutes, in term and preterm populations and for later neurological outcomes [4][5][6][9][7][8]. The selection criterion is relevance to interpretation of totals and profiles, not exhaustive coverage of every Apgar study.\n\nData extraction from the literature is qualitative and numeric where numbers are central. Examples include the Swedish preterm cohort size of 113,300 infants and the finding that improvement between five and ten minutes was associated with lower mortality than a stable score [8]. No meta-analysis is attempted, because the census result does not depend on pooling risks. Literature evidence is used to test whether arithmetic ambiguity aligns with known clinical cautions.\n\nSeveral checks protect the enumeration. The profile counts must sum to 243. The weighted sum of totals must equal five components times the average component value under uniform counting, giving a mean total of five. The distribution must be symmetric. Composition counts for each total must sum to the profile count for that total. Subset counts must be reproducible by fixing one component and enumerating the remaining four, which gives 81 profiles for each fixed value of a chosen component.\n\nThe approach also compares adjacent totals. Moving from one total to the next can occur by raising any component that is below two. The number of possible single-point improvements depends on how many components are not already at two. This local view matters for trajectories. A baby whose score rises from four to seven has crossed three points, but the path may involve respiration starting, heart rate recovering and tone improving, or it may involve smaller changes in less urgent signs.\n\nLimitations are built into the method. Enumeration assumes that each component can independently take each grade. Physiology imposes correlations, and some combinations may be unstable or impossible except for a moment. Observer error is not modelled. Interventions are not modelled. Gestational age is not a component, although it strongly affects expected tone and respiration. These limitations do not invalidate the census, but they confine it to the instrument rather than the nursery population.\n\nThe analysis is reproducible with pencil, spreadsheet or a short script. That reproducibility is a virtue for general knowledge. Readers can list profiles for a total, verify the count and construct their own clinically meaningful subsets. The method asks for no privileged dataset and no opaque model. Its transparency mirrors the original appeal of the score itself, while exposing what the score compresses.\nA final methodological safeguard concerns language. Words such as possible, observed, common and risky are kept separate throughout the analysis. Possible refers to the 243 profiles. Observed refers to babies in a cohort. Common requires a denominator. Risky requires an outcome and a comparison group. Much confusion around familiar scores comes from sliding between these meanings. The census can support statements about possibility and compression. Only cohort evidence can support statements about frequency and prognosis [4][5][8]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The census result is compact. The numbers of profiles for totals zero through ten are 1, 5, 15, 30, 45, 51, 45, 30, 15, 5 and 1. They sum to 243. The middle total, five, has the largest multiplicity, with 51 profiles or about 21.0 percent of all possible profiles. Totals four and six each have 45 profiles. Totals three and seven each have 30. The distribution is symmetric and bell-shaped, but it describes notation, not babies [1][3].\n\nThe extremes are uniquely informative in one narrow sense. A total of zero can only mean five zeros. A total of ten can only mean five twos. Near the extremes, ambiguity remains small. A total of nine has five profiles, each with four twos and one one. In practice, the single one is often colour, but the notation allows it to be any component. A total of one has five profiles, each with one one and four zeros. Which component earned the point matters greatly, even though only five profiles are involved.\n\nAmbiguity grows rapidly toward the middle. A total of seven has 30 profiles. It can be three twos, one one and one zero, giving twenty ordered profiles, or two twos and three ones, giving ten ordered profiles. The first pattern contains a completely absent sign. The second contains no zero at all. Both are called seven. A clinician hearing only seven cannot tell whether one system scored zero or whether every system earned at least one point. That is the central finding in miniature.\n\nA total of six has 45 profiles across three compositions. Three twos and two zeros produce ten profiles. Two twos, two ones and one zero produce thirty profiles. One two and four ones produce five profiles. The same total can therefore describe an infant with two absent signs and three strong signs, or an infant with no absent sign and only one strong sign. Addition hides polarisation. The census restores it as a countable property.\n\nA total of five is even more heterogeneous. Its compositions are two twos, one one and two zeros, producing thirty profiles; one two, three ones and one zero, producing twenty profiles; and five ones, producing one profile. The all-ones profile is the perfectly even middle. It is only one of 51 routes to five. Most routes to five contain at least one zero and at least one two. The middle total is thus usually a mixture of strength and absence, not uniform mediocrity.\n\nSubsets sharpen the point. Fixing respiratory effort at zero leaves four components free, so 81 profiles have absent respiration. Their totals range from zero to eight, because the other four components can contribute at most eight points. A total as high as eight is therefore mathematically compatible with zero for respiratory effort if heart rate, tone, reflex and colour all score two. Such a profile may be physiologically odd, because sustained tone and colour without respiration would be transient, but the notation permits it. The example warns against reading a high total as proof that every vital sign is present.\n\nThe same logic applies to heart rate. Eighty-one profiles have heart rate zero, and their maximum total is also eight. In reality, absent heart rate with strong tone and reflexes is not a stable state. The census nevertheless shows that the scoring rule does not give heart rate veto power. No component has veto power. A zero can always be compensated by twos elsewhere, up to the arithmetic limit. Clinical practice supplies the veto that arithmetic lacks, because resuscitation algorithms prioritise breathing and heart rate directly [3].\n\nProfiles with no zero component number two to the fifth power, or 32, because each component is one or two. Their totals range from five to ten. Thus every total from five upward can be achieved without any absent sign, but totals five through eight can also be achieved with zeros. Conversely, profiles with at least one zero number 211, which is most of the notation space. That does not mean most babies have a zero component. It means the notation has far more room for patterns containing absence than for patterns without it.\n\nProfiles with at least three twos also deserve attention. Counting compositions gives 10 profiles with five twos, 25 with four twos and one non-two, and 40 with three twos and two non-twos, for a total of 75 profiles. Some of these have low totals because the non-two components are zeros. Three twos and two zeros sum to six. A total of six can therefore contain majority strength. The reverse also holds. One two and four ones sum to six with only one strong sign. Equal totals can sit on opposite sides of polarisation.\n\nThese results align with guidance that the score should not be over-interpreted [3]. If a total cannot tell whether respiration is absent, it certainly cannot diagnose the cause of depression. Causes may include prematurity, maternal anaesthesia or analgesia, infection, congenital anomalies, placental problems or intrapartum hypoxia. The profile narrows the description, but even the profile does not identify cause. It tells which signs are present, not why they are absent.\n\nCohort evidence explains why totals still matter despite ambiguity. Casey and colleagues showed a mortality gradient by five-minute score in a large population [4]. Iliodromiti and colleagues found associations with cause-specific infant death [5]. Li and colleagues also reported higher infant mortality at lower scores [6]. A compressed signal can be prognostically useful because many dangerous profiles share low totals. Compression loses detail, but it preserves a rough ordering of overall condition, especially at the bottom.\n\nThe bottom of the scale is where ambiguity is smallest and urgency is greatest. Totals zero, one and two together contain only 21 profiles. A very low total therefore restricts possibilities strongly. It cannot be produced by one weak component amid strength. It requires widespread failure. That mathematical fact supports the clinical instinct to treat persistent very low scores as grave, while still avoiding deterministic predictions for an individual child [9][7].\n\nThe top of the scale has the opposite practical issue. Totals nine and ten contain only six profiles. Most vigorous term infants score nine because colour is one, or ten if colour is judged completely pink. The difference between nine and ten often carries little clinical weight. Yet parents may hear nine as near perfection and seven as worrying, even when seven is two twos and three ones with no absent sign. Communication should therefore name components when a total might alarm or reassure out of proportion.\n\nPrematurity shows why profile reporting could improve research. In the Swedish preterm cohort, lower scores predicted higher neonatal mortality within gestational-age groups, and improvement by ten minutes mattered [8]. If datasets stored only totals, analysts could not ask whether respiratory effort, tone or heart rate drove the association at each gestation. Component data would allow better adjustment and better understanding of maturation. The census suggests a simple data-quality rule: store the five components and the time, not only the sum.\n\nPersson and colleagues linked five-minute and ten-minute scores with cerebral palsy and epilepsy risks [7]. Ehrenstein's review cautioned that low scores are neither necessary nor sufficient for later disability [9]. Profile data could refine such research by separating cardiorespiratory depression from isolated low tone or colour. It could also reduce false equivalence between infants whose totals match but whose patterns differ. Better measurement would not turn the score into a crystal ball, but it would make risk models less blunt.\n\nTeaching is another application. Students often memorise the five components and the total bands, then stop. A census exercise forces them to construct different profiles with the same total and defend different actions. One profile with total six might need ventilation because respiration is zero. Another with total six might need warmth, stimulation and observation because all signs are present but weak. The exercise teaches that assessment precedes arithmetic.\n\nAudit is a further application. A unit that reports only the proportion of babies with five-minute scores below seven may miss changes in component patterns. A rise in low colour scores has different implications from a rise in absent respiratory effort. Component audit can reveal documentation habits, observer variation and effects of delayed cord clamping, maternal medication or resuscitation training. The total remains a headline, but the profile becomes the diagnostic layer.\n\nThere are risks in overvaluing profiles. Component grades are subjective, especially colour, tone and reflex. Recording five numbers can create false precision if observers disagree. Inter-rater reliability is imperfect, and the act of scoring should never distract from resuscitation. The census does not argue for slowing care to complete a form. It argues for preserving information already observed, when preservation is feasible.\n\nAnother risk is treating possible profiles as equally likely. The census distribution must not be used as a prior probability for a baby. Real profile frequencies depend on gestation, labour, delivery mode, infection, anomalies and treatment. A Bayesian clinician would need population data, not combinatorics. The value of the census is structural. It maps the instrument, and maps should not be confused with territory.\n\nThe strongest interpretation is therefore balanced. The Apgar total is a successful compression for rapid communication and population monitoring [1][4][3]. The profile is the fuller observation for clinical reasoning, research and audit. When the stakes are low and the baby is vigorous, the total suffices. When the score is low, persistent, unexpected or used in research, the profile should travel with it.\n\nFuture work could link component profiles to outcomes in large registries, with gestational age and interventions recorded. It could test whether profile clusters predict mortality or disability better than totals alone. It could also examine observer variation by component and skin tone, especially for colour. Such work would extend the census from possible profiles to observed frequencies, while keeping the distinction clear.\n\nThe census also invites comparison with other ordinal scores in general knowledge. Many familiar scales add graded components and hide multiplicity in the middle. The Apgar case is unusually clear because five components and three grades produce a complete enumeration small enough to inspect. It can teach a general lesson: before trusting a total, ask how many states it compresses and whether those states demand different responses."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this study was to examine the Apgar score as a five-component census, and the method enumerated every profile formed by heart rate, respiratory effort, muscle tone, reflex irritability and colour. The main result is that 243 profiles are compressed into eleven totals, with one profile at zero, one at ten and 51 profiles at the middle total of five. That distribution is the article in one line. Addition creates a portable integer, but the integer hides polarisation, absent signs and uneven patterns.\n\nResults show that equal totals can describe unlike newborn states. A total of seven may contain a zero component or no zero at all. A total of six may contain three twos and two zeros, or one two and four ones. A total of five is usually a mixture of strength and absence rather than five ones. Even a total of eight is arithmetically compatible with zero for respiratory effort or heart rate, although clinical practice rightly gives those signs priority beyond arithmetic.\n\nEvidence from large cohorts links lower five-minute and ten-minute scores with higher mortality and later neurological risk, especially when low scores persist. Guidance nevertheless warns that the score does not diagnose asphyxia, should not delay resuscitation and cannot predict an individual child's future by itself. The census explains why both statements can be true. Low totals restrict possibilities and signal widespread depression, while middle totals remain highly ambiguous.\n\nThe contribution is a transparent framework for reporting and teaching. Keep the total for speed, but preserve the component profile when the score is low, persistent, unexpected or analysed in research. Store components, time, gestation and interventions beside the sum. Teach students to build different profiles with the same total and choose different actions. Audit units by component patterns as well as headline thresholds.\n\nThe conclusion is not that the Apgar score should be abandoned. Its durability comes from disciplined observation at the moment of transition. The conclusion is that its arithmetic should be read with the census in mind. Behind every total stands a set of possible profiles, and behind the middle totals stands a crowd. Remembering that crowd makes the score more honest, more useful and safer to interpret.\n\nFor general knowledge, the Apgar census offers a portable lesson about measurement. A scale may be simple because the moment demands simplicity, not because the underlying state is simple. Birth is such a moment. The clinician must act before every cause is known, and a shared shorthand helps a team coordinate. But shorthand should remain answerable to the observations that produced it. When the shorthand and the baby seem to disagree, the baby and the components deserve priority.\n\nThe census also gives teachers and writers a precise way to avoid two opposite errors. The first error is reverence, in which a famous score is treated as a complete description of newborn health. The second error is contempt, in which limitations are used to dismiss a tool that still carries prognostic and communicative value. Counting profiles avoids both. It shows exactly where the total is informative, where it is ambiguous and where context must decide.\n\nA practical reporting habit follows. Announce the total, then name any zero component and any component that changed since the previous score. In records and datasets, preserve all five components with timing and interventions. In research, test profile clusters against outcomes rather than assuming that addition has already found the right weighting. In conversation with parents, translate points into signs: breathing, heart rate, tone, reflex and colour.\n\nThat habit costs little and returns much of the information that addition discards. It respects Virginia Apgar's original discipline of looking at five signs at set times. It also respects modern evidence that low and persistent scores matter, while refusing to turn a compressed integer into a diagnosis or destiny. The score remains eleven totals for speed, and 243 profiles for truth."
+    }
+  ],
+  "slug": "apgar-score-five-components-two-hundred-forty-three-profiles-eleven-totals-census",
+  "tables": [
+    {
+      "caption": "Apgar profile census by total",
+      "headers": [
+        "Total",
+        "Profiles",
+        "Share of 243 (%)"
+      ],
+      "rows": [
+        [
+          "0",
+          "1",
+          "0.4"
+        ],
+        [
+          "1",
+          "5",
+          "2.1"
+        ],
+        [
+          "2",
+          "15",
+          "6.2"
+        ],
+        [
+          "3",
+          "30",
+          "12.3"
+        ],
+        [
+          "4",
+          "45",
+          "18.5"
+        ],
+        [
+          "5",
+          "51",
+          "21.0"
+        ],
+        [
+          "6",
+          "45",
+          "18.5"
+        ],
+        [
+          "7",
+          "30",
+          "12.3"
+        ],
+        [
+          "8",
+          "15",
+          "6.2"
+        ],
+        [
+          "9",
+          "5",
+          "2.1"
+        ],
+        [
+          "10",
+          "1",
+          "0.4"
+        ]
+      ],
+      "source": "Exact enumeration of five components scored 0, 1 or 2 in this study"
+    },
+    {
+      "caption": "Compositions behind selected Apgar totals",
+      "headers": [
+        "Total",
+        "Composition (zeros, ones, twos)",
+        "Ordered profiles"
+      ],
+      "rows": [
+        [
+          "5",
+          "2, 1, 2",
+          "30"
+        ],
+        [
+          "5",
+          "1, 3, 1",
+          "20"
+        ],
+        [
+          "5",
+          "0, 5, 0",
+          "1"
+        ],
+        [
+          "6",
+          "2, 0, 3",
+          "10"
+        ],
+        [
+          "6",
+          "1, 2, 2",
+          "30"
+        ],
+        [
+          "6",
+          "0, 4, 1",
+          "5"
+        ],
+        [
+          "7",
+          "1, 1, 3",
+          "20"
+        ],
+        [
+          "7",
+          "0, 3, 2",
+          "10"
+        ]
+      ],
+      "source": "Exact enumeration by counts of zeros, ones and twos in this study"
+    }
+  ],
+  "title": "The Apgar Score as a Five-Component Census: Two Hundred Forty-Three Profiles, Eleven Totals and the Information Lost by Addition"
+}
