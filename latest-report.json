@@ -1,72 +1,82 @@
 {
   "approved": [
     {
-      "slug": "reading-a-mountain-weather-forecast-and-the-summit-wind-that-cancels-walks",
-      "title": "Reading a mountain weather forecast and the summit wind that cancels walks",
+      "slug": "news-chart-baseline-98-bar-height-doubling-reconstruction-audit-general-knowledge",
+      "title": "Twice as Tall, Two Percent Higher: A Baseline-98 Reconstruction Audit of a News Bar Chart",
       "discipline": "General Knowledge",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T12:00:00Z",
-      "published_long": "22 December 2026, 12:00 UTC (GMT)",
-      "abstract": "The goal of this survey is to explain mountain forecast reading in a mountain hut noticeboard through summit wind, valley weather and the ordinary decisions of the walk leader. The review examines reading mountain weather forecast summit wind that cancels as a connected problem rather than isolated facts. The objective is to distinguish mechanism from slogan by demonstrating how walk cancellation follows summit wind as valley calm misleads groups. The method combined a structured reading of guidance with worked checks, denominators, thresholds and sensitivity tests for mountain forecast reading. The approach chose sources that defined summit wind precisely, reported samples honestly and stated limitations for a mountain hut noticeboard. Findings show that recording summit wind before action steadied mountain forecast reading, while reading valley forecast only caused the most needless loss. Results reveal thresholds, lags and diminishing returns that hurried observation of mountain forecast reading in a mountain hut noticeboard usually overlooks. Comparison demonstrates that distribution matters, because averages for mountain forecast reading hid unequal burden across people in a mountain hut noticeboard. The judgement is that a small auditable checklist for mountain forecast reading, reviewed weekly by the walk leader, beats elaborate unsustained schemes. Therefore this study offers a novel ordering of summit wind and valley weather that teachers, practitioners and families can adapt.",
+      "published_at": "2026-12-29T17:58:22Z",
+      "published_long": "29 December 2026, 17:58 UTC (GMT)",
+      "abstract": "The objective of this article is to audit a news bar chart whose missing axis turns a small rise into an apparent doubling. The method is a theoretical reconstruction of a declared invented composite with index values of 100, 101 and 102 drawn from a baseline of 98. The results show visible bar heights of 2, 3 and 4 units, so the final bar looks twice the first although the true increase is only 2 percent. A reader who assumes proportional bars and anchors on 102 reconstructs the first value as 51, an error of 49 index points. Moving the baseline to 90 reduces the visual ratio to 1.20, while a zero baseline restores the honest ratio of 1.02. The conclusion is that editors should publish the baseline, the values and the percentage change together, or replace truncated bars with labelled dots. The original contribution is a new framework that separates difference, ratio and reconstruction tasks, giving newsrooms a checkable repair test before a small change is announced as a surge.",
       "keywords": [
-        "mountain forecast",
-        "summit wind",
-        "walk safety",
-        "groups"
+        "news chart",
+        "truncated axis",
+        "bar chart",
+        "baseline 98",
+        "visual ratio",
+        "science communication"
       ],
-      "code": "RCAEHanzFUvP",
-      "republished": true
+      "code": "3tkMF2tJMFG1"
     },
     {
-      "slug": "referees-video-review-and-the-feeling-of-fairness-technology-in-weekend-sport",
-      "title": "Referees, video review and the feeling of fairness: technology in weekend sport",
+      "slug": "reservoir-level-fall-headwater-rain-sediment-capacity-curve-shift-audit",
+      "title": "Falling Reservoir Level Despite Headwater Rain: A Sediment Capacity Curve Audit of Storage, Releases and Evaporation",
       "discipline": "General Knowledge",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T15:27:00Z",
-      "published_long": "21 December 2026, 15:27 UTC (GMT)",
-      "abstract": "The subject is video review in weekend sport, read through video review, refereeing, fairness, sport technology and the objects people actually handle. Its aim is to show how the review monitor shapes what the match referee can do each day. The method reviews studies of video review against the lived routine around the offside line graphic. Actors, objects and measures organise the study, notably reviews per match and seconds of delay per review. Findings show that ownership and maintenance around the stadium screen outweigh campaigns about refereeing. One result stands out: time limits on checking incidents helps the video official when nobody has to improvise. Yet marginal calls treated as exact threatens gains whenever the review monitor is launched and then starved of routine care. The trade inside accuracy against flow must be weighted in public, not hidden inside the stopwatch on the delay. This contribution extends research on video review by grounding it in the offside line graphic. The conclusion therefore funds routines, publishes decisions overturned per season, and consults a television commentator first. The case also speaks to supporters, because the review monitor mediates public promises that budgets rarely capture.",
+      "published_at": "2026-12-29T17:40:35Z",
+      "published_long": "29 December 2026, 17:40 UTC (GMT)",
+      "abstract": "The objective of this article is to audit a falling reservoir level despite headwater rain, separating water balance, releases, evaporation and a sediment-shifted capacity curve. The method builds one declared composite reservoir, with invented monthly flows, surveyed storage points and thirty years of trapped sediment. Every quantity is stated so that a reader can repeat the arithmetic with a pocket calculator. Headwater rain of 180 millimetres over 600 square kilometres yields 54 cubic hectometres of inflow at a runoff coefficient of 0.50. Releases of 63, evaporation of 7.2 and seepage of 0.8 cubic hectometres then produce a storage change of minus 17.0 cubic hectometres. The results show a level fall near 0.85 metres, although rain at the headwaters was real and substantial. They also show 72 cubic hectometres of sediment reducing total capacity from 480 to 408 cubic hectometres. An outdated capacity curve reports 300 cubic hectometres where the current curve gives only 240 at the same level. The conclusion is that rain, level, volume and capacity answer four different questions. A public bulletin should therefore publish inflow, releases, evaporation, current live storage and the survey date of its capacity curve.",
       "keywords": [
-        "video review",
-        "refereeing",
-        "fairness",
-        "sport technology",
-        "supporters"
+        "reservoir sedimentation",
+        "capacity curve",
+        "headwater rain",
+        "water balance",
+        "live storage",
+        "trap efficiency"
       ],
-      "code": "Ij3Eg0y0v0x9",
-      "republished": true
+      "code": "qqRLykN5AnyO"
     }
   ],
   "rejected": [
     {
-      "file": "general-knowledge-energy-rights-university-classrooms-ethics-and-responsibility-1229.json",
+      "file": "calendar-invites-across-time-zones-daylight-saving-shifting-meetings.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 0, synonym/acronym 1, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-energy-rights-university-classrooms-ethics-and-responsibility-1229 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 0, synonym/acronym 1, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: calendar-invites-across-time-zones-daylight-saving-shifting-meetings | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "general-knowledge-water-rights-university-classrooms-ethics-and-responsibility-1230.json",
+      "file": "main-street-old-photo-same-corner-camera-offset-false-change-audit-general-knowledge.json",
       "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 0, synonym/acronym 1, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'old-photograph-main-street-same-corner-today-comparison' title 'An old photograph of the main street held against the same corner today' (title word overlap 67%/40%, must be under 40%; shared words: ['corner', 'main', 'old', 'photograph', 'same', 'street']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-water-rights-university-classrooms-ethics-and-responsibility-1230 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 0, synonym/acronym 1, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: main-street-old-photo-same-corner-camera-offset-false-change-audit-general-knowledge | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'old-photograph-main-street-same-corner-today-comparison' title 'An old photograph of the main street held against the same corner today' (title word overlap 67%/40%, must be under 40%; shared words: ['corner', 'main', 'old', 'photograph', 'same', 'street']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "urban-fox-dens-under-sheds-cubs-earths-and-night-foraging.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: urban-fox-dens-under-sheds-cubs-earths-and-night-foraging | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 192585,
+  "batch_inbox_bytes": 234224,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-RCAEHanzFUvP",
-    "Dragonfly-Ij3Eg0y0v0x9"
+    "Dragonfly-3tkMF2tJMFG1",
+    "Dragonfly-qqRLykN5AnyO"
   ]
 }
