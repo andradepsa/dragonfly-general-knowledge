@@ -1,29 +1,66 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta.json",
-      "reasons": [
-        "theme already published or too similar to published 'curing-bacon-at-home-with-salt-sugar-and-nitrite' title 'Curing bacon at home with salt sugar and nitrite' (title word overlap 50%/27%, must be under 40%; shared words: ['curing', 'salt', 'sugar']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "democracy-elections-voting-systems",
+      "title": "Democracy and Elections: Voting Systems, Representation and Legitimacy",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T15:10:00Z",
+      "published_long": "20 December 2026, 15:10 UTC (GMT)",
+      "abstract": "The objective of this article is to examine electoral democracy and how votes become power through evidence that ordinary readers can inspect and use. It asks how democracy and elections interact with ballot papers in settings where time, money and attention are limited. The method is a structured review and analysis of published studies, official statistics and carefully chosen everyday examples. Sources were selected for transparent design, named populations and conclusions that stay close to their data on voting systems. The results show that outcomes improve when voter registers receive regular feedback and when representation is measured rather than assumed. Evidence also indicates that slogans about democracy mislead whenever coalition talks and local constraints are ignored. Findings differ by setting, yet the same pattern recurs: small consistent adjustments outperform dramatic gestures that fade quickly. The conclusion is that electoral democracy and how votes become power rewards measurement, honest uncertainty and revision without drama. Therefore the article contributes a practical framework linking democracy, elections, voting systems and legitimacy to decisions in daily life.",
+      "keywords": [
+        "democracy",
+        "elections",
+        "voting systems",
+        "representation",
+        "legitimacy"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: curing-egg-yolks-in-salt-and-sugar-for-grating-over-pasta | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'curing-bacon-at-home-with-salt-sugar-and-nitrite' title 'Curing bacon at home with salt sugar and nitrite' (title word overlap 50%/27%, must be under 40%; shared words: ['curing', 'salt', 'sugar']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "bIGCjgzDjYxA",
+      "republished": true
     },
     {
-      "file": "mechanical-pencil-lead-grades-graphite-hardness-and-snapping-points.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census' title 'From 9H to 9B: pencil hardness grades, graphite and clay, mark darkness and wear' (title word overlap 50%/29%, must be under 40%; shared words: ['grades', 'graphite', 'hardness', 'pencil']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      "slug": "draught-proofing-a-front-door-with-brush-strip-seals",
+      "title": "Draught sealing a front door with brush strip seals",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T12:08:00Z",
+      "published_long": "23 December 2026, 12:08 UTC (GMT)",
+      "abstract": "This paper examines draught proofing a front door with brush strip seals as an everyday practice in a hallway on a windy evening. The objective is heating bills trimmed each winter, achieved without blocking ventilation a boiler needs and without needless expense. The method follows the householder through repeated occasions, recording a candle flame bending at the keyhole, the use of the screwdriver, and the threshold of draughts tested on a windy day. Approach and analysis compare careful attempts made with rests taken before tiredness bites with hurried attempts that ignored daylight visible under the door. Results show that a hallway colder than other rooms is a reliable early warning and that a door that closes with a soft thud follows when the signal is read in time. Evidence from the records indicates that behaviour changed before equipment, and the weekly improvement appeared first in cold air pooling at ankle height. The finding extends practice theory into a hallway on a windy evening, where the garage and the craft knife carry meanings that instruction sheets miss. The conclusion is that daylight visible under the door, gaps of five millimetres sealed and the brush strip seals form one system, and this novel contribution helps households reach comfort in the coldest room safely.",
+      "keywords": [
+        "draught proofing",
+        "front door",
+        "energy saving",
+        "brush seals"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mechanical-pencil-lead-grades-graphite-hardness-and-snapping-points | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'pencil-hardness-grades-9h-to-9b-graphite-clay-mark-darkness-census' title 'From 9H to 9B: pencil hardness grades, graphite and clay, mark darkness and wear' (title word overlap 50%/29%, must be under 40%; shared words: ['grades', 'graphite', 'hardness', 'pencil']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "lX39fJfxzJX9",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "smoke-alarm-testing-in-forest-edge-villages-how-small-routines-reduce-everyday-risk.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'testing-a-smoke-alarm-monthly-with-a-broom-handle' title 'Testing a smoke alarm monthly with a broom handle' (title word overlap 50%/20%, must be under 40%; shared words: ['alarm', 'smoke', 'testing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: smoke-alarm-testing-in-forest-edge-villages-how-small-routines-reduce-everyday-risk | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'testing-a-smoke-alarm-monthly-with-a-broom-handle' title 'Testing a smoke alarm monthly with a broom handle' (title word overlap 50%/20%, must be under 40%; shared words: ['alarm', 'smoke', 'testing']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 97079,
+  "batch_inbox_bytes": 129983,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-bIGCjgzDjYxA",
+    "Dragonfly-lX39fJfxzJX9"
+  ]
 }
