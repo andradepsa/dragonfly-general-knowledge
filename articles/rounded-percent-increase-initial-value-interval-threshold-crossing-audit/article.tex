@@ -1,0 +1,248 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-YScrQ7naBkRa
+% Published: 29 December 2026, 15:08 UTC (GMT) (2026-12-29T15:08:21Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Fifty Percent of What? Rounded Increases, Missing Initial Values, and Threshold Decisions That Cannot Be Settled},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={percentage increase, risk communication, numeracy, relative and absolute risk, decision threshold, rounding interval}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Fifty Percent of What? Rounded Increases, Missing Initial Values, and Threshold Decisions That Cannot Be Settled\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 15:08 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}General Knowledge\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical article is to audit a headline that reports a rounded percentage increase without the initial value. The method treats the printed percent as a rounded interval, reconstructs every initial value compatible with a stated final value, and tests whether the absolute gain crosses a decision threshold. Eight invented composite cases and one fixed example with a final value of 300 supply the arithmetic. The results show three distinct failures. A percent alone fixes no scale, so a 50 percent rise can mean a gain of 1, 100, or 1000 units. Adding the final value narrows the gain to an interval, yet rounding can still leave that interval straddling the threshold. In the fixed example, a rounded 50 percent rise to 300 implies a gain between 99.33 and 100.66, so a rule requiring at least 100 cannot be settled from the headline. Coarser rounding widens the interval to 13.35 units, while one decimal place narrows it to 0.13 units without removing a boundary crossing. The conclusion is a repair rule for science reporting: publish the initial value, the final value, the absolute gain, the counting period, and the exact percent beside any rounded headline percent.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} percentage increase, risk communication, numeracy, relative and absolute risk, decision threshold, rounding interval}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-YScrQ7naBkRa} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/rounded-percent-increase-initial-value-interval-threshold-crossing-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 15:08 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Fifty Percent of What? Rounded Increases, Missing Initial Values, and Threshold Decisions That Cannot Be Settled. Dragonfly Journal of General Knowledge. Published 29 December 2026, 15:08 UTC (GMT). \texttt{Dragonfly-YScrQ7naBkRa}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A short news item announces that registrations rose by 50 percent. The sentence sounds precise because it carries a number. It also sounds complete because the verb points in one direction. Yet a reader who must act on the claim still lacks the fact that matters most. Fifty percent of what starting count, over which period, and reaching which final count? Without those companions, the percent is a ratio with its denominator hidden.
+
+The missing denominator is not a decorative detail. A rise from 2 to 3 registrations is a 50 percent increase. A rise from 200 to 300 is also a 50 percent increase. A rise from 2000 to 3000 has exactly the same relative size. The three gains are 1, 100, and 1000 registrations. A room booking, a staffing rota, and a budget line would react very differently to those three events. The headline, however, gives all three events the same verbal costume.
+
+This article audits that costume with a narrow question. When can a reader reconstruct the initial value and the absolute gain from a rounded percentage increase? The question becomes sharper when a decision threshold is present. A school may open a second room only if enrolment gained at least 100 students. A clinic may add a session only if bookings gained at least 40 patients. A library may extend opening hours only if visits gained at least 300 people. Each rule compares an absolute gain with a fixed line. A relative percent cannot cross that line by itself.
+
+Research on numerical communication explains why the omission misleads. Relative changes presented without absolute levels tend to look larger and more persuasive than the same change stated in counts \cite{ref1}. Guidance for communicating risk likewise recommends absolute numbers, a clear baseline, and a defined time period beside any relative figure \cite{ref2}. Those recommendations were developed largely for health decisions. They transfer directly to enrolment, sales, crime counts, waiting lists, and environmental measurements. In each setting, a decision usually depends on how many, not only on how many times larger.
+
+The audit here adds a second layer that simple advice can miss. Even after a final value is supplied, a rounded percent does not identify one initial value. It identifies a band of initial values. Suppose the final count is 300 and the headline says 50 percent, rounded to the nearest whole percent. The true percent could lie from 49.5 percent up to, but not including, 50.5 percent under the usual rounding convention. The initial count could therefore sit anywhere from about 199.34 to about 200.67. The gain could sit anywhere from about 99.33 to about 100.66. A threshold of 100 falls inside that gain band.
+
+That small band changes the status of the claim. The headline is not false. It is not even careless about arithmetic, if the rounding was done correctly. It is simply too coarse to settle a boundary decision. A reader who treats 50 percent as exact will compute an initial value of 200 and a gain of exactly 100. That reader will declare the threshold met. Another reader who notices rounding must answer differently. The gain may be below 100, equal to 100 within the compatible band, or above 100. Honest reporting should preserve that distinction instead of forcing a verdict.
+
+The distinction matters because thresholds are common in public life. Funding formulas often switch at a fixed count. Safety rules often switch at a fixed number of incidents. Election and referendum rules can switch at fixed vote margins. Procurement rules can switch at fixed quantities. In such settings, the last unit before a line carries a consequence that nearby units do not. A reporting format that blurs that unit also blurs accountability for the decision that follows.
+
+Three failures will be separated in the analysis. The first failure is scale loss, when no initial or final value appears at all. The second failure is interval width, when rounding leaves a range of compatible gains. The third failure is threshold crossing, when that range contains the decision line. Only the third failure blocks a verdict. A wide interval far from the line can still support a clear decision. A narrow interval centred on the line cannot. Precision and decisiveness are therefore related, but they are not the same property.
+
+All numerical cases in this article are invented composite teaching constructions. No real school, clinic, library, newsroom, or registration system was examined. The counts were chosen so that every division can be checked with a pocket calculator. That transparency is deliberate. An audit of hidden denominators should not hide its own inputs. Each table states its inputs, each equation shows its substitution, and each verdict follows from comparing an interval with a named threshold.
+
+The contribution is a compact test that editors, teachers, and readers can apply before repeating a percentage headline. First, ask whether a scale is present. Second, rebuild the interval implied by rounding. Third, compare the whole interval with the threshold, not only its midpoint. Fourth, repair the sentence with the initial value, final value, absolute gain, period, and exact percent. The test needs no statistical model and no access to private data. It needs only the discipline to treat a rounded number as rounded \cite{ref1}\cite{ref2}.
+
+Consider a council officer reading the same headline before a budget meeting. The officer must decide whether one extra classroom, one extra nurse, or one extra bus route is justified. A 50 percent rise from 2 to 3 needs none of those responses. A 50 percent rise from 2000 to 3000 may need all three. The percent cannot distinguish a curiosity from a capacity crisis. That practical gap is why the denominator belongs in the first sentence, beside the percent, where a busy reader will actually meet it. Burying the counts in a linked spreadsheet does not repair the headline for the reader who never clicks. The audit therefore judges the sentence that travels, because travelling sentences are the ones that shape meetings, budgets, and public alarm \cite{ref2}.
+
+\section{Theoretical Background}
+A percentage increase is a ratio before it is a headline. If the initial value is I and the final value is F, the proportional increase is r = (F - I) / I. The printed percent is 100r, often rounded for display. Rearranging the definition gives F = I(1 + r) and I = F / (1 + r). The absolute gain is G = F - I. These three identities govern every reconstruction in this article. They also expose the information problem at once. One printed percent supplies one equation with two unknown levels, I and F, unless one level is also reported.
+
+Scale invariance follows from the same definition. Multiplying both I and F by any positive constant leaves r unchanged. The pairs 2 and 3, 200 and 300, and 2000 and 3000 all give r = 0.50. Their gains differ by factors of 100. A relative measure is designed to remove scale so that proportional change can be compared across settings. That design is useful for comparison and dangerous for capacity decisions. A hospital ward and a village hall may both grow by 50 percent, while only one growth fills a corridor.
+
+Classic experiments on framing show that relative and absolute presentations steer judgement. Patients preferred a treatment described in relative terms over the same benefit described in absolute terms, apparently by neglecting the underlying baseline risk \cite{ref3}. A meta-analysis of treatment-benefit formats reached a matching conclusion across many experiments. Relative risk reductions produced more favourable evaluations than absolute reductions or numbers needed to treat \cite{ref4}. The present audit does not repeat those experiments. It uses their lesson in a stricter arithmetical form. If relative wording already inflates perceived size, a missing baseline removes the very number that could correct the impression.
+
+Systematic evidence on statistical formats points in the same direction. A Cochrane review found that relative reductions were perceived as larger and were more persuasive than absolute reductions, even when understanding scores differed little \cite{ref5}. Persuasion without comprehension is exactly the risk in a percentage headline. The reader feels that something large happened. The reader cannot say how many extra people, cases, or units arrived. A decision maker who shares that feeling may approve space, money, or alarm that the absolute gain does not justify.
+
+Numeracy research adds a reader-side mechanism. People differ in their ability to transform probability and percentage numbers, and those differences affect judgement and susceptibility to framing \cite{ref6}. In a screening study, accuracy in gauging benefit rose strongly with a short numeracy score, from 5.8 percent at score zero to 40 percent at score three \cite{ref7}. A headline that requires silent reconstruction therefore taxes readers unevenly. Supplying the initial and final counts is not a courtesy for weak readers. It is an equal-access feature of quantitative reporting, because it removes an unnecessary transformation from the path to the fact.
+
+Best-practice guidance for presenting quantitative outcomes stresses reference classes, denominators, consistent formats, and explicit uncertainty \cite{ref8}. Each item has a counterpart in percentage reporting. The reference class is the population counted at the start. The denominator is the initial value. A consistent format means the same counting period and inclusion rule at both dates. Explicit uncertainty includes rounding, which is a small but real form of uncertainty created by display. Guidance written for patient decision aids thus supplies a general grammar for honest numerical sentences \cite{ref8}.
+
+Rounding deserves separate treatment because it is often mistaken for exactness. A value printed as 50 percent may have been rounded to the nearest whole percent, the nearest ten percent, or one decimal place. Each choice implies a different interval for the true percent. Nearest whole percent implies 49.5 to 50.5 percent. Nearest ten percent implies 45 to 55 percent. One decimal place, printed as 50.0 percent, implies 49.95 to 50.05 percent. The printed digits therefore carry information about precision, but only if the rounding rule is known or safely assumed. When the rule is unstated, the audit must say so and test the plausible rules separately.
+
+Interval reconstruction is the natural response. Because I = F / (1 + r) decreases as r increases, the largest compatible initial value comes from the smallest compatible percent. The smallest compatible initial value comes from the largest compatible percent. The gain interval reverses again, since G = F - I. A careful audit keeps the endpoints in the right order and states whether an endpoint is included. Boundary conventions rarely change a practical verdict, except when a threshold sits exactly on an endpoint. That exception is itself worth reporting, because a rule written with at least behaves differently from a rule written with more than.
+
+Threshold logic completes the framework. Let T be the smallest gain that triggers an action. If every compatible gain is at least T, the headline supports action. If every compatible gain is below T, the headline supports inaction. If some compatible gains fall on each side, the headline is indeterminate for that decision. Indeterminate does not mean uninformative. It means the next step is to obtain the unrounded counts, not to argue louder about the percent. This three-way verdict prevents a common editorial error. The error is to convert an interval into its midpoint and then treat the midpoint as a measurement.
+
+The framework also separates rounding uncertainty from counting uncertainty. Registers can contain duplicates, late entries, changed definitions, and missing returns. Those problems can move I and F themselves. Rounding moves only the displayed percent. A complete report should not confuse the two. The present audit isolates rounding and omission, because they can be detected from the sentence alone. Counting quality requires source documents that a headline reader seldom sees. Naming that boundary keeps the audit honest about what a desk check can and cannot prove \cite{ref5}\cite{ref8}.
+
+A related distinction separates percentage points from percent. If a rate moves from 10 percent to 15 percent, the change is 5 percentage points and also a 50 percent relative increase. Confusing those two statements multiplies the apparent change by ten in casual reading. The present audit concerns counts rather than rates, but the same discipline applies. Every percent needs a named base, a named period, and a statement of whether the change is relative or absolute. When the base itself is a percent, the report should give both rates and the point difference. That extra clause costs little space. It prevents a reader from applying a relative increase to the wrong denominator and then defending the result as arithmetic \cite{ref3}\cite{ref8}.
+
+\section{Approach}
+The method is a desk audit with invented composite cases. Each case states a final value, a rounded percentage increase, and a decision threshold for the absolute gain. The percent is assumed to be rounded to the nearest whole percent unless a case says otherwise. That assumption is declared because an unstated rounding rule cannot be recovered from digits alone. Where the rule matters, the analysis repeats the reconstruction under nearest ten percent and one decimal place.
+
+For each case, the compatible percent interval runs from p - 0.5 to p + 0.5 percentage points. The lower endpoint is included and the upper endpoint is excluded under round-half-up. The initial-value interval is then computed from I = F / (1 + r) at both ends. The gain interval follows from G = F - I. Endpoints are reported to two decimal places, while verdicts use the unrounded endpoints. This ordering prevents a display rounding from creating or destroying a threshold crossing by accident.
+
+Eight cases form the main ledger. Final values range from 45 to 10000, and printed increases range from 3 percent to 50 percent. Thresholds were chosen to produce clear passes, clear failures, and crossings. The selection is purposive, not a sample of real headlines. Its purpose is to display the logic under varied scales. No frequency claim about newsrooms follows from the count of crossings in this invented ledger. A prevalence claim would need a defined corpus, a sampling rule, and independent coding.
+
+A second comparison holds one example fixed and varies only the reporting format. The final value stays at 300 and the nominal increase stays at 50 percent. Formats range from percent alone, through rounded percent with final value, to initial and final values with the absolute gain and period. For each format, the audit records whether the initial value can be recovered, the width of the gain interval, and the verdict at thresholds of 90 and 100. Holding the example fixed isolates format as the only moving part. Any change in verdict then belongs to the reporting choice, not to the underlying event.
+
+The verdict rule is strict. A case passes only when the smallest compatible gain reaches the threshold. A case fails only when the largest compatible gain stays below the threshold. Every other case is indeterminate. The midpoint gain is reported for orientation but never decides the verdict. This strictness mirrors how an auditor should treat a boundary rule. If the evidence permits both sides of the line, the evidence has not settled the line.
+
+Two checks guard the arithmetic. First, each nominal initial value is recomputed from the printed percent as if it were exact. That value must lie inside the reconstructed interval. Second, each gain endpoint is checked by adding it to the matching initial endpoint. The sum must return the stated final value within display rounding. These checks are elementary, and that is their virtue. A reader with a calculator can repeat them without trusting the author.
+
+Format guidance from risk communication informs the repair standard. Presenting magnitude numerically and visually, with attention to precision of perception, is recommended practice rather than decoration \cite{ref9}. A randomised trial of benefit and harm formats also warns against assuming that one format suits every reader. Percent formats performed well for absolute differences in that trial, while variable frequencies performed worst \cite{ref10}. The repair proposed here therefore keeps the percent. It refuses only to let the percent travel alone. Counts, gain, period, and exact percent accompany it, so different readers can enter through different doors.
+
+The audit excludes several neighbouring problems by design. It does not judge whether the underlying count was collected well. It does not judge whether the chosen period was cherry-picked. It does not judge whether a causal verb such as drove or fuelled is justified. Each exclusion is a scope decision, not a claim that those problems are minor. A headline can pass the present test and still mislead through period choice or causal language. Conversely, a headline can fail the present test even when its counts are accurate. Omission and rounding are sufficient defects on their own.
+
+Sensitivity checks vary one assumption at a time. Rounding to the nearest ten percent widens the fixed-example gain interval from 1.33 to 13.35 units. Rounding to one decimal place narrows it to 0.13 units. Moving the threshold from 100 to 90 converts the fixed example from indeterminate to a clear pass. Moving the final value from 300 to 10000 at a printed 3 percent widens the gain interval to 94.26 units. These checks show that interval width grows with scale and with coarser rounding. They also show that a verdict is a joint property of format, scale, and threshold position \cite{ref9}\cite{ref10}.
+
+A worked miniature shows the coding rule before the full ledger is read. Suppose a headline reports a 10 percent increase and a final value of 110, with a threshold gain of 10. The nominal initial value is 100 and the nominal gain is exactly 10. Whole-percent rounding, however, permits true percents from 9.5 to 10.5. The compatible gain then runs from about 9.50 to about 10.50. The threshold sits inside the band, so the coded verdict is indeterminate. If the threshold were 9, the same headline would pass. If the threshold were 11, it would fail. Coding each case against its own threshold, rather than against a universal sense of largeness, is what makes the verdicts comparable across scales \cite{ref9}.
+
+\section{Development and Discussion}
+The first result is scale loss in its pure form. A printed increase of 50 percent is compatible with a gain of 1 from a base of 2. It is equally compatible with a gain of 100 from a base of 200. It is equally compatible with a gain of 1000 from a base of 2000. No amount of staring at the percent can choose among those worlds. The percent constrains a ratio and leaves the level free. Any sentence that asks for rooms, staff, money, or alarm must therefore import a level from somewhere else. If the level is absent, the request rests on a feeling of size rather than a count.
+
+Supplying the final value repairs scale but not rounding. In case A, the final value is 300, the printed increase is 50 percent, and the threshold is 90. The compatible gain runs from 99.33 to 100.66. Every value in that band clears 90 by more than nine units. The verdict is a clear pass, even though the exact gain remains unknown. This case matters because it blocks an overreaction. Rounded reporting is not automatically useless. It is useless for a decision only when its interval reaches across the decision line.
+
+Case B keeps the same final value and percent but moves the threshold to 100. The gain band still runs from 99.33 to 100.66. Now the line cuts the band near its centre. Gains below 100 and gains above 100 are both compatible with the printed headline. The verdict becomes indeterminate without any change in the event or the wording. Only the decision rule changed. Editors who ask whether a headline is clear enough must therefore ask a follow-up question. Clear enough for which decision, at which threshold, with what cost for a wrong call?
+
+Case C shows a clear failure at a smaller scale. The final value is 120, the printed increase is 20 percent, and the threshold is 25. The nominal initial value is 100 and the nominal gain is 20. Rounding widens the gain only to a band from 19.58 to 20.41. The whole band sits below 25, so the action rule is not triggered. A reader who saw only 20 percent might imagine a surge. The counts show a gain near twenty units against a requirement of twenty-five. Absolute levels discipline the imagination in both directions, not only against exaggeration.
+
+Case D moves to a final value of 1000 with a printed increase of 25 percent. The nominal initial value is 800 and the nominal gain is 200. The compatible gain band runs from 196.79 to 203.19, a width of 6.40 units. A threshold of 200 again falls inside the band. The relative rounding error looks modest, yet the absolute width has grown with the scale. This growth is the arithmetic signature of percentage reporting. A fixed rounding step in percent becomes a larger step in units as the counted population grows. Large systems therefore need counts even more, not less, when thresholds are absolute.
+
+Cases E and F share a final value of 84 and a printed increase of 40 percent. The nominal initial value is 60 and the nominal gain is 24. The compatible gain band runs from 23.78 to 24.21. At a threshold of 24, case E is indeterminate. At a threshold of 20, case F passes clearly. The pair repeats the lesson of cases A and B at a different scale. Indeterminacy is not a property of a percent in isolation. It is a relation among the interval, the threshold, and the consequence attached to crossing.
+
+Case G is the boundary case that tests endpoint care. The final value is 45 and the printed increase is 12 percent. The compatible gain runs from 4.64 up to 5.00, with the upper end approached as the true percent approaches 11.5 from above. A rule requiring a gain of at least 5 is not settled in the same way as a rule requiring more than 5. Display rounding to two decimals can hide that distinction. The audit therefore reports endpoint inclusion in words. Boundary language in the decision rule and boundary arithmetic in the reconstruction must match, or the verdict is built on a pun.
+
+Case H shows why small percents on large bases deserve suspicion. The final value is 10000 and the printed increase is only 3 percent. The nominal gain is about 291.26. The compatible gain band runs from 243.90 to 338.16, a width of 94.26 units. A threshold of 300 falls inside that wide band. The headline percent looks calm and modest. The absolute uncertainty created by whole-percent rounding is nevertheless large enough to swallow a staffing decision. Small relative change and large absolute consequence can coexist whenever the base is large.
+
+Counting the ledger gives three clear passes, one clear failure, and four indeterminate cases under their stated thresholds. That count describes the invented teaching set only. It must not be read as a rate for real headlines. The value of the ledger lies in the pattern, not the proportion. Crossings occurred at final values of 84, 300, 1000, and 10000. They occurred at printed increases of 40, 50, 25, and 3 percent. No scale and no percent size was immune once the threshold sat near the nominal gain.
+
+The fixed-format comparison sharpens the repair. Percent alone leaves the gain interval unbounded, because the base can be any positive number. Adding the final value of 300 and a whole-percent rounding gives a gain width of 1.33 units. Rounding the same increase to the nearest ten percent widens the width to 13.35 units, ten times larger. Printing one decimal place narrows the width to 0.13 units. Reporting the initial value of 200 beside the final value of 300 collapses the width to zero for rounding purposes. Each format step buys a measurable amount of decisiveness, and the price is only a few extra numbers in the sentence.
+
+One decimal place deserves a caution. In the fixed example, 50.0 percent with a final value of 300 implies a gain from 99.93 to 100.07. The band is narrow, yet a threshold of exactly 100 still cuts it. Extra digits reduce width without guaranteeing a verdict. When the nominal gain sits exactly on the line, any symmetric rounding band will straddle the line. The only cure at that point is the unrounded count pair. Precision theatre, in the form of more decimals, cannot substitute for the two levels that define the change.
+
+Clinicians faced an early version of this problem in trial reporting. Ratings of therapeutic effectiveness shifted when the same results were shown as relative reductions, absolute differences, or numbers treated to avoid one outcome \cite{ref11}. The setting differs, but the mechanism is shared. Format selects which comparison the reader can perform easily. A percentage headline makes proportional comparison easy and threshold comparison impossible. A count pair makes threshold comparison easy and proportional comparison a short division. For public decisions governed by absolute lines, the second ease is the one that matters.
+
+Uncertainty communication research warns against hiding ranges behind single numbers. Honest ranges, stated plainly, can support trust and better choices rather than confusion \cite{ref12}. The interval in this audit is not a confidence interval and carries no probability. It is a compatibility band created by rounding. Calling it by its right name prevents two errors. Readers will not mistake it for sampling error, and editors will not dismiss it as statistical fuss. It is bookkeeping about what the printed digits permit.
+
+The curricular anchor for this audit is the interpretation of science communication in different media, including data presentation and explanation \cite{ref13}. A classroom version needs only three headlines and a calculator. Students rebuild each interval, compare it with a threshold, and rewrite the sentence with both counts. The exercise joins arithmetic, reading, and civic judgement in one task. It also gives students a portable suspicion. Whenever a percent arrives without its base, they can ask for the missing denominator before repeating the claim.
+
+Several objections should be answered directly. Space is scarce in headlines, but the repair can live in the first sentence after the headline. Readers dislike clutter, yet four short numbers clutter less than a wrong decision. Exact percents look fussy, so the rounded percent can stay in the headline while counts and exact percent sit in the standfirst. Thresholds are sometimes unstated, in which case the audit still reports the gain interval and lets each reader apply a private line. None of these objections rescues a percent travelling alone.
+
+A final distinction protects the audit from misuse. Indeterminate does not mean the increase did not happen. It does not mean the source lied. It does not mean the action should be refused. It means the printed evidence cannot settle the stated rule. The correct response is retrieval of the initial and final counts, with their period and inclusion rule. If those counts cannot be obtained, the honest sentence says that the threshold question remains open. That sentence is shorter than the argument that usually follows a misleading percent \cite{ref11}\cite{ref12}\cite{ref13}.
+
+The ledger also warns against a tempting shortcut in data desks. Sorting headlines by printed percent ranks proportional change, not consequence. Case H, at only 3 percent, carries a gain band 94.26 units wide. Case E, at 40 percent, carries a band only 0.43 units wide. A newsroom that chases the largest percent may therefore chase the smallest absolute uncertainty and miss the largest practical one. Ranking by absolute gain, with the percent as context, reverses that priority in a useful way.
+
+\section{Conclusion}
+A rounded percentage increase without its initial value hides two things at once. It hides the scale of the change, and it hides the band of gains compatible with the printed digits. Either omission can matter. Together they can leave a threshold decision unsettled while sounding exact.
+
+The audit test is short enough for daily use. Ask for the initial value, the final value, and the counting period. Rebuild the gain interval implied by rounding. Compare the whole interval with the decision threshold. Pass only when the smallest compatible gain reaches the line. Fail only when the largest compatible gain stays below it. Call every crossing case indeterminate and retrieve the counts.
+
+The fixed example carries the whole argument. A rise of 50 percent to 300 implies a gain between 99.33 and 100.66 under whole-percent rounding. A threshold of 90 is cleared. A threshold of 100 is not settled. Reporting 200 to 300, a gain of 100, settles both questions at once.
+
+Editors and teachers can apply the repair without new tools. Keep the rounded percent for proportion. Add both counts, the absolute gain, the period, and the exact percent for decision. A percent should introduce a change, never impersonate its size.
+
+Three habits would prevent most failures of this kind. First, never let a percent travel without its base. The initial count is not supporting detail; it is half of the claim. Second, treat every printed percent as rounded until the source proves otherwise. Ask which rounding rule produced the digits, and rebuild the interval before repeating the number. Third, compare intervals with thresholds as intervals. A midpoint is a summary, not a measurement, and it must never be allowed to cross a line on behalf of a band that straddles it.
+
+These habits apply far beyond registration headlines. Sales growth, infection counts, school enrolment, library visits, road incidents, and waiting lists all arrive as percents in public debate. In each domain, someone eventually converts the percent into rooms, staff, money, or blame. That conversion needs absolute numbers. Supplying them at the moment of publication is cheaper than correcting the decision later. It also respects readers whose numeracy differs, because counts can be compared directly while ratios must be transformed before they mean anything practical.
+
+The standard proposed here is deliberately modest. It does not demand confidence intervals for every count. It does not demand raw microdata, causal models, or long methodological appendices in a news paragraph. It demands two counts, one gain, one period, and one exact percent. Five short items turn an evocative ratio into a checkable claim. A headline that cannot supply them should say less, not imply more.
+
+Readers can enforce the standard with one question. Fifty percent of what, from when to when, and how many extra? If the answer arrives, the percent becomes useful context. If the answer does not arrive, the percent remains a costume without a body. The audit has shown, case by case and interval by interval, that the costume alone cannot settle a threshold. Counts settle thresholds. Percents explain proportion. Honest reporting gives each number its proper job, and refuses to let either one impersonate the other.
+
+A final word concerns trust. Readers forgive a corrected count more readily than a confident percent that quietly omitted its base. The first error looks like bookkeeping. The second looks like persuasion. Newsrooms, agencies, and schools all spend trust when they ask the public to act on numbers. Giving the initial value, the final value, and the absolute gain is a small deposit against that spending. It lets a sceptical reader verify the claim in seconds, and verification is the beginning of belief. The rounded percent can keep its place in the headline, bright and brief. It simply has to arrive with its denominator beside it, so that proportion and consequence can be judged together rather than confused.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Invented composite ledger: final value, rounded percentage increase, compatible gain interval, threshold, and verdict. Source: Invented composite set stated in the text; calculations by the author.}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Case & Final value & Printed increase & Gain interval & Threshold & Verdict \\ A & 300 & 50 percent & 99.33 to 100.66 & 90 & Clear pass \\ B & 300 & 50 percent & 99.33 to 100.66 & 100 & Indeterminate \\ C & 120 & 20 percent & 19.58 to 20.41 & 25 & Clear failure \\ D & 1000 & 25 percent & 196.79 to 203.19 & 200 & Indeterminate \\ E & 84 & 40 percent & 23.78 to 24.21 & 24 & Indeterminate \\ F & 84 & 40 percent & 23.78 to 24.21 & 20 & Clear pass \\ G & 45 & 12 percent & 4.64 to 5.00 & 5 & Boundary case \\ H & 10000 & 3 percent & 243.90 to 338.16 & 300 & Indeterminate \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Fixed invented example with final value 300 and nominal increase 50 percent, by reporting format. Source: Invented composite example stated in the text; calculations by the author.}\begin{tabularx}{\linewidth}{>{\hsize=1.262\hsize\raggedright\arraybackslash}X>{\hsize=1.062\hsize\raggedright\arraybackslash}X>{\hsize=0.892\hsize\raggedright\arraybackslash}X>{\hsize=0.892\hsize\raggedright\arraybackslash}X>{\hsize=0.892\hsize\raggedright\arraybackslash}X}\toprule Format & Initial value recoverable & Gain interval width & Verdict at 90 & Verdict at 100 \\ Percent alone & No & Unbounded & Indeterminate & Indeterminate \\ Nearest ten percent plus final & Interval only & 13.35 & Clear pass & Indeterminate \\ Nearest whole percent plus final & Interval only & 1.33 & Clear pass & Indeterminate \\ One decimal place plus final & Interval only & 0.13 & Clear pass & Indeterminate \\ Initial 200 and final 300 & Yes & 0 & Clear pass & Clear pass \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Proportional increase r = (F - I) / I; printed percent = 100r\end{equation}
+\begin{equation}Final value F = I(1 + r); case B nominal: 200 x 1.50 = 300\end{equation}
+\begin{equation}Initial value I = F / (1 + r); case B bounds: 300 / 1.505 = 199.34 and 300 / 1.495 = 200.67\end{equation}
+\begin{equation}Absolute gain G = F - I; case B bounds: 300 - 200.67 = 99.33 and 300 - 199.34 = 100.66\end{equation}
+\begin{equation}Gain interval width, nearest ten percent: 106.45 - 93.10 = 13.35 units\end{equation}
+\begin{equation}Gain interval width, one decimal place: 100.07 - 99.93 = 0.13 units (0.133 before display rounding)\end{equation}
+\begin{equation}Scale invariance: (3 - 2) / 2 = (300 - 200) / 200 = (3000 - 2000) / 2000 = 0.50\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; all counts, headlines, thresholds and cases are invented composite teaching constructions declared as such in the text, and no real newsroom, school, clinic or registration system was examined.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the invented composite inputs, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Gigerenzer, G.; Edwards, A. (2003). Simple tools for understanding risks: from innumeracy to insight. \textit{BMJ}. \url{https://doi.org/10.1136/bmj.327.7417.741}
+\bibitem{ref2} Fagerlin, A.; Zikmund-Fisher, B. J.; Ubel, P. A. (2011). Helping patients decide: ten steps to better risk communication. \textit{Journal of the National Cancer Institute}. \url{https://doi.org/10.1093/jnci/djr318}
+\bibitem{ref3} Malenka, D. J.; Baron, J. A.; Johansen, S.; Wahrenberger, J. W.; Ross, J. M. (1993). The framing effect of relative and absolute risk. \textit{Journal of General Internal Medicine}. \url{https://doi.org/10.1007/BF02599636}
+\bibitem{ref4} Covey, J. (2007). A meta-analysis of the effects of presenting treatment benefits in different formats. \textit{Medical Decision Making}. \url{https://doi.org/10.1177/0272989X07306783}
+\bibitem{ref5} Akl, E. A.; Oxman, A. D.; Herrin, J.; Vist, G. E.; Terrenato, I.; Sperati, F.; Costiniuk, C.; Blank, D.; Schunemann, H. (2011). Using alternative statistical formats for presenting risks and risk reductions. \textit{Cochrane Database of Systematic Reviews}. \url{https://doi.org/10.1002/14651858.CD006776.pub2}
+\bibitem{ref6} Peters, E.; Vastfjall, D.; Slovic, P.; Mertz, C. K.; Mazzocco, K.; Dickert, S. (2006). Numeracy and decision making. \textit{Psychological Science}. \url{https://doi.org/10.1111/j.1467-9280.2006.01720.x}
+\bibitem{ref7} Schwartz, L. M.; Woloshin, S.; Black, W. C.; Welch, H. G. (1997). The role of numeracy in understanding the benefit of screening mammography. \textit{Annals of Internal Medicine}. \url{https://doi.org/10.7326/0003-4819-127-11-199712010-00003}
+\bibitem{ref8} Trevena, L. J.; Zikmund-Fisher, B. J.; Edwards, A.; Gaissmaier, W.; Galesic, M.; Han, P. K. J.; King, J.; Lawson, M. L.; Linder, S. K.; Lipkus, I.; Ozanne, E.; Peters, E.; Timmermans, D.; Woloshin, S. (2013). Presenting quantitative information about decision outcomes: a risk communication primer for patient decision aid developers. \textit{BMC Medical Informatics and Decision Making}. \url{https://doi.org/10.1186/1472-6947-13-S2-S7}
+\bibitem{ref9} Lipkus, I. M. (2007). Numeric, verbal, and visual formats of conveying health risks: suggested best practices and future recommendations. \textit{Medical Decision Making}. \url{https://doi.org/10.1177/0272989X07307271}
+\bibitem{ref10} Woloshin, S.; Schwartz, L. M. (2011). Communicating data about the benefits and harms of treatment: a randomized trial. \textit{Annals of Internal Medicine}. \url{https://doi.org/10.7326/0003-4819-155-2-201107190-00004}
+\bibitem{ref11} Naylor, C. D.; Chen, E.; Strauss, B. (1992). Measured enthusiasm: does the method of reporting trial results alter perceptions of therapeutic effectiveness?. \textit{Annals of Internal Medicine}. \url{https://doi.org/10.7326/0003-4819-117-11-916}
+\bibitem{ref12} Spiegelhalter, D. (2017). Risk and uncertainty communication. \textit{Annual Review of Statistics and Its Application}. \url{https://doi.org/10.1146/annurev-statistics-010814-020148}
+\bibitem{ref13} Ministerio da Educacao (2018). Base Nacional Comum Curricular. \textit{Ministerio da Educacao}. \url{http://basenacionalcomum.mec.gov.br/}
+\end{thebibliography}
+\end{document}

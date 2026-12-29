@@ -1,0 +1,276 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-M8MZeQfyyiMj
+% Published: 29 December 2026, 15:16 UTC (GMT) (2026-12-29T15:16:08Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={No Queue at the Branch Is Not No Waiting: Pension Digit Staggering, Cash Withdrawal Peaks, and the Utilization Audit},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={pension payment calendar, digit staggering, bank queue, cash withdrawal peak, queue utilization, older adults digital payments}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}No Queue at the Branch Is Not No Waiting: Pension Digit Staggering, Cash Withdrawal Peaks, and the Utilization Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 15:16 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}General Knowledge\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical article is to audit the claim that electronic pension payment ended the bank queue for retirees. The method builds an invented composite branch serving 6,000 beneficiaries in ten equal final-digit groups. Forty percent withdraw cash on the first eligible day, six machines serve one person every three minutes, and seventy percent of daily cash users arrive in a two-hour peak. Same-day, five-day, and ten-day payment calendars are compared through peak utilization, fluid backlog, person-hours of waiting, and calendar delay. The results show peak utilization of 7.00 for same-day release and 1.40 for five-day pairing, which leaves a ninety-six-person backlog. Ten-day staggering lowers utilization to 0.70 and passes an 0.85 reserve threshold, although mean calendar position rises to 5.5 days. One broken machine raises utilization to 0.84, slow four-minute service raises it to 0.933, and a helper lowers it to 0.583. Even when cash use falls to twenty-five percent, five-day pairing remains at 0.875. The conclusion is that digital credit can remove payment collection while cash conversion and calendar waiting persist, so no-queue claims should report peak utilization, tail waiting, assistance, failures, and digit delay.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} pension payment calendar, digit staggering, bank queue, cash withdrawal peak, queue utilization, older adults digital payments}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-M8MZeQfyyiMj} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/pension-digit-staggering-cash-withdrawal-peak-queue-utilization-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 15:16 UTC (GMT)\\[3pt]
+\textbf{How to cite:} No Queue at the Branch Is Not No Waiting: Pension Digit Staggering, Cash Withdrawal Peaks, and the Utilization Audit. Dragonfly Journal of General Knowledge. Published 29 December 2026, 15:16 UTC (GMT). \texttt{Dragonfly-M8MZeQfyyiMj}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A retiree reaches the bank on the morning assigned to the final digit of the benefit number. The money has already been credited electronically. No clerk counts banknotes across a counter. Even so, a line forms beside the cash machines before the doors open. The scene contains the problem examined in this article. A digital credit can remove one queue while leaving another queue untouched. It can also move waiting from the branch floor into the payment calendar itself. Calling that outcome no waiting is therefore too simple.
+
+The claim under audit is familiar in public discussion of pension payment. It says that electronic payment ended the bank queue for retirees. The sentence sounds plausible because a deposit does not require a visit. A person who pays by card or phone may indeed stay at home. Yet receiving a credit and using the money are different events. Rent, food, transport, medicine, and informal debts may still require cash. Where cash remains necessary, the branch visit has not disappeared. It has changed from collecting a payment to converting a balance into notes.
+
+This distinction matters for older adults in particular. Reviews of digital payment adoption describe usability problems, security fears, skill gaps, and physical or cognitive limits \cite{ref1}. Mobile banking research likewise finds that older adults do not adopt at the same pace as other groups \cite{ref2}. Those findings do not imply that every retiree wants cash. They imply that a payment system should not treat digital access as universal or effortless. Averages can hide the people for whom the last step remains physical.
+
+Payment calendars add a second design layer. Many pension systems stagger credit dates by a final digit or another administrative marker. Staggering spreads demand across several days instead of releasing everyone at once. The device is easy to overlook because it looks like mere bookkeeping. In queueing terms, however, the calendar is a demand-shaping instrument. It decides how many people become eligible to withdraw on each morning. It also decides who waits extra calendar days before eligibility begins.
+
+The audit therefore separates three kinds of waiting. Calendar waiting runs from the first payment date until a person's assigned date. Peak queue waiting occurs after arrival at a branch or cash machine. Conversion waiting includes failed authentication, help seeking, travel, and repeat visits. The invented model quantifies the first two kinds directly. It treats the third kind as a boundary that must be measured separately. That separation prevents a tidy branch photograph from standing for the whole experience.
+
+A composite branch makes the arithmetic visible. It serves 6,000 fictional pension beneficiaries in ten equal digit groups. Forty percent withdraw cash on their first eligible day in the base case. Six cash machines each complete one withdrawal every three minutes. Seventy percent of the day's cash users arrive during a two-hour morning peak. These inputs are invented, declared, and chosen for transparent calculation. They are not estimates for any real town, bank, or pension agency.
+
+Three calendars are compared under the same demand. The first releases all beneficiaries on one day. The second pairs digits across five payment days. The third assigns one digit to each of ten payment days. Later scenarios remove one machine, slow the service time, add a helper, or reduce cash use. The question is not which calendar sounds most modern. The question is which arrangement keeps peak utilization below a defensible reserve threshold.
+
+Utilization is the ratio between arrival demand and service capacity. A value above one means that arrivals exceed completions during the peak. The backlog then grows for as long as that condition lasts. A value just below one is not automatically comfortable. Random bunching, slower users, and machine faults can still create long waits. Heavy-traffic queueing results explain why delay rises sharply near full utilization. The audit consequently uses 0.85 as its maximum acceptable peak utilization. That threshold leaves a fifteen percent capacity reserve for ordinary disturbance.
+
+The contribution is a claim test that a reader can recompute. It joins pension digit staggering, cash withdrawal peaks, and queue utilization in one ledger. It also counts calendar delay instead of treating branch delay as the only cost. A five-day calendar shortens the average wait for eligibility. The same calendar may nevertheless overload the machines each morning. A ten-day calendar protects the branch while asking late digits to wait longer. Neither effect should be reported without the other.
+
+The article follows the catalogue theme of technologies and social dynamics. Its school alignment is EM13CHS202 in the Brazilian national curriculum framework. The setting is deliberately general rather than tied to one benefit rule. Digit calendars, cash dependence, and older users appear in many payment systems. The exact dates and legal entitlements differ across places. The arithmetic of arrivals, capacity, backlog, and reserve travels more widely.
+
+Three results preview the argument. Same-day release produces a peak utilization of 7.00 in the composite branch. Five-day pairing still reaches 1.40 and leaves a ninety-six-person fluid backlog. Ten-day staggering lowers peak utilization to 0.70 and passes the reserve test. Reducing cash use helps, but it does not rescue every compressed calendar. Even at twenty-five percent cash use, five-day pairing reaches 0.875. The queue can therefore persist after the payment itself becomes digital.
+
+The rest of the article develops that result carefully. The theoretical background connects payment inclusion, older users, and queueing discipline. The approach states every input, equation, threshold, and limitation. The discussion tests repairs and identifies what managers should publish. The conclusion returns to the retiree at the cash machine. No queue at the branch is not the same as no waiting.
+
+\section{Theoretical Background}
+Digital payment research often begins with access to an account. Account ownership is important, but it is only the first step. The Global Findex programme measures access together with payments, saving, borrowing, and resilience \cite{ref3}. Its design recognizes that an unused or hard-to-use account delivers limited value. A pension credit can raise measured inclusion while cash conversion remains difficult. The audit follows that distinction between formal access and effective use.
+
+Government-to-person payment studies show real gains from electronic delivery. Biometric smartcards in India made employment payments faster and more predictable \cite{ref4}. The same experiment reduced leakage in employment and pension programmes \cite{ref4}. Mobile transfers in Niger reduced recipients' travel and waiting costs \cite{ref5}. Diet diversity also improved among households receiving mobile transfers there \cite{ref5}. These findings support digitization as a serious policy tool. They do not prove that every queue vanishes after digitization.
+
+Kenya's mobile money experience adds a transaction-cost lesson. Lower transfer costs helped households receive remittances after income shocks \cite{ref6}. Agent networks mattered because electronic value still needed local conversion points. Cash-in and cash-out points can become bottlenecks when demand concentrates. A pension morning is exactly such a concentration event. The relevant capacity is therefore local and time-specific. National adoption statistics cannot tell whether six machines can serve a peak.
+
+Brazilian instant payment research shows rapid diffusion under favourable design. Pix adoption has been associated with changes in local credit market structure \cite{ref7}. Comparative work links low adoption costs and network effects to broad reach \cite{ref8}. Such evidence explains why cash use may fall over time. It also warns against assuming that diffusion reaches every group simultaneously. Older pensioners may adopt later, use fewer functions, or need assistance. Averages across all adults can conceal that slower segment.
+
+Age-specific payment research gives the clearest warning. A 2025 review examined sixty-six studies of age-driven payment inequality \cite{ref1}. It grouped barriers into demographics, behaviour, structural exclusion, and neurofinance \cite{ref1}. Usability, trust, security perception, and digital skill all appeared repeatedly. Choudrie and colleagues proposed a framework for mobile banking among older adults \cite{ref2}. Their work treats adoption, use, and diffusion as distinct processes. A retiree may own a phone yet avoid banking on it. Another may check a balance but still withdraw the full benefit.
+
+International guidance reaches a similar conclusion. The OECD warns that digital payment growth can create exclusion risks \cite{ref9}. It identifies seniors among groups exposed to digital financial exclusion \cite{ref9}. G20 policy priorities on ageing and financial inclusion stress life-stage needs \cite{ref10}. They also highlight gaps in digital and financial literacy \cite{ref10}. Policy therefore needs assisted channels beside self-service channels. Removing the assisted route can convert convenience for many into exclusion for some.
+
+Queueing theory supplies the second half of the framework. Little's law relates average number in a system to arrival rate and time in system \cite{ref11}. In symbols, L equals lambda multiplied by W. The relation is an accounting identity under broad conditions. It helps translate an observed crowd into an implied waiting time. It also prevents managers from reporting arrivals without reporting delay. A short line can still mean a long wait when service is slow.
+
+Utilization adds the capacity comparison that a crowd count lacks. Demand divided by capacity shows whether the system can keep up. Values above one cannot describe a stable queue during the interval. The queue must grow, users must abandon, or arrivals must move elsewhere. Values near one are fragile because spare capacity is almost absent. Kingman's heavy-traffic work formalized the sharp growth of waiting near saturation \cite{ref12}. Later work on Little's law examines delicate cases with infinite mean waiting \cite{ref13}. The practical lesson is simpler than the mathematics. Reserve capacity is not waste during a predictable pension peak.
+
+Fluid backlog arithmetic complements stochastic queueing theory. It treats arrivals and completions as continuous flows during a short peak. The approximation ignores individual randomness and exact service order. Its strength is transparency about impossible or overloaded designs. If ninety-six more people arrive than can be served, a backlog exists. No friendly interface can repeal that subtraction. Stochastic refinement matters most after the fluid test is passed. A design failing the fluid test needs capacity or demand reshaping first.
+
+Calendar staggering is demand reshaping across days. It does not reduce monthly cash demand in the base model. It reduces the number eligible on any single morning. That distinction is central to honest reporting. A branch may look calm because eligibility was rationed by date. Calmness was purchased with calendar waiting for later digit groups. The purchase may be worthwhile, but it should be acknowledged. Equity analysis must ask who receives money first and who waits longest.
+
+Digit assignment looks neutral because digits appear arbitrary. Neutral assignment does not make the waiting cost disappear. A person assigned day ten waits nine more days than day one. Rent due dates, medicine purchases, and food stocks do not follow benefit digits. Some households can bridge the gap from savings or family help. Others borrow, delay purchases, or pay late fees. The model counts days without assigning a monetary value to them. That restraint avoids inventing a welfare price for delay.
+
+Cash share is the other major demand lever. Every beneficiary who spends digitally avoids the withdrawal queue. Lower cash share reduces arrivals in direct proportion. The effect is powerful but unevenly distributed. People most able to go digital may leave the queue first. Remaining cash users may need more time, help, or reassurance. Service time can therefore rise as cash share falls. A model holding service time fixed may overstate the improvement. The slow-service scenario tests that composition effect.
+
+Service time deserves the same attention as machine count. A three-minute withdrawal includes card insertion, authentication, choices, counting, and receipt handling. Forgotten passwords, worn fingerprints, poor eyesight, and anxiety extend the task. Staff help can shorten machine occupancy while protecting dignity. Help can also prevent errors that create repeat visits. Capacity is thus sociotechnical rather than purely mechanical. Counting machines without counting assistance understates the real system.
+
+The framework also distinguishes three meanings of inclusion. Formal inclusion means holding an account or receiving a credit. Functional inclusion means completing needed transactions without excessive cost. Temporal inclusion means obtaining money when household obligations fall due. A pension system can achieve the first while failing the other two. Digit staggering mainly governs temporal inclusion. Machine capacity and assistance govern functional inclusion at the branch. Digital literacy and trust govern whether electronic spending is available at all. A complete audit keeps those meanings separate.
+
+The theoretical claim can now be stated precisely. Electronic credit removes the payment-collection queue only for users who can spend electronically. For cash users, waiting depends on calendar eligibility and peak capacity. A no-queue claim passes only when peak utilization retains reserve. It must also disclose calendar delay and conversion failures. Otherwise, the claim confuses a change in waiting location with its elimination.
+
+\section{Approach}
+The method is a theoretical audit built on an invented composite ledger. No branch was visited and no beneficiary was interviewed. No administrative payment file was accessed for this article. The numbers are teaching constructions stated in full. Their purpose is to test a claim form, not to estimate a real queue. Readers can replace each input with local measurements. The equations and pass criteria remain usable after replacement.
+
+The composite branch serves 6,000 pension beneficiaries. Ten final-digit groups contain 600 people each. The base cash share is forty percent on the first eligible day. Monthly first-day cash users therefore number 2,400. The remaining beneficiaries spend digitally, withdraw later, or use another channel. Those alternatives are outside the peak calculation. The audit focuses on the synchronized group that creates the morning surge.
+
+Six cash machines operate during the peak. Base service time is three minutes per completed withdrawal. One machine consequently serves twenty people per hour. Six machines provide capacity of 120 completions per hour. Seventy percent of the day's cash users arrive in the first two hours. The remaining thirty percent arrive during the following two hours. This concentration reflects opening-time behaviour in the fictional scenario. It is an assumption to be replaced by timestamp data in field use.
+
+Daily cash users equal monthly cash users divided by payment days. Peak arrivals per hour equal seventy percent of daily users divided by two. Peak utilization equals peak arrivals divided by hourly capacity. Fluid backlog after two hours equals excess arrivals multiplied by two. Excess is zero when arrivals do not exceed capacity. These definitions produce every value in the first table. Rounding is shown to two or three decimal places where useful.
+
+The pass threshold is peak utilization at or below 0.85. The threshold is an audit rule, not a law of queueing theory. It reserves fifteen percent of capacity for bunching and minor faults. A scenario above one fails by fluid arithmetic alone. A scenario between 0.85 and one fails the reserve rule. A scenario at or below 0.85 passes the peak-capacity test. Passing does not guarantee a pleasant wait for every person. It means the design has plausible room to absorb ordinary variation.
+
+Calendar waiting is measured in assigned payment-day position. Ten-day staggering assigns positions one through ten. Their mean is 5.5 and their range is nine days. Five-day pairing assigns positions one through five. Their mean is 3.0 and their range is four days. Same-day release has mean position one and no calendar range. The measure compares relative delay inside the payment round. It does not claim that day one is early in an absolute sense.
+
+Eight scenarios structure the comparison. Three vary the calendar while holding other inputs fixed. One removes a machine from the ten-day design. One slows service to four minutes per withdrawal. One adds a helper who reduces service to two and a half minutes. Two reduce cash share from forty to twenty-five percent. Those digital-shift scenarios use ten-day and five-day calendars. Together they separate calendar, capacity, assistance, and adoption effects.
+
+Person-hour calculations use the area under the fluid backlog curve. The five-day scenario builds a ninety-six-person backlog in two hours. Later arrivals then run below capacity, allowing the backlog to clear. The build-up and clearing triangles each contain ninety-six person-hours. Total fluid waiting is therefore 192 person-hours that day. Dividing by 480 cash users gives an average of twenty-four minutes. The average includes people who arrived before the backlog formed. It is a system burden measure, not a promise to each user.
+
+The same-day scenario receives the same area calculation. Its backlog reaches 1,440 after the two-hour peak. It grows to 1,920 by the end of the fourth hour. Clearing that backlog at 120 people per hour would take sixteen hours. The resulting 20,160 person-hours are intentionally impossible for one branch day. Impossibility is the finding, because people would abandon or return later. Their return would create informal staggering outside the official calendar. The model exposes that hidden adjustment instead of assuming it away.
+
+Little's law provides a consistency check for the passing design. Peak arrivals under ten-day staggering equal eighty-four people per hour. If average time in the machine area were ten minutes, fourteen people would be present. The calculation is eighty-four multiplied by one sixth of an hour. A manager observing far more people should infer longer system time. A manager observing fewer should check whether arrivals were diverted. The identity disciplines casual claims based on a single photograph \cite{ref11}.
+
+Several limitations are explicit. Digit groups are equal, although real groups may differ. Cash share is uniform across digits, ages, and income levels. Arrival concentration is fixed rather than estimated from timestamps. Machines never jam except in the one-machine-down scenario. Users do not abandon, switch branches, or return on later days. Travel time, safety, weather, and transport cost are excluded. Authentication failure and staff assistance queues are not separately modelled.
+
+Those limitations do not weaken the narrow claim test. They define what a local audit must measure next. Timestamped arrivals would replace the seventy percent assumption. Machine logs would replace the three-minute service assumption. Digit-group counts would replace equal groups of 600. Surveys would identify cash need and digital capability. Failure logs would count repeat visits and help requests. The composite ledger shows which measurements matter and why.
+
+Reproducibility is part of the method. Every input appears before the results. Every derived number can be checked with elementary arithmetic. Tables preserve scenario names, arrivals, capacity, utilization, and backlog. Equations repeat the key substitutions in compact form. Declarations identify the data as invented composite material. That transparency follows the article's theoretical purpose. It audits reasoning before anyone collects field evidence. The curriculum alignment for this technology-and-society analysis is EM13CHS202 \cite{ref14}.
+
+\section{Development and Discussion}
+Same-day release fails before subtle queueing theory is needed. All 2,400 monthly cash users become eligible together. Seventy percent, or 1,680 people, arrive in the first two hours. Peak arrivals equal 840 people per hour. Capacity remains 120 completions per hour. Utilization is therefore 7.00, seven times the service rate. The fluid backlog reaches 1,440 people after two hours. No communication campaign can make that branch design orderly.
+
+The same-day result also clarifies what digit staggering accomplishes. Staggering is sometimes described as an administrative inconvenience. In capacity terms, it is the main reason the branch can function. Removing the calendar without reducing cash demand would recreate the surge. Digital credit alone does not remove synchronized cash conversion. Policy discussion should therefore credit the calendar for queue control. It should also charge the calendar for delayed eligibility. Both entries belong in the public account.
+
+Five-day pairing improves the picture but still fails. Each payment day releases 480 cash users. The morning peak contains 336 arrivals over two hours. Peak demand is 168 people per hour against capacity of 120. Utilization reaches 1.40. The backlog after two hours is ninety-six people. Later arrivals fall to seventy-two per hour, below capacity. Spare capacity of forty-eight per hour clears the backlog in two more hours.
+
+That clearing path produces 192 person-hours of fluid waiting. The average burden is twenty-four minutes per cash user that day. Some early users wait almost nothing. Users arriving near the backlog peak wait much longer. A single average therefore understates the worst experience. Managers should report percentiles beside the mean in a field audit. Older users standing in heat or pain experience tail delay differently. Equity depends on the distribution, not only the total.
+
+Ten-day staggering passes the peak test with room to spare. Each day releases 240 cash users. Morning arrivals equal 168 over two hours, or eighty-four per hour. Utilization is eighty-four divided by 120, namely 0.70. The fluid backlog is zero. Fifteen percent reserve would allow arrivals up to 102 per hour. Actual peak demand sits eighteen arrivals per hour below that ceiling. Ordinary bunching can be absorbed without immediate overload.
+
+The cost of that calm branch is calendar delay. Mean assigned position rises from 3.0 under pairing to 5.5 under ten days. The last digit waits nine days after the first digit. A household with savings may barely notice the difference. A household buying medicine weekly may notice it sharply. The audit does not declare ten days universally superior. It declares the trade-off visible and measurable. Decision makers must weigh branch delay against eligibility delay openly.
+
+One broken machine tests the reserve in the ten-day design. Five machines provide capacity of 100 completions per hour. Peak utilization becomes eighty-four divided by 100, or 0.84. The scenario still passes the 0.85 threshold, barely. Fluid backlog remains zero. Yet almost all reserve has been consumed by one fault. A second fault or slower service would push the branch into overload. Maintenance response time is therefore part of pension access. A broken machine on a payment morning is not a minor facilities issue.
+
+Slow service creates a subtler failure. Four-minute withdrawals reduce each machine to fifteen completions per hour. Six machines then provide capacity of ninety per hour. Peak utilization rises to 0.933. Fluid backlog is still zero because demand remains below capacity. The reserve rule nevertheless fails the scenario. Kingman's heavy-traffic warning explains why that failure matters \cite{ref12}. Small random surges near saturation produce disproportionate waiting. A branch can be technically stable and practically miserable.
+
+The slow-service scenario also captures composition change. As confident users move to digital spending, remaining cash users may need more help. Their withdrawals may take longer through no fault of their own. Planning with yesterday's three-minute average would overstate capacity. Service design should measure time by assistance need, not only overall. Larger text, clearer prompts, seating, and staff guidance can help. Dignity and throughput are complements in this setting. Rushing older users is neither ethical nor operationally reliable.
+
+A trained helper reverses the slow-service problem in the model. Assistance reduces average machine time to two and a half minutes. Each machine then completes twenty-four withdrawals per hour. Total capacity rises to 144 completions per hour. Peak utilization falls to 0.583. The improvement exceeds the effect of merely urging people to hurry. Help prevents errors, resolves authentication problems, and keeps machines moving. Staffing the peak may be cheaper than installing another machine. The model does not price those options, but it identifies the capacity gain.
+
+Digital adoption helps most when the calendar remains protective. At twenty-five percent cash share, monthly cash users fall to 1,500. Ten-day staggering releases 150 cash users per day. Peak arrivals equal 52.5 people per hour. Utilization falls to 0.438. The branch gains substantial reserve for faults and slower service. That reserve could support shorter hours or fewer machines. It could also support better assistance for remaining cash users. The second use better matches inclusion goals \cite{ref9}\cite{ref10}.
+
+The same adoption gain does not fully rescue five-day pairing. Daily cash users equal 300 under the compressed calendar. Peak arrivals reach 105 people per hour. Utilization is 0.875, above the reserve threshold. Fluid backlog remains zero, so a photograph might look acceptable. The design still lacks room for a fault or arrival surge. Headline adoption can therefore coexist with fragile peak service. Managers need utilization by hour, not adoption by year.
+
+This result challenges a common sequence in digital policy. First, electronic payment is introduced. Second, average branch visits fall. Third, physical capacity is cut. Fourth, remaining users face worse peaks. The sequence can punish precisely those least able to go digital. Reviews of age-driven inequality warn against that pattern \cite{ref1}\cite{ref2}. Capacity cuts should follow measured peak demand by user segment. They should not follow national digital adoption alone.
+
+Sensitivity checks show which assumptions deserve field measurement first. If morning concentration falls from seventy to fifty percent, peak demand drops sharply. Ten-day arrivals become sixty per hour and utilization becomes 0.50. Five-day arrivals become 120 per hour and utilization becomes exactly 1.00. That design still fails the reserve rule despite zero fluid backlog. If concentration rises to eighty-five percent, ten-day utilization becomes 0.85. The passing design then sits exactly on the audit boundary. Arrival timing is therefore as important as monthly volume. A calendar that looks safe on daily totals can fail by the hour.
+
+Cash-share sensitivity is equally instructive. At thirty percent cash use, five-day peak arrivals equal 126 per hour. Utilization is 1.05, so a small backlog still forms. At twenty percent cash use, five-day arrivals equal eighty-four per hour. Utilization falls to 0.70, matching the base ten-day design. Adoption would need to cut first-day cash use by half. That change may take years and may never reach every subgroup. Calendar and capacity repairs act on the next payment round. Policy should not wait for adoption to solve an immediate peak.
+
+A better dashboard would publish five numbers each payment round. It would show eligible beneficiaries by digit and day. It would show cash withdrawals by hour and machine. It would show peak utilization and ninety-fifth percentile waiting time. It would show machine downtime and assisted-withdrawal counts. It would show failed authentication and repeat-visit rates. Those measures connect calendar policy to lived waiting. They also reveal whether digital progress is easing or concentrating burden.
+
+Calendar reform can be more nuanced than five versus ten days. Digit groups could be weighted by measured cash demand. Groups with many cash users could receive earlier or split dates. Appointment windows could spread arrivals within each morning. Extended hours could flatten the two-hour peak. Mobile agents could serve neighbourhoods with high cash dependence. Each option changes a different term in the audit equations. The framework helps compare them without pretending they are identical.
+
+Fairness also deserves explicit design. Rotating digit order across months could share early positions over time. Rotation would not reduce total calendar waiting. It would prevent the same households from always waiting longest. Predictability might fall if rotation is poorly communicated. Clear notices and stable personal dates could offset that risk. The choice involves fairness, memory, and administrative simplicity. Arithmetic can display the trade-off but cannot settle its values.
+
+The strongest conclusion is about language. Officials should not say the queue ended when only the payment rail changed. They should say which queue ended, for whom, and at what peak. A precise claim might report digital spending share and peak utilization. It might report mean calendar position and tail waiting time. It might report assistance availability and failure recovery. Precision protects retirees from invisible waiting. It also protects genuine digital achievements from exaggerated claims.
+
+A worked local example shows how a manager would use the ledger. Suppose timestamped arrivals replace the invented seventy percent concentration. Suppose machine logs show a mean service time of three minutes and twenty seconds. Capacity then falls below the base 120 completions per hour. The manager recomputes utilization before changing the payment calendar. If utilization crosses 0.85, the first repair is peak assistance or extra capacity. Compressing the calendar would move in exactly the wrong direction. Expanding digital promotion would help only over a longer horizon. The audit separates immediate service repair from long-run adoption policy.
+
+The same ledger can test a neighbourhood cash agent. Moving some withdrawals away from the branch reduces branch arrivals. It may also shorten travel for residents far from the machines. Agent liquidity then becomes the new capacity constraint. An agent without enough notes creates a repeat visit. Security, opening hours, and fees also shape real access. Those factors do not invalidate the branch calculation. They remind planners that diverted demand still needs service somewhere. A queue moved to an agent counter remains a queue.
+
+Weather and transport can synchronize arrivals beyond the assumed peak. Rain may delay buses and then deliver many passengers together. A market day may bring pensioners into town at the same hour. Benefit dates falling near weekends can compress behaviour further. Reserve capacity exists for precisely such ordinary shocks. Planning to utilization of exactly one assumes a frictionless morning. Pensioners should not bear the cost of that fiction. Their waiting time is the buffer when planners provide none.
+
+The composite branch is fictional, but the audit logic is portable. Replace 6,000 beneficiaries with a local count. Replace forty percent cash share with measured first-day withdrawals. Replace six machines and three minutes with observed capacity. Replace seventy percent concentration with timestamped arrivals. The same equations then judge the local calendar. That portability is the article's practical contribution. It turns a slogan about no queues into a testable service standard.
+
+\section{Conclusion}
+The retiree at the cash machine was not failed by electronic payment itself. The credit arrived without a clerk, a paper cheque, or a payment counter. Waiting persisted because cash conversion remained synchronized and capacity remained finite. Digit staggering controlled that synchronization by spreading eligibility across days. The calendar was therefore both a queue remedy and a source of delay.
+
+The composite audit gives the claim a clear verdict. Same-day release reaches peak utilization of 7.00 and collapses arithmetically. Five-day pairing reaches 1.40 and creates a ninety-six-person backlog. Ten-day staggering reaches 0.70 and passes the reserve threshold. One broken machine leaves the passing design at 0.84. Slow four-minute service raises utilization to 0.933 and fails on reserve. A helper lowers utilization to 0.583 by raising effective capacity.
+
+Digital adoption improves every scenario without abolishing the test. At twenty-five percent cash share, ten-day utilization falls to 0.438. Five-day pairing still reaches 0.875 and lacks adequate reserve. Adoption statistics alone cannot certify a calm payment morning. Peak arrivals, service time, machine availability, and assistance must be counted. Calendar position must be reported beside branch waiting.
+
+Three reporting rules follow from the audit. First, report the payment rail and the cash-conversion channel separately. A successful credit is not yet successful access to money. Second, report peak utilization beside average daily volume. Averages conceal the morning surge that determines standing time. Third, report calendar delay beside branch delay. Eligibility waiting is still waiting, even when it happens at home.
+
+Three design rules follow as well. Protect reserve capacity during predictable payment peaks. Staff assistance as part of capacity, not as a courtesy extra. Cut physical capacity only after segment-level peak demand falls. Those rules preserve the gains of digital payment without abandoning cash users. They also give managers a repair order when a scenario fails. Add help, restore machines, spread arrivals, or lengthen the calendar. Do not begin by blaming retirees for arriving together. The system assigned them the same morning.
+
+The novel contribution is the joint ledger rather than any single equation. Queueing formulas are established, and payment inclusion evidence is extensive. The new framework places calendar eligibility, cash conversion, and peak capacity in one audit. That placement prevents each policy team from declaring victory on its own measure. A payment team can report successful credits. A branch team can report a calm lobby. A calendar team can report orderly digit groups. The retiree experiences those separate successes as one journey. The audit follows the journey instead of the organizational chart.
+
+Future field work should replace every composite input with local evidence. Researchers should record arrivals by fifteen-minute interval and digit group. They should measure service time with and without staff assistance. They should count failed authentication, abandonment, and repeat visits. They should ask households how calendar delay affects bills and borrowing. They should compare branches with different machine counts and agent networks. Such evidence would turn the theoretical audit into an operational standard. Until then, the composite example already falsifies the broad slogan. Electronic payment changes waiting; it does not automatically end waiting.
+
+The conclusion is therefore conditional rather than nostalgic. Keep electronic credit, because evidence shows real payment gains \cite{ref4}\cite{ref5}. Keep assisted and cash channels while older users need them \cite{ref1}\cite{ref2}\cite{ref9}. Publish peak utilization instead of declaring the queue ended. No queue at the branch is not no waiting. Honest measurement can make waiting shorter, fairer, and visible. That visibility is the first repair, because a burden that is counted can be staffed, spread, assisted, shortened, or fairly rotated across payment rounds.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Invented composite branch scenarios: 6,000 beneficiaries, forty percent first-day cash use unless stated, seventy percent of daily cash users in a two-hour peak. Source: Invented composite set stated in the text; calculations by the author.}\begin{tabularx}{\linewidth}{>{\hsize=1.388\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=1.003\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=0.922\hsize\raggedright\arraybackslash}X}\toprule Scenario & Cash users per day & Peak arrivals per hour & Capacity per hour & Peak utilization & Backlog after 2 h & Judgment \\ Same-day release & 2400 & 840 & 120 & 7.00 & 1440 & Fail \\ Five-day digit pairing & 480 & 168 & 120 & 1.40 & 96 & Fail \\ Ten-day digit staggering & 240 & 84 & 120 & 0.70 & 0 & Pass \\ Ten-day, one machine down & 240 & 84 & 100 & 0.84 & 0 & Pass, thin reserve \\ Ten-day, four-minute service & 240 & 84 & 90 & 0.933 & 0 & Fail reserve \\ Ten-day, helper, 2.5-minute service & 240 & 84 & 144 & 0.583 & 0 & Pass \\ Ten-day, twenty-five percent cash & 150 & 52.5 & 120 & 0.438 & 0 & Pass \\ Five-day, twenty-five percent cash & 300 & 105 & 120 & 0.875 & 0 & Fail reserve \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Calendar delay and fluid waiting burden under the three base calendars in the invented composite branch. Source: Invented composite set stated in the text; calculations by the author.}\begin{tabularx}{\linewidth}{>{\hsize=0.922\hsize\raggedright\arraybackslash}X>{\hsize=0.868\hsize\raggedright\arraybackslash}X>{\hsize=0.798\hsize\raggedright\arraybackslash}X>{\hsize=0.798\hsize\raggedright\arraybackslash}X>{\hsize=1.342\hsize\raggedright\arraybackslash}X>{\hsize=1.272\hsize\raggedright\arraybackslash}X}\toprule Calendar & Mean assigned position & Calendar range & Peak utilization & Fluid waiting burden & Interpretation \\ Same-day release & 1.0 days & 0 days & 7.00 & 20160 person-hours, impossible in one day & Queue collapse or informal return \\ Five-day digit pairing & 3.0 days & 4 days & 1.40 & 192 person-hours per day & Shorter calendar wait, overloaded peak \\ Ten-day digit staggering & 5.5 days & 9 days & 0.70 & 0 fluid person-hours & Calm peak, longer eligibility wait \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Monthly first-day cash users = 6000 x 0.40 = 2400\end{equation}
+\begin{equation}Daily cash users, ten-day calendar = 2400 / 10 = 240\end{equation}
+\begin{equation}Peak arrivals per hour, ten-day calendar = 240 x 0.70 / 2 = 84\end{equation}
+\begin{equation}Machine capacity per hour = 6 x 60 / 3 = 120 completions\end{equation}
+\begin{equation}Peak utilization, ten-day calendar = 84 / 120 = 0.70\end{equation}
+\begin{equation}Five-day backlog after two hours = (168 - 120) x 2 = 96 people\end{equation}
+\begin{equation}Five-day fluid waiting = 96 + 96 = 192 person-hours; average = 192 / 480 = 0.40 hours = 24 minutes\end{equation}
+\begin{equation}Little's law check at ten-minute system time: L = 84 x 1/6 = 14 people\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the branch, beneficiaries, digit groups, cash shares, machines, arrivals, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real retiree, bank, pension agency or payment round was examined.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the invented composite inputs, counts, tables and equations are fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Panetta, I. C.; Anjomrouz, E.; Paiardini, P.; Leo, S. (2025). Digital by Default? A Critical Review of Age-Driven Inequalities in Payment Innovation. \textit{Journal of Risk and Financial Management}. \url{https://doi.org/10.3390/jrfm18060313}
+\bibitem{ref2} Choudrie, J.; Junior, C.-O.; McKenna, B.; Richter, S. (2018). Understanding and conceptualising the adoption, use and diffusion of mobile banking in older adults: A research agenda and conceptual framework. \textit{Journal of Business Research}. \url{https://doi.org/10.1016/j.jbusres.2017.11.029}
+\bibitem{ref3} Demirguc-Kunt, A.; Klapper, L.; Singer, D.; Ansar, S. (2022). The Global Findex Database 2021: Financial Inclusion, Digital Payments, and Resilience in the Age of COVID-19. \textit{World Bank}. \url{https://doi.org/10.1596/978-1-4648-1897-4}
+\bibitem{ref4} Muralidharan, K.; Niehaus, P.; Sukhtankar, S. (2016). Building State Capacity: Evidence from Biometric Smartcards in India. \textit{American Economic Review}. \url{https://doi.org/10.1257/aer.20141346}
+\bibitem{ref5} Aker, J. C.; Boumnijel, R.; McClelland, A.; Tierney, N. (2016). Payment Mechanisms and Antipoverty Programs: Evidence from a Mobile Money Cash Transfer Experiment in Niger. \textit{Economic Development and Cultural Change}. \url{https://doi.org/10.1086/687578}
+\bibitem{ref6} Jack, W.; Suri, T. (2014). Risk Sharing and Transactions Costs: Evidence from Kenya's Mobile Money Revolution. \textit{American Economic Review}. \url{https://doi.org/10.1257/aer.104.1.183}
+\bibitem{ref7} Gomes, A.; Silva, T. C. (2024). Fast payment, credit and bank diversification: the impact of Pix adoption on the local credit market structure. \textit{EconomiA}. \url{https://doi.org/10.1108/ECON-11-2023-0199}
+\bibitem{ref8} Argente, D.; Gonzalez Alvarez, P.; Mendez, E.; Van Patten, D. (2025). Drivers of Digital Payment Adoption: Lessons from Brazil, Costa Rica, and Mexico. \textit{NBER Working Paper 34280}. \url{https://doi.org/10.3386/w34280}
+\bibitem{ref9} OECD (2025). Supporting informed and safe use of digital payments through digital financial literacy. \textit{OECD}. \url{http://oecd.org/content/dam/oecd/en/publications/reports/2025/09/supporting-informed-and-safe-use-of-digital-payments-through-digital-financial-literacy_5e6b71b3/21de47d1-en.pdf}
+\bibitem{ref10} Global Partnership for Financial Inclusion; OECD (2019). G20 Fukuoka Policy Priorities on Aging and Financial Inclusion. \textit{Global Partnership for Financial Inclusion}. \url{https://www.gpfi.org/sites/default/files/documents/G20%20Fukuoka%20Policy%20Priorities%20on%20Aging%20and%20Financial%20Inclusion.pdf}
+\bibitem{ref11} Little, J. D. C. (1961). A Proof for the Queuing Formula: L = lambda W. \textit{Operations Research}. \url{https://doi.org/10.1287/opre.9.3.383}
+\bibitem{ref12} Kingman, J. F. C. (1961). The single server queue in heavy traffic. \textit{Mathematical Proceedings of the Cambridge Philosophical Society}. \url{https://doi.org/10.1017/S0305004100036094}
+\bibitem{ref13} Wolff, R. W.; Yao, Y.-C. (2014). Little's law when the average waiting time is infinite. \textit{Queueing Systems}. \url{https://doi.org/10.1007/s11134-013-9364-8}
+\bibitem{ref14} Ministerio da Educacao (2018). Base Nacional Comum Curricular. \textit{Ministerio da Educacao}. \url{http://basenacionalcomum.mec.gov.br/}
+\end{thebibliography}
+\end{document}
