@@ -42,7 +42,7 @@
   \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
   \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
   \renewcommand{\headrulewidth}{0pt}}
-\usepackage{graphicx}\usepackage{booktabs}\usepackage{caption}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
 \captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
 \usepackage{tcolorbox}
 \usepackage{enumitem}
@@ -81,7 +81,7 @@ The objective of this article is to examine the protection of online accounts wi
   left=10pt,right=10pt,top=7pt,bottom=7pt]
 \footnotesize\raggedright
 \textbf{Article identifiers}\\[2pt]
-Dragonfly code: \texttt{Dragonfly-ZRVOlBLTBvhL} (\url{https://d-fly.pages.dev/r/Dragonfly-ZRVOlBLTBvhL})\\[3pt]
+Dragonfly code: \texttt{Dragonfly-ZRVOlBLTBvhL} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/passwords-two-factor-authentication-security/})\\[3pt]
 \textbf{Published:} 21 December 2026, 10:17 UTC (GMT)\\[3pt]
 \textbf{How to cite:} Passwords and Two-Factor Authentication: Protecting Accounts from Everyday Attacks. Dragonfly Journal of General Knowledge. Published 21 December 2026, 10:17 UTC (GMT). \texttt{Dragonfly-ZRVOlBLTBvhL}\\[3pt]
 \textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
@@ -156,7 +156,7 @@ The stakes around the phenomenon are easy to underestimate because email account
 
 Discussion prompts about this subject should ask who gains, who pays and which password managers would prove the claim wrong, without pretending that autonomy settles everything. Equity concerns arise since product designers with fewer reserves pay more for mistakes involving security keys, in the ordinary language of everyday practice.
 
-\begin{table}[htbp]\centering\caption{Contrasts that matter when judging the protection of online accounts with passwords and second factors in everyday settings. Source: Synthesis proposed in this article from the compared evidence and examples.}\begin{tabular}{lll}\toprule Aspect & Weaker pattern & Stronger pattern \\ Password only & One secret & Fails when leaked \\ App codes & Rotating proof & Stronger defence \\ Security key & Domain bound signing & Phishing resistant \\ \bottomrule\end{tabular}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Contrasts that matter when judging the protection of online accounts with passwords and second factors in everyday settings. Source: Synthesis proposed in this article from the compared evidence and examples.}\begin{tabularx}{\linewidth}{>{\hsize=0.994\hsize\raggedright\arraybackslash}X>{\hsize=1.012\hsize\raggedright\arraybackslash}X>{\hsize=0.994\hsize\raggedright\arraybackslash}X}\toprule Aspect & Weaker pattern & Stronger pattern \\ Password only & One secret & Fails when leaked \\ App codes & Rotating proof & Stronger defence \\ Security key & Domain bound signing & Phishing resistant \\ \bottomrule\end{tabularx}\end{table}
 \begin{equation}ManagersGain = Feedback + Consistency - Friction\end{equation}
 \begin{equation}NetBenefit = DatabasesQuality x Duration - HiddenCost\end{equation}
 
@@ -174,12 +174,12 @@ Discussion prompts about this subject should ask who gains, who pays and which p
 \begin{thebibliography}{99}
 \setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
 \bibitem{ref1} Norman, D. A. (2013). The Design of Everyday Things: Revised and Expanded Edition. \textit{Basic Books}. \url{https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/}
-\bibitem{ref2} Cerf, V. G.; Kahn, R. E. (1974). A Protocol for Packet Network Intercommunication. \textit{IEEE Transactions on Communications}. \href{https://doi.org/10.1109/TCOM.1974.1092259}{https://doi.org/10.1109/TCOM.1974.1092259}
-\bibitem{ref3} Diffie, W.; Hellman, M. E. (1976). New Directions in Cryptography. \textit{IEEE Transactions on Information Theory}. \href{https://doi.org/10.1109/TIT.1976.1055638}{https://doi.org/10.1109/TIT.1976.1055638}
-\bibitem{ref4} Orben, A.; Przybylski, A. K. (2019). The Association Between Adolescent Well-Being and Digital Technology Use. \textit{Nature Human Behaviour}. \href{https://doi.org/10.1038/s41562-018-0506-1}{https://doi.org/10.1038/s41562-018-0506-1}
-\bibitem{ref5} Vosoughi, S.; Roy, D.; Aral, S. (2018). The Spread of True and False News Online. \textit{Science}. \href{https://doi.org/10.1126/science.aap9559}{https://doi.org/10.1126/science.aap9559}
-\bibitem{ref6} Bender, E. M.; Gebru, T.; McMillan-Major, A.; Shmitchell, S. (2021). On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?. \textit{Proceedings of FAccT 2021}. \href{https://doi.org/10.1145/3442188.3445922}{https://doi.org/10.1145/3442188.3445922}
-\bibitem{ref7} Russell, S. J.; Norvig, P. (2020). Artificial Intelligence: A Modern Approach, Fourth Edition. \textit{Pearson}. \url{https://www.pearson.com/en-us/subject-catalog/p/artificial-intelligence-a-modern-approach/P200000003500}
-\bibitem{ref8} Rogers, E. M. (2003). Diffusion of Innovations, Fifth Edition. \textit{Free Press}. \url{https://www.simonandschuster.com/books/Diffusion-of-Innovations-5th-Edition/Everett-M-Rogers/9780743222099}
+\bibitem{ref2} Yang, G.; Wong, D.; Wang, H.; Deng, X. (2008). Two-factor mutual authentication based on smart cards and passwords. \textit{Journal of Computer and System Sciences}. \href{https://doi.org/10.1016/j.jcss.2008.04.002}{https://doi.org/10.1016/j.jcss.2008.04.002}
+\bibitem{ref3} Mao, Z.; Florencio, D.; Herley, C. (2011). Painless migration from passwords to two factor authentication. \textit{2011 IEEE International Workshop on Information Forensics and Security}. \href{https://doi.org/10.1109/wifs.2011.6123150}{https://doi.org/10.1109/wifs.2011.6123150}
+\bibitem{ref4} Abhishek, K.; Roshan, S.; Kumar, A.; Ranjan, R. (2013). A Comprehensive Study on Two-factor Authentication with One Time Passwords. \textit{Lecture Notes in Electrical Engineering}. \href{https://doi.org/10.1007/978-1-4614-6154-8\_40}{https://doi.org/10.1007/978-1-4614-6154-8\_40}
+\bibitem{ref5} Eldefrawy, M.; Khan, M.; Alghathbar, K.; Kim, T.; et al. (2011). Mobile one‐time passwords: two‐factor authentication using mobile phones. \textit{Security and Communication Networks}. \href{https://doi.org/10.1002/sec.340}{https://doi.org/10.1002/sec.340}
+\bibitem{ref6} Lennon, B. (2018). Passwords. \textit{Harvard University Press}. \href{https://doi.org/10.4159/9780674985391}{https://doi.org/10.4159/9780674985391}
+\bibitem{ref7} Beno, R.; Poet, R. (2020). Hacking Passwords that Satisfy Common Password Policies. \textit{13th International Conference on Security of Information and Networks}. \href{https://doi.org/10.1145/3433174.3433616}{https://doi.org/10.1145/3433174.3433616}
+\bibitem{ref8} Burnett, M.; Kleiman, D. (2005). Passwords. \textit{Perfect Passwords}. \href{https://doi.org/10.1016/b978-159749041-2/50004-7}{https://doi.org/10.1016/b978-159749041-2/50004-7}
 \end{thebibliography}
 \end{document}
