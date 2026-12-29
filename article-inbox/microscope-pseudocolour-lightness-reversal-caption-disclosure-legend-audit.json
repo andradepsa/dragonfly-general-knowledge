@@ -1,0 +1,309 @@
+{
+  "abstract": "The objective of this theoretical article is to audit what a news caption hides when a microscope image is coloured artificially and the caption says nothing about that colouring. The method builds an invented composite set of sixty fictional single-channel microscope panels, each rendered in three ways, giving one hundred and eighty renderings. The three renderings use a rainbow-like palette, a sequential monotonic palette, and greyscale, all applied to eight equal intensity levels. Each panel keeps one invented caption, and the audit records disclosure of artificial colour, presence of a numeric legend, and colour words used as physical descriptions. A rendering passes only when the caption discloses the colouring, a legend is present, and palette lightness never reverses as intensity rises. The results show twelve discordant lightness pairs out of twenty-eight for the rainbow-like palette, against none for the other two renderings. Only eighteen of sixty captions disclose artificial colour, twenty-four carry a legend, and twelve do both. Consequently only twenty-four of one hundred and eighty renderings pass, while repairing captions alone reaches one hundred and twenty and repairing both caption and palette reaches all one hundred and eighty. The conclusion is that an undisclosed colour is not decoration but an unlabelled measurement scale, and it should be disclosed, legended, and monotonic.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite panels, profiles, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the sixty microscope panels, captions, lightness profiles, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real specimen, laboratory, photographer or publication was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Discordant pair rate for rainbow-like palette = 12 / 28 = 42.9 percent; sequential and greyscale = 0 / 28 = 0 percent",
+    "Adjacent reversal rate for rainbow-like palette = 3 / 7 = 42.9 percent; sequential and greyscale = 0 / 7 = 0 percent",
+    "Rainbow step unevenness ratio = largest absolute lightness step / smallest absolute step = 25 / 14 = 1.79; sequential ratio = 12 / 12 = 1.00",
+    "Captions with neither disclosure nor legend = 60 - 18 - 24 + 12 = 30 of 60 = 50 percent",
+    "Baseline pass rate = 12 panels with both caption conditions x 2 monotonic renderings / 180 = 24 / 180 = 13.3 percent",
+    "Caption-only repair pass rate = 60 panels x 2 monotonic renderings / 180 = 120 / 180 = 66.7 percent",
+    "Palette-only repair pass rate = 12 panels x 3 monotonic renderings / 180 = 36 / 180 = 20 percent; combined repair = 180 / 180 = 100 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "microscope pseudocolour caption disclosure",
+    "rainbow colour map lightness reversal",
+    "colormap selection color vision deficiency",
+    "scientific visualisation color palettes",
+    "better figures numeric legend",
+    "BNCC science news audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T08:56:46Z",
+  "references": [
+    {
+      "authors": "Crameri, F.; Shephard, G. E.; Heron, P. J.",
+      "database": "nature communications",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/10.1038/s41467-020-19160-7",
+      "title": "The misuse of colour in science communication",
+      "url": "https://doi.org/10.1038/s41467-020-19160-7",
+      "year": 2020
+    },
+    {
+      "authors": "Borland, D.; Taylor, R. M.",
+      "database": "ieee xplore",
+      "source": "IEEE Computer Graphics and Applications",
+      "source_site": "https://doi.org/10.1109/MCG.2007.323435",
+      "title": "Rainbow color map (still) considered harmful",
+      "url": "https://doi.org/10.1109/MCG.2007.323435",
+      "year": 2007
+    },
+    {
+      "authors": "Thyng, K. M.; Greene, C. A.; Hetland, R. D.; Zimmerle, H. M.; DiMarco, S. F.",
+      "database": "Oceanography Society",
+      "source": "Oceanography",
+      "source_site": "https://doi.org/10.5670/oceanog.2016.66",
+      "title": "True colors of oceanography: Guidelines for effective and accurate colormap selection",
+      "url": "https://doi.org/10.5670/oceanog.2016.66",
+      "year": 2016
+    },
+    {
+      "authors": "Crameri, F.",
+      "database": "copernicus publications",
+      "source": "Geoscientific Model Development",
+      "source_site": "https://doi.org/10.5194/gmd-11-2541-2018",
+      "title": "Geodynamic diagnostics, scientific visualisation and StagLab 3.0",
+      "url": "https://doi.org/10.5194/gmd-11-2541-2018",
+      "year": 2018
+    },
+    {
+      "authors": "Nuñez, J. R.; Anderton, C. R.; Renslow, R. S.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0199239",
+      "title": "Optimizing colormaps with consideration for color vision deficiency to enable accurate interpretation of scientific data",
+      "url": "https://doi.org/10.1371/journal.pone.0199239",
+      "year": 2018
+    },
+    {
+      "authors": "Kovesi, P.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/1509.03700",
+      "title": "Good colour maps: How to design them",
+      "url": "https://arxiv.org/abs/1509.03700",
+      "year": 2015
+    },
+    {
+      "authors": "Light, A.; Bartlein, P. J.",
+      "database": "agu publications",
+      "source": "Eos, Transactions American Geophysical Union",
+      "source_site": "https://doi.org/10.1029/2004EO400002",
+      "title": "The end of the rainbow? Color schemes for improved data graphics",
+      "url": "https://doi.org/10.1029/2004EO400002",
+      "year": 2004
+    },
+    {
+      "authors": "Schloss, K. B.; Gramazio, C. C.; Silverman, A. T.; Parker, M. L.; Wang, A. S.",
+      "database": "ieee xplore",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/TVCG.2018.2865147",
+      "title": "Mapping color to meaning in colormap data visualizations",
+      "url": "https://doi.org/10.1109/TVCG.2018.2865147",
+      "year": 2019
+    },
+    {
+      "authors": "Wong, B.",
+      "database": "nature",
+      "source": "Nature Methods",
+      "source_site": "https://doi.org/10.1038/nmeth.1618",
+      "title": "Points of view: Color blindness",
+      "url": "https://doi.org/10.1038/nmeth.1618",
+      "year": 2011
+    },
+    {
+      "authors": "Rougier, N. P.; Droettboom, M.; Bourne, P. E.",
+      "database": "plos",
+      "source": "PLOS Computational Biology",
+      "source_site": "https://doi.org/10.1371/journal.pcbi.1003833",
+      "title": "Ten simple rules for better figures",
+      "url": "https://doi.org/10.1371/journal.pcbi.1003833",
+      "year": 2014
+    },
+    {
+      "authors": "Crameri, F.; Shephard, G. E.; Heron, P. J.",
+      "database": "wiley",
+      "source": "Current Protocols",
+      "source_site": "https://doi.org/10.1002/cpz1.1126",
+      "title": "Choosing suitable color palettes for accessible and accurate science figures",
+      "url": "https://doi.org/10.1002/cpz1.1126",
+      "year": 2024
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    },
+    {
+      "authors": "Stoelzle, M.; Stein, L.",
+      "database": "copernicus publications",
+      "source": "Hydrology and Earth System Sciences",
+      "source_site": "https://doi.org/10.5194/hess-25-4549-2021",
+      "title": "Rainbow color map distorts and misleads research in hydrology: Guidance for better visualizations and science communication",
+      "url": "https://doi.org/10.5194/hess-25-4549-2021",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A microscope photograph in a news story rarely arrives in the colours the instrument recorded. The sensor may have counted photons in one channel. Software then painted low counts dark blue, middle counts green or yellow, and high counts red. The published picture looks like a tiny landscape. A reader sees red cells, green filaments, and a yellow core. The caption often names those colours as if they were properties of the specimen. It may say that infected cells glow red. It may say that a bright yellow region marks intense activity. Nothing in the sentence warns that red and yellow were assigned by a lookup table.\n\nThat silence is the object of this audit. Artificial colour is not automatically dishonest. Pseudocolour can reveal structure that a grey image hides from casual inspection. It can separate overlapping signals when each channel receives its own hue. It can also guide a reader toward a region that matters. The problem begins when the mapping stays invisible. A colour word then borrows the authority of observation. It sounds like something seen through the microscope. In fact it reports a software choice that another editor could reverse in seconds.\n\nColour maps that distort data through uneven gradients remain common in science communication, even after repeated warnings [1]. The rainbow map in particular has been criticised for confusing viewers, obscuring data, and actively misleading interpretation [2]. Those criticisms were developed for scientific figures. A news caption faces the same geometry with less protection. The journal figure usually carries a colour bar, axis labels, and a methods section. The news image may carry one sentence under a cropped panel. If that sentence treats assigned colour as specimen colour, the reader has no scale and no warning.\n\nThis article therefore asks a narrow, checkable question. What exactly fails when a microscope image is coloured artificially without disclosure in the caption? Three distinct failures can hide inside that one omission. The first is provenance failure: the reader cannot tell recorded colour from assigned colour. The second is scale failure: without a legend, no colour can be translated back into intensity. The third is order failure: the palette itself may make a middle intensity look brighter than the highest intensity. A caption repair can fix the first two failures. Only a palette repair can fix the third.\n\nThe distinction matters because editors often treat disclosure as a courtesy note. A phrase such as colours added for clarity sounds harmless and complete. This audit tests whether that phrase, even when present, is enough. It is not, if the palette reverses lightness order. Disclosure tells the reader that colour was assigned. A legend tells the reader which colour means more. Neither repairs a scale whose brightest step sits in the middle of the data range. Conversely, a perfect monotonic palette still misleads when the caption calls its endpoint a physical glow.\n\nTo keep every number inspectable, the article uses an invented composite dataset, declared as such from the start. Sixty fictional microscope panels stand in for news images. No real specimen, laboratory, photographer, or publication was examined. Each panel is a single-channel intensity image with eight equal intensity levels. Each panel appears in three renderings: a rainbow-like palette, a sequential monotonic palette, and greyscale. The same invented caption travels with all three renderings of a panel. That design separates caption faults from palette faults, because the words stay fixed while the colours change.\n\nThe audit then applies one pass rule to all one hundred and eighty renderings. A rendering passes only when three conditions hold together. The caption must disclose that colour was added or assigned. A numeric legend must connect colour or shade to intensity. Palette lightness must never fall as intensity rises. The rule is deliberately strict, and its strictness is the point. Each condition guards a different reader inference. Removing any one condition reopens a specific misunderstanding that the other two cannot close.\n\nThree headline results organise the argument. First, the rainbow-like palette reverses lightness order in twelve of twenty-eight intensity pairs. The sequential palette and greyscale reverse none. Second, caption practice in the composite set is weak: only twelve of sixty captions both disclose colouring and carry a legend. Third, the repairs are not interchangeable. Fixing every caption while keeping the rainbow palette lifts the pass count to one hundred and twenty of one hundred and eighty. Fixing the palette while leaving captions untouched lifts it only to thirty-six. Fixing both reaches one hundred and eighty.\n\nA further test sharpens the caption problem. Forty-one of the sixty invented captions name a colour as if it described the specimen. Inverting the lookup table would move that named colour from the high-intensity zone to the low-intensity zone. The specimen would not change at all. The sentence would become false purely through a software setting. A claim that flips truth value under a display setting is not a claim about biology. It is a claim about the current palette, and the caption should say so or stop naming colours.\n\nThe contribution is a small audit grammar for a common newsroom object. Disclosure, legend, and monotonic lightness are treated as separate gates rather than one vague demand for honesty. Each gate can be checked by an editor without specialist software. Each failure has a named repair and a countable effect in the composite set. The framework also fits classroom reading of science news. Students can apply the three gates to any coloured microscope image and state precisely which inference the image does not support.\n\nOne more distinction frames the whole exercise. A microscope image can be beautiful, informative, and still unauditable. Beauty concerns the palette's appeal. Information concerns whether structure is visible at all. Auditability concerns whether a reader can reconstruct what each colour claims. News publication needs the third property most, because readers cannot interrogate the laboratory. They receive the image, the caption, and nothing else. Whatever cannot be reconstructed from those two objects is being taken on trust.\n\nThe stakes are modest in any single story and large in aggregate. One undisclosed palette may only exaggerate a boundary. Thousands of such images teach a public that scientific pictures speak plainly and need no scale. That lesson outlives each story. It shapes how readers meet the next heat map, the next scan, and the next coloured claim. Auditing the caption is therefore also auditing a habit of trust.\n\nThe article proceeds in four steps. The theoretical background reviews why lightness order, perceptual uniformity, colour-vision deficiency, and caption practice matter. The approach defines the composite panels, palettes, caption counts, and pass rule in full. The development and discussion section computes reversals, caption rates, repair scenarios, and the inversion test. The conclusion states the editorial rule that follows and its limits."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A colour map is a function from data values to displayed colours. For ordered data, that function should preserve order in a way readers can perceive. Guidelines for effective colormap selection stress perceptual uniformity, meaning equal data steps should produce roughly equal perceived steps [3]. When uniformity fails, some intervals shout while others whisper. A small intensity change crossing a vivid hue boundary looks dramatic. A larger change inside a flat region looks negligible. The image then reports the palette's internal structure alongside the specimen's structure, with no visual marker separating the two.\n\nLightness carries most of the ordering burden. Readers judge more and less largely through brightness, even inside a coloured image. Design work on colour maps therefore treats uniform incremental lightness change as the central requirement for ordered data [4]. A palette whose lightness rises, peaks mid-scale, and falls again breaks the reader's default ordering cue. The brightest region attracts the eye and reads as the maximum. If that region encodes only the middle of the range, attention lands on the wrong place for a principled reason, not from carelessness.\n\nRainbow-like palettes are the classic offender. They sweep through blue, green, yellow, and red, mimicking the visible spectrum. The sweep feels natural because the spectrum has a familiar order. Perceived lightness does not follow that order. Yellow appears bright, blue and red appear darker, and green sits between. Borland and Taylor summarised the resulting confusion, obscured detail, and misleading boundaries for the rainbow map [2]. Crameri, Shephard, and Heron later showed that such maps persist across science despite distorting data and excluding readers with colour-vision deficiency [1].\n\nSequential palettes answer the ordering problem directly. They move from dark to light through a controlled hue path. Scientific colour map suites were built so that lightness increases monotonically and steps stay perceptually even [4]. Thyng and colleagues gave similar guidance for oceanographic data, pairing criticism of rainbow maps with perceptually uniform alternatives [3]. The design goal is modest and testable. If intensity rises, lightness must not fall. That single inequality, checked at every step, is the palette gate used in this audit.\n\nColour-vision deficiency adds a second reason to distrust hue-only encoding. Nuñez, Anderton, and Renslow optimised a colormap so that readers with and without red-green deficiency interpret brightness nearly identically [5]. Their cividis map increases in brightness linearly while staying readable for both groups [5]. The lesson generalises beyond one palette. When order lives in lightness, the order survives hue confusion and greyscale printing. When order lives only in hue names, a large minority of readers receives a scrambled scale.\n\nKovesi's design analysis reaches a compatible conclusion from perceptual first principles. Uniform perceptual contrast along the map, driven mainly by lightness, prevents flat spots that hide features and discontinuities that invent them [6]. Flat spots and false boundaries are exactly what a news reader cannot detect from the image alone. A boundary between green and yellow may mark a real intensity cliff. It may equally mark the place where the palette changes hue fastest. Without a legend and a monotonic scale, the two possibilities look identical.\n\nThe end of the rainbow argument was already made for data graphics two decades ago. Light and Bartlein proposed colour schemes that avoid spectral ordering traps and remain legible to colour-impaired readers [7]. Persistence of rainbow maps since then is therefore not a knowledge problem alone. Defaults in software, habit, and the visual appeal of saturated colour keep the old map alive. A newsroom inheriting a laboratory figure inherits those defaults too, often without the colour bar that made the original figure interpretable.\n\nReaders also bring semantic expectations to colour. Schloss and colleagues showed that inferred colour-to-quantity mappings depend on background and apparent opacity, with darker colours often read as larger quantities [8]. That dark-is-more bias interacts awkwardly with a rainbow scale. The highest intensity may be rendered dark red, which some readers read as more, while the mid-scale yellow looks brighter and pulls attention first. Two ordering cues then compete inside one image. A caption naming only the red zone does nothing to resolve the competition.\n\nAccessibility guidance for scientific graphics makes the same point from the reader's side. Wong's colour blindness column recommended palettes and encodings that remain distinguishable under common vision deficiencies [9]. Red-green contrasts, the backbone of many fluorescence-style images, are precisely the contrasts many readers cannot separate. A caption that says red cells beside green fibres may describe a distinction invisible to part of the audience. Disclosure and legend do not solve that exclusion, but a monotonic lightness scale at least preserves the quantitative order for everyone.\n\nCaptions are where these technical facts become editorial responsibility. Rougier, Droettboom, and Bourne list captions as non-optional and insist that a figure's message be identifiable and visually salient [10]. For a pseudocoloured microscope image, the caption carries information the pixels cannot. It must state that colour was assigned, name the quantity encoded, and point to the scale. Omitting those facts is not neutral brevity. It transfers a software decision into the reader's mental model of the specimen.\n\nRecent palette guidance for science figures frames colour choice as methodology rather than decoration [11]. That framing transfers directly to news use. Choosing a rainbow map for a microscope panel is a methodological act with measurable consequences. It changes which regions look extreme, which boundaries look real, and which colour words a caption can truthfully use. An audit that counts those consequences gives editors something stronger than taste to argue with.\n\nA historical note explains why the problem survives good intentions. Pseudocolour entered many fields when displays offered few colours and software defaults favoured spectral maps. Those defaults taught generations of researchers to read red as high and blue as low. The convention feels like nature after enough exposure. Yet convention is exactly what a caption must not silently rely on, because news readers were never trained in the convention and the convention itself reverses lightness. Habit inside a laboratory becomes misinformation outside it when the legend stays behind.\n\nThe curricular setting supports teaching this audit explicitly. The Brazilian national common curricular base expects students to analyse scientific dissemination texts, considering data presentation and explanations conveyed in different media [12]. A coloured microscope image in a news story is exactly such a text. Its caption, palette, and missing legend are part of the data presentation. Reading them critically is not an extra skill beside science literacy. It is science literacy applied to the most persuasive object in the story, the picture."
+    },
+    {
+      "title": "Approach",
+      "text": "The dataset is an invented composite construction, stated plainly so that no number masquerades as fieldwork. Sixty fictional microscope panels were defined. Each panel represents a single-channel intensity image, like a fluorescence count or a density estimate. Intensity is divided into eight equal levels, numbered zero through seven. Equal spacing matters for the audit. Any unevenness in displayed lightness steps then belongs to the palette, not to the data.\n\nEach panel is rendered three ways, producing one hundred and eighty renderings. The first rendering uses a rainbow-like palette sweeping from dark blue through green and yellow to red. The second uses a sequential palette moving from dark to light through a restrained hue path. The third uses greyscale alone. The three renderings share identical underlying intensities. Only the display function changes. Any difference in audit outcome is therefore attributable to palette or caption, never to specimen differences.\n\nThe method follows a fixed protocol with explicit criteria, a defined sample of panels, and an analysis step comparing each rendering against the same pass rule, in line with colormap selection guidance [3][4]. Palette lightness profiles are fixed numbers, declared here and tabulated later. The rainbow-like profile assigns lightness values of twelve, thirty, fifty-five, seventy-eight, ninety-two, seventy, forty-five, and twenty-five across levels zero to seven. The sequential profile assigns ten, twenty-two, thirty-four, forty-six, fifty-eight, seventy, eighty-two, and ninety-four. The greyscale profile assigns eight, twenty, thirty-two, forty-four, fifty-six, sixty-eight, eighty, and ninety-two. These profiles are stylised teaching values, not measurements of a named commercial palette. Their shapes encode the documented behaviour of each family: a mid-scale lightness peak for rainbow, steady twelve-point steps for the other two.\n\nTwo reversal counts summarise palette order. The adjacent reversal count checks each of the seven steps between neighbouring levels. A step reverses when lightness falls while intensity rises. The discordant pair count checks all twenty-eight unordered level pairs. A pair is discordant when the higher intensity level displays lower lightness than the lower intensity level. The pair count is stricter and more informative. It measures how often a reader comparing any two regions would receive an inverted brightness cue.\n\nStep unevenness is measured separately. For each palette, the seven lightness differences between adjacent levels are listed. The ratio of the largest absolute step to the smallest absolute step expresses how unevenly equal data steps are amplified. A ratio near one means even amplification. A large ratio means some equal intensity changes look far more important than others. Sign changes in the step list mark the exact places where ordering breaks.\n\nCaptions are audited at panel level, because one caption travels with all three renderings. Sixty invented captions were assigned fixed properties. Eighteen disclose that colour was added or assigned. Twenty-four include a numeric legend linking colour or shade to intensity. Twelve do both, which implies thirty do neither, by inclusion and exclusion. Forty-one name a colour as a physical description of the specimen, using phrases in the style of red cells or green fibres. Among those forty-one, nine disclose artificial colouring and thirty-two do not.\n\nThese caption counts are composite inventions, chosen to be plausible and arithmetically transparent. They are not estimates of real newsroom frequencies. Their role is to show how caption faults and palette faults combine under a stated rule. A reader who distrusts the chosen counts can substitute others. The formulas remain valid, and the qualitative separation of repairs survives any counts in which both fault types occur.\n\nThe pass rule applies to renderings, not panels. A rendering passes when its caption discloses artificial colouring, its legend is present, and its palette has zero lightness reversals. The first two conditions depend on the panel. The third depends on the rendering family. Sequential and greyscale renderings of a fully captioned panel pass. The rainbow rendering of the same panel fails on palette order alone. That asymmetry is intentional and diagnostic.\n\nThree repair scenarios are computed against the baseline. Caption-only repair adds disclosure and legend to every panel while keeping all palettes. Palette-only repair replaces the rainbow rendering with the sequential palette while leaving captions untouched. Combined repair applies both changes. Each scenario reports passing renderings out of one hundred and eighty. Comparing scenarios shows which fault binds hardest and whether either repair substitutes for the other.\n\nAn inversion test examines colour words in captions. The lookup table is imagined reversed, so the colour formerly assigned to the highest intensity moves to the lowest. Panels whose captions name a colour as a specimen property are counted. For those panels, inversion flips the referent of the colour word while the specimen stays unchanged. The test needs no reader panel and no perception model. It is a logical check on what the sentence actually claims.\n\nSensitivity checks are built into the design rather than added afterwards. If disclosure counts doubled while legend counts stayed fixed, the both-condition count would still cap the baseline. If every caption were perfect, rainbow renderings would still fail the order gate. If palettes were perfect, unexplained colour words would still flip under inversion. Each gate therefore binds under some plausible variation of the others. That robustness is why a composite dataset can support structural conclusions while supporting no frequency conclusions.\n\nNo human participants, animals, personal data, or real images were involved. No reader behaviour was measured, and no claim about actual comprehension is made from the composite counts. Perceptual claims rest on the cited literature. Arithmetic claims rest on the declared profiles and counts, and every derived number can be recomputed from this section and the tables. Limitations follow from the same transparency. Real palettes vary, real captions vary, and real images carry spatial structure that eight levels only approximate."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The rainbow-like profile fails the order gate immediately and extensively. Lightness climbs from twelve at level zero to ninety-two at level four. It then falls through seventy and forty-five to twenty-five at level seven. Three of the seven adjacent steps reverse direction, a reversal rate of about forty-three percent. The sequential and greyscale profiles reverse zero of seven steps. Their lightness rises by twelve points at every step, without exception.\n\nThe pair count shows the deeper damage. Among twenty-eight level pairs, twelve are discordant under the rainbow-like profile. That is again about forty-three percent, because twelve twenty-eighths reduces to three sevenths. The highest intensity level, seven, displays lightness twenty-five. That is darker than every level except level zero. A reader comparing the true maximum region with almost any other region receives a brightness cue pointing the wrong way. The brightest-looking zone is level four, the middle of the scale, at lightness ninety-two.\n\nThis geometry manufactures a false summit. Attention is drawn to the mid-intensity region as if it were the extreme. Meanwhile the genuine extreme sits in a comparatively dark red that must compete with brighter greens and yellows. Schloss and colleagues documented that readers infer quantity mappings from colour appearance, including a dark-is-more tendency under some conditions [8]. A rainbow image sends both signals at once: brightest in the middle, darkest at one end, saturated red at the other. No caption sentence naming one colour can reconcile those competing cues.\n\nStep unevenness compounds the problem. Rainbow lightness steps are plus eighteen, plus twenty-five, plus twenty-three, plus fourteen, minus twenty-two, minus twenty-five, and minus twenty. Equal intensity steps therefore produce displayed changes ranging from fourteen to twenty-five points in magnitude. The largest absolute step is about one point eight times the smallest. Worse, the sign flips after level four, so growth in intensity starts looking like decline. Kovesi warned that perceptual discontinuities induce false features while flat spots hide real ones [6]. Here the discontinuity is not subtle: the scale turns around.\n\nSequential and greyscale profiles show what the gate demands. Every step adds twelve lightness points. The step ratio is exactly one. No pair is discordant, so any two regions compare in the correct brightness order. Greyscale conversion, printing, and photocopying preserve that order because order already lives in lightness. Nuñez, Anderton, and Renslow built cividis on the same principle for readers with colour-vision deficiency [5]. The audit's sequential profile is a simplified cousin of that design philosophy.\n\nCaption counts fail independently of palette. Only eighteen of sixty captions disclose artificial colouring, thirty percent. Only twenty-four carry a numeric legend, forty percent. Twelve do both, twenty percent, leaving thirty captions, half the set, doing neither. Rougier, Droettboom, and Bourne treat captions as obligatory carriers of a figure's message [10]. In this composite set, half the captions carry neither provenance nor scale. The reader is left with colour words and confidence.\n\nColour naming is where omission becomes assertion. Forty-one of sixty captions, about sixty-eight percent, name a colour as a specimen property. Thirty-two of those forty-one do not disclose that colour was assigned. The typical failing caption therefore does two things at once. It withholds the fact of colouring, and it spends the assigned colour as evidence about the specimen. A sentence about red cells sounds observational. Under the audit it is a report about a lookup table that the reader has not been shown.\n\nCombining caption and palette gates gives the baseline pass count. Twelve panels have both disclosure and legend. Each such panel contributes two passing renderings, sequential and greyscale. Its rainbow rendering fails on order. The baseline is therefore twenty-four passing renderings of one hundred and eighty, about thirteen percent. Sixty rainbow renderings fail the palette gate regardless of caption quality. Even the twelve best-captioned rainbow images cannot pass, because disclosure cannot straighten a reversed scale.\n\nCaption-only repair illustrates that ceiling. Adding disclosure and legend to all sixty panels makes every sequential and greyscale rendering pass. That yields one hundred and twenty passes of one hundred and eighty, about sixty-seven percent. The sixty rainbow renderings still fail. An editor who invests entirely in better captions reaches a hard limit set by the palette. The remaining failures are not wording problems. They are geometry problems wearing colours.\n\nPalette-only repair shows the opposite asymmetry. Replacing rainbow with sequential makes all one hundred and eighty renderings monotonic. But only twelve panels have both caption conditions, so only thirty-six renderings pass, twenty percent. A laboratory that supplies a perfect palette still fails through the newsroom caption. The image becomes orderly while remaining unexplained. Readers can compare brightness correctly yet still believe the colours were recorded from the specimen.\n\nCombined repair reaches one hundred and eighty of one hundred and eighty. The gain over baseline is one hundred and fifty-six renderings, about eighty-seven percentage points. Neither single repair approaches that result. Caption repair alone gains ninety-six renderings. Palette repair alone gains twelve. The interaction is the finding: the gates multiply rather than add, because a rendering must clear all three. Fixing the weakest gate first matters, and here caption completeness is the binding constraint at baseline.\n\nThat ordering of repairs has practical value. Newsrooms control captions immediately and palettes only when source files allow re-rendering. The audit says caption repair is the highest-yield first move in this composite set, lifting passes fivefold. It also says caption repair is insufficient as a final state. A third of renderings would still carry a reversed scale. Editors should therefore ask laboratories for the underlying intensity data or a sequential rendering, not merely for permission to recolour.\n\nThe inversion test exposes why colour words deserve special suspicion. Forty-one captions name a colour as a specimen property. Reversing the lookup table moves that colour to the opposite intensity extreme in every one of those panels. The sentence flips from true to false with no change in the specimen, the instrument, or the data. Such a sentence was never purely about the specimen. It was about the current display settings, and honesty requires either naming the settings or dropping the colour word.\n\nDisclosure wording can be short without being vague. A sufficient caption states that colours were assigned to measured intensity, names the quantity, and gives the scale endpoints. For example: colours added by software; brighter means higher fluorescence, from zero to seven arbitrary units. That sentence performs all three caption duties in one breath. It denies physical colour, supplies the legend in words, and tells the reader which direction means more. Paired with a monotonic palette, it makes the image auditable at a glance.\n\nSeveral objections deserve answers. One says readers know microscope images are coloured. Some do, but the caption still spends colour words as observations, and knowledge in part of the audience does not repair a reversed scale for anyone. Another says rainbow images look better and attract attention. Attention drawn to a false summit is not a benefit; it is the distortion Crameri, Shephard, and Heron documented across science communication [1]. A third says greyscale is dull. The sequential palette answers that concern while keeping monotonic lightness [3][4].\n\nAccessibility strengthens the same conclusion. Wong's guidance on colour blindness and the cividis optimisation both point away from hue-only order [5][9]. A rainbow microscope image asks red-green distinctions to carry quantitative meaning. Readers with red-green deficiency receive neither the hue order nor a consistent lightness order. The sequential rendering gives them the same brightness ranking as everyone else. Accessibility here is not an added courtesy. It is the same monotonicity requirement viewed from another reader's position.\n\nThe composite nature of the dataset limits frequency claims, and the article makes none about real newsrooms. Stoelzle and Stein measured real prevalence in hydrology journals and found rainbow maps in a substantial minority of papers [13]. Whether news captions disclose colouring at thirty percent or seventy percent is an empirical question this audit does not answer. What the audit establishes is structural. Given any mixture of caption faults and palette faults, the three gates separate cleanly, repairs interact multiplicatively, and colour words without disclosure claim more than the image knows.\n\nA worked miniature makes the gates tangible. Imagine one panel whose caption reads: red cells surround a yellow core. Disclosure is absent, because nothing says colour was assigned. The legend is absent, because no intensity values accompany red or yellow. The palette, if rainbow-like, places yellow near the lightness peak and red near the dark end. The reader naturally treats the yellow core as the brightest and therefore strongest signal. Under the profile used here, yellow marks roughly level four while red marks level seven. The sentence directs attention to the middle of the scale and calls it the centre of the story. Repairing that single caption requires one disclosure clause, two scale endpoints, and a palette whose brightness climbs with intensity. None of those repairs needs new data. All three are presentation decisions that were available before publication.\n\nSocial sharing intensifies every failure counted here. A panel cropped for a feed loses its colour bar first and its caption second. What remains is saturated colour and a headline. The red zone still looks like a finding. The yellow core still looks like a summit. Platform compression can also shift hues while leaving lightness order mostly intact, which again favours encoding order in lightness rather than hue names. Designing for the cropped, compressed, greyscale-printed version is not pessimism. It is designing for the versions readers actually meet.\n\nEditors sometimes ask whether a colour bar image element can replace caption duties. A colour bar helps with scale, and this audit counts a numeric legend wherever it appears. But a bar cropped out during layout, shrunk beyond legibility, or separated from the image on social media stops helping. Caption text travels with alt text, search indexing, and screen readers. Redundancy between bar and caption is therefore a feature. The safest publication carries the scale in both places and the disclosure in words that survive cropping.\n\nClassroom use follows naturally from that structure. Students can take one coloured microscope image from science news and apply the three gates in order. They state whether colouring is disclosed, whether a scale exists, and whether brightness order can be trusted. The Brazilian curricular expectation of analysing dissemination texts, including data presentation, is met through a concrete object [12]. The exercise also teaches a transferable suspicion: when a picture's most salient feature was assigned by software, the caption must say so."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An undisclosed pseudocolour is not a harmless embellishment. In the invented composite audit, the rainbow-like palette reversed lightness in twelve of twenty-eight intensity pairs, while sequential and greyscale renderings reversed none [1][2]. Only twelve of sixty captions both disclosed artificial colouring and carried a legend. The combined pass rate was twenty-four of one hundred and eighty renderings. Those three numbers describe three different failures, and confusing them leads to incomplete repairs.\n\nCaption repair alone reached one hundred and twenty passes. Palette repair alone reached thirty-six. Combined repair reached all one hundred and eighty. The editorial rule follows directly: disclose assigned colour, print the scale, and use a monotonic palette, treating the three as separate obligations [10][11]. Colour words should describe the specimen only when colour was measured. Otherwise they should describe the encoding, or disappear from the sentence.\n\nThe same grammar extends beyond microscopes. Heat maps of disease, weather, income, and election results all assign colour to quantity. Each deserves disclosure of the mapping, a printed scale, and monotonic lightness. The microscope case is simply the most intimate version, because the image looks like direct sight. Remembering that its colours were chosen, not seen, is the first step toward reading it honestly.\n\nNone of this argues against colour in science news. Colour earns its place when it encodes quantity honestly, survives vision differences, and announces itself as encoding. The audit merely refuses to let colour pretend to be observation. A reader who knows that brightness means intensity, who can read the endpoints, and who was told that software assigned the hues is equipped to judge the claim. A reader denied those three facts is being shown a conclusion disguised as a photograph.\n\nThe limits are plain. Panels, captions, and lightness profiles were invented composites, declared as such, so frequencies illustrate structure rather than estimate newsroom practice. Real prevalence needs sampling of real publications, as Stoelzle and Stein did for journals [13]. Within those limits, the audit gives editors and teachers a checkable grammar. A microscope image may be coloured for clarity. It may not borrow the authority of observed colour while hiding the scale that assigned it."
+    }
+  ],
+  "slug": "microscope-pseudocolour-lightness-reversal-caption-disclosure-legend-audit",
+  "tables": [
+    {
+      "caption": "Invented composite lightness profiles across eight equal intensity levels for three renderings of sixty fictional microscope panels.",
+      "rows": [
+        [
+          "Intensity level",
+          "Rainbow-like lightness",
+          "Sequential lightness",
+          "Greyscale lightness",
+          "Rainbow step from previous level"
+        ],
+        [
+          "0",
+          "12",
+          "10",
+          "8",
+          "-"
+        ],
+        [
+          "1",
+          "30",
+          "22",
+          "20",
+          "+18"
+        ],
+        [
+          "2",
+          "55",
+          "34",
+          "32",
+          "+25"
+        ],
+        [
+          "3",
+          "78",
+          "46",
+          "44",
+          "+23"
+        ],
+        [
+          "4",
+          "92",
+          "58",
+          "56",
+          "+14"
+        ],
+        [
+          "5",
+          "70",
+          "70",
+          "68",
+          "-22"
+        ],
+        [
+          "6",
+          "45",
+          "82",
+          "80",
+          "-25"
+        ],
+        [
+          "7",
+          "25",
+          "94",
+          "92",
+          "-20"
+        ]
+      ],
+      "source": "Invented composite profiles stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Caption and palette audit of sixty invented panels and one hundred and eighty renderings, with repair scenarios; pass requires disclosure, legend, and zero lightness reversals.",
+      "rows": [
+        [
+          "Audit item",
+          "Count",
+          "Rate"
+        ],
+        [
+          "Captions disclosing artificial colour",
+          "18 of 60",
+          "30 percent"
+        ],
+        [
+          "Captions with numeric legend",
+          "24 of 60",
+          "40 percent"
+        ],
+        [
+          "Captions with both disclosure and legend",
+          "12 of 60",
+          "20 percent"
+        ],
+        [
+          "Captions with neither",
+          "30 of 60",
+          "50 percent"
+        ],
+        [
+          "Captions naming colour as specimen property",
+          "41 of 60",
+          "68.3 percent"
+        ],
+        [
+          "Baseline passing renderings",
+          "24 of 180",
+          "13.3 percent"
+        ],
+        [
+          "Caption-only repair passes",
+          "120 of 180",
+          "66.7 percent"
+        ],
+        [
+          "Palette-only repair passes",
+          "36 of 180",
+          "20 percent"
+        ],
+        [
+          "Combined repair passes",
+          "180 of 180",
+          "100 percent"
+        ]
+      ],
+      "source": "Invented composite counts stated in the text; counts by the author."
+    }
+  ],
+  "title": "Red Cells That Were Never Red: Lightness Reversals, Missing Legends, and Undisclosed Pseudocolour in Microscope News Images"
+}
