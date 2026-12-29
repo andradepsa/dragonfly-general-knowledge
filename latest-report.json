@@ -1,67 +1,21 @@
 {
-  "approved": [
-    {
-      "slug": "outdoor-warning-sirens-audibility-activation-testing-public-response",
-      "title": "Go inside and check: outdoor warning sirens, audibility, activation and public response",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:00:00Z",
-      "published_long": "28 December 2026, 22:00 UTC (GMT)",
-      "abstract": "Objective: to explain how an outdoor warning siren can be loud yet still fail to warn the public. Method: this study follows a warning from forecast decision and activation through sound travel, recognition, confirmation, and shelter, comparing schools, workplaces, sports fields, mobile-home parks, and rural counties. It examines audibility, activation geography, testing, false alarms, social diffusion, and shelter access. Results: the evidence shows that protection depends less on raw loudness than on measured outdoor audibility, clear activation rules, credible tests, explained meaning, fast confirmation through other channels, and reachable shelter. False alarms do not simply create complacency when verification is quick. Conclusion: therefore sirens should be managed as one layer in an integrated warning system, not as a complete alert. Their contribution is a practical framework linking sound, meaning, credibility, confirmation, and shelter for people outdoors and indoors, including newcomers, outdoor workers, children at play, mobile-home residents, and households asleep at night during severe weather.",
-      "keywords": [
-        "outdoor warning siren",
-        "tornado warning",
-        "audibility",
-        "public response",
-        "false alarm",
-        "emergency communication"
-      ],
-      "code": "VR4l6g8dorM2"
-    },
-    {
-      "slug": "secure-bicycle-parking-theft-location-access-design",
-      "title": "Still there at five: secure bicycle parking, theft, location, access and design",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:00:00Z",
-      "published_long": "28 December 2026, 22:00 UTC (GMT)",
-      "abstract": "Objective: to explain how bicycle parking can provide spaces yet fail to provide security that cyclists trust. Method: this study follows a parked bicycle from trip purpose and approach through stand design, locking practice, access control, visibility, price, dwell time, and collection, comparing stations, schools, workplaces, shopping streets, and residential blocks. It examines theft opportunity, walking distance, surveillance, capacity, and ridership after theft. Results: the evidence shows that protection depends less on nominal capacity than on closeness to destination, frame-locking stands, proportionate access control, visible and maintained space, fair price, and honest theft measurement. Guidance improves locking and signage can raise perceived risk, but neither replaces a well-placed facility. Conclusion: therefore secure bicycle parking should be managed as transport infrastructure, not street furniture. Its contribution is a practical framework linking location, design, access, upkeep, and retained cycling for commuters, students, and occasional riders, school pupils, shift workers, and residents without home storage who depend on one bicycle every day.",
-      "keywords": [
-        "secure bicycle parking",
-        "bicycle theft",
-        "locking practice",
-        "access control",
-        "station parking",
-        "cycling uptake"
-      ],
-      "code": "Ymt2AJyrz0zP"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "adhesive-tape-dispensers-serrated-blades-and-one-handed-tearing.json",
+      "file": "archivists-preserving-photographs-humidity-gloves-and-digitisation.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: adhesive-tape-dispensers-serrated-blades-and-one-handed-tearing | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: archivists-preserving-photographs-humidity-gloves-and-digitisation | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 131449,
+  "batch_inbox_bytes": 50097,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-VR4l6g8dorM2",
-    "Dragonfly-Ymt2AJyrz0zP"
-  ]
+  "code_check": []
 }
