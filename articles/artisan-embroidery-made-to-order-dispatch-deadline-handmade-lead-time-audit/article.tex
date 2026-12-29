@@ -1,0 +1,268 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-d52zqGEyuTAD
+% Published: 29 December 2026, 12:34 UTC (GMT) (2026-12-29T12:34:06Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Five Days to Stitch, Ten to Dispatch: Auditing the Made-to-Order Promise in an Artisan Embroidery Shop Selling Abroad},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={artisan embroidery, handmade marketplace, dispatch deadline, made-to-order lead time, online retail delivery promise, craft platform labour}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Five Days to Stitch, Ten to Dispatch: Auditing the Made-to-Order Promise in an Artisan Embroidery Shop Selling Abroad\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 12:34 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}General Knowledge\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical study is to audit the dispatch deadline promised by an artisan embroidery shop selling abroad through its own virtual storefront. The problem is a mismatch between two clocks. One clock measures stitching, finishing and packing for a single made-to-order piece. The other clock counts every earlier order still waiting for the same pair of hands. The method builds a declared composite model with invented inputs, stated openly and checked arithmetically throughout. Each piece needs twelve stitching hours plus three finishing hours. At six productive hours per working day, service time equals two and a half working days. Results show that a five business day dispatch promise survives only at low utilisation. At eighty percent utilisation, mean flow time reaches 8.75 working days. At ninety percent, it reaches 16.56 working days. Demand of three orders weekly exceeds capacity outright and grows the backlog by one order each week. The conclusion is that an honest handmade lead time must price the queue, not only the needlework. This contribution offers a new approach for auditing artisan dispatch promises before ratings, refunds and exhaustion audit them instead.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} artisan embroidery, handmade marketplace, dispatch deadline, made-to-order lead time, online retail delivery promise, craft platform labour}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-d52zqGEyuTAD} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/artisan-embroidery-made-to-order-dispatch-deadline-handmade-lead-time-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 12:34 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Five Days to Stitch, Ten to Dispatch: Auditing the Made-to-Order Promise in an Artisan Embroidery Shop Selling Abroad. Dragonfly Journal of General Knowledge. Published 29 December 2026, 12:34 UTC (GMT). \texttt{Dragonfly-d52zqGEyuTAD}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+An embroidered cloth crosses a border more easily than the hands that made it. A virtual shop window can receive an order at midnight from another continent. The needle, however, still moves at the speed of one person's working day. That simple asymmetry creates the problem examined here. A dispatch deadline copied from ordinary retail can quietly become a promise that handmade production cannot keep.
+
+Online handicraft marketplaces reward differentiation, customisation and a recognisable maker's hand \cite{ref1}. Those same qualities resist the standardisation that makes fast dispatch easy. Research with small online craft sellers describes heavy invisible labour behind the visible product \cite{ref2}. Photographing, messaging, packing, posting and repairing misunderstandings all consume the hours that listings rarely display. The dispatch clock starts before any of that labour becomes visible to the buyer.
+
+Delivery promises also shape behaviour before and after purchase. A faster promise can raise sales while increasing returns and weakening retention when reality disappoints \cite{ref3}. For a large retailer, that trade-off is spread across warehouses, carriers and customer-service teams. For a solo artisan, the cost lands on one reputation and one body. A late parcel is therefore not a small operational defect. It can become the public record of the whole shop.
+
+Trust in marketplace sellers depends partly on evaluations, information quality and product delivery \cite{ref4}. A beautiful product page cannot compensate indefinitely for dates that slip. Buyers may forgive slowness that was announced honestly before payment. They are less likely to forgive silence followed by a missed deadline. The distinction matters because handmade value itself rests on perceived care and authenticity \cite{ref5}. Traditional production can raise perceived quality when buyers believe cultural preservation motivates the maker \cite{ref6}. Hurried, exhausted, apologetic production sends the opposite signal.
+
+This article asks a narrow question with wide consequences. When does a five business day dispatch promise stop being optimistic and become arithmetically false? The question is not whether artisans should sell abroad. Export demand can sustain skills, households and regional repertoires of motif and technique. The question is how the promise should be calculated once foreign demand succeeds. Success, paradoxically, is the dangerous moment. A shop with one order monthly can keep almost any reasonable deadline. A shop celebrated abroad can drown in its own waiting list.
+
+The catalogue theme behind this study is an artisan selling embroidery abroad through a virtual shop of her own. Earlier treatments of that theme can examine fees, shipping charges or returns. This article takes a different angle and audits time itself. Its contribution is to separate making time from waiting time inside one transparent calculation. The new approach treats the queue as part of the product being sold. Buyers are not only purchasing cloth, thread and design. They are purchasing a position in a scarce sequence of skilled hours.
+
+Three distinctions organise the argument. First, dispatch is not delivery, because carrier transit begins only after handover. Second, service time is not flow time, because an order waits before its own stitching begins. Third, average flow time is not a safe promise, because variability pushes many orders beyond the mean. Each distinction sounds elementary. Together they overturn the casual arithmetic behind many handmade listings.
+
+The composite artisan in this study is invented, and every input is declared. She sells one standard embroidered piece, made only after payment. The piece requires twelve hours of stitching. Washing, ironing, checking, photographing, packing and travelling to post require three further hours. She can protect six productive hours on each working day. She works five such days weekly and takes no orders on the remaining days. Those assumptions are deliberately plain so that any reader can recompute them.
+
+Plain assumptions expose an uncomfortable result. One piece occupies two and a half working days of her capacity. Two orders weekly therefore consume her entire working week. Three orders weekly demand seven and a half days of labour from a five day week. No motivational slogan can close that gap. Either the promise lengthens, the order book closes, help arrives, stock is prepared in advance, or quality and health absorb the difference.
+
+The article proceeds from theory to audit. The next section reviews handmade value, platform labour, delivery promises and queueing. The approach section states the composite model, its criteria and its limits. The development section computes utilisation, waiting, backlog growth and calendar conversion. It then tests remedies such as slot caps, scheduled arrivals, finishing help and ready stock. The conclusion restates the audit rule in a form a small shop could apply before accepting the next foreign order.
+
+A foreign order also arrives with foreign expectations about weekends, holidays and postal rhythm. The buyer may count five days from a Friday payment and expect handover by Wednesday. The artisan may count five working days and reach the following Friday. Neither person is necessarily dishonest. They are using different calendars while believing they share one. A dispatch audit must therefore name the calendar, the start event and the handover event. Payment confirmation, stitching start, packing completion and carrier acceptance are four different moments. Collapsing them into one vague processing time invites dispute.
+
+Gift purchases sharpen the stakes. Handmade objects are often bought for weddings, births, religious celebrations and anniversaries with fixed dates \cite{ref5}. A cloth that arrives after the ceremony may still be beautiful. Its social purpose, however, has already failed. The buyer remembers the missed occasion more than the quality of the border. Sellers who ask about occasion dates can refuse orders that cannot arrive in time. Refusal before payment is kinder than apology after dispatch.
+
+The problem also has a gendered and household dimension that listings rarely acknowledge. Embroidery skill is frequently learned through family teaching and practised beside care responsibilities. Productive hours are therefore not interchangeable with clock hours. Six protected hours may require negotiation with children, elders, cooking and other paid work. A model that assumes twelve stitching hours daily would erase that reality. The six hour assumption is a deliberate act of respect toward the maker's whole life.
+
+\section{Theoretical Background}
+Handmade goods occupy a peculiar place in electronic commerce. Digital storefronts scale almost without friction, while hand production does not. Church and Oakley found that microenterprises selling handmade and customised products could command higher prices through hyper-differentiation \cite{ref1}. Differentiation is thus an economic asset rather than a decorative extra. Yet differentiation usually means variation between orders. Variation lengthens setup, checking and communication, and it prevents the effortless repetition of identical units.
+
+The handmade effect literature explains part of the buyer's willingness to wait. Fuchs, Schreier and van Osselaer showed that handmade products can appear to contain love, especially when bought as gifts \cite{ref5}. That symbolism depends on a human maker being imaginable behind the object. A buyer who imagines the maker may accept a slower rhythm. The same buyer may feel betrayed when the shop behaves like an anonymous warehouse and then misses its date. Expectation management is therefore part of authenticity management.
+
+Traditional production adds a second layer of meaning. Wilcox, Laporte and Ward found that traditional methods can raise perceived quality through beliefs about cultural preservation \cite{ref6}. Embroidery motifs often carry regional memory, family teaching and ritual use. Selling such work abroad can keep those meanings alive. It can also flatten them into a listing thumbnail judged beside factory goods. The dispatch promise is one place where flattening becomes concrete. A deadline designed for stocked goods asks heritage labour to impersonate inventory.
+
+Platform studies warn that visibility can hide work. Razaq, Kolko and Hsieh describe invisible labour burdens for small sellers on a handmade platform \cite{ref2}. Their account includes tasks that buyers seldom see and platforms may not reward. In an independent virtual shop, some platform pressures change shape rather than disappear. Search ranking may matter less, but payment disputes, messaging expectations and review screenshots still discipline the seller. Owning the storefront does not mean owning the calendar of the internet.
+
+Creative-economy policy often celebrates digital access to distant markets. UNCTAD's Creative Economy Outlook 2024 treats digitalisation as a major force reshaping creative trade \cite{ref7}. That celebration is justified at the level of market access. It becomes incomplete when access is confused with capacity. A borderless order button can generate demand faster than a village workshop can generate finished pieces. Policy that counts export sales without counting waiting lists misses the bottleneck inside success.
+
+Delivery-promise research supplies the commercial warning. Cui and co-authors varied disclosed delivery speed while holding physical speed unchanged \cite{ref3}. Faster promises increased purchases, but they also increased returns and reduced retention. The lesson is not that slow promises are always better. The lesson is that a promise is an intervention with two-sided effects. It recruits demand today by borrowing satisfaction from tomorrow. Handmade sellers borrow from a very small reserve.
+
+Ratings translate that borrowing into a durable public score. Akturk, Mallipeddi and Jia found longer processing and delivery times associated with lower online ratings \cite{ref8}. Late delivery relative to the promised date also damaged evaluations in their logistics study. Huang, Lin and Hsieh show that marketplace reputation signals can be manipulated, which makes genuine reliability harder to read \cite{ref9}. Deshpande and Pendem connect logistics performance and ratings to purchasing behaviour and seller sales \cite{ref10}. A solo artisan cannot treat a rating as vanity. It is tomorrow's demand, priced in stars.
+
+Brazilian marketplace evidence points in the same direction. Oliveira, Lunardi and Dolci found seller attributes, including delivery and information quality, shaping trust and repurchase intention \cite{ref4}. Information quality matters because buyers cannot inspect the workshop. A precise queue position and dispatch window are information, not excuses. They allow the buyer to plan a gift, a ceremony or a resale date. Vague reassurance gives the buyer nothing to plan with.
+
+Queueing theory explains why good intentions fail near full capacity. Kingman's heavy-traffic analysis of a single server queue grounds the variability, utilisation and time relationship used here \cite{ref11}. Waiting grows with the ratio of utilisation to spare capacity. As utilisation approaches one hundred percent, that ratio rises without bound. Romero-Silva and co-authors likewise study how arrival and service-time distributions shape waiting-time probability \cite{ref12}. The practical translation is severe. A fully booked artisan is not efficiently booked. She is one illness, one thread shortage or one family emergency away from systemic lateness.
+
+Three theoretical claims follow for the audit. First, handmade value can justify waiting, but only when waiting is disclosed as part of the craft. Second, a dispatch promise influences demand, ratings and retention, so it cannot be set by hope. Third, utilisation near capacity converts small variability into long queues. The model below joins those claims in arithmetic that a seller, adviser or platform designer can inspect line by line.
+
+Expectation-confirmation logic connects these literatures. Buyers form an expectation from the listing, the price, the photographs and the promised date. Satisfaction depends on the gap between that expectation and the experienced wait. A ten day promise kept in nine days can feel like competence. A five day promise kept in nine days feels like failure, although the parcel moved at identical speed. Cui and co-authors' experiment isolates exactly that promise effect \cite{ref3}. The date is part of the product experience, not packaging around it.
+
+Scarcity signalling cuts both ways for craft sellers. A waiting list can signal desirability and justify premium pricing. It can also signal disorder when dates move without explanation. The difference lies in whether scarcity is governed by visible rules. Slot numbers, monthly caps and named dispatch weeks convert scarcity into order. Endless acceptance followed by private panic converts scarcity into suspicion. Buyers abroad cannot visit the workshop to distinguish the two states. The listing and messages must do that distinguishing work.
+
+Digital trade policy adds a final theoretical tension. UNCTAD emphasises digitalisation as an opportunity for creative producers to reach wider markets \cite{ref7}. Market widening without capacity planning simply widens the queue. Training programmes for artisans often teach photography, pricing and social media. Fewer teach utilisation, queue position or promise design. Those operational skills belong inside creative-economy support, beside branding and export paperwork. A maker who can compute her queue can negotiate with platforms, buyers and helpers from evidence.
+
+\section{Approach}
+This is a theoretical audit, not a field study of a real shop. No artisan was interviewed, no order book was inspected and no platform data were scraped. The composite case is invented to make a mechanism visible and computable. Declaring that status matters. Invented numbers can test logic, but they cannot describe how common each scenario is among actual embroiderers. The article therefore claims validity for the arithmetic relationship, not prevalence in any country or marketplace.
+
+The selection criteria for the composite inputs were simplicity, plausibility and auditability. A standard piece was chosen instead of a unique commission. Standardisation removes design negotiation from the calculation and gives the promise its best chance. If the deadline fails even for a standard piece, bespoke work needs still greater caution. The piece is made to order, so no finished stock waits on a shelf. Personalisation is excluded for the same reason. Every added choice would widen service-time variability.
+
+Service time has two declared components. Stitching takes twelve hours for the standard motif, border and backing. Finishing takes three hours, covering washing, pressing, inspection, photography, packing and the post-office trip. Productive capacity is six hours per working day. The remaining hours of a real day belong to messages, accounts, meals, care work, rest and the ordinary interruptions of a household. Counting only productive hours prevents the model from quietly assuming a tireless seller.
+
+The working week contains five productive days. Weekly capacity is therefore thirty productive hours, or five artisan-days. Each order consumes fifteen productive hours. Absolute capacity is two orders weekly if nothing else goes wrong and no other product is made. That ceiling is the first audit checkpoint. Any sustained demand above two orders weekly cannot be met by this artisan alone. It must be refused, delayed by agreement, delegated, stocked in advance or produced by additional hands.
+
+Demand scenarios were selected to span calm, busy, saturated and impossible regimes. Arrival rates are one, one point six, one point eight, two and three orders per week. Utilisation divides demanded artisan-days by the five available days. The corresponding utilisations are fifty, eighty, ninety, one hundred and one hundred fifty percent. The final scenario is not a queue in equilibrium. It is a backlog that grows until demand, capacity or the promise changes.
+
+Waiting time is estimated with Kingman's approximation for a single-server queue \cite{ref11}. The formula multiplies a variability factor, a utilisation factor and mean service time. Arrival variability is set at a coefficient of variation of one, representing irregular foreign orders. Service variability is set at zero point five, representing a standard piece with moderate interruptions. The variability factor is therefore zero point six two five. These are declared assumptions, not measurements from a real order book.
+
+Flow time adds mean queue waiting to mean service time. Flow time is the relevant quantity for a dispatch promise, because the buyer waits through both phases. The advertised promise under audit is five business days from payment to handover. A scenario passes the mean test only when mean flow time fits inside five days. Passing the mean test is necessary, not sufficient. Roughly half of orders can exceed a mean in a skewed waiting distribution, so a responsible promise needs slack above the mean.
+
+Sensitivity checks vary the assumptions that a shop could actually influence. Scheduled order slots reduce arrival variability. A finishing helper removes part of the artisan's service burden. Ready stock converts some made-to-order waiting into shelf availability. An order cap holds utilisation at eighty percent. A longer promise aligns the advertised date with computed flow time. Each remedy is judged by the same criteria: flow time, honesty to buyers, effect on craft quality and burden on the artisan.
+
+Exclusion criteria are equally explicit. Carrier transit after dispatch is excluded, because the audit concerns the seller's handover deadline. Customs delay is excluded for the same reason. Currency conversion, platform fees, taxes and return postage are excluded, because earlier angles on this theme address money more directly. Those exclusions make the test conservative. Adding international transit would lengthen the buyer's total wait, but it would not rescue a dispatch date already missed at the workshop door.
+
+The analysis compares each scenario against three thresholds. The capacity threshold asks whether demand fits inside the working week. The promise threshold asks whether mean flow time fits inside five business days. The sustainability threshold asks whether spare capacity remains for variability, rest and repair. A scenario must pass all three to be called sound. Passing only the first threshold is the common error. It proves that work can eventually be done, not that it can be dispatched when promised.
+
+Three worked checks guard against arithmetic slips. First, fifteen hours divided by six hours daily equals two and a half days. Second, five working days divided by two and a half equals two orders weekly at absolute capacity. Third, one point six orders multiplied by two and a half equals four artisan-days, which is eighty percent of five. Each later result can be traced back to those three divisions. Readers who distrust queueing approximations can still verify the capacity ceiling and the deterministic queue snapshot.
+
+The audit also distinguishes mean performance from promise performance. A mean flow time of eight point seven five days does not mean every order dispatches on day nine. Some orders arrive when the bench is empty and leave quickly. Others arrive behind a burst and wait far longer. A promise is a commitment offered to each buyer, not an average across buyers. Setting the promise at the mean therefore plans for frequent breach. Slack is not padding for laziness. Slack is the statistical price of keeping a date under variability.
+
+Robustness was considered by asking which assumption could overturn the conclusion. Faster stitching would help, but it changes the product or the maker's health. Longer working days would help arithmetically while harming sustainability. Lower arrival variability helps substantially, which is why scheduled slots appear as a remedy. Additional hands help when they remove work from the bottleneck. None of these changes rescues a five day promise at sustained high demand without altering the system. The conclusion is therefore structural rather than dependent on one fragile input.
+
+\section{Development and Discussion}
+The first result is a capacity ceiling that no listing copy can repeal. Fifteen productive hours per order and thirty productive hours weekly give a maximum of two orders per week. That maximum assumes every productive hour goes to this single product. It leaves no time for samples, repairs, wholesale enquiries or learning a new motif. It also leaves no recovery time after a difficult week. A shop advertising unlimited made-to-order availability is therefore advertising a queue, whether it names one or not.
+
+At one order weekly, utilisation is fifty percent. Kingman's approximation gives mean queue waiting of about one point five six working days. Mean flow time is about four point zero six working days. A five business day dispatch promise passes the mean test in this calm regime. Even here, slack is under one working day. A broken needle is trivial, but a sick child, a power cut or a missing thread colour can consume the margin. Calm demand makes the promise plausible, not invulnerable.
+
+At one point six orders weekly, utilisation reaches eighty percent. Mean queue waiting rises to six point two five working days. Mean flow time reaches eight point seven five working days. The five day promise now fails by three point seven five working days on average. This is the central finding. Eighty percent sounds prudent in ordinary language, yet the queue already needs almost nine working days. The artisan is not lazy, disorganised or insufficiently entrepreneurial. She is operating a single-server queue with irregular arrivals.
+
+At one point eight orders weekly, utilisation is ninety percent. Mean waiting becomes fourteen point zero six working days, and mean flow time becomes sixteen point five six. The promise fails by more than eleven working days. Small demand growth from one point six to one point eight orders weekly adds almost eight days of mean flow time. That nonlinearity is exactly what Kingman's utilisation ratio predicts \cite{ref11}. Near capacity, each additional order taxes every later order, not only itself.
+
+At two orders weekly, utilisation is one hundred percent and the approximation breaks down. In an ideal deterministic world, work exactly fills the week. In any variable world, unfinished work carries forward and spare capacity never appears to clear it. Romero-Silva and co-authors show why distribution shape matters for waiting probability \cite{ref12}. A fully booked calendar is therefore a fragile calendar. It converts ordinary variation into permanent lateness.
+
+At three orders weekly, demand requires seven and a half artisan-days from a five day week. The backlog grows by two and a half artisan-days weekly, equivalent to one whole order. After four weeks, four extra orders wait beyond the starting queue. Those four orders represent ten working days of additional service before a new buyer reaches the needle. A five day promise in this regime is not optimistic. It is false at the moment of sale unless stock, help or refusal intervenes.
+
+A deterministic snapshot makes the same point without probability. With nobody ahead, dispatch takes two and a half working days. With one order ahead, dispatch takes five working days and exactly meets the promise. With two orders ahead, dispatch takes seven and a half days. With three ahead, it takes ten days. The listing may display the same five day promise in all four situations. Only the first two situations deserve it. Queue position is thus material information that the buyer should receive before payment.
+
+Calendar conversion widens the gap between seller language and buyer experience. Eight point seven five business days span about twelve point two five calendar days when weekends intervene. A ten business day promise spans about fourteen calendar days before carrier transit begins. Buyers planning birthdays or weddings think in calendar dates, not artisan working days. Sellers should therefore publish both the business-day window and an estimated calendar dispatch date. Ambiguity benefits nobody once a gift date passes.
+
+The commercial temptation to keep the shorter promise is real. Cui and co-authors show that faster delivery promises can increase sales \cite{ref3}. A five day badge may outperform a ten day badge in a search result or social-media shopfront. Yet Akturk and co-authors link longer processing and late delivery to lower ratings \cite{ref8}. The short promise recruits buyers whose disappointment then lowers future demand. Deshpande and Pendem similarly connect logistics experience to subsequent purchasing \cite{ref10}. Borrowing demand from reputation is expensive credit for a small shop.
+
+Trust evidence suggests a better use of honesty. Oliveira, Lunardi and Dolci identify information quality as a strong antecedent of trust in marketplace sellers \cite{ref4}. A clear statement such as third in queue, stitching begins next week, dispatch expected on a named date gives buyers usable information. It also performs the handmade story truthfully. The buyer sees a person with finite hands rather than a warehouse with infinite shelves. That visibility supports the love and preservation meanings documented in handmade research \cite{ref5}\cite{ref6}.
+
+Remedy one is an order cap tied to utilisation. Holding demand at one point six orders weekly keeps utilisation at eighty percent. Mean flow time remains eight point seven five working days, so the promise must lengthen to ten business days. The cap alone does not rescue five days. It prevents collapse and makes a ten day promise defensible. Over a four week month, the cap admits about six point four orders. At an invented price of one hundred fifty currency units, gross product revenue is nine hundred sixty units. Three orders weekly would nominally book twelve orders and eighteen hundred units, but four orders would remain as backlog debt.
+
+Remedy two is scheduled arrival through order slots. If buyers reserve weekly slots, arrival variability can fall. With arrival and service coefficients both at zero point five, the variability factor becomes zero point two five. At eighty percent utilisation, mean waiting falls to two point five working days. Mean flow time becomes exactly five working days. That still leaves no slack, so a seven business day promise is the honest version. Scheduling does not create hours. It stops demand from arriving in destabilising bursts.
+
+Remedy three is help with finishing. Suppose a trusted helper performs washing, pressing, packing and posting in parallel. The artisan's own service burden falls from two and a half days to two days per order. At one point six orders weekly, her utilisation becomes sixty-four percent. Mean queue waiting is about two point two two working days. Adding the full two and a half day journey through stitching and finishing gives flow time near four point seven two days. A seven day promise then carries comfortable slack, while five days remains tight.
+
+Remedy four is a small ready-stock buffer for standard motifs. Pieces made during quiet weeks can dispatch within the finishing and packing window. Personalised colours or names remain made to order with a longer promise. This hybrid protects the fast badge for goods that truly exist. It also risks tying scarce cash in unsold stock and dulling the made-for-you story. The buffer should therefore be small, standard and replenished only when utilisation is low. Stock built by overtime merely moves exhaustion earlier.
+
+Remedy five is a pause button with dignity. When three orders already wait, the shop closes made-to-order sales and opens a waiting list without payment. Buyers receive an estimated slot date before money changes hands. This prevents the moral injury of holding payment for work that cannot start. It also protects quality, because the artisan is not stitching at midnight to defend an impossible badge. Razaq and co-authors' invisible-labour account warns that platform success can intensify hidden burdens \cite{ref2}. A visible pause makes one burden negotiable instead of silent.
+
+Price belongs in the discussion, but carefully. To match the nominal eighteen hundred units from twelve monthly orders while completing six point four, price would need to rise from one hundred fifty to about two hundred eighty-one units. That calculation exposes the illusion in the higher figure. The twelve order month was never deliverable by one artisan. Higher prices may still be justified by skill, scarcity and export costs. They should not be asked to perform magic. A price rise that reduces demand to capacity can help, but a price rise that merely monetises backlog deepens the ethical problem.
+
+The audit rule emerging from these results has four steps. First, compute service time from productive hours, not from hope. Second, count orders already waiting and convert them into artisan-days. Third, set the promise above mean flow time, with explicit slack for variability. Fourth, stop selling made-to-order slots when the queue would break the published window. A shop that follows those steps can still sell abroad. It simply sells a dated place in a human sequence, which is the truthful form of handmade scarcity.
+
+Communication timing deserves separate emphasis because it changes how lateness is experienced. A message sent before the deadline, naming queue position and a revised date, preserves buyer agency. The buyer can accept, cancel or choose a ready alternative. A message sent after the deadline merely reports a failure already suffered. Akturk and co-authors' findings on processing time and ratings suggest that buyers punish the experienced process, not only the final object \cite{ref8}. Early information is thus a low-cost remedy available even before capacity changes.
+
+Marketplace design could make honest promises easier to keep. Listing forms could ask for service hours, weekly capacity and current queue length. The platform could then warn when a chosen dispatch window contradicts those inputs. Such a warning would protect buyers without forbidding slow craft. It would also protect sellers from copying competitor deadlines that their own benches cannot meet. Huang and co-authors show reputation signals are already imperfect \cite{ref9}. Preventing impossible promises is better than repairing distorted ratings afterwards.
+
+Advisers and cooperatives can apply the same audit collectively. A cooperative with several embroiderers pools capacity and reduces waiting variability. Pooling works only when motifs, quality standards and payment sharing are governed fairly. Otherwise the fastest maker subsidises the slowest promise. The single-server model is therefore a diagnostic starting point, not a claim that solo production is ideal. It shows exactly which burden cooperation, hiring or stock must relieve.
+
+\section{Conclusion}
+The objective was to audit a five business day dispatch promise for made-to-order embroidery sold abroad. The method used a declared composite artisan, transparent service time and Kingman's queueing approximation. The results show that the promise fits only in the calm scenario of one order weekly. At eighty percent utilisation, mean flow time reaches eight point seven five working days. At ninety percent, it reaches sixteen point five six working days. At three orders weekly, demand exceeds capacity and the backlog grows by one order every week.
+
+The conclusion is that handmade lead time must include the queue. Stitching time alone describes the piece. Waiting time describes the buyer's actual experience and the artisan's actual obligation. A dispatch deadline that ignores earlier orders is not a customer-service detail. It is a misstatement of capacity, however unintentional.
+
+This contribution offers a new approach for small craft exporters, advisers and marketplace designers. Audit utilisation before advertising speed. Publish queue position and calendar dispatch estimates before payment. Cap order slots, schedule arrivals, add finishing help or prepare limited ready stock when demand succeeds. Lengthen the promise when arithmetic requires it, and pause sales when even the longer promise cannot be kept.
+
+Honest slowness need not weaken handmade value. Research on handmade and traditional production suggests that buyers can value care, love and cultural preservation \cite{ref5}\cite{ref6}. A truthful waiting list makes those values visible. It tells the buyer that a person, not a warehouse, will make the piece. The artisan who protects that truth protects ratings, health and craft quality together. Five days to stitch may be a beautiful promise. Ten days to dispatch, kept exactly, is the more beautiful one.
+
+For the individual seller, the practical sequence begins before the next listing is published. Time one standard piece honestly, including finishing and posting. Count protected productive hours in a normal week, not a heroic week. Divide capacity by service time to find the weekly order ceiling. Count the present queue in artisan-days. Only then choose a dispatch window, and choose it above mean flow time rather than at the fastest observed completion.
+
+For buyers, the corresponding lesson is to read waiting as evidence. A named queue position, a monthly slot cap and a calendar dispatch estimate signal a governed workshop. An instant promise for a complex handmade piece should prompt questions rather than delight. Who will make it, what else waits ahead of it, and which date means handover rather than arrival? Those questions protect the buyer's occasion and the maker's livelihood at once.
+
+For platforms and policy programmes, the lesson is to design for finite hands. Creative trade support should teach queue arithmetic beside photography and pricing \cite{ref7}. Marketplace forms should separate making time, waiting time, dispatch and carrier transit. Rating systems should distinguish a long promise kept from a short promise broken. Each change rewards the behaviour that sustains craft instead of the behaviour that exhausts it.
+
+The embroidered cloth in this composite case can still travel abroad. It can carry motif, memory and income across borders. What it cannot do is arrive from a queue that nobody counted. Counting the queue is therefore an act of care toward buyer, maker and object alike. The needle moves slowly because skill lives in a person. A promise that respects that person is the beginning of fair digital trade.
+
+That respect, finally, is what the buyer truly receives with every stitch.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite scenarios: service time 2.5 working days, variability factor 0.625, advertised dispatch promise 5 business days. Source: Invented composite inputs stated in the text; Kingman approximation computed by the author.}\begin{tabularx}{\linewidth}{>{\hsize=0.993\hsize\raggedright\arraybackslash}X>{\hsize=0.993\hsize\raggedright\arraybackslash}X>{\hsize=1.011\hsize\raggedright\arraybackslash}X>{\hsize=0.993\hsize\raggedright\arraybackslash}X>{\hsize=1.011\hsize\raggedright\arraybackslash}X}\toprule Orders per week & Utilisation & Mean queue wait days & Mean flow days & Five-day promise \\ 1.0 & 50 percent & 1.56 & 4.06 & Passes mean test \\ 1.6 & 80 percent & 6.25 & 8.75 & Fails by 3.75 days \\ 1.8 & 90 percent & 14.06 & 16.56 & Fails by 11.56 days \\ 2.0 & 100 percent & Unstable & Unstable & No spare capacity \\ 3.0 & 150 percent & Backlog grows & Backlog grows & False without remedy \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Remedies tested on the same invented composite shop at 1.6 orders per week unless otherwise stated. Source: Invented composite inputs stated in the text; calculations by the author.}\begin{tabularx}{\linewidth}{>{\hsize=1.242\hsize\raggedright\arraybackslash}X>{\hsize=0.946\hsize\raggedright\arraybackslash}X>{\hsize=0.898\hsize\raggedright\arraybackslash}X>{\hsize=0.914\hsize\raggedright\arraybackslash}X}\toprule Remedy & Mean flow days & Honest promise & Main cost \\ Order cap plus longer promise & 8.75 & 10 business days & Fewer monthly orders \\ Scheduled order slots & 5.00 & 7 business days & Buyer must reserve \\ Finishing helper in parallel & 4.72 & 7 business days & Wages and training \\ Ready stock for standard motifs & 0.50 dispatch work & 3 business days & Cash tied in stock \\ Pause sales at three waiting & 10.00 for third order & Waiting list only & Delayed revenue \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Service time tau = (12 stitching hours + 3 finishing hours) / 6 productive hours per day = 2.5 working days\end{equation}
+\begin{equation}Weekly capacity = 5 working days / 2.5 days per order = 2 orders per week\end{equation}
+\begin{equation}Utilisation rho = orders per week x 2.5 / 5; at 1.6 orders, rho = 4.0 / 5 = 0.80\end{equation}
+\begin{equation}Variability factor = (1.0^2 + 0.5^2) / 2 = 1.25 / 2 = 0.625\end{equation}
+\begin{equation}Mean queue wait at rho 0.80 = 0.625 x (0.80 / 0.20) x 2.5 = 6.25 working days\end{equation}
+\begin{equation}Mean flow time at rho 0.80 = 6.25 + 2.5 = 8.75 working days\end{equation}
+\begin{equation}Backlog growth at 3 orders weekly = 3 x 2.5 - 5 = 2.5 artisan-days per week = 1 order per week\end{equation}
+\begin{equation}Calendar span of 8.75 business days = 8.75 x 7 / 5 = 12.25 calendar days before carrier transit\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved; the artisan, shop, orders, prices and scenarios are invented composite teaching constructions declared as such in the text, and no real seller, buyer or marketplace account was examined.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every invented composite input, table value and equation is fully stated in the text.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Church, E. M.; Oakley, R. L. (2018). Etsy and the long-tail: how microenterprises use hyper-differentiation in online handicraft marketplaces. \textit{Electronic Commerce Research}. \url{https://doi.org/10.1007/s10660-018-9300-4}
+\bibitem{ref2} Razaq, L.; Kolko, B.; Hsieh, G. (2022). Making crafting visible while rendering labor invisible on the Etsy platform. \textit{Designing Interactive Systems Conference}. \url{https://doi.org/10.1145/3532106.3533573}
+\bibitem{ref3} Cui, R.; Lu, Z.; Sun, T.; Golden, J. M. (2024). Sooner or later? Promising delivery speed in online retail. \textit{Manufacturing and Service Operations Management}. \url{https://doi.org/10.1287/msom.2021.0174}
+\bibitem{ref4} Oliveira, J. V.; Lunardi, G. L.; Dolci, D. B. (2025). Relationship between seller attributes, trust and repurchase intention in e-marketplaces. \textit{Revista de Administracao Mackenzie}. \url{https://doi.org/10.1590/1678-6971/eRAMR250139}
+\bibitem{ref5} Fuchs, C.; Schreier, M.; van Osselaer, S. M. J. (2015). The handmade effect: what is love got to do with it?. \textit{Journal of Marketing}. \url{https://doi.org/10.1509/jm.14.0018}
+\bibitem{ref6} Wilcox, K.; Laporte, S.; Ward, G. (2024). How traditional production shapes perceptions of product quality. \textit{Journal of Consumer Research}. \url{https://doi.org/10.1093/jcr/ucad073}
+\bibitem{ref7} United Nations Conference on Trade and Development (2024). Creative Economy Outlook 2024. \textit{UNCTAD}. \url{https://unctad.org/system/files/official-document/ditctsce2024d2_en.pdf}
+\bibitem{ref8} Akturk, M. S.; Mallipeddi, R. R.; Jia, X. (2022). Estimating impacts of logistics processes on online customer ratings: consequences of providing technology-enabled order tracking data to customers. \textit{Journal of Operations Management}. \url{https://doi.org/10.1002/joom.1204}
+\bibitem{ref9} Huang, E. Y.; Lin, S.-C.; Hsieh, I.-T. (2023). Online marketplace sellers influence on rating scores and comment orientation. \textit{Electronic Commerce Research}. \url{https://doi.org/10.1007/s10660-021-09511-x}
+\bibitem{ref10} Deshpande, V.; Pendem, P. K. (2023). Logistics performance, ratings, and its impact on customer purchasing behavior and sales in e-commerce platforms. \textit{Manufacturing and Service Operations Management}. \url{https://doi.org/10.1287/msom.2021.1045}
+\bibitem{ref11} Kingman, J. F. C. (1961). The single server queue in heavy traffic. \textit{Mathematical Proceedings of the Cambridge Philosophical Society}. \url{https://doi.org/10.1017/S0305004100036094}
+\bibitem{ref12} Romero-Silva, R.; Shaaban, S.; Marsillac, E.; Hurtado-Hernandez, M. (2020). Studying the effects of the skewness of inter-arrival and service times on the probability distribution of waiting times. \textit{Pesquisa Operacional}. \url{https://doi.org/10.1590/0101-7438.2020.040.00223190}
+\end{thebibliography}
+\end{document}
