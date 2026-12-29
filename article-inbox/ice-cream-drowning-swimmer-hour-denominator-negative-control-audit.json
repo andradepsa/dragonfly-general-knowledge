@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the familiar claim that rising ice cream sales explain rising drowning during summer heat. The method uses an invented composite ledger of 120 beach days, three heat strata, swimmer-hour denominators, within-stratum sales contrasts, and a negative-control outcome. Results show a crude hot-versus-cool drowning ratio of 4.80 per resident-day, although the ratio falls to 1.20 per swimmer-hour. Within each heat stratum, high-sales and low-sales days have identical invented incident rates, giving a pooled ratio of 1.00. The negative-control outcome also rises by a factor of 1.20 from cool to hot days, warning that seasonal activity remains in the residual contrast. A logarithmic decomposition assigns 88.4 percent of the crude log ratio to greater water exposure and 11.6 percent to the higher rate during exposure. The conclusion is that the sales series mainly marks hot, crowded swimming conditions rather than supplying a credible cause of drowning. This novel denominator and negative-control audit contributes a checkable reporting routine for correlation headlines, prevention planning, and science communication about summer risk.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the town, 120 days, sales, swimmer-hours, incidents, puncture counts and scenarios are invented composite teaching constructions declared as such in the text, and no real beach, vendor, lifeguard service or patient was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Resident-day rate = incidents / (50,000 residents x 40 days) x 100,000; hot stratum: 96 / 2,000,000 x 100,000 = 4.80",
+    "Swimmer-hour rate = incidents / swimmer-hours x 100,000; hot stratum: 96 / 800,000 x 100,000 = 12.00",
+    "Crude decomposition: 4.80 = (800,000 / 200,000) x 1.20 = 4.00 x 1.20",
+    "Log decomposition: ln(4.80) = 1.569 = ln(4.00) + ln(1.20) = 1.386 + 0.182",
+    "Exposure share of log ratio = 1.386 / 1.569 = 0.884, or 88.4 percent",
+    "Pooled within-stratum sales ratio = (80 / 700,000) / (80 / 700,000) = 1.00",
+    "E-value for ratio 1.20 = 1.20 + sqrt(1.20 x 0.20) = 1.69",
+    "Break-even hot swimmer-hours = 96 / 10.00 x 100,000 = 960,000, which is 20 percent above 800,000"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "ice cream sales",
+    "drowning correlation",
+    "swimmer-hour denominator",
+    "negative control confounding",
+    "summer heat exposure",
+    "causal inference observational audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:50:17Z",
+  "references": [
+    {
+      "authors": "Calude, C. S.; Longo, G.",
+      "database": "springer",
+      "source": "Foundations of Science",
+      "source_site": "https://doi.org/10.1007/s10699-016-9489-4",
+      "title": "The Deluge of Spurious Correlations in Big Data",
+      "url": "https://doi.org/10.1007/s10699-016-9489-4",
+      "year": 2017
+    },
+    {
+      "authors": "Tyler, M. D.; Richards, D. B.; Reske-Nielsen, C.; Saghafi, O.; Morse, E. A.; Carey, R.; Jacquet, G. A.",
+      "database": "bio med central",
+      "source": "BMC Public Health",
+      "source_site": "https://doi.org/10.1186/s12889-017-4239-2",
+      "title": "The epidemiology of drowning in low- and middle-income countries: a systematic review",
+      "url": "https://doi.org/10.1186/s12889-017-4239-2",
+      "year": 2017
+    },
+    {
+      "authors": "Só Segundo, A. D. S.; Sampaio, M. C.",
+      "database": "scielo",
+      "source": "Epidemiologia e Serviços de Saúde",
+      "source_site": "https://doi.org/10.5123/S1679-49742015000100004",
+      "title": "Epidemiological profile of drowning on beaches in Salvador, Bahia, Brazil, 2012",
+      "url": "https://doi.org/10.5123/S1679-49742015000100004",
+      "year": 2015
+    },
+    {
+      "authors": "Denny, S. A.; Quan, L.; Gilchrist, J.; McCallin, T.; Shenoi, R.; Yusuf, S.; Hoffman, B.; Weiss, J.",
+      "database": "europe pmc",
+      "source": "Pediatrics",
+      "source_site": "https://doi.org/10.1542/peds.2019-0850",
+      "title": "Prevention of Drowning",
+      "url": "https://doi.org/10.1542/peds.2019-0850",
+      "year": 2019
+    },
+    {
+      "authors": "Greenland, S.; Robins, J. M.; Pearl, J.",
+      "database": "project euclid",
+      "source": "Statistical Science",
+      "source_site": "https://doi.org/10.1214/ss/1009211805",
+      "title": "Confounding and Collapsibility in Causal Inference",
+      "url": "https://doi.org/10.1214/ss/1009211805",
+      "year": 1999
+    },
+    {
+      "authors": "Lipsitch, M.; Tchetgen Tchetgen, E.; Cohen, T.",
+      "database": "europe pmc",
+      "source": "Epidemiology",
+      "source_site": "https://doi.org/10.1097/EDE.0b013e3181d61eeb",
+      "title": "Negative controls: a tool for detecting confounding and bias in observational studies",
+      "url": "https://doi.org/10.1097/EDE.0b013e3181d61eeb",
+      "year": 2010
+    },
+    {
+      "authors": "Shi, X.; Miao, W.; Tchetgen Tchetgen, E. J.",
+      "database": "springer",
+      "source": "Current Epidemiology Reports",
+      "source_site": "https://doi.org/10.1007/s40471-020-00243-4",
+      "title": "A Selective Review of Negative Control Methods in Epidemiology",
+      "url": "https://doi.org/10.1007/s40471-020-00243-4",
+      "year": 2020
+    },
+    {
+      "authors": "Miao, W.; Shi, X.; Li, Y.; Tchetgen Tchetgen, E.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/1808.04945",
+      "title": "A confounding bridge approach for double negative control inference on causal effects",
+      "url": "https://arxiv.org/abs/1808.04945",
+      "year": 2018
+    },
+    {
+      "authors": "VanderWeele, T. J.; Ding, P.",
+      "database": "europe pmc",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/M16-2607",
+      "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+      "url": "https://doi.org/10.7326/M16-2607",
+      "year": 2017
+    },
+    {
+      "authors": "Peden, A. E.; Franklin, R. C.; Leggat, P. A.",
+      "database": "bmj",
+      "source": "Injury Prevention",
+      "source_site": "https://doi.org/10.1136/injuryprev-2015-041750",
+      "title": "Fatal river drowning: the identification of research gaps through a systematic literature review",
+      "url": "https://doi.org/10.1136/injuryprev-2015-041750",
+      "year": 2016
+    },
+    {
+      "authors": "Miller, L.; Alele, F. O.; Emeto, T. I.; Franklin, R. C.",
+      "database": "europe pmc",
+      "source": "Medicina",
+      "source_site": "https://doi.org/10.3390/medicina55100637",
+      "title": "Epidemiology, Risk Factors and Measures for Preventing Drowning in Africa: A Systematic Review",
+      "url": "https://doi.org/10.3390/medicina55100637",
+      "year": 2019
+    },
+    {
+      "authors": "Peden, A. E.; Işın, A.",
+      "database": "bio med central",
+      "source": "BMC Public Health",
+      "source_site": "https://doi.org/10.1186/s12889-022-13778-6",
+      "title": "Drowning in the Eastern Mediterranean region: a systematic literature review of the epidemiology, risk factors and strategies for prevention",
+      "url": "https://doi.org/10.1186/s12889-022-13778-6",
+      "year": 2022
+    },
+    {
+      "authors": "Brenner, R. A.; Taneja, G. S.; Haynie, D. L.; Trumble, A. C.; Qian, C.; Klinger, R. M.; Klebanoff, M. A.",
+      "database": "europe pmc",
+      "source": "Archives of Pediatrics and Adolescent Medicine",
+      "source_site": "https://doi.org/10.1001/archpediatrics.2008.563",
+      "title": "Association between swimming lessons and drowning in childhood: a case-control study",
+      "url": "https://doi.org/10.1001/archpediatrics.2008.563",
+      "year": 2009
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A summer headline can make two rising lines look like a confession. Ice cream queues lengthen outside kiosks near the sand. Lifeguards record more rescues, more submersion incidents, and sometimes more deaths. A chart places cones sold beside drowning events, and the eye quickly supplies a culprit. The problem examined here is narrower and more useful than the familiar joke. Which denominator turns a seasonal coincidence into a defensible risk statement, and which extra comparison exposes the part still driven by shared summer conditions? That question matters because prevention money, beach staffing, and public trust all depend on reading the pattern correctly.\n\nLarge collections of series inevitably contain striking but empty alignments. Calude and Longo argue that very large databases must contain arbitrary correlations, so correlation hunting cannot replace a causal account of how an outcome is produced [1]. Their warning fits the beach chart even though the invented ledger below is small. A vendor total and a rescue total can move together because both answer to temperature, holidays, daylight, and crowd size. Treating co-movement as mechanism would mistake a calendar marker for an intervention target. Closing kiosks would then look like drowning prevention, while the crowded water that actually creates exposure remained unexamined.\n\nDrowning itself is neither rare nor evenly distributed across places and people. A systematic review of low- and middle-income countries found risk concentrated among younger males, rural settings, limited swimming ability, and inadequate supervision [2]. Those findings already point away from a single food product and toward who enters water, where entry happens, and whether help is nearby. Exposure is therefore not a technical decoration added after counting deaths. It is part of the event-generating process. Any audit that ignores time spent swimming compares busy beaches with quiet ones as if both offered the same opportunity for harm.\n\nBrazilian beach records illustrate the seasonal concentration without proving a food effect. In Salvador, most recorded drowning attendances in 2012 occurred from January to February and between late morning and afternoon [3]. Such timing is compatible with heat, school holidays, visitor flows, and longer swimming sessions. It also shows why a monthly sales correlation is weak evidence. Both series inherit the same annual rhythm before any individual swimmer buys anything. A careful reader should ask whether incidents rose per person present, per swimmer, or per hour actually spent in the water.\n\nPrevention guidance likewise emphasizes supervision, barriers, swimming competence, life jackets, and safer aquatic environments rather than retail restrictions [4]. That practical orientation suggests a measurement order. First count incidents and define their severity. Next measure exposure in the setting where incidents can occur. Then compare like with like across weather and crowd conditions. Only after those steps should an unusual exposure, such as ice cream consumption before swimming, be tested as a possible contributor. Reversing the order lets a vivid product displace the mundane variables that lifeguards can actually manage.\n\nThis article builds an invented composite coastal town to make every arithmetic step visible. The town, its 120 days, sales, swimmer-hours, incidents, and negative-control counts are teaching constructions, not observations from a real beach. Declaring that status is essential. The numbers are chosen so readers can recompute ratios, check totals, and see exactly where a dramatic crude association shrinks. No claim is made that the invented rates estimate any actual municipality. The contribution is a novel audit sequence combining resident-day rates, swimmer-hour rates, within-heat sales contrasts, negative controls, uncertainty, and break-even sensitivity.\n\nThree verdicts must be kept apart from the start. A descriptive verdict can say that hot days brought more incidents and more sales. An exposure verdict can say whether each swimmer-hour became more dangerous. A causal verdict would need evidence that changing sales, while holding swimming conditions fixed, changes drowning risk. The first verdict is easy, the second is informative, and the third is the one headlines often imply without earning. The sections below move through theory, an explicit audit approach, numerical development, and a conclusion tied to prevention rather than to the joke.\n\nThe example also exposes a subtle feature of ecological data. Daily totals do not say whether the people who bought cones were the people who entered deep water. A family may buy ice cream after leaving the beach, while a strong swimmer may never visit a kiosk. Group-level association can therefore reverse or vanish at individual level. That ecological gap is separate from confounding by heat, and both problems can operate together. A serious product hypothesis would need timing of consumption, swimming entry, exertion, and outcome for comparable individuals, collected without turning rescue records into intrusive surveillance.\n\nPublic communication adds another layer because a memorable joke can outlive its correction. Readers may remember that cones and drowning rise together while forgetting the denominator explanation. Editors therefore carry responsibility for the implication created by a headline, chart pairing, and photograph. A responsible version would foreground heat, crowding, supervision, and swimmer-hours. It might still mention sales as a seasonal marker, provided the marker status is explicit. Accuracy is not only a property of individual numbers. It also depends on the causal story a reasonable audience is led to infer.\n\nThe audit question can be stated as a sequence of increasingly demanding claims. Did incidents increase on hot days? Did danger per swimmer-hour increase? Did sales predict incidents among otherwise comparable days? Did an unrelated seasonal outcome move in parallel? How much measurement error or hidden confounding would change the answer? Each question uses the same invented ledger but extracts a different lesson. That progression is the article's pedagogical core. It shows why one correlation coefficient cannot answer every question that a headline silently asks."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Confounding begins when a third process influences both the proposed exposure and the outcome. Greenland, Robins, and Pearl present confounding through counterfactual contrasts, asking what would have happened to the same population under a different exposure [5]. Heat can increase ice cream purchases while also drawing more people into deeper or longer swims. Holiday calendars can do the same. Under that structure, sales predict incidents without causing them. Adjustment is not a ritual of adding variables to a model. It is an attempt to reconstruct a fair contrast between comparable days, swimmers, and aquatic conditions.\n\nNegative controls test whether an association survives where a genuine effect should be absent. Lipsitch, Tchetgen Tchetgen, and Cohen describe negative-control exposures and outcomes as tools for detecting confounding and bias in observational studies [6]. An inland bicycle-puncture count is useful here only as an invented seasonal marker. Ice cream sold at the beach should not puncture tyres across town. Yet hot holiday periods may increase cycling, travel, and repair visits. If that control outcome rises alongside residual drowning risk, shared seasonal activity remains a plausible explanation.\n\nA selective review of negative-control methods distinguishes designs that detect bias from stronger designs that can help correct it under explicit assumptions [7]. That distinction disciplines the present audit. The puncture series is not used to subtract a magic bias term from drowning. It is a warning light. A flat control would not prove that ice cream is dangerous, just as a rising control does not prove that heat explains everything. Each control interrogates a particular bias pathway. Several imperfect controls, chosen before seeing results, usually teach more than one dramatic control selected afterward.\n\nDouble negative controls pair an exposure control with an outcome control to address unmeasured confounding under a confounding-bridge structure [8]. The present teaching example does not claim those identification conditions. It borrows the underlying habit of asking two separate falsification questions. Does drowning rise with sales among days already matched on heat and swimmer-hours? Does an outcome outside the causal story also rise across the same seasonal gradient? Negative answers to the first and positive movement in the second weaken a product-centred story. They do not identify a precise causal effect of temperature, crowds, alcohol, currents, or supervision.\n\nSensitivity analysis asks how strong an unmeasured confounder would need to be to explain an observed ratio. VanderWeele and Ding introduced the E-value for that purpose in observational research [9]. For the residual exposure-adjusted ratio of 1.20 below, the E-value is 1.69. An unmeasured factor associated with both hot-day classification and drowning by risk ratios of at least 1.69, beyond measured variables, could explain the residual away. That calculation does not show that such a factor exists. It prevents overconfidence by translating vague appeals to hidden differences into a checkable magnitude.\n\nExposure measurement is a known weakness in drowning research. A systematic review of fatal river drowning called for better studies of exposure patterns and consistent definitions, because crude population rates cannot reveal how often people enter particular waters [10]. Beaches pose the same difficulty in a more countable form. Turnstiles may count arrivals, while risk depends on minutes immersed, depth chosen, surf, swimming skill, and distance from lifeguards. Swimmer-hours improve on resident-days, yet they still compress unlike minutes into one denominator. The audit therefore treats denominator refinement as progress, not as final truth.\n\nRegional reviews repeatedly connect drowning with weather, season, access to water, alcohol, age, and sex. Evidence from Africa identifies summer season and weather among potential risk factors, alongside access to bodies of water [11]. Those variables can raise both incident counts and refreshment sales. They may also change the composition of swimmers, bringing occasional visitors with weaker local knowledge. A denominator based only on hours misses that compositional shift. Stratifying by heat and comparing sales within strata addresses one layer, while leaving skill, currents, supervision, and alcohol for richer field data.\n\nA systematic review from the Eastern Mediterranean likewise reports wide variation in fatal drowning rates and recurring risks involving males, young age, submersion time, and resident status [12]. Variation of that kind warns against transporting one town ratio to another coastline. Swimming lessons provide a contrasting example of a plausible protective exposure, with a case-control study finding an association between lessons and lower drowning risk in childhood [13]. Prevention guidance still places lessons inside a broader system of supervision and environmental controls [4]. The theory is therefore plural: exposure volume, exposure quality, competence, and rescue capacity jointly shape outcomes.\n\nDenominators encode a theory of opportunity. Resident-days assume that living in town creates the relevant chance of drowning, which is false for people who never approach water. Beach arrivals improve the frame but still treat a five-minute paddle and a three-hour surf session as equal. Swimmer-hours weight duration, although they ignore depth and competence. Supervised swimmer-hours would come closer to managed exposure, while entries beyond standing depth would isolate a hazardous subset. Choosing among these denominators is a substantive decision about mechanism and prevention, not a cosmetic statistical preference.\n\nSeasonality can confound through several routes at once. Temperature changes desire to swim, water temperature, clothing, alcohol consumption, travel, and the age mix on the sand. School holidays alter supervision and visitor experience. Daylight extends the hours during which both vendors and lifeguards operate. These routes need not act in the same direction. A longer day may spread swimmers across more hours, reducing density even while total exposure rises. Simple adjustment for calendar month would bundle those mechanisms together and could hide the operational variable that managers can change.\n\nCausal diagrams help separate confounders from mediators and colliders before any calculation. Heat is a common cause of sales and swimming exposure, so comparing within heat strata is appropriate for the sales question. Crowding may mediate part of a heat effect on drowning, which matters if the target is the total effect of a hot day. Conditioning on rescue attendance could introduce collider bias if both severity and lifeguard proximity affect recording. The same variable can therefore require adjustment for one question and forbid it for another. Estimands must precede models."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a fictional town of 50,000 residents observed for 120 invented summer days. Days are divided into 40 cool, 40 warm, and 40 hot days. Average sales rise from 800 to 1,600 and then 2,400 cones per day. Swimmer-hours rise faster, from 200,000 to 400,000 and then 800,000 across each forty-day stratum. Invented drowning incidents, combining fatal and nonfatal events requiring assistance, number 20, 44, and 96. These round inputs are deliberately transparent. Their purpose is to expose denominator logic, not to imitate surveillance data or estimate a real seasonal effect.\n\nEach heat stratum is then split into twenty higher-sales days and twenty lower-sales days. Cool days average 1,000 versus 600 cones, warm days 2,000 versus 1,200, and hot days 2,800 versus 2,000. Swimmer-hours are held equal within each pair of halves. Incidents are also split evenly, producing identical rates for higher and lower sales inside every stratum. This constructed null contrast is the sharpest test in the ledger. If sales themselves drove incidents in the invented world, the higher-sales halves should show more incidents after heat and exposure time are fixed.\n\nTwo denominators answer different public questions. Resident-days measure burden on the town and its rescue services, using 50,000 residents multiplied by forty days in each stratum. Swimmer-hours measure danger during aquatic exposure. Both are legitimate, but they support different decisions. A mayor planning lifeguard rosters needs expected incident volume on hot days. A parent deciding whether swimming became individually riskier needs the exposure rate. A journalist implying that cones cause drowning needs a causal contrast that neither crude denominator supplies. Naming the decision before choosing the denominator prevents silent substitution.\n\nThe negative-control outcome is invented inland bicycle-puncture repairs, counted as 40 on cool days, 44 on warm days, and 48 on hot days. Beach ice cream has no plausible mechanical path to punctures away from the shore. Seasonal outdoor activity, visitor traffic, and holiday travel could nevertheless raise repair counts. The control is imperfect because heat may affect tyres, road debris, and cycling volume through routes unlike swimming. That imperfection is instructive [6]. A control must share the suspected bias structure while lacking the proposed causal path, and both requirements need argument rather than assertion.\n\nUncertainty is approximated with Poisson counts for incident totals. The standard error of a log risk ratio uses the reciprocal incident counts in the compared groups. This approximation ignores clustering by day, weather fronts, and repeated visitors, so intervals are teaching devices rather than surveillance inference. Sensitivity checks then ask how much hot-day swimmer-hours would need to be undercounted for the residual rate ratio to reach one. Break-even arithmetic is often clearer than a generic warning about measurement error [9]. It states the size of error required to overturn a qualitative reading.\n\nThe verdict criteria are fixed before interpretation. A product effect would require higher incident rates on higher-sales days within heat strata, persistence after swimmer-hour adjustment, and no comparable movement in the negative control. A pure exposure account would show the crude ratio collapsing once swimmer-hours enter. A mixed account would leave a residual hot-day rate requiring explanation by currents, swimmer composition, alcohol, fatigue, supervision, or measurement error. These criteria avoid declaring victory from one ratio. They also separate absence of support for the sales story from proof that every other seasonal factor is harmless.\n\nCurricular alignment comes from scientific dissemination and critical reading of correlation claims. The Brazilian national curriculum frames such work as evaluating information, evidence, and explanations in contemporary scientific communication [14]. In classroom use, learners can recompute each table cell from the stated inputs. They can also propose better denominators, such as supervised swimmer-hours or entries beyond waist depth. The invented status of the ledger must remain visible in any reuse. Replacing fictional counts with local lifeguard records would require privacy protection, consistent incident definitions, and permission from the responsible service.\n\nSeveral exclusions define the boundary of the exercise. No individual consumption before swimming is measured, so a physiological claim about eating and cramps is not tested. No alcohol, medication, medical event, rip current, or lifeguard staffing variable enters the ledger. Fatal and nonfatal incidents are combined, although prevention priorities may differ by severity. Sales are ecological daily totals, not purchases by the people who later needed rescue. Those limits are not footnotes to hide. They mark exactly why the audit can reject a headline logic without pretending to estimate the full causal system of beach safety.\n\nArithmetic checks are built into the ledger design. Cones total 192,000, swimmer-hours total 1,400,000, and incidents total 160. Higher-sales halves and lower-sales halves each contain 700,000 swimmer-hours and 80 incidents. Resident-days total 6,000,000 across the season, giving an overall burden of 2.67 incidents per 100,000 resident-days. The overall swimmer-hour rate is 11.43 per 100,000. Publishing these totals lets readers detect transcription errors. A table whose margins do not reconcile should not be trusted, however sophisticated its modelling language sounds.\n\nThe heat strata are treated as ordered categories rather than a continuous temperature scale. That choice avoids inventing a dose-response curve from three constructed points. It also mirrors operational forecasts that trigger staffing tiers for cool, warm, and hot days. A field study could model temperature, humidity, wind, surf height, and holiday status separately. It would also need lag terms, because a heatwave may change behaviour after several days. The teaching ledger keeps categories coarse so the denominator effect is not buried under flexible modelling choices.\n\nNegative-control selection follows three explicit criteria. The outcome must not be caused by beach ice cream sales. It should respond to seasonal outdoor activity or visitor volume. Its counting process should be stable enough that a gradient is interpretable. Inland puncture repairs satisfy the first criterion clearly and the second plausibly. The third is weaker because repair shops may close on holidays or record jobs with delays. Naming that weakness prevents the control from becoming a rhetorical trick. Controls earn authority through argued comparability, not through surprising parallel lines."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The crude pattern is dramatic enough to explain the headline. Incidents rise from 0.50 per cool day to 1.10 per warm day and 2.40 per hot day. Sales rise from 800 to 2,400 cones per day across the same strata. The three stratum means have a correlation of 0.978 between cones per day and incidents per day. That number is arithmetically correct for three invented points and inferentially almost empty [1]. It compresses weather, exposure, and calendar into two averages. Reporting the correlation without its denominator would invite precisely the causal leap the audit is designed to block.\n\nResident-day rates sharpen the burden while preserving the confounding. Each stratum contains 2,000,000 resident-days, so rates are 1.00, 2.20, and 4.80 incidents per 100,000 resident-days. The hot-versus-cool ratio is therefore 4.80. For service planning, that ratio is meaningful because rescue teams face nearly five times the daily incident load. For individual risk, it is misleading because residents did not spend equal time in water. A headline that moves from service burden to personal danger without changing denominators commits a category error, even when every count is accurate.\n\nSwimmer-hour rates tell a calmer story. Cool days produce 20 incidents in 200,000 swimmer-hours, or 10.00 per 100,000 swimmer-hours. Warm days produce 44 in 400,000, or 11.00 per 100,000. Hot days produce 96 in 800,000, or 12.00 per 100,000. The hot-versus-cool ratio falls from 4.80 to 1.20. Most of the crude increase therefore reflects more exposure rather than a proportionally more dangerous hour. The residual twenty percent elevation still deserves attention, but it no longer resembles a fivefold product effect.\n\nMultiplicative decomposition shows where the crude ratio went. Hot days supply four times as many swimmer-hours as cool days, because 800,000 divided by 200,000 equals 4.00. Their incident rate per swimmer-hour is 1.20 times as high. Multiplying exposure growth by rate growth gives 4.00 times 1.20, which equals the crude resident-day ratio of 4.80. On the logarithmic scale, exposure contributes 1.386 of the total 1.569, or 88.4 percent. The residual rate contributes 0.182, or 11.6 percent. This accounting is exact for the invented inputs.\n\nSales intensity per swimmer-hour moves in the opposite direction from the headline. Cool and warm strata each sell 0.16 cones per swimmer-hour, calculated from 32,000 over 200,000 and 64,000 over 400,000. Hot days sell 96,000 cones over 800,000 swimmer-hours, or 0.12 cones per swimmer-hour. Total sales triple because the beach is crowded, not because each swimmer-hour is accompanied by more ice cream. Cones per incident likewise fall from 1,600 on cool days to about 1,455 on warm days and 1,000 on hot days. Ecological totals conceal that reversal.\n\nWithin-stratum contrasts remove the remaining sales association by construction. Higher-sales and lower-sales cool halves each record 10 incidents in 100,000 swimmer-hours. Warm halves each record 22 incidents in 200,000 swimmer-hours. Hot halves each record 48 incidents in 400,000 swimmer-hours. Pooling the halves gives 80 incidents in 700,000 swimmer-hours for both higher and lower sales. The pooled rate is 11.43 per 100,000 swimmer-hours in each group, and the ratio is exactly 1.00. A real dataset would rarely be this tidy, but tidiness is the point of a teaching ledger.\n\nThe negative control warns against treating the residual 1.20 as settled heat toxicity. Inland puncture repairs rise from 40 to 48 between cool and hot strata, also a ratio of 1.20. Warm days sit between them at 44 repairs. Because beach cones should not cause inland punctures, the parallel gradient suggests broader seasonal activity or another shared structure. It does not prove that the same structure explains drowning. Cycling exposure was not measured, just as swimmer composition was not measured. The control nevertheless blocks a confident claim that the residual drowning elevation must reflect a direct effect of temperature [6] [7].\n\nPoisson uncertainty further softens the residual contrast. Comparing 96 hot-day incidents with 20 cool-day incidents gives a log-ratio standard error of about 0.246. The approximate ninety-five percent interval for the exposure-adjusted ratio of 1.20 runs from 0.74 to 1.94. That interval includes no elevation and also includes a near doubling, so the invented counts cannot settle the residual. The pooled within-stratum sales ratio of 1.00 has an interval from about 0.73 to 1.36. Even a constructed null carries sampling uncertainty when translated into a hypothetical repeated season.\n\nBreak-even sensitivity identifies a modest measurement error that would erase the residual. Hot days would need 960,000 swimmer-hours for 96 incidents to yield the cool-day rate of 10.00 per 100,000. The ledger records 800,000, so an undercount of 160,000 hours, or twenty percent, would suffice. Crowded beaches make such undercounting plausible if entries, session length, or unsupervised areas are missed. The reverse error would strengthen the residual. Sensitivity arithmetic therefore directs field effort toward counting exposure accurately on the busiest days, where both risk and measurement difficulty peak [9] [10].\n\nThe E-value adds a complementary check for unmeasured confounding. For a ratio of 1.20, the value is 1.69, meaning a sufficiently strong hidden factor could explain the residual. Candidate factors include a higher share of inexperienced visitors, more alcohol use, stronger currents, later swimming, or thinner lifeguard coverage per swimmer. None is measured in the invented ledger. Naming candidates matters because each implies a different intervention. More lifeguards, flagged swimming zones, alcohol enforcement, and visitor education are not interchangeable responses, even if all could sit behind the same residual ratio.\n\nPrevention should follow the decomposition rather than the joke. Hot days need more rescue capacity because expected incidents rise from 0.50 to 2.40 per day. Staffing, patrol boats, first-aid posts, and shaded rest areas should scale with forecast crowds and water conditions. Risk communication should tell swimmers that crowded hot days bring more total incidents and perhaps a modestly higher rate per hour. It should not tell families that avoiding ice cream substitutes for supervision, swimming between flags, life jackets, or learning to swim [4] [13]. Misdirected advice can create false reassurance while leaving exposure unmanaged.\n\nA stronger real-world audit would measure entries and exits by beach zone, session duration, depth, surf, water temperature, alcohol involvement, age, swimming ability, and lifeguard coverage. Incident definitions would separate fatal drowning, nonfatal submersion, rescues without submersion, and precautionary assists. Sales data would need timestamps and locations, while individual consumption would require a different ethical design. Negative controls would be prespecified with local knowledge. Several controls could include inland injuries, library visits, or non-aquatic clinic presentations, each probing a distinct seasonal pathway. No single control should carry the whole causal argument.\n\nReporting standards can prevent the denominator switch at the point of publication. Every correlation headline should state the population, period, incident definition, exposure denominator, and whether rates are crude or adjusted. Graphs should show swimmer-hours beside sales rather than hiding exposure in a footnote. Within-stratum contrasts and negative controls belong in the main text when a causal implication is likely. Uncertainty intervals should accompany ratios based on small counts. Invented teaching numbers must be labelled as invented wherever tables travel. Those habits convert an amusing coincidence into an occasion for statistical literacy.\n\nWarm days provide an intermediate check on every gradient. Their resident-day rate is 2.20, their swimmer-hour rate is 11.00, and their puncture count is 44. Each value lies between the cool and hot strata. Monotonic movement can look like dose response, yet the same ordering is expected when a shared seasonal driver intensifies. Dose response strengthens a causal case only when doses are assigned or compared under conditions that break confounding. Here the supposed dose, cones per day, rises because the beach fills. Ordering alone cannot distinguish product effect from crowd formation.\n\nAbsolute differences complement ratios for operational planning. Hot days average 1.90 more incidents than cool days, calculated from 2.40 minus 0.50. Across forty hot days, that difference amounts to 76 additional incidents relative to the cool-day pace. The exposure-adjusted rate difference is 2.00 incidents per 100,000 swimmer-hours. Both statements are correct, but they guide different resources. Rosters respond to expected counts, while swimmer education responds to rate differences and modifiable behaviours. Reporting only a ratio can make a small absolute risk sound enormous or a large service burden sound trivial.\n\nSeverity stratification would change the prevention reading even if total incidents stayed fixed. A rise concentrated in precautionary assists may indicate better lifeguard detection rather than greater danger. A rise in fatal drowning demands urgent investigation of currents, alcohol, medical events, and unsupervised locations. Combining severities was acceptable for denominator teaching, but field reporting should never hide fatal outcomes inside a broad assistance count. The same caution applies to age groups. Children, adolescents, older adults, and visitors face different exposure patterns and need different safeguards.\n\nThe invented null within strata should not be read as evidence that food before swimming is always irrelevant. A large meal, alcohol, medication, or a medical condition could matter for particular swimmers through mechanisms not represented here. The audit rejects a specific ecological inference from daily sales totals. It does not test individual physiology and cannot clear every consumption pattern. That boundary is a strength when stated plainly. Overclaiming a null would repeat the headline error in the opposite direction, replacing one unsupported certainty with another.\n\nA final reporting check concerns time alignment. Sales recorded after lifeguard hours cannot explain incidents earlier that day, and a heatwave forecast may change behaviour before temperature peaks. Daily aggregation hides those sequences. Hourly data would allow sales, entries, water conditions, and incidents to be aligned without assuming that midnight boundaries create natural experiments. Lagged comparisons could also test whether yesterday's sales predict today's incidents after weather is considered. Temporal order is necessary for causation, although it is never sufficient. The invented ledger deliberately lacks timestamps, so no lag claim is made from its totals."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether rising ice cream sales credibly explain rising drowning during summer heat. The method combined an invented composite ledger, resident-day and swimmer-hour denominators, within-heat sales contrasts, a negative-control outcome, uncertainty, and sensitivity checks. Results show a crude hot-versus-cool ratio of 4.80 that falls to 1.20 after exposure adjustment. Higher-sales and lower-sales days have identical rates within strata, while the negative control rises by the same residual factor. The conclusion is that sales mainly mark hot, crowded swimming conditions in this constructed example [1] [6].\n\nThe practical contribution is a reporting routine rather than a new estimate of beach danger. Count incidents, measure swimmer-hours, compare comparable days, prespecify negative controls, and state how much error would change the verdict. That routine protects prevention planning from vivid but empty correlations. It also keeps attention on supervision, competence, safer zones, and rescue capacity, where guidance and evidence already point [4] [13]. A cone can accompany a dangerous afternoon without causing it. Denominators, controls, and honest uncertainty are what allow readers to tell the difference.\n\nThree numbers carry the central lesson for readers who remember nothing else. The crude ratio is 4.80, the swimmer-hour ratio is 1.20, and the within-stratum sales ratio is 1.00. Together they show how burden, exposure-adjusted danger, and a matched product contrast can diverge. The negative-control ratio of 1.20 adds a fourth warning against residual seasonal structure. None of these numbers estimates a real beach, because the ledger is invented and declared. Their value lies in making the logic auditable before real data are collected or headlines are written.\n\nFor journalists, the minimum honest sentence names the denominator and the likely shared driver. Hot days brought more incidents, more swimmers, and more sales, while danger per swimmer-hour rose only modestly in the invented example. That sentence is less theatrical than blaming dessert, but it directs attention toward staffing and supervision. Charts should place swimmer-hours beside incidents and sales. If exposure cannot be measured, the limitation belongs in the headline's neighbourhood, not in a methodological footnote that few readers reach.\n\nFor beach managers, the decomposition supports forecast-based preparation. Expected incident volume scales with heat and crowding, so lifeguard coverage, rescue equipment, shade, water, and first aid should be ready before queues form. Residual rate elevation invites investigation of currents, visitor composition, alcohol, fatigue, and supervision ratios. Sales data might even serve as a rough crowd proxy when direct counts fail, provided nobody mistakes the proxy for a cause. Used carefully, a marker can help operations while remaining innocent of the outcome.\n\nFor students, the exercise turns a familiar correlation joke into practice with estimands, denominators, controls, uncertainty, and sensitivity. Learners can challenge the puncture control, propose a better one, and calculate how exposure error changes the verdict. They can also rewrite the headline for three audiences without changing the underlying counts. That activity aligns scientific dissemination with critical citizenship [14]. The aim is not cynicism about all correlations. It is disciplined curiosity about what comparison would make a pattern deserve a causal interpretation.\n\nThe broader habit is transferable beyond beaches, vendors, and summer weather. Whenever two series rise together, ask what population was exposed, what shared process moved both, what comparison holds that process fixed, and what control should remain flat. Those questions slow the leap from pattern to blame without denying that some correlations reveal real causes. They also show where better measurement would matter most. In the present audit, counting swimmer-hours changed the story more than any elaborate model could have done."
+    }
+  ],
+  "slug": "ice-cream-drowning-swimmer-hour-denominator-negative-control-audit",
+  "tables": [
+    {
+      "caption": "Invented composite ledger by heat stratum: sales, swimmer-hours, drowning incidents, resident-day rates, and swimmer-hour rates in a fictional town of 50,000 residents.",
+      "rows": [
+        [
+          "Heat stratum",
+          "Days",
+          "Cones per day",
+          "Total cones",
+          "Swimmer-hours",
+          "Incidents",
+          "Rate per 100,000 resident-days",
+          "Rate per 100,000 swimmer-hours"
+        ],
+        [
+          "Cool",
+          "40",
+          "800",
+          "32,000",
+          "200,000",
+          "20",
+          "1.00",
+          "10.00"
+        ],
+        [
+          "Warm",
+          "40",
+          "1,600",
+          "64,000",
+          "400,000",
+          "44",
+          "2.20",
+          "11.00"
+        ],
+        [
+          "Hot",
+          "40",
+          "2,400",
+          "96,000",
+          "800,000",
+          "96",
+          "4.80",
+          "12.00"
+        ],
+        [
+          "All strata",
+          "120",
+          "1,600 average",
+          "192,000",
+          "1,400,000",
+          "160",
+          "2.67",
+          "11.43"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Audit contrasts from the invented composite ledger: crude burden, exposure adjustment, within-stratum sales, negative control, uncertainty, and break-even sensitivity.",
+      "rows": [
+        [
+          "Contrast",
+          "Comparison",
+          "Result",
+          "Audit reading"
+        ],
+        [
+          "Crude burden",
+          "Hot versus cool per resident-day",
+          "4.80",
+          "Rescue load rises sharply"
+        ],
+        [
+          "Exposure adjusted",
+          "Hot versus cool per swimmer-hour",
+          "1.20",
+          "Most crude rise reflects exposure"
+        ],
+        [
+          "Within-stratum sales",
+          "Higher versus lower sales, pooled",
+          "1.00",
+          "No sales gradient after matching"
+        ],
+        [
+          "Negative control",
+          "Inland punctures, hot versus cool",
+          "1.20",
+          "Seasonal activity remains plausible"
+        ],
+        [
+          "Uncertainty",
+          "Exposure-adjusted ratio interval",
+          "0.74 to 1.94",
+          "Residual is not settled"
+        ],
+        [
+          "Break-even error",
+          "Hot swimmer-hours needed for ratio 1.00",
+          "960,000",
+          "Twenty percent undercount would erase residual"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Ice Cream Sales and Drowning: A Swimmer-Hour Denominator and Negative-Control Audit of Summer Heat Exposure"
+}
