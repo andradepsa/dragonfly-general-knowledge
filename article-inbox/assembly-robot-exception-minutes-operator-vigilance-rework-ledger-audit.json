@@ -1,0 +1,307 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a claim that an assembly robot halved the work of the machine operator beside it. The claim rests on routine handling falling from 320 to 160 minutes in a 480-minute shift. The method builds an invented composite ledger of ninety fictional operator-shifts, with thirty shifts each at ten, twenty, and thirty robot exception events. Every shift keeps the same 400-unit output target and forty protected rest minutes. The audit separates routine handling, vigilance, inspection and rework, exception clearing, walking, data entry, and changeover. Results show that routine handling does fall by exactly one half in all ninety shifts. Assigned time, however, stays at 440 minutes in the twenty-event base case, because vigilance and exceptions replace much of the saved handling. Only sixty of ninety shifts keep assigned time at or below 440 minutes while protecting rest. Lifting falls from 800 to 320 kilograms, a real physical relief that the headline claim also hides. The conclusion is that the robot halves one visible task, not the shift. A fair report must publish exception minutes, vigilance, rework, rest, and lifting beside the routine-handling gain.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite shifts, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the ninety operator-shifts, robot cell, exception events, minute ledgers, rework counts and scenarios are invented composite teaching constructions declared as such in the text, and no real factory, operator, robot or production record was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Routine handling reduction = (320 - 160) / 320 = 50 percent",
+    "Assigned time after robot, base case = 160 + 105 + 60 + 60 + 25 + 20 + 10 = 440 min",
+    "Hands-on reduction = (440 - 335) / 440 = 23.9 percent, with hands-on time after the robot equal to 440 - 105 = 335 min",
+    "Exception minutes in the base case = 20 events x 3 min = 60 min; exception share = 60 / 440 = 13.6 percent",
+    "Cumulative lifting before = 400 parts x 2 kg = 800 kg; after = 160 parts x 2 kg = 320 kg; reduction = 480 / 800 = 60 percent",
+    "High-exception assigned time = 380 + 30 x 3 = 470 min; overtime with protected rest = 470 + 40 - 480 = 30 min",
+    "Exception budget for the lighter-shift claim = (440 - 380) / 3 = 20 events per shift",
+    "Lighter-shift pass rate = 60 / 90 = 66.7 percent, against a routine-halving pass rate of 90 / 90 = 100 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "assembly robot",
+    "operator work",
+    "exception minutes",
+    "vigilance",
+    "rework ledger",
+    "automation audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:05:18Z",
+  "references": [
+    {
+      "authors": "Bainbridge, L.",
+      "database": "elsevier",
+      "source": "Automatica",
+      "source_site": "https://doi.org/10.1016/0005-1098(83)90046-8",
+      "title": "Ironies of automation",
+      "url": "https://doi.org/10.1016/0005-1098(83)90046-8",
+      "year": 1983
+    },
+    {
+      "authors": "Autor, D. H.; Levy, F.; Murnane, R. J.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://doi.org/10.1162/003355303322552801",
+      "title": "The skill content of recent technological change: An empirical exploration",
+      "url": "https://doi.org/10.1162/003355303322552801",
+      "year": 2003
+    },
+    {
+      "authors": "Acemoglu, D.; Restrepo, P.",
+      "database": "University of Chicago Press",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/705716",
+      "title": "Robots and jobs: Evidence from US labor markets",
+      "url": "https://doi.org/10.1086/705716",
+      "year": 2020
+    },
+    {
+      "authors": "Graetz, G.; Michaels, G.",
+      "database": "MIT Press",
+      "source": "The Review of Economics and Statistics",
+      "source_site": "https://doi.org/10.1162/rest_a_00754",
+      "title": "Robots at work",
+      "url": "https://doi.org/10.1162/rest_a_00754",
+      "year": 2018
+    },
+    {
+      "authors": "Parasuraman, R.; Riley, V.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/10.1518/001872097778543886",
+      "title": "Humans and automation: Use, misuse, disuse, abuse",
+      "url": "https://doi.org/10.1518/001872097778543886",
+      "year": 1997
+    },
+    {
+      "authors": "Endsley, M. R.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/10.1518/001872095779049543",
+      "title": "Toward a theory of situation awareness in dynamic systems",
+      "url": "https://doi.org/10.1518/001872095779049543",
+      "year": 1995
+    },
+    {
+      "authors": "Villani, V.; Pini, F.; Leali, F.; Secchi, C.",
+      "database": "elsevier",
+      "source": "Mechatronics",
+      "source_site": "https://doi.org/10.1016/j.mechatronics.2018.02.009",
+      "title": "Survey on human-robot collaboration in industrial settings: Safety, intuitive interfaces and applications",
+      "url": "https://doi.org/10.1016/j.mechatronics.2018.02.009",
+      "year": 2018
+    },
+    {
+      "authors": "Ajoudani, A.; Zanchettin, A. M.; Ivaldi, S.; Albu-Schaffer, A.; Kosuge, K.; Khatib, O.",
+      "database": "springer",
+      "source": "Autonomous Robots",
+      "source_site": "https://doi.org/10.1007/s10514-017-9677-2",
+      "title": "Progress and prospects of the human-robot collaboration",
+      "url": "https://doi.org/10.1007/s10514-017-9677-2",
+      "year": 2018
+    },
+    {
+      "authors": "Hoffman, G.",
+      "database": "ieee",
+      "source": "IEEE Transactions on Human-Machine Systems",
+      "source_site": "https://doi.org/10.1109/THMS.2019.2904558",
+      "title": "Evaluating fluency in human-robot collaboration",
+      "url": "https://doi.org/10.1109/THMS.2019.2904558",
+      "year": 2019
+    },
+    {
+      "authors": "Gombolay, M. C.; Gutierrez, R. A.; Clarke, S. G.; Sturla, G. F.; Shah, J. A.",
+      "database": "springer",
+      "source": "Autonomous Robots",
+      "source_site": "https://doi.org/10.1007/s10514-015-9457-9",
+      "title": "Decision-making authority, team efficiency and human worker satisfaction in mixed human-robot teams",
+      "url": "https://doi.org/10.1007/s10514-015-9457-9",
+      "year": 2015
+    },
+    {
+      "authors": "Nedelkoska, L.; Quintini, G.",
+      "database": "oecd",
+      "source": "OECD Social, Employment and Migration Working Papers",
+      "source_site": "https://doi.org/10.1787/2e2f4eea-en",
+      "title": "Automation, skills use and training",
+      "url": "https://doi.org/10.1787/2e2f4eea-en",
+      "year": 2018
+    },
+    {
+      "authors": "Dauth, W.; Findeisen, S.; Suedekum, J.; Woessner, N.",
+      "database": "oxford academic",
+      "source": "Journal of the European Economic Association",
+      "source_site": "https://doi.org/10.1093/jeea/jvab012",
+      "title": "The adjustment of labor markets to robots",
+      "url": "https://doi.org/10.1093/jeea/jvab012",
+      "year": 2021
+    },
+    {
+      "authors": "World Bank",
+      "database": "world bank",
+      "source": "World Bank",
+      "source_site": "https://doi.org/10.1596/978-1-4648-1328-3",
+      "title": "World Development Report 2019: The Changing Nature of Work",
+      "url": "https://doi.org/10.1596/978-1-4648-1328-3",
+      "year": 2019
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A robot arrives beside an assembly line, and a simple story usually arrives with it. The story says that the machine took over the repetitive handling, so the operator's work fell by half. The sentence sounds precise because one number inside it may be true. Routine handling really can fall from 320 minutes to 160 minutes in a shift. Yet a shift contains much more than the task that a camera sees most easily. The operator still watches the cell, answers stoppages, checks parts, clears faults, and records what happened. This article asks whether halving one category of work means halving the work itself.\n\nThe question matters because automation changes the composition of a job before it settles its size. Classic human-factors writing warned that automating the easy parts can leave people with monitoring, rare failures, and less daily practice [1]. Task-based economics gives a matching warning from another direction. Machines substitute most readily for rule-based routine tasks, while nonroutine problem solving and communication remain with people [2]. A robot can therefore remove exactly the minutes that are easiest to count. The minutes that remain may be less visible, more intermittent, and harder to staff.\n\nPublic debate often jumps from that task change to a verdict about jobs. Evidence from United States labor markets links greater robot exposure with lower employment and wages in exposed places [3]. Cross-country industry evidence also links robot use with higher productivity, without requiring the same employment pattern everywhere [4]. Those findings operate at the level of places, industries, and firms. They cannot tell a supervisor whether one named operator, on one named shift, now carries half a load. The present audit works at that smaller and more checkable level.\n\nThe problem addressed here is a denominator problem disguised as a technology claim. A claim about half the work needs a definition of work, a time boundary, and a rule for rest. It also needs a rule for waiting that is not free, because vigilance beside a moving cell is assigned attention. If vigilance is counted as idleness, the robot appears to create empty time. If every exception is treated as an accident outside the job, the operator appears relieved. If rework is booked to quality rather than to the cell, another burden disappears from the ledger. Each accounting choice quietly decides the conclusion before any arithmetic begins.\n\nThe contribution of this article is an exception-minute ledger for judging such claims. The ledger keeps output fixed, protects rest, and separates hands-on work from assigned attention. It then tests three different claims that are often compressed into one headline. The first claim is narrow: routine handling fell by half. The second claim is broad: assigned shift time fell by half. The third claim is practical: the shift became lighter overall without eating into rest. These claims can have different verdicts, and in the invented case below they do.\n\nAll shift data in this article are invented composite teaching constructions. No real factory, operator, robot, product, or production record was examined. The numbers were chosen so that every total can be checked with school arithmetic. Ninety fictional operator-shifts share a 480-minute shift, forty protected rest minutes, and a 400-unit output target. Thirty shifts have ten exception events, thirty have twenty, and thirty have thirty. Each exception takes three minutes of operator clearing time. The middle group supplies the base ledger, while the other groups test how fragile the headline is.\n\nThe base result is deliberately uncomfortable for both cheerleaders and critics of the robot. Routine handling falls by 160 minutes, exactly one half, and cumulative lifting falls by sixty percent. Those are genuine gains inside the invented ledger. Assigned time nevertheless remains 440 minutes, the same as before the robot, because vigilance, inspection, rework, data entry, and exception clearing absorb the saving. In the thirty-event group, assigned time reaches 470 minutes and protected rest can survive only through thirty minutes of overtime. The robot changes the texture of the shift more than its length.\n\nReaders should therefore resist two opposite shortcuts. The first shortcut celebrates the halved routine task and calls the whole job halved. The second shortcut sees unchanged assigned time and calls the robot useless. Neither reading respects the ledger. Physical relief can be real while attention burden rises. Output can stay fixed while exception risk concentrates in one person. A fair audit reports those movements together, with the counting rules stated before the verdict.\n\nThis article extends that contribution into a new framework for reading factory technology news. The framework is deliberately small enough for a classroom, a union meeting, or a local newspaper. It asks for minutes by category, events per shift, rest actually taken, and mass lifted by people. Those four requests expose most denominator tricks without needing proprietary plant software. A manager who cannot supply them may still be telling the truth. The claim, however, has not yet earned the precision of the word half."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with the residue that automation leaves behind. Bainbridge argued that automated systems can expand, rather than eliminate, problems for the human operator [1]. The operator may lose the steady practice that built skill, yet keep responsibility when the system behaves oddly. That argument fits an assembly cell with unusual clarity. Normal cycles belong to the robot, while bent parts, misfeeds, sensor disagreements, and restart checks return to the person. The human share becomes smaller in routine volume and larger in consequence per minute.\n\nTask theory explains why the residue is not a random remainder. Autor, Levy, and Murnane distinguish routine tasks, which follow explicit rules, from nonroutine tasks that need judgment and communication [2]. A robot arm excels at repeating a taught path with a presented part. It is weaker when the part arrives rotated, damaged, mixed with another variant, or absent altogether. Those cases demand diagnosis before motion can safely resume. The exception is therefore not noise around the real work. It is the part of the work that resisted codification.\n\nLabor-market studies add a second level of caution. Acemoglu and Restrepo model robots as competing with workers in some tasks, with displacement effects that new tasks may only partly offset [3]. Graetz and Michaels find productivity gains from industrial robots across countries and industries [4]. Read together, those studies block a simple moral in either direction. Robots can raise output per hour while still imposing losses or new burdens on particular workers. A cell-level ledger cannot settle the aggregate employment question. It can, however, stop aggregate language from being pasted onto one operator's shift.\n\nHuman-automation research supplies the vocabulary for the operator's new position. Parasuraman and Riley separate use, misuse, disuse, and abuse of automation [5]. Misuse includes overreliance that weakens monitoring, while abuse includes design choices that ignore consequences for human performance. In a robot cell, abuse need not look dramatic. It can mean staffing one operator for two cells because each cell looks quiet in a demonstration. It can also mean calling vigilance free time and filling it with unrelated duties. The ledger treats vigilance as assigned attention precisely to expose that design choice.\n\nSituation awareness explains why quiet minutes still cost something. Endsley describes awareness as perceiving elements, comprehending their meaning, and projecting their near future [6]. An operator beside a robot must notice a part seated slightly wrong, understand whether the next cycle will jam, and act before scrap or damage follows. Long calm stretches do not remove that duty. They can even make the next signal harder to catch, because attention must be rebuilt at the moment of failure. Counting vigilance minutes does not measure awareness quality. It merely refuses to price required attention at zero.\n\nIndustrial human-robot collaboration research adds safety and interface conditions. Villani and coauthors survey safety, intuitive interfaces, and applications for collaboration in industrial settings [7]. Their framing matters because exception clearing happens near the boundary between person and machine. A three-minute clearing task is not just three minutes of labor. It includes stopping, confirming a safe state, reaching or tooling, restarting, and checking the first parts afterward. If those steps are compressed to protect a cycle-time claim, the ledger may look better while risk moves elsewhere. Time accounting must therefore sit beside safety procedure, never replace it.\n\nReviews of collaboration also stress that control, communication, and benchmarking remain unsettled design problems [8]. That caution supports the modest method used here. The article does not propose a universal robot-workload score. It proposes a transparent minute ledger whose categories a teacher, supervisor, or operator can challenge line by line. A disputed category can be recoded and the verdict recomputed. That contestability is a virtue in general knowledge, where citizens meet technology claims long before they meet the underlying plant data.\n\nFluency research offers another useful distinction. Hoffman codifies objective and subjective measures of how smoothly human and robot actions mesh [9]. A cell can look fluent during normal cycles while still producing a harsh shift. Fluency measures waiting, idle time, and concurrent activity inside teamwork. The present ledger asks a neighboring question about who absorbs the nonfluent minutes. When the robot stops, fluency ends for the machine and work begins for the operator. Counting only smooth cycles systematically favors the machine's point of view.\n\nDecision authority research warns against assuming that people always want more control. Gombolay and coauthors found that workers could prefer robot allocation when it made the team more efficient [10]. That result does not make exception burden imaginary. It shows that satisfaction, efficiency, and burden are separate outcomes. An operator may welcome the robot, prefer its scheduling, and still deserve a truthful account of vigilance and fault clearing. Preference cannot substitute for minutes, just as minutes cannot substitute for preference.\n\nThe framework that follows therefore separates five things. Routine handling measures repetitive manual work. Hands-on time measures physical engagement of any kind. Assigned time adds vigilance to hands-on time. Rest is protected rather than treated as a buffer for production overruns. Lifting mass records one physical burden that minute counts can miss. With those separations, a robot can win on one measure, tie on another, and lose on a third. That mixed verdict is the theoretically expected outcome, not a defect in the audit.\n\nA further distinction separates relief from disappearance. Relief means a burden becomes lighter, safer, or more predictable for the person who carries it. Disappearance means the burden leaves the accounting boundary, perhaps to maintenance staff, another shift, or the operator's rest. Robot projects often achieve the first while public language claims the second. The ledger keeps the boundary at one operator-shift so that disappearance must show its destination. If exception work moves to a technician, that transfer should be named and counted somewhere. If it moves into overtime, the shift boundary has been stretched rather than the work reduced.\n\nGeneral knowledge also needs a place for embodied knowledge. Operators learn the sound of a healthy cycle, the look of a mis-seated part, and the sequence that clears a fault without damage. Automation can protect that knowledge by giving it a diagnostic role. It can also waste the knowledge by treating the operator as a button presser who waits for alarms. The difference lies in training, authority to stop the cell, and feedback into fixture design. Minute counts alone cannot capture respect for skill. They can reveal whether time was budgeted for exercising it."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of an invented composite case. The case contains ninety fictional operator-shifts beside one assembly robot cell. Each shift lasts 480 minutes and must produce 400 units. Forty minutes are protected rest in every scenario. Before the robot, one operator performs the handling, inspection, walking, jam clearing, and paperwork for the same output. After the robot, the operator loads and unloads less, tends the cell, inspects and reworks parts, clears exceptions, enters data, and helps with changeover. Output is fixed so that time savings cannot hide behind a changed production target.\n\nThe ninety after-robot shifts divide into three equal groups. The low-exception group has ten exception events per shift. The base group has twenty events, and the high-exception group has thirty. Every event takes three minutes of operator clearing time, including stop confirmation and restart checking. Exception minutes are therefore thirty, sixty, and ninety in the three groups. All other after-robot categories stay fixed across groups, so the sensitivity test isolates exception load. That design is intentionally simple rather than realistic in every detail.\n\nCategories are mutually exclusive, so no minute is counted twice. Routine handling covers repetitive loading, unloading, positioning, and packing motions. Vigilance covers assigned watching and readiness while the robot cycles. Inspection and rework cover checking parts and correcting defective ones. Exception clearing covers diagnosis and recovery after a stoppage or fault. Walking covers fetching material and moving between stations. Paperwork before the robot becomes data entry after it. Changeover covers the operator's part in switching variants or fixtures. Rest is paid recovery time and is never counted as assigned work.\n\nThree claims are tested against thresholds declared before the results. Claim one passes if routine handling after the robot is at most 160 minutes, half of the earlier 320. Claim two passes only if assigned time after the robot is at most 220 minutes, half of the earlier 440. Claim three, the lighter-shift claim, passes if assigned time stays at or below 440 minutes, rest stays at forty minutes without overtime, and cumulative lifting falls. The third claim is weaker than halving, but it matches what a reasonable operator might mean by relief.\n\nThe arithmetic uses sums, shares, and rates that readers can verify. Assigned time equals hands-on time plus vigilance. Hands-on time excludes vigilance but includes every other work category. Exception share equals exception minutes divided by assigned minutes. Lifting mass equals parts lifted by the operator multiplied by two kilograms per part. Pass rates divide passing shifts by ninety. Overtime in the high-exception group equals assigned minutes plus protected rest minus the 480-minute shift. No statistical model is fitted, because invented counts cannot support inference about real factories.\n\nTraining and skill context come from the wider automation literature rather than from the invented shifts. OECD work links automation risk with skills use and training, showing why task change cannot be read from job titles alone [11]. German evidence shows robot exposure displacing manufacturing work while service jobs offset the total, with adjustment falling unevenly on entrants and incumbents [12]. A changing-work report from the World Bank likewise treats technology as reshaping tasks, firms, and human capital together [13]. Those sources justify asking who absorbs exceptions and who receives training. They do not validate the invented minute values.\n\nThe curricular anchor is skill EM13CHS202 in the Brazilian national common curricular base [14]. That skill asks students to analyze and evaluate technology impacts on groups, peoples, and contemporary societies. The robot cell is a small society of one operator, one machine, supervisors, maintenance staff, and customers waiting for parts. Auditing its minutes turns a slogan about progress into questions about distribution. Who gained time, who gained risk, who gained skill, and who merely gained a new screen to watch?\n\nSeveral limits are declared at the start. The ledger omits wages, robot purchase cost, maintenance labor, energy, scrap value, and injury probability. It assumes one operator for one cell and a constant three-minute clearing time. It treats vigilance as assigned, which some managers may dispute. It also fixes output, although a real firm might use the robot to raise output instead of relieving the operator. Those omissions narrow the conclusion. The audit can reject a halved-work headline inside its stated rules. It cannot prove that the robot was a bad investment.\n\nThe procedure follows five explicit steps so that another auditor can repeat the analysis. Step one defines the sample as ninety invented shifts with fixed output and protected rest. Step two applies inclusion criteria for every minute and exclusion criteria for wages, capital cost, and maintenance labor. Step three records the data source for each category as an invented composite value stated in the text. Step four compares before-robot and after-robot ledgers under the same protocol. Step five reviews each claim against its threshold and reports pass counts rather than averages alone. This method makes disagreement productive, because a critic can change one criterion and recompute the result.\n\nTwo coding decisions deserve special notice in the protocol. Vigilance is included as assigned time even when the operator touches nothing. Rest is excluded from assigned time even when production pressure makes rest tempting to borrow. Those choices are the moral center of the audit. Counting vigilance protects attention from being treated as free. Protecting rest prevents recovery from becoming the hidden buffer that absorbs every fault. A different protocol could code either item otherwise, but it would then owe readers a different headline."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The before-robot ledger shows why the headline begins with a real saving. Routine handling takes 320 of 440 assigned minutes, or 72.7 percent. Inspection takes fifty minutes, walking forty, jam clearing twenty, and paperwork ten. Those categories sum to 440 assigned minutes, with forty rest minutes completing the 480-minute shift. The operator also lifts all 400 parts at two kilograms each. Cumulative lifting is therefore 800 kilograms across the shift, before any allowance for posture or repetition. Routine handling dominates both the clock and the body in this starting position.\n\nAfter the robot arrives, routine handling falls to 160 minutes in every invented shift. The reduction is 160 minutes, and 160 divided by 320 equals fifty percent. Claim one therefore passes in ninety of ninety shifts. The operator now lifts 160 parts rather than 400, because the robot lifts the remaining 240. Cumulative lifting falls to 320 kilograms, a reduction of 480 kilograms or sixty percent. Any honest audit must state those gains plainly. The robot removes a large block of repetitive handling and most of the lifted mass.\n\nThe rest of the base ledger explains where the saved minutes went. Vigilance takes 105 minutes while the robot cycles and the operator remains ready to intervene. Inspection and rework take sixty minutes, ten more than inspection alone took before. Exception clearing takes sixty minutes, from twenty events at three minutes each. Walking falls to twenty-five minutes, data entry takes twenty, and changeover takes ten. Routine handling contributes the remaining 160 minutes. The assigned total is 160 plus 105 plus 60 plus 60 plus 25 plus 20 plus 10, which equals 440 minutes.\n\nClaim two fails completely under that total. Half of the earlier assigned time would be 220 minutes. The base after-robot shift assigns 440 minutes, exactly the earlier total and twice the halving threshold. No invented shift reaches 220 assigned minutes, so claim two passes in zero of ninety shifts. The headline error is now visible in one line. A category fell by half, while the denominator that citizens understand as the shift did not move. Calling the job halved confuses a part with the whole.\n\nHands-on time gives a fairer intermediate measure. Before the robot, all 440 assigned minutes are hands-on under the coding rules. After the robot, hands-on time excludes 105 vigilance minutes and equals 335 minutes. The reduction is 105 minutes, or 23.9 percent of the earlier hands-on total. That is a substantial relief, especially beside the sixty percent lifting reduction. It is still less than half, and it depends on treating vigilance as assigned attention rather than hands-on labor. The ledger can therefore praise physical relief without endorsing the headline.\n\nException minutes change the emotional and organizational texture of the shift. Jam clearing took twenty minutes before the robot, or 4.5 percent of assigned time. Base exception clearing takes sixty minutes, or 13.6 percent of assigned time. The minutes triple, and their share roughly triples as well. Twenty interruptions also arrive on the robot's schedule, not the operator's. Each one demands diagnosis, safe stopping, clearing, restarting, and checking. A shift with fewer routine motions can still feel more fragmented, because recovery work punctures every calm stretch.\n\nAttention-heavy time rises even more sharply under a transparent coding choice. Counting vigilance, exception clearing, and inspection with rework gives 225 minutes after the robot. That is 51.1 percent of assigned time. Before the robot, inspection and jam clearing together gave seventy minutes, or 15.9 percent. The comparison is not a clinical workload measure, and another auditor could code inspection differently. Its purpose is narrower. It shows that the new shift concentrates watching, judging, and recovering, while the old shift concentrated repetitive doing. Bainbridge's residue appears in arithmetic form [1].\n\nRework adds a small but instructive quality signal. In the invented base case, twelve of 400 units needed rework before the robot, or three percent. Sixteen of 400 need rework after it, or four percent. The difference is one percentage point and four extra units. Such small invented counts prove nothing about real robot quality. They do show why inspection minutes should not be assumed to vanish. A faster or more consistent cell can still create alignment faults, variant mix-ups, or first-part errors after restart. Quality work belongs inside the operator ledger when the operator performs it.\n\nThe exception scenarios test whether the lighter-shift claim survives a bad day. Non-exception assigned time after the robot is 380 minutes. Adding thirty exception minutes gives 410 assigned minutes in the low group. Adding sixty gives the base total of 440. Adding ninety gives 470 assigned minutes in the high group. With forty rest minutes protected, the high group needs 510 minutes inside a 480-minute shift. Thirty minutes must become overtime, lost rest, missed output, or help from another worker. The ledger refuses to make that half hour disappear.\n\nClaim three therefore passes in sixty of ninety shifts, or 66.7 percent. The low and base groups keep assigned time at or below 440, protect rest, and enjoy lower lifting. The high group fails because assigned time reaches 470 and rest cannot fit without overtime. This mixed result is more useful than a slogan. It tells management the exact exception budget that the staffing plan can absorb. At three minutes per event, the budget is twenty events, because 440 minus 380, divided by three, equals twenty. Event twenty-one already breaks the lighter-shift promise.\n\nSensitivity checks show which assumptions carry the verdict. If clearing took two minutes instead of three, the high group would use sixty exception minutes and assign 440 minutes. The lighter-shift claim would then pass in all ninety shifts. If clearing took four minutes, even the base group would use eighty exception minutes and assign 460 minutes. Only the low group would pass, giving thirty of ninety shifts. The robot's value thus depends on fault frequency and recovery design, not only on cycle speed. Fixtures, part presentation, sensors, and restart interfaces are labor policy by other means.\n\nStaffing one operator across two cells would break the ledger in a revealing way. Two base cells would generate forty exception events and 120 clearing minutes for one person. Vigilance for two cells cannot simply be counted twice, because attention is shared and degraded. Routine handling and inspection might also overlap in complicated ways. The simple sum is therefore not a staffing model. It is a warning that quiet demonstrations invite double assignment. Parasuraman and Riley would call that pattern a design and management choice, not an operator failure [5].\n\nTraining decides whether exception work becomes skill or merely stress. An operator trained to diagnose common faults can clear them safely and feed improvements back to engineering. An untrained operator inherits blame for stoppages that the system design made likely. OECD evidence on automation, skills use, and training supports treating that difference as central [11]. German adjustment evidence likewise shows that incumbents may stay while changing occupations or tasks inside the firm [12]. The invented operator stays beside the cell, but the occupation inside the job title has changed.\n\nThe wider distribution question remains open after the minute audit. The firm may gain consistency, traceability, or capacity for future output growth. Customers may gain fewer defects, although the invented rework count moves the other way. Maintenance staff may gain new diagnostic work that this ledger excludes. The operator gains physical relief and loses predictable rhythm. A World Bank framing of changing work would ask how firms, skills, and protection move together [13]. The ledger contributes one disciplined piece of that larger account.\n\nA fair public report would therefore publish five numbers together. It would state routine handling before and after, assigned time before and after, exception events and minutes, protected rest actually taken, and cumulative lifting. It would also state output, rework count, and whether one operator tended more than one cell. With those numbers, citizens can see both the robot's gift and its residue. Without them, a halved task can masquerade as a halved job. The audit's rule is simple: no denominator, no verdict.\n\nThe low-exception group shows the best version of the robot story. Assigned time falls to 410 minutes, thirty below the earlier total, while rest remains intact. Routine handling still halves and lifting still falls by sixty percent. In that group, calling the shift lighter is fully justified inside the ledger. Even there, assigned time is nowhere near 220 minutes. The accurate headline would praise a thirty-minute assigned saving, major physical relief, and a calmer exception load. Precision makes the success smaller and more believable at the same time.\n\nThe base group shows the most likely public misunderstanding. A visitor sees the robot handling parts and the operator standing back from the cycle. The visitor may read standing back as doing half as much. The ledger reads it as 105 minutes of vigilance inside a 440-minute assignment. Neither reading is complete without the exception count. Twenty recoveries explain why the operator cannot simply leave, read, or tend another line. Presence is part of the production system, even when hands are still.\n\nBreak timing adds another layer that totals can hide. Forty rest minutes taken as two planned breaks differ from forty minutes assembled from fragments after faults. The invented ledger protects the amount of rest, not its placement or quality. A real audit should record when rest occurred and whether exceptions interrupted it. That refinement matters because recovery delayed until the end of a shift is not the same good. The present conclusion is therefore conservative. Some base-group shifts could pass the minute test while still offering poor recovery.\n\nThe same caution applies to vigilance blocks. One hundred and five vigilance minutes spread between active tasks differ from one unbroken watch. Long unbroken monitoring invites attention drift, while frequent switching creates its own fatigue. The ledger does not assign a penalty to either pattern. It only refuses to call the minutes empty. Future versions could record the longest vigilance block and the number of attention switches. Those measures would connect the minute audit with situation-awareness research [6].\n\nMaintenance and engineering time mark the boundary of this article. Every exception that the operator clears may also create a record, a spare-part need, or a design change. Those downstream minutes belong to other workers and other budgets. Excluding them keeps the operator claim clean, but it understates total human work around the cell. A plant-wide audit would add technicians, programmers, quality staff, and supervisors. The halved-work headline would face an even harder test there. Burden rarely vanishes from a factory; it changes address."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to test whether an assembly robot halved the operator's work. Inside the invented ledger, routine handling did fall from 320 to 160 minutes, so the narrow claim passes in all ninety shifts. Assigned time did not fall by half in any shift, remaining at 440 minutes in the base case. The broader headline therefore fails, while the lighter-shift claim passes in sixty of ninety shifts. Lifting relief is real, exception burden is real, and neither cancels the other by rhetoric.\n\nThe conclusion for technology reporting is to separate task, shift, and body. A robot can halve handling, cut lifting by sixty percent, and still leave assigned time unchanged. It can also make rest fragile when exception events pass a calculable budget. Those findings follow the older warning that automation leaves a demanding residue for people [1]. They also fit task theory, where routine work is substituted and nonroutine judgment remains [2].\n\nFor students meeting skill EM13CHS202, the cell offers a portable audit habit [14]. Ask what category changed, what denominator the claim uses, who absorbs exceptions, and whether rest survived. Ask also what training turned new duties into recognized skill. A technology claim that cannot answer those questions is not yet knowledge. It is only a headline looking for a ledger.\n\nThe new framework offered here is intentionally modest. It does not rank robot brands, estimate employment effects, or price an investment. It extends ordinary claim checking into the place where automation headlines are born. Count the category, name the denominator, protect rest, and follow the exceptions. Those four moves turn a dramatic percentage into a testable account of a working day. They also give operators language for describing relief and burden in the same sentence.\n\nThat language matters beyond one invented cell. Warehouses, hospitals, offices, and farms all receive machines that absorb visible routine work. Each setting will produce its own residue of monitoring, recovery, data entry, and repair. Citizens who ask only whether a task disappeared will miss the residue every time. Citizens who ask who absorbs the residue can discuss staffing, training, safety, and pay with evidence. The robot may still deserve welcome after that discussion. Its welcome will rest on a fuller ledger.\n\nThe final verdict is therefore neither celebration nor refusal. Inside the stated rules, the robot halves routine handling, reduces lifting sharply, and sometimes lightens the shift. It never halves assigned work, and it makes the shift depend on an exception budget of twenty events. A claim that reports all four facts respects both the machine and the operator. A claim that reports only the first fact asks the operator's vigilance to subsidize the headline."
+    }
+  ],
+  "slug": "assembly-robot-exception-minutes-operator-vigilance-rework-ledger-audit",
+  "tables": [
+    {
+      "caption": "Invented base ledger for one 480-minute operator-shift at a fixed 400-unit output target, before the robot and in the twenty-exception-event base case after it.",
+      "rows": [
+        [
+          "Category",
+          "Before robot",
+          "After robot, base",
+          "Change"
+        ],
+        [
+          "Routine handling",
+          "320 min",
+          "160 min",
+          "-160 min"
+        ],
+        [
+          "Vigilance",
+          "0 min",
+          "105 min",
+          "+105 min"
+        ],
+        [
+          "Inspection and rework",
+          "50 min",
+          "60 min",
+          "+10 min"
+        ],
+        [
+          "Exception or jam clearing",
+          "20 min",
+          "60 min",
+          "+40 min"
+        ],
+        [
+          "Walking",
+          "40 min",
+          "25 min",
+          "-15 min"
+        ],
+        [
+          "Paperwork or data entry",
+          "10 min",
+          "20 min",
+          "+10 min"
+        ],
+        [
+          "Changeover",
+          "0 min",
+          "10 min",
+          "+10 min"
+        ],
+        [
+          "Assigned time",
+          "440 min",
+          "440 min",
+          "0 min"
+        ],
+        [
+          "Protected rest",
+          "40 min",
+          "40 min",
+          "0 min"
+        ],
+        [
+          "Cumulative lifting",
+          "800 kg",
+          "320 kg",
+          "-480 kg"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Pass counts in ninety invented after-robot shifts, thirty per exception group, with three clearing minutes per event and forty protected rest minutes.",
+      "rows": [
+        [
+          "Exception group",
+          "Exception minutes",
+          "Assigned time",
+          "Rest without overtime",
+          "Lighter-shift claim"
+        ],
+        [
+          "10 events, 30 shifts",
+          "30 min",
+          "410 min",
+          "40 min",
+          "Pass, 30 of 30"
+        ],
+        [
+          "20 events, 30 shifts",
+          "60 min",
+          "440 min",
+          "40 min",
+          "Pass, 30 of 30"
+        ],
+        [
+          "30 events, 30 shifts",
+          "90 min",
+          "470 min",
+          "Needs 30 min overtime",
+          "Fail, 0 of 30"
+        ],
+        [
+          "All groups, 90 shifts",
+          "30 to 90 min",
+          "410 to 470 min",
+          "Protected in 60 shifts",
+          "Pass, 60 of 90"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts by the author."
+    }
+  ],
+  "title": "Half the Handling, Not Half the Shift: Exception Minutes, Vigilance and Rework After an Assembly Robot Arrives"
+}
