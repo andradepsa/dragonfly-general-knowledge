@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "community-sandbag-stores-flood-readiness-stock-rotation-access",
-      "title": "Bags before the flood: community sandbag stores, readiness, stock rotation and access",
+      "slug": "splash-pads-paddling-pools-water-treatment-supervision-seasonal-opening",
+      "title": "Shallow water, serious care: splash pads, paddling pools, treatment, supervision and opening",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "research",
@@ -10,20 +10,20 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-29T02:00:00Z",
       "published_long": "29 December 2026, 02:00 UTC (GMT)",
-      "abstract": "Objective: to explain how community sandbag stores, readiness, stock rotation and access succeed or fail as an everyday public system. Method: this study reviews published research and builds a site-audit framework for flood-prone streets, village halls and parish depots. The framework follows stock condition and rotation, access at midnight, store location against flood maps and numbers against doorways. Results: evidence shows that reliability depends on routine care by parish councils, flood wardens and councils, measured through usable bags reachable within thirty minutes of a warning. Findings also show that predictable peaks, unclear ownership and slow response convert small defects into public failure. The worked example demonstrates how simple arithmetic exposes capacity and access problems before they harm householders facing rising water. Conclusion: therefore community sandbag stores should be managed with named ownership, stated standards, measured performance and public reporting. This contribution offers a novel, original audit approach that operators can apply without expensive technology. Measures are defined for direct local use by operators, residents and community groups alike.",
+      "abstract": "Objective: to explain how splash pads, paddling pools, treatment, supervision and opening succeed or fail as an everyday public system. Method: this study reviews published research and builds a site-audit framework for parks, seafronts and housing-estate play areas. The framework follows recirculation and treatment capacity, disinfectant residual in sunlight, cryptosporidium resistance and faecal accident protocol. Results: evidence shows that reliability depends on routine care by park teams and water-treatment contractors, measured through water test pass rate and closure hours by cause. Findings also show that predictable peaks, unclear ownership and slow response convert small defects into public failure. The worked example demonstrates how simple arithmetic exposes capacity and access problems before they harm toddlers, children and their carers. Conclusion: therefore splash pads and paddling pools should be managed with named ownership, stated standards, measured performance and public reporting. This contribution offers a novel, original audit approach that operators can apply without expensive technology. Measures are defined for direct local use by operators, residents and community groups alike.",
       "keywords": [
-        "sandbag store",
-        "flood readiness",
-        "community resilience",
-        "stock rotation",
-        "flood defence",
-        "access"
+        "splash pad",
+        "paddling pool",
+        "water quality",
+        "cryptosporidium",
+        "child health",
+        "seasonal opening"
       ],
-      "code": "VMSM5HuvfHrQ"
+      "code": "pT0D6nOT8c8f"
     },
     {
-      "slug": "outdoor-gym-equipment-inspection-instruction-older-adults-use",
-      "title": "Exercise in the open: outdoor gym equipment, inspection, instruction and older adult use",
+      "slug": "village-halls-bookings-heating-volunteers-maintenance-access",
+      "title": "The hall at the centre: village halls, bookings, heating, volunteers and maintenance",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "research",
@@ -31,36 +31,60 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-29T02:00:00Z",
       "published_long": "29 December 2026, 02:00 UTC (GMT)",
-      "abstract": "Objective: to explain how outdoor gym equipment, inspection, instruction and older adult use succeed or fail as an everyday public system. Method: this study reviews published research and builds a site-audit framework for parks, recreation grounds and housing-estate greens. The framework follows equipment choice for real bodies, instruction at the machine, inspection and bearing wear and siting, shade and surfaces. Results: evidence shows that reliability depends on routine care by park teams and leisure services, measured through observed use by age group and defect closure time. Findings also show that predictable peaks, unclear ownership and slow response convert small defects into public failure. The worked example demonstrates how simple arithmetic exposes capacity and access problems before they harm older adults and casual exercisers. Conclusion: therefore outdoor gym equipment should be managed with named ownership, stated standards, measured performance and public reporting. This contribution offers a novel, original audit approach that operators can apply without expensive technology. Measures are defined for direct local use by operators, residents and community groups alike.",
+      "abstract": "Objective: to explain how village halls, bookings, heating, volunteers and maintenance succeed or fail as an everyday public system. Method: this study reviews published research and builds a site-audit framework for villages and small rural settlements. The framework follows booking transparency, heating cost per booked hour, fabric and maintenance backlog and volunteer succession. Results: evidence shows that reliability depends on routine care by volunteer hall committees and trustees, measured through booked hours, cost per hour and volunteer rota depth. Findings also show that predictable peaks, unclear ownership and slow response convert small defects into public failure. The worked example demonstrates how simple arithmetic exposes capacity and access problems before they harm residents, clubs, classes and private hirers. Conclusion: therefore village halls should be managed with named ownership, stated standards, measured performance and public reporting. This contribution offers a novel, original audit approach that operators can apply without expensive technology. Measures are defined for direct local use by operators, residents and community groups alike.",
       "keywords": [
-        "outdoor gym",
-        "fitness equipment",
-        "older adults",
-        "inspection",
-        "physical activity",
-        "park design"
+        "village hall",
+        "community building",
+        "bookings",
+        "volunteers",
+        "heating costs",
+        "rural access"
       ],
-      "code": "pN2C7yafhnts"
+      "code": "NMkeMzpw6sYz"
     }
   ],
   "rejected": [
     {
-      "file": "post-boxes-collection-plates-last-collection-access-declining-letters.json",
+      "file": "light-pollution-and-moth-navigation-streetlamps-drawing-insects.json",
       "reasons": [
-        "theme already published or too similar to published 'postal-services-mechanisms-general-knowledge' title 'Postal Services: collection sorting and delivery with a rural post despite falling letter volumes, mechanisms and consequences' (title word overlap 44%/22%, must be under 40%; shared words: ['collection', 'letter', 'post', 'volumes']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: post-boxes-collection-plates-last-collection-access-declining-letters | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'postal-services-mechanisms-general-knowledge' title 'Postal Services: collection sorting and delivery with a rural post despite falling letter volumes, mechanisms and consequences' (title word overlap 44%/22%, must be under 40%; shared words: ['collection', 'letter', 'post', 'volumes']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: light-pollution-and-moth-navigation-streetlamps-drawing-insects | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "loose-buttons-on-shirt-cuffs-thread-abrasion-and-laundering.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: loose-buttons-on-shirt-cuffs-thread-abrasion-and-laundering | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "market-haggling-etiquette-prices-politeness-and-tourist-traps.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: market-haggling-etiquette-prices-politeness-and-tourist-traps | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.64, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "seed-libraries-germination-labelling-return-varieties-trust.json",
+      "reasons": [
+        "theme already published or too similar to published 'seed-libraries-lending-return-germination-local-varieties' title 'Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive' (title word overlap 40%/24%, must be under 40%; shared words: ['libraries', 'local', 'seed', 'varieties']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seed-libraries-germination-labelling-return-varieties-trust | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'seed-libraries-lending-return-germination-local-varieties' title 'Borrowed in spring, returned as a generation: how seed libraries keep local varieties alive' (title word overlap 40%/24%, must be under 40%; shared words: ['libraries', 'local', 'seed', 'varieties']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 124661,
+  "batch_inbox_bytes": 270091,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-VMSM5HuvfHrQ",
-    "Dragonfly-pN2C7yafhnts"
+    "Dragonfly-pT0D6nOT8c8f",
+    "Dragonfly-NMkeMzpw6sYz"
   ]
 }
