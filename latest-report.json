@@ -1,29 +1,105 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "storytelling-around-campfires-suspense-memory-and-audience-cues.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "accessible-playgrounds-inclusive-equipment-surfacing-sensory-shade-audit",
+      "title": "Accessible playgrounds for every child: equipment, surfacing, sensory play, shade and audit",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T02:15:00Z",
+      "published_long": "28 December 2026, 02:15 UTC (GMT)",
+      "abstract": "Objective: to explain how accessible playgrounds succeed or fail through step-free entry and circulation, surfacing that wheels and falls allow, equipment usable together, sensory variety without overload, shade, seating and toilets nearby, communication boards and wayfinding, inspection and rapid repair, measuring who actually plays. Method: this study reviews published research and builds a site-audit framework for neighbourhood parks, school playgrounds and hospital and clinic gardens. The framework follows eight linked dimensions, from step-free entry and circulation to measuring who actually plays, with explicit measures for each. Results: evidence shows reliability depends on routine care by council parks teams and playground designers and installers, measured through share of play features reachable by a step-free route and shaded seating places and distance to accessible toilets. Findings also show that averages hide failure, because the only accessible item sits apart, so inclusion becomes watching other children play in the places with fewest alternatives. Conclusion: therefore accessible playgrounds should be managed as one connected system, and this article contributes a new framework for audit, comparison and repair. The contribution advances practice by linking design, maintenance, information and equity in a single accountable routine.",
+      "keywords": [
+        "accessible playgrounds",
+        "inclusive play",
+        "disability",
+        "surfacing",
+        "sensory play",
+        "universal design"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: storytelling-around-campfires-suspense-memory-and-audience-cues | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "Wvk1mfCR1jUM"
     },
     {
-      "file": "tidal-locking-of-the-moon-one-face-toward-earth.json",
+      "slug": "air-quality-sensors-community-monitoring-calibration-drift-trust-data",
+      "title": "Air-quality sensors in the community: calibration, drift, siting and trust in local data",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T01:15:00Z",
+      "published_long": "28 December 2026, 01:15 UTC (GMT)",
+      "abstract": "Objective: to explain how community air-quality sensors succeed or fail through calibration against reference instruments, sensor drift and ageing, siting height and micro-location, humidity and temperature interference, data completeness and outages, interpretation and health messaging, community ownership and maintenance, use in decisions and enforcement. Method: this study reviews published research and builds a site-audit framework for school fences near busy roads, housing estates beside industry and village halls in wood-smoke valleys. The framework follows eight linked dimensions, from calibration against reference instruments to use in decisions and enforcement, with explicit measures for each. Results: evidence shows reliability depends on routine care by council environment teams and community monitoring groups, measured through calibration slope, intercept and error during co-location weeks and percentage of valid hours each month, by node. Findings also show that averages hide failure, because one badly sited node brands a whole neighbourhood dirty or clean on false evidence in the places with fewest alternatives. Conclusion: therefore community air-quality sensors should be managed as one connected system, and this article contributes a new framework for audit, comparison and repair. The contribution advances practice by linking design, maintenance, information and equity in a single accountable routine.",
+      "keywords": [
+        "air quality",
+        "low-cost sensors",
+        "calibration",
+        "community monitoring",
+        "exposure",
+        "data trust"
+      ],
+      "code": "PkvRlg2Nl5Ph"
+    },
+    {
+      "slug": "bathing-water-quality-signs-sampling-rainfall-prediction-public-trust",
+      "title": "Bathing-water quality signs: sampling, rainfall prediction, classification and public trust",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T03:15:00Z",
+      "published_long": "28 December 2026, 03:15 UTC (GMT)",
+      "abstract": "Objective: to explain how bathing-water quality information succeed or fail through sampling frequency and timing, classification over several seasons, rainfall and overflow prediction, sign design and comprehension, pollution source investigation, within-day variability, advisory and closure decisions, trust and local knowledge. Method: this study reviews published research and builds a site-audit framework for designated sea beaches, lake and river bathing places and harbour and estuary beaches. The framework follows eight linked dimensions, from sampling frequency and timing to trust and local knowledge, with explicit measures for each. Results: evidence shows reliability depends on routine care by environment agencies and local councils and beach operators, measured through samples per season and hours between sampling and publication and source investigations completed and remedial actions closed. Findings also show that averages hide failure, because warnings appear after the weekend, when exposure has already happened in the places with fewest alternatives. Conclusion: therefore bathing-water quality information should be managed as one connected system, and this article contributes a new framework for audit, comparison and repair. The contribution advances practice by linking design, maintenance, information and equity in a single accountable routine.",
+      "keywords": [
+        "bathing water",
+        "beach classification",
+        "E. coli",
+        "enterococci",
+        "risk communication",
+        "sampling"
+      ],
+      "code": "xb901Ov9IIWm"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "typewriter-ribbons-fading-ink-fabric-and-two-colour-strips.json",
       "reasons": [
         "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
         "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: tidal-locking-of-the-moon-one-face-toward-earth | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: typewriter-ribbons-fading-ink-fabric-and-two-colour-strips | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "veterinarians-reading-animal-body-language-fear-pain-and-handling.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: veterinarians-reading-animal-body-language-fear-pain-and-handling | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wedding-rings-worn-on-different-hands-customs-and-metal-choices.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wedding-rings-worn-on-different-hands-customs-and-metal-choices | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96147,
+  "batch_inbox_bytes": 290916,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Wvk1mfCR1jUM",
+    "Dragonfly-PkvRlg2Nl5Ph",
+    "Dragonfly-xb901Ov9IIWm"
+  ]
 }
