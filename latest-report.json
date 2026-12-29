@@ -1,44 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "litter-bins-placement-emptying-overflow-monitoring-auditing",
-      "title": "Full by noon: litter bins, placement, emptying, overflow, monitoring and auditing",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T22:45:00Z",
-      "published_long": "28 December 2026, 22:45 UTC (GMT)",
-      "abstract": "Objective: to explain how a public litter bin is placed, sized, monitored, emptied, and proven to keep ground clean. Method: this study follows one bin from catchment mapping through capacity choice, peak-load frequency, fill monitoring, crew routing, and overflow auditing, comparing station forecourts, parks, beaches, shopping streets, bus stops, and residential estates. It examines disposal behaviour, bin location and abundance, social norms, normative design, sensor monitoring, and dynamic collection routes. Results: the evidence shows that convenience, clean-bin norms, peak capacity, selective sensing, crew knowledge, and ground auditing matter together. Monitoring helps only where dispatch can change rounds before overflow. Conclusion: therefore litter bins should be managed as overflow intervals on desire lines, not installed objects. The contribution is a framework linking placement, capacity, forecast emptying, selective sensors, crew reporting, and verified clean ground for residents, visitors, children, and wildlife. It also tests stewardship against household dumping, event surges, wildlife scatter, recycling contamination, contractor incentives, and the equity of whose ground stays clean.",
-      "keywords": [
-        "litter bin",
-        "overflow",
-        "bin placement",
-        "fill monitoring",
-        "collection routes",
-        "public cleanliness"
-      ],
-      "code": "UkDiOlOw9V1w"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "pavement-trip-hazards-inspection-prioritisation-repair-verification.json",
-      "reasons": [
-        "PDF missing title: expected text \"Caught by a coin's height: pavement trip hazards, inspection, prioritisation, re\" not found in extracted PDF text"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: pavement-trip-hazards-inspection-prioritisation-repair-verification | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Caught by a coin's height: pavement trip hazards, inspection, prioritisation, re\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 82125,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-UkDiOlOw9V1w"
-  ]
+  "code_check": []
 }
