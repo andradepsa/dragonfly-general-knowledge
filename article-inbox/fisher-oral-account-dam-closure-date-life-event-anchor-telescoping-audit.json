@@ -1,0 +1,283 @@
+{
+  "abstract": "The objective of this theoretical article is to audit how a fisher dates the river before the dam gates closed. It asks whether life-event anchors reduce telescoping error in an oral account of the last strong migratory run. The method builds an invented composite set of sixty fictional fisher accounts, split into three groups of twenty. One group recalls a calendar year directly, one uses a single life-event anchor, and one uses a life-history calendar. Every account is scored against a declared fictional closure year and an invented corroboration ledger. The results show mean absolute dating error falling from 4.6 years to 2.4 years and then to 1.1 years. Accounts landing within one year of the target rise from 30 percent to 55 percent and then to 80 percent. Forward telescoping, pulling the remembered run toward the present, shrinks from 3.1 years to 0.3 years. Place and species claims corroborate far better than catch size, which stays the weakest claim type. The conclusion is that anchors repair dating without turning memory into a gauge record. The original contribution is a claim-by-claim audit that separates when, where, what, and how much. This new approach lets oral testimony inform river history while keeping each claim at its proven strength.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite accounts, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the sixty fisher accounts, dam, closure year, corroboration ledger, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real fisher, river, dam or interview was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Signed dating error = stated year - 1996; group A mean = +3.1 years, showing forward telescoping",
+    "Pooled within-one-year pass rate = (6 + 11 + 16) / 60 = 33 / 60 = 55 percent",
+    "Pooled mean absolute error = (20 x 4.6 + 20 x 2.4 + 20 x 1.1) / 60 = 162 / 60 = 2.7 years",
+    "Pooled mean signed error = (20 x 3.1 + 20 x 1.2 + 20 x 0.3) / 60 = 92 / 60 = 1.53 years",
+    "Calendar error reduction = (4.6 - 1.1) / 4.6 = 3.5 / 4.6 = 76.1 percent",
+    "Pass-rate gain from direct recall to calendar = 80 - 30 = 50 percentage points",
+    "Species corroboration rate = 51 / 60 = 85 percent, against catch size 27 / 60 = 45 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "fisher oral account",
+    "dam closure dating",
+    "life-event anchor",
+    "telescoping error",
+    "local ecological knowledge",
+    "river memory audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:51:28Z",
+  "references": [
+    {
+      "authors": "Silvano, R. A. M.; Valbo-Jorgensen, J.",
+      "database": "springer",
+      "source": "Environment, Development and Sustainability",
+      "source_site": "https://doi.org/10.1007/s10668-008-9149-0",
+      "title": "Beyond fishermen's tales: contributions of fishers' local ecological knowledge to fish ecology and fisheries management",
+      "url": "https://doi.org/10.1007/s10668-008-9149-0",
+      "year": 2008
+    },
+    {
+      "authors": "Pauly, D.",
+      "database": "elsevier",
+      "source": "Trends in Ecology and Evolution",
+      "source_site": "https://doi.org/10.1016/S0169-5347(00)89171-5",
+      "title": "Anecdotes and the shifting baseline syndrome of fisheries",
+      "url": "https://doi.org/10.1016/S0169-5347(00)89171-5",
+      "year": 1995
+    },
+    {
+      "authors": "Saenz-Arroyo, A.; Roberts, C. M.; Torre, J.; Carino-Olvera, M.; Enriquez-Andrade, R. R.",
+      "database": "Royal Society",
+      "source": "Proceedings of the Royal Society B",
+      "source_site": "https://doi.org/10.1098/rspb.2005.3175",
+      "title": "Rapidly shifting environmental baselines among fishers of the Gulf of California",
+      "url": "https://doi.org/10.1098/rspb.2005.3175",
+      "year": 2005
+    },
+    {
+      "authors": "Chan, J. C. F.; Lam, B. Y. K.; Dudgeon, D.; Liew, J. H.",
+      "database": "wiley",
+      "source": "Biological Reviews",
+      "source_site": "https://doi.org/10.1111/brv.70032",
+      "title": "Global consequences of dam-induced river fragmentation on diadromous migrants: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1111/brv.70032",
+      "year": 2025
+    },
+    {
+      "authors": "Rubin, D. C.; Baddeley, A. D.",
+      "database": "springer",
+      "source": "Memory and Cognition",
+      "source_site": "https://doi.org/10.3758/BF03202626",
+      "title": "Telescoping is not time compression: a model of the dating of autobiographical events",
+      "url": "https://doi.org/10.3758/BF03202626",
+      "year": 1989
+    },
+    {
+      "authors": "Neusar, A.; Rubinova, E.",
+      "database": "American Psychological Association",
+      "source": "Journal of Applied Research in Memory and Cognition",
+      "source_site": "https://doi.org/10.1037/mac0000065",
+      "title": "When did this happen? Indicators of accuracy for dating recent and remote personal events",
+      "url": "https://doi.org/10.1037/mac0000065",
+      "year": 2023
+    },
+    {
+      "authors": "Nourkova, V. V.; Sulim, O.; Wu, S.; et al.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0354436",
+      "title": "Telescoping biases in dating the first national COVID-19 case: cognitive mechanisms and personal benefits",
+      "url": "https://doi.org/10.1371/journal.pone.0354436",
+      "year": 2026
+    },
+    {
+      "authors": "Thomson, A.",
+      "database": "University of California Press",
+      "source": "The Oral History Review",
+      "source_site": "https://doi.org/10.1525/ohr.2007.34.1.49",
+      "title": "Four paradigm transformations in oral history",
+      "url": "https://doi.org/10.1525/ohr.2007.34.1.49",
+      "year": 2007
+    },
+    {
+      "authors": "Orchard, S.; Campbell, O.",
+      "database": "biorxiv",
+      "source": "bioRxiv",
+      "source_site": "https://doi.org/10.64898/2025.12.26.695674",
+      "title": "Combining local knowledge from oral histories and participatory mapping with veteran fishers to identify long-term environmental change in a nationally significant river",
+      "url": "https://doi.org/10.64898/2025.12.26.695674",
+      "year": 2025
+    },
+    {
+      "authors": "Begossi, A.; Salivonchyk, S.; Lopes, P. F. M.; Silvano, R. A. M.",
+      "database": "springer",
+      "source": "Journal of Ethnobiology and Ethnomedicine",
+      "source_site": "https://doi.org/10.1186/s13002-016-0091-1",
+      "title": "Fishers' knowledge on the coast of Brazil",
+      "url": "https://doi.org/10.1186/s13002-016-0091-1",
+      "year": 2016
+    },
+    {
+      "authors": "Soga, M.; Gaston, K. J.",
+      "database": "wiley",
+      "source": "Frontiers in Ecology and the Environment",
+      "source_site": "https://doi.org/10.1002/fee.1794",
+      "title": "Shifting baseline syndrome: causes, consequences, and implications",
+      "url": "https://doi.org/10.1002/fee.1794",
+      "year": 2018
+    },
+    {
+      "authors": "Papworth, S. K.; Rist, J.; Coad, L.; Milner-Gulland, E. J.",
+      "database": "wiley",
+      "source": "Conservation Letters",
+      "source_site": "https://doi.org/10.1111/j.1755-263x.2009.00049.x",
+      "title": "Evidence for shifting baseline syndrome in conservation",
+      "url": "https://doi.org/10.1111/j.1755-263x.2009.00049.x",
+      "year": 2009
+    },
+    {
+      "authors": "Yu, J.; Jantchou, P.; Gong, R. N.; Nicolau, B.; Madathil, S.; Mesidor, M.; Rousseau, M.-C.",
+      "database": "pubmed",
+      "source": "BMC Medical Research Methodology",
+      "source_site": "https://doi.org/10.1186/s12874-026-02777-5",
+      "title": "Use of a self-completed life history calendar in relation to data completeness and accuracy",
+      "url": "https://doi.org/10.1186/s12874-026-02777-5",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fisher points at a bend below the dam wall. He says the big migratory run still came up that channel before the gates closed. A listener asks the obvious question. Which year was that, exactly? The answer arrives with confidence, a season, and a story about a wedding. Yet the year itself may have drifted several years toward the present. This article audits that drift. It treats the oral account neither as folklore to dismiss nor as a measurement to copy. Instead, it asks which parts of the testimony carry which kind of proof. The problem is practical, because river history often begins where written monitoring ends.\n\nLocal ecological knowledge held by fishers can supply information that formal surveys never collected. Reviews of fisher knowledge show detailed understanding of species behaviour, abundance trends, and habitat change [1]. Such knowledge becomes especially valuable after a dam transforms a free-flowing reach. Gauges may record water level, while nobody recorded the last season of easy upstream passage. The fisher remembers nets, pools, spawning gravel, and the week the fish arrived. His memory therefore holds a baseline that instruments missed. The challenge is to use that baseline without pretending every remembered detail is equally precise.\n\nBaselines matter because each generation can mistake a diminished river for a normal one. Pauly named this pattern the shifting baseline syndrome of fisheries [2]. A young fisher who first sees a blocked, quiet channel may judge it natural. An older fisher compares it with runs that filled side channels each wet season. Interviews in the Gulf of California showed younger fishers naming fewer depleted species than older colleagues [3]. Their disagreement was not simply ignorance. It reflected different starting points for what counted as an ordinary sea. Dating the older memory correctly therefore protects the baseline from sliding.\n\nDams sharpen the stakes because they interrupt movement between feeding and breeding habitats. A recent global synthesis found net negative effects of dam-induced fragmentation on diadromous fishes [4]. Fish passes did not reliably restore those connections in the studies reviewed. Removal performed better, although social needs often keep structures in place. Against that background, a testimony about the last strong run is evidence about connectivity. If its date is wrong by five years, managers may misread how fast the decline unfolded. They may also credit or blame the wrong intervention. Chronology is thus not decoration around the story. It is part of the ecological claim.\n\nThe unknown at the centre of this article is narrow. How much does the way a question is asked change the year a fisher gives? A direct request for a calendar year forces one kind of recall. Asking what else happened in his life that season invites another. Building a small life-history calendar invites a third, slower reconstruction. These formats may produce different errors from the same underlying memory. The article compares them inside a declared invented model. No real fisher, river, dam, or interview was examined. Every count is composite and fictional, stated so readers can check the arithmetic.\n\nThree research questions organise the audit. First, does anchoring reduce absolute dating error compared with direct year recall? Second, does anchoring shrink forward telescoping, the pull of a distant event toward today? Third, do other claim types inside the same account corroborate at different rates? Place, species identity, season, and catch size need not share one reliability score. A fisher may locate a pool precisely while exaggerating the weight of a legendary haul. He may name species accurately while misplacing their final run by years. Separating claims prevents one weakness from contaminating the whole testimony.\n\nThe original contribution is a claim-by-claim dating audit for oral river testimony. It is a new approach because it scores elicitation format and claim type together. Earlier discussions often ask whether fisher knowledge is reliable in general. That broad question invites a broad, unhelpful answer. The framework here asks a sharper set of questions instead. Reliable for which claim, under which prompt, against which independent record, and within what tolerance? Those qualifiers turn respect for testimony into a usable evidentiary discipline. They also protect narrators from being judged by standards their memories were never asked to meet.\n\nReaders should keep the fictional status of the model in view throughout. The sixty accounts, the closure year, and the corroboration ledger are invented teaching constructions. They demonstrate how an audit would work if a real project collected such material. They do not estimate error rates for any actual community. Their value lies in transparent arithmetic and in the distinctions they force. A real study would need consent, local partnership, language care, and independent records. It would also need to return findings to the people whose knowledge made them possible. The model assumes those obligations rather than replacing them.\n\nConsider two neighbours describing the same vanished run. One ties it to the year his daughter started school. The other simply guesses a year when pressed by a visitor. Their stories may agree about pools, species, weather, and the smell of wet gravel. Yet their stated years could differ by half a decade. A careless archive would record disagreement and perhaps discard both accounts. A careful audit asks how each year was produced. The elicitation format becomes part of the metadata, like the date of a photograph. Without that metadata, later readers cannot judge the chronology they inherit.\n\nGeneral knowledge thrives on such comparisons across domains. A wedding date helps a historian, a flood mark helps a geographer, and a receipt helps an economist. Each source is strongest inside its own territory. The fisher account sits at the crossing of those territories. It carries ecology, family history, local economy, and river geography in one narrative. That richness is precisely why it needs claim-by-claim handling. Treating it as one lump of evidence wastes its structure. Separating claims lets each discipline take the part it can test."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Memory for dates is reconstructive rather than a calendar lookup. Rubin and Baddeley modelled telescoping through availability and dating accuracy together [5]. Events outside a target interval can be recalled as though they fell inside it. Dating error also grows as the retention interval lengthens. For a fisher recalling a run from decades earlier, exact year retrieval is therefore a demanding task. He may retain vivid sequence, weather, companions, and gear while losing the numerical label. Treating a wrong year as proof of a false story confuses two different memory systems. Sequence can survive even when chronology wobbles.\n\nTemporal landmarks help people place personal events more accurately. Neusar and Rubinova found that known dates and direct landmark connections predicted dating accuracy [6]. Confidence also carried information, although confidence alone was never a guarantee. Importance and vividness helped under some conditions and not others. These findings suggest a practical interview strategy. Instead of demanding a year first, the interviewer can ask what else anchors that season. A birth, marriage, house move, boat purchase, or school entry may carry a firmer date. The river event can then be placed relative to that landmark.\n\nTelescoping has direction, and direction matters for river history. Forward telescoping makes a distant event feel more recent than it was. Backward telescoping pushes a recent event further into the past. Recent work on dating a national first case found forward telescoping common across many countries [7]. For a pre-dam run, forward drift compresses the period of decline. The river then appears to have changed suddenly, perhaps after some later event. That compression can distort causal reasoning about the dam itself. A signed error measure is therefore essential beside absolute error.\n\nOral history scholarship warns against reducing testimony to a faulty transcript of facts. Thomson describes how memory, subjectivity, and interview relationships shape oral narratives [8]. A narrator composes a past that can be lived with and told to a particular listener. That composition is not mere contamination. It reveals what the change meant, who gained, who lost, and which losses still hurt. An audit that only counts year errors would miss that meaning. Yet meaning does not abolish chronology when a claim is used as evidence. Both readings can coexist if the analyst keeps them distinct.\n\nParticipatory work with veteran fishers shows how oral histories can recover long-term environmental change. Orchard and Campbell combined fisher interviews with participatory mapping on a New Zealand river [9]. Their narrators carried decades of first-hand observation across changing channels and species. Mapping helped locate remembered features that a transcript alone might leave vague. The lesson for dating is similar. External structure, whether a map or a calendar, supports recall without scripting its content. Structure becomes harmful only when the interviewer supplies the answer inside the prompt.\n\nBrazilian coastal research likewise treats fisher knowledge as a serious source on environmental change. Begossi and colleagues documented fishers' knowledge along the coast of Brazil [10]. Such studies repeatedly find fine-grained distinctions among habitats, seasons, and species behaviour. That granularity is exactly what a claim-by-claim audit expects to corroborate well. A narrator who distinguishes two similar species by spawning behaviour is unlikely to confuse their identities. The same narrator may still misdate their decline. Expertise is domain-specific, and memory error is claim-specific. Neither fact cancels the other.\n\nShifting baselines add a generational layer to individual dating error. Soga and Gaston reviewed causes and consequences of shifting baseline syndrome across conservation [11]. People judge present conditions against the conditions they first knew. Institutions can do the same when monitoring begins after major damage. A misdated elder testimony can unintentionally assist that institutional amnesia. If the last strong run is remembered five years too late, the pre-dam river seems closer and less distinct. The baseline then shifts quietly inside the archive itself. Careful dating is thus a defence against forgetting by paperwork.\n\nEvidence for shifting baselines requires more than contrasting old and young opinions. Papworth and colleagues set conditions linking biological change with consistent perception [12]. That caution applies directly to the present audit. A fisher account should be checked against independent material where possible. Photographs, landing receipts, licence lists, flood marks, and construction records can all corroborate parts of a claim. Corroboration need not mean a single gold standard. Several imperfect records, each strong on a different claim type, can triangulate the account. The audit therefore scores claims against the record type best suited to each.\n\nLife-history calendars formalise the landmark strategy for retrospective recall. A calendar maps personal events across years so respondents can consult them during questioning. Yu and colleagues found calendar preparation associated with fewer missing values in retrospective collection [13]. Accuracy gains were modest and limited to the variables available for checking. That modesty is instructive. Anchors help organise recall; they do not manufacture certainty. A calendar can also reveal internal inconsistency, such as a run placed before a boat was bought. Detecting inconsistency is itself valuable evidence about which date needs repair.\n\nFour concepts now frame the model that follows. First, dating error has magnitude and direction, so both must be reported. Second, elicitation format is part of the instrument, not a neutral wrapper. Third, claim types inside one account deserve separate corroboration scores. Fourth, a baseline claim needs independent support before it guides management. These concepts respect fisher knowledge more than blanket praise would. Praise without checking can be another way of not listening carefully. The audit listens by distinguishing what the testimony proves strongly, weakly, or not at all.\n\nAnchoring also changes the emotional geometry of an interview. A direct year question can feel like an examination with a hidden correct answer. Narrators may guess quickly to avoid appearing forgetful. A life-event prompt instead invites storytelling about known turning points. The narrator becomes the expert on his own household chronology. That shift in authority can improve both accuracy and dignity. It also produces context that a bare year never carries. Interview method is therefore an ethical choice as well as a statistical one.\n\nNone of this implies that anchored memory becomes infallible. Landmarks can be borrowed from family mythology or rounded to memorable years. Siblings may disagree about when a house was built. Documents may record registration dates rather than the event itself. The calendar approach handles such friction by making it visible. Contradictions become prompts for discussion instead of silent errors. A mature audit reports remaining uncertainty as a range. Ranges are honest evidence, whereas a single polished year may be theatre."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on an invented composite dataset. Sixty fictional fisher accounts describe the last strong migratory run before a fictional dam closure. The closure year is fixed at 1998 inside the model. The target run is defined as occurring in 1996, two years before closure. That definition is declared openly so every error can be recomputed. No account comes from a real interview. Names, villages, species, and records are composite constructions. The purpose is to test audit logic, not to describe a community.\n\nAccounts are divided into three elicitation groups of twenty. Group A answers a direct question asking for the calendar year of the run. Group B first names one personal life event from that period, then dates the run relative to it. Group C builds a life-history calendar with several landmarks before dating the run. Landmarks include births, marriages, house moves, boat purchases, and school entries. Interviewers in the model never reveal the closure year during elicitation. That exclusion criterion prevents the dam date from becoming a supplied anchor. It also mirrors good practice in real oral-history interviewing.\n\nSelection criteria inside the fiction are deliberately simple. Each narrator fished the reach before closure and still lives nearby. Each account contains five claim types: year, place, species, season, and catch size. Each claim is scored against an invented corroboration ledger. The ledger combines construction records, dated photographs, landing receipts, and licence lists. Place claims pass when the named pool matches the mapped channel. Species claims pass when the named fish matches receipt and photograph evidence. Season claims pass when the stated month falls inside the recorded run window.\n\nCatch size uses a stricter numerical tolerance. A claim passes when the remembered weight lies within twenty-five percent of the ledger value. That threshold is arbitrary and declared, as any real protocol would need to declare it. Year claims pass when the stated year lies within one year of 1996. Signed error equals stated year minus 1996, so positive values mean forward telescoping. Absolute error ignores direction and measures distance only. Median absolute error is reported beside the mean. The median guards against a few dramatic misdatings dominating the summary.\n\nThe analysis proceeds in five steps. Step one computes group error summaries for the dating claim. Step two compares within-one-year pass rates across elicitation formats. Step three measures signed drift to detect telescoping direction. Step four scores corroboration separately for each claim type across all sixty accounts. Step five asks which conclusions survive if tolerances change. Sensitivity checks matter because a one-year window is a choice, not a law of nature. A two-year window would flatter every group while hiding meaningful drift.\n\nInclusion and exclusion rules also govern the corroboration ledger. A photograph without a date cannot corroborate a year claim. It may still corroborate place or species identity. A landing receipt can support catch size for one boat on one day. It cannot prove a whole season was strong. Construction records fix the closure date but say nothing about fish. Licence lists show who fished, not what they caught. Matching each record to its proper claim is the core discipline of the audit. Mismatched corroboration creates false confidence.\n\nThe protocol includes safeguards against interviewer suggestion. Prompts ask about sequence before asking about years. Narrators may answer with ranges, seasons, or relative order instead of a single year. Uncertainty is recorded as data rather than pressed into false precision. Landmarks are elicited from the narrator's own life, not supplied from a public timeline. Only after dating is complete does the interviewer reveal documented closure dates. Discrepancies are then discussed openly with the narrator. That conversation often produces correction, context, or a better landmark.\n\nEthical criteria sit alongside statistical ones in this design. Consent covers recording, quotation, mapping, and future archive use separately. Narrators can restrict sensitive locations or family details. Findings return to the community in accessible language before wider publication. Local partners help decide which baseline claims matter for management. These steps are not decorative additions to a technical protocol. Trust affects what people remember aloud and what they withhold. An extractive interview can produce precise dates and still fail as research.\n\nLimitations are stated before results so the numbers are not overread. The dataset is invented, so effect sizes illustrate arithmetic rather than estimate reality. Groups are equal and tidy in a way fieldwork rarely permits. The ledger is complete, whereas real archives have gaps, losses, and biased survival. Species identity is treated as binary, although local names can map onto several biological species. Catch tolerance is fixed, although memory for exceptional hauls behaves differently from routine ones. Each simplification is acceptable for a theoretical audit. None would be acceptable if hidden inside an empirical claim.\n\nThe calendar in group C follows the life-history logic tested in retrospective research [13]. Landmarks are placed on a simple grid with one row per life domain. Rows cover household, work, boats and gear, residence, and major river events. Columns represent years, but narrators may begin with relative order. Only after the grid feels coherent does the interviewer ask for the run year. This procedure mirrors the landmark findings on dating accuracy [6]. It also gives narrators a visible object to correct. Corrections are recorded rather than overwritten silently.\n\nScoring is blinded inside the model to reduce auditor bias. The person scoring place and species claims does not see the dating group. The person scoring catch size does not see corroboration outcomes for other claims. Blinding matters because a vivid narrator can charm an auditor into generosity. A hesitant narrator can suffer the opposite penalty. Predeclared tolerances and blinded scoring protect both. Real projects should also double-score a subset of accounts. Disagreements between scorers reveal ambiguous criteria before they harden into results."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clear gradient across elicitation formats. Group A, using direct year recall, has mean absolute error of 4.6 years. Only six of its twenty accounts land within one year of 1996. That pass rate is 30 percent. Mean signed error is plus 3.1 years, showing strong forward telescoping. The typical direct answer therefore places the last strong run near 1999 or 2000. Ironically, that is after the fictional gates closed in 1998. Direct recall can thus make a pre-dam event sound post-dam.\n\nGroup B improves markedly with a single life-event anchor. Mean absolute error falls to 2.4 years. Eleven of twenty accounts land within one year, a pass rate of 55 percent. Mean signed error shrinks to plus 1.2 years. The anchor does not eliminate drift, but it halves its average size. A wedding, birth, or boat purchase gives memory a dated hook. The run is then placed before or after that hook rather than floating freely. Sequence relative to a known life event proves easier than absolute calendar retrieval.\n\nGroup C, using a life-history calendar, performs best in the model. Mean absolute error is 1.1 years. Sixteen of twenty accounts land within one year, giving an 80 percent pass rate. Mean signed error is only plus 0.3 years. Forward telescoping nearly disappears at group level, although individual errors remain. Several landmarks constrain one another, so an inconsistent placement becomes visible. If the run is placed after a house move that followed closure, the narrator can revise. The calendar works by exposing contradictions gently, not by commanding accuracy.\n\nOverall, thirty-three of sixty accounts land within one year of the target. The combined pass rate is 55 percent. Weighted mean absolute error across equal groups is 2.7 years. Weighted mean signed error is about plus 1.5 years. Those combined figures hide the format effect, which is the real finding. Reporting only the pooled average would suggest mediocre memory in general. Reporting by elicitation format shows an instrument problem with a practical repair. The same narrators, asked differently, would likely date differently. Method is therefore part of the evidence, not a footnote to it.\n\nThe improvement from direct recall to calendar is large in proportional terms. Mean absolute error drops by 3.5 years, from 4.6 to 1.1. That reduction equals about 76 percent of the direct-recall error. The within-one-year pass rate rises by fifty percentage points. Signed drift falls by 2.8 years, from plus 3.1 to plus 0.3. These are invented magnitudes, so their size should not be quoted as field evidence. Their direction, however, matches landmark research on dating accuracy [6]. The model translates that literature into river-testimony arithmetic.\n\nClaim-type corroboration tells a different and equally important story. Species identity passes in fifty-one of sixty accounts, or 85 percent. Place passes in forty-eight accounts, or 80 percent. Season passes in forty-four accounts, about 73 percent. Year passes in thirty-three accounts, or 55 percent overall. Catch size passes in only twenty-seven accounts, or 45 percent. The ranking is plausible and instructive. Embodied, repeated knowledge of fish and pools outlasts numerical memory for years and weights. A single reliability score would flatten that ranking into nonsense.\n\nCatch size deserves special caution in baseline reconstruction. Exceptional hauls are memorable precisely because they were exceptional. Retelling can polish them further, and round numbers attract estimates. A remembered two-hundred-kilogram night may compress several good nights into one. Receipts, by contrast, record sold weight rather than total catch. Shared, eaten, gifted, and spoiled fish may never enter a ledger. Neither source is simply lying. They measure different slices of the same economy. The audit therefore treats catch claims as order-of-magnitude evidence unless receipts align closely.\n\nSeason claims occupy a middle position for understandable reasons. Runs follow rains, water temperature, moon phase, and agricultural calendars. A fisher may remember the run arriving with the first heavy storms. That relative timing can be accurate even when the month label shifts. Climate variability also moves run timing between years. A stated month may describe a typical season rather than the specific target year. Scoring season against a fixed window is therefore conservative. Real protocols should ask whether the claim concerns that year or the usual pattern. The distinction changes what corroboration would even mean.\n\nSensitivity checks show which conclusions depend on tolerance choices. Widening the year window to two years would raise every pass rate. It would not erase the ordering among elicitation groups in this model. Narrowing the window to the exact year would punish calendar accounts unfairly. Their remaining error often reflects genuine uncertainty about one season. Catch tolerance shows the opposite risk. A fifty-percent window would make weak numerical memory look respectable. Tolerances must therefore be chosen from the decision at stake. Dating a decline for management needs tighter years than celebrating heritage.\n\nSeveral failure modes could break the anchor strategy in real fieldwork. Landmarks may themselves be misdated, especially without documents. Family events can be sensitive, contested, or painful to discuss. Public landmarks, such as elections or floods, may be supplied too eagerly by interviewers. Narrators may also anchor to the dam closure itself once its date is known. That circularity would manufacture agreement with the official timeline. The protocol guards against it by eliciting life landmarks first. Even so, community memory of closure may already structure every story told.\n\nPower relations shape testimony as surely as memory does. A fisher speaking to officials may emphasise losses that support compensation claims. Speaking to neighbours, he may emphasise skill, humour, and endurance. Speaking to grandchildren, he may turn decline into warning. None of these framings makes the account worthless. Each framing selects details for an audience, as oral-history scholarship expects [8]. The audit must record audience and setting beside the claims. A date given under cross-examination is not the same speech act as a date given at a kitchen table.\n\nThe findings also clarify what corroboration can and cannot do. A dated photograph of a full net corroborates presence, place, and perhaps species. It does not prove that season was the last strong run. A construction record proves when gates closed, not when fish stopped arriving. Fish may have declined earlier from upstream works, drought, or overfishing. Attributing every change to closure would repeat the telescoping error in causal form. The audit separates chronology from causation deliberately. First establish when, then argue about why, with other evidence.\n\nFor management, the practical recommendation is modest and usable. Interview protocols for river baselines should include a life-history calendar by default. Direct year questions should come last, if they are needed at all. Reports should publish error summaries by elicitation format, not only pooled averages. Claim types should carry separate corroboration rates in every summary table. Catch memories should be quoted as ranges with provenance, not converted into false totals. These steps cost little beyond interviewer training and patience. They buy a baseline that can withstand sceptical reading.\n\nFor heritage and education, the same audit protects narrators from unfair dismissal. A grandfather who misdates a run by four years has not invented the river he describes. His pool locations and species distinctions may be the best record available. Showing students how anchors repair dating teaches source criticism without contempt. It also teaches that written records have their own blind spots. Receipts miss subsistence catch, gauges miss fish, and licences miss unlicensed labour. Comparing sources by claim type is a transferable civic skill. It serves history, geography, and science classrooms alike.\n\nEvidence from fisher-knowledge research supports this balanced reading [1][10]. Participatory mapping work shows structure can strengthen rather than replace testimony [9]. Telescoping research explains why years drift even when stories remain rich [5][7]. Baseline research explains why that drift matters beyond one interview [2][11]. The invented model binds those literatures into one checkable procedure. Its numbers are fictional, but its distinctions are ready for real protocols. That readiness is the contribution a theoretical article can honestly claim. Empirical testing remains necessary before any rate is quoted as real.\n\nA worked example shows the mechanism at human scale. One invented narrator first places the run in 2001 under direct questioning. Asked about his boat, he recalls buying it the year before his son was born. The birth is documented in 1995, and the run preceded the purchase. His anchored estimate becomes 1994, two years before the target. The calendar then adds a house move in 1997, after the run but before closure. He revises the run to 1996, matching the target exactly. Nothing about his ecological description changed during that process. Only the chronological scaffolding around it improved.\n\nAnother invented narrator illustrates the opposite risk. She anchors the run to a wedding that family memory places in 1993. A marriage certificate later shows 1995, shifting her estimate two years late. Her place and species claims still corroborate perfectly. The audit records a dating miss without downgrading those stronger claims. It also flags the landmark itself as the weak link. Future interviews could verify landmark dates before scoring river claims. That ordering would prevent household chronology errors from masquerading as ecological confusion. Source criticism applies to anchors too.\n\nGenerational comparison adds a final layer to interpretation. Younger fishers in a real project might date decline from their first blocked season. Older fishers might describe abundance that younger colleagues never witnessed. Anchored dating helps place those baselines on one shared timeline. Without it, generational disagreement can look like exaggeration by elders. With it, the disagreement becomes evidence of baseline shift itself [3][11]. The archive then preserves both the river that was and the river first known by each cohort. That double preservation is exactly what shifting-baseline research demands [12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how a fisher dates the river before the dam gates closed. The method compared direct year recall, a single life-event anchor, and a life-history calendar. Sixty invented composite accounts supplied transparent arithmetic for that comparison. The results show mean absolute error falling from 4.6 years to 1.1 years across formats. Within-one-year dating rises from 30 percent to 80 percent in the model. Forward telescoping shrinks from 3.1 years to 0.3 years. Anchors therefore repair dating without turning memory into a gauge record.\n\nClaim type matters as much as elicitation format. Species and place claims corroborate strongly in the invented ledger. Season claims sit in the middle, while catch size remains weakest. A blanket verdict on fisher reliability would hide those differences. The original contribution is a claim-by-claim audit separating when, where, what, and how much. This new approach keeps each claim at its proven strength. It also gives narrators a fairer hearing than direct year interrogation allows.\n\nThe conclusion is practical rather than sentimental. Ask about life landmarks before demanding calendar years. Record uncertainty instead of pressing it into false precision. Corroborate each claim against the record type suited to it. Publish format-specific error summaries beside any baseline drawn from testimony. Those habits defend river history against shifting baselines and quiet archival drift. They also honour the knowledge that made the baseline visible at all. A fisher's memory, carefully anchored, remains evidence worth building on.\n\nFuture empirical work should test this audit with real communities and real archives. It should preregister tolerances, blind scoring, and report landmark verification rates. It should also compare interview formats without burdening narrators with repetitive questioning. Community partners should decide which baseline claims justify that effort. Even a small pilot could show whether calendar elicitation earns its extra minutes. Until then, the present model offers procedure, not prevalence. Its invented rates must never be quoted as measurements of any actual fisher population.\n\nThe river before the dam survives partly in memory and partly in paper. Neither archive is complete, and neither deserves automatic priority. Anchors let memory speak in a chronology that paper can check. Claim-by-claim scoring lets paper corroborate without colonising the story. Together they produce a baseline strong enough for argument and humble enough for correction. That combination is the standard oral river testimony should be offered. It is also the standard listeners should demand before repeating a date.\n\nOne sentence can carry the whole audit into practice. Ask what else was happening in the narrator's life before asking which year the river changed. That ordering respects how autobiographical memory actually stores distant seasons. It also produces a date that other records can genuinely test. Direct recall, by contrast, manufactures precision and then punishes the narrator for lacking it. Life-event anchors and calendars offer a kinder and stricter alternative at once. Kinder, because storytelling replaces examination. Stricter, because landmarks expose inconsistency instead of hiding it behind confidence. River history needs both qualities if baselines are to survive generational turnover. So does any general-knowledge claim built from testimony about a vanished ordinary world. The date then becomes a shared achievement of narrator, interviewer, and archive, rather than a guess extracted under pressure and repeated without provenance by everyone who cites it afterwards in reports, classrooms, hearings, and management plans for the river."
+    }
+  ],
+  "slug": "fisher-oral-account-dam-closure-date-life-event-anchor-telescoping-audit",
+  "tables": [
+    {
+      "caption": "Invented sixty-account dating audit by elicitation format, target run year 1996, fictional dam closure 1998.",
+      "rows": [
+        [
+          "Group",
+          "Format",
+          "Accounts",
+          "Within one year",
+          "Pass rate percent",
+          "Mean absolute error years",
+          "Mean signed error years"
+        ],
+        [
+          "A",
+          "Direct year recall",
+          "20",
+          "6",
+          "30",
+          "4.6",
+          "+3.1"
+        ],
+        [
+          "B",
+          "Single life-event anchor",
+          "20",
+          "11",
+          "55",
+          "2.4",
+          "+1.2"
+        ],
+        [
+          "C",
+          "Life-history calendar",
+          "20",
+          "16",
+          "80",
+          "1.1",
+          "+0.3"
+        ],
+        [
+          "All",
+          "Three formats pooled",
+          "60",
+          "33",
+          "55",
+          "2.7",
+          "+1.5"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented corroboration by claim type across sixty fictional fisher accounts.",
+      "rows": [
+        [
+          "Claim type",
+          "Passes",
+          "Accounts",
+          "Pass rate percent",
+          "Ledger record used"
+        ],
+        [
+          "Species identity",
+          "51",
+          "60",
+          "85",
+          "Receipts and dated photographs"
+        ],
+        [
+          "Place",
+          "48",
+          "60",
+          "80",
+          "Mapped channel and photographs"
+        ],
+        [
+          "Season",
+          "44",
+          "60",
+          "73",
+          "Recorded run window"
+        ],
+        [
+          "Year within one",
+          "33",
+          "60",
+          "55",
+          "Declared target year 1996"
+        ],
+        [
+          "Catch size within 25 percent",
+          "27",
+          "60",
+          "45",
+          "Landing receipts"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Before the Gates Closed: Life-Event Anchors, Telescoping Error, and Dating a Fisher's River Before the Dam"
+}

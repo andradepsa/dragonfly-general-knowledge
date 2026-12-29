@@ -1,0 +1,281 @@
+{
+  "abstract": "The objective of this theoretical study is to audit a familiar factory promise: an assembly robot takes the heavy lift, so the remaining work must be lighter. The problem is that the robot can remove force while the production clock removes recovery. The method builds one declared composite workstation, invented for teaching, and compares a manual sixty-second cycle with robot-assisted cycles at several takt times. Each scenario keeps the same productive shift, screw count and inspection content, so output, wrist turns and micro-pause recovery can be recomputed exactly. The results show a split verdict. Peak lifted mass falls from twelve kilograms to a light bracket, yet a forty-five-second takt raises units and screw driving by one third. Distributed recovery falls from forty-five minutes to twenty minutes per shift. A takt near forty-eight seconds restores total recovery, while sixty seconds restores the old repetition count. The contribution is a new approach for auditing automation claims through the allocation of the productivity dividend. The conclusion is that managers should state, before installation, how saved seconds will be divided among output, recovery, staffing and quality.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every invented composite input, table value and equation is fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved; the workstation, worker, robot, cycle times and scenarios are invented composite teaching constructions declared as such in the text, and no real factory or vendor was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Productive shift = 450 minutes x 60 = 27000 seconds",
+    "Units per shift = 27000 / takt; at 45 seconds, 27000 / 45 = 600 units",
+    "Screws per shift = units x 4; at 600 units, 600 x 4 = 2400 screws",
+    "Wrist turns = screws x 3; at 2400 screws, 2400 x 3 = 7200 turns",
+    "Recovery minutes = units x pause seconds / 60; at 600 units and 2 seconds, 600 x 2 / 60 = 20 minutes",
+    "Busy share at takt 45 = 43 / 45 = 0.956, about 96 percent of each cycle",
+    "Recovery parity: pause s satisfies 27000 x s / (43 + s) = 2700, so s = 4.78 seconds and takt = 47.8 seconds",
+    "Backlog from a 30 minute robot stop at takt 45 = 1800 / 45 = 40 units"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "assembly robot",
+    "takt time",
+    "work pace",
+    "repetitive work",
+    "ergonomics",
+    "work intensification"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:40:28Z",
+  "references": [
+    {
+      "authors": "Keshvarparast, A.; Battini, D.; Battaia, O.; Pirayesh, A.",
+      "database": "springer",
+      "source": "Journal of Intelligent Manufacturing",
+      "source_site": "https://doi.org/10.1007/s10845-023-02137-w",
+      "title": "Collaborative robots in manufacturing and assembly systems: literature review and future research agenda",
+      "url": "https://doi.org/10.1007/s10845-023-02137-w",
+      "year": 2024
+    },
+    {
+      "authors": "Neumann, W. P.; Kihlberg, S.; Medbo, P.; Mathiassen, S. E.; Winkel, J.",
+      "database": "taylor francis",
+      "source": "International Journal of Production Research",
+      "source_site": "https://doi.org/10.1080/00207540210148862",
+      "title": "A case study evaluating the ergonomic and productivity impacts of partial automation strategies in the electronics industry",
+      "url": "https://doi.org/10.1080/00207540210148862",
+      "year": 2002
+    },
+    {
+      "authors": "van Dijk, W.; Baltrusch, S. J.; Dessers, E.; de Looze, M. P.",
+      "database": "frontiers",
+      "source": "Frontiers in Robotics and AI",
+      "source_site": "https://doi.org/10.3389/frobt.2023.1244656",
+      "title": "The effect of human autonomy and robot work pace on perceived workload in human-robot collaborative assembly work",
+      "url": "https://doi.org/10.3389/frobt.2023.1244656",
+      "year": 2023
+    },
+    {
+      "authors": "Javernik, A.; Ojstersek, R.; Kerman, K.",
+      "database": "sage journals",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/10.1177/00187208261423621",
+      "title": "Workload intensity in human-robot collaboration: a personalized approach to sustainable efficiency and well-being",
+      "url": "https://doi.org/10.1177/00187208261423621",
+      "year": 2026
+    },
+    {
+      "authors": "Colombini, D.; Occhipinti, E.",
+      "database": "elsevier",
+      "source": "Applied Ergonomics",
+      "source_site": "https://doi.org/10.1016/j.apergo.2006.04.008",
+      "title": "Preventing upper limb work-related musculoskeletal disorders (UL-WMSDs): new approaches in job (re)design and current trends in standardization",
+      "url": "https://doi.org/10.1016/j.apergo.2006.04.008",
+      "year": 2006
+    },
+    {
+      "authors": "Bosch, T.; Mathiassen, S. E.; Visser, B.; de Looze, M. P.; van Dieen, J. H.",
+      "database": "taylor francis",
+      "source": "Ergonomics",
+      "source_site": "https://doi.org/10.1080/00140139.2010.538723",
+      "title": "The effect of work pace on workload, motor variability and fatigue during simulated light assembly work",
+      "url": "https://doi.org/10.1080/00140139.2010.538723",
+      "year": 2011
+    },
+    {
+      "authors": "Cardoso, A.; Colim, A.; Bicho, E.; Braga, A. C.; Menozzi, M.; Arezes, P.",
+      "database": "doaj",
+      "source": "Safety",
+      "source_site": "https://doi.org/10.3390/safety7040071",
+      "title": "Ergonomics and human factors as a requirement to implement safer collaborative robotic workstations: a literature review",
+      "url": "https://doi.org/10.3390/safety7040071",
+      "year": 2021
+    },
+    {
+      "authors": "Colim, A.; Morgado, R.; Carneiro, P.; Costa, N.; Faria, C.; Sousa, N.; Rocha, L. A.; Arezes, P.",
+      "database": "doaj",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su13041931",
+      "title": "Lean manufacturing and ergonomics integration: defining productivity and wellbeing indicators in a human-robot workstation",
+      "url": "https://doi.org/10.3390/su13041931",
+      "year": 2021
+    },
+    {
+      "authors": "Navas-Reascos, G. E.; Romero, D.; Rodriguez, C. A.; Guedea, F.; Stahre, J.",
+      "database": "doaj",
+      "source": "Robotics",
+      "source_site": "https://doi.org/10.3390/robotics11060131",
+      "title": "Wire harness assembly process supported by a collaborative robot: a case study focus on ergonomics",
+      "url": "https://doi.org/10.3390/robotics11060131",
+      "year": 2022
+    },
+    {
+      "authors": "Lorenzini, M.; Lagomarsino, M.; Fortini, L.; Gholami, S.; Ajoudani, A.",
+      "database": "frontiers",
+      "source": "Frontiers in Robotics and AI",
+      "source_site": "https://doi.org/10.3389/frobt.2022.813907",
+      "title": "Ergonomic human-robot collaboration in industry: a review",
+      "url": "https://doi.org/10.3389/frobt.2022.813907",
+      "year": 2023
+    },
+    {
+      "authors": "European Agency for Safety and Health at Work",
+      "database": "eu-osha",
+      "source": "EU-OSHA",
+      "source_site": "https://doi.org/10.2802/789276",
+      "title": "Advanced robotics and automation: implications for occupational safety and health",
+      "url": "https://doi.org/10.2802/789276",
+      "year": 2022
+    },
+    {
+      "authors": "Acemoglu, D.; Restrepo, P.",
+      "database": "university of chicago press",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/705716",
+      "title": "Robots and jobs: evidence from US labor markets",
+      "url": "https://doi.org/10.1086/705716",
+      "year": 2020
+    },
+    {
+      "authors": "Gonçalves, J. M.; Camarotto, J. A.",
+      "database": "scielo",
+      "source": "Production",
+      "source_site": "https://doi.org/10.1590/S0103-65132013005000087",
+      "title": "Estratégias operatórias frente ao trabalho repetitivo",
+      "url": "https://doi.org/10.1590/S0103-65132013005000087",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A robot arm can lift a housing without complaint, fatigue or a sore shoulder. That visible relief makes an attractive announcement on an assembly line. The worker who once raised the part now only fastens, checks and releases it. Managers may therefore describe the new station as lighter work. The description sounds humane, modern and difficult to dispute. Yet the sentence hides a second decision taken in the same meeting. Somebody also chooses the new takt time, the seconds allowed for each unit. If that interval shrinks, the saved effort can return as speed. This paper asks who receives the seconds that the robot saves [1].\n\nCollaborative robots now appear in assembly and disassembly lines across many industries. Reviews classify their effects through productivity, workspace design, safety and human factors [1]. Those categories are useful, but they can be reported separately. A project may celebrate higher output in one table and lower lifting in another. Nobody then asks whether the output gain was purchased with the worker's pauses. The audit proposed here joins those ledgers before accepting the word lighter. It treats time, repetition, force and recovery as one connected account. A gain in one column may conceal a loss in another. The question is therefore practical rather than rhetorical.\n\nPartial automation has produced this pattern before. In an electronics case study, a new line raised production volume substantially. Repetitive assembly work fell at system level, and transport labour fell sharply. Even so, operators at manual stations faced more movement repetitiveness. Their average shoulder elevation and shoulder moment both increased [2]. The lesson is not that automation must harm people. It is that removing one burden can concentrate the burdens that remain. A station-level audit must follow the work that survives automation. Otherwise, the heaviest task disappears from the brochure and the fastest task inherits the shift.\n\nThe composite station in this study assembles a bracket onto a metal housing. Before automation, one worker lifts each twelve-kilogram housing from a pallet. The same person drives four screws, inspects the joint and pushes the unit onward. The full cycle lasts sixty seconds, including six seconds of micro-pause. A robot then takes over lifting and positioning the housing. The worker still handles an eight-hundred-gram bracket and drives the same screws. Management proposes a forty-five-second takt because the lift has vanished. Output rises by one third if the shift length stays unchanged. The audit tests whether lighter describes that whole bargain.\n\nThree quantities expose the trade-off with unusual clarity. The first is peak force, represented here by the heaviest object handled. The second is repetition, counted through screws driven and wrist turns per shift. The third is recovery, counted through the small pauses distributed inside cycles. These measures do not capture every ergonomic risk. Posture, vibration, temperature and psychosocial pressure also matter in real plants. Still, the three quantities prevent a common accounting trick. A claim based only on kilograms can ignore thousands of extra movements. A claim based only on units can ignore the pauses that financed them.\n\nThe central problem is the allocation of a productivity dividend. When a robot saves fourteen seconds of lifting and repositioning, those seconds become available. They can buy more units, longer recovery, extra inspection or fewer rushed movements. They can also support job rotation, training or a second pair of hands. No physical law decides among those uses. The choice is organisational, and sometimes it is made silently through takt. Calling the result lighter without naming the allocation is incomplete. It presents a management decision as if it were a property of the machine. This paper makes that decision visible and numerically contestable.\n\nA short research question guides the analysis. Under what takt conditions does robot assistance reduce force without increasing repetition or cutting recovery? The question has a precise answer inside the declared composite model. Repetition parity requires the old output level, hence a sixty-second takt. Recovery parity arrives earlier, near forty-eight seconds, because pauses accumulate across more cycles. Between those thresholds, the worker gains recovery time but performs more repetitions. Below the lower threshold, both repetition and recovery move against the worker. Only peak force improves in that region. The word lighter then describes one dimension while contradicting two others.\n\nThis distinction matters for workers who remain beside the robot. Public debate often focuses on jobs eliminated by automation. The people still employed can receive less attention, although their day changes immediately. Their task may become narrower, faster and more tightly coupled to machine timing. They may also lose the informal variation that once let muscles recover. Walking to a pallet was effort, but it also changed posture. Waiting for a part was waste, but it sometimes functioned as rest. Removing every non-productive second can therefore remove hidden protection. Ergonomic improvement requires distinguishing waste from recovery.\n\nThe study is theoretical and deliberately transparent about its invented inputs. No real factory, worker, robot vendor or production record was examined. Every number is a composite teaching assumption stated before use. Readers can replace the cycle elements with measurements from their own line. The formulas then produce a local audit rather than a borrowed conclusion. That portability is the original contribution of the approach. It gives safety committees, unions and engineers a shared arithmetic. They can argue about values while agreeing on what each option costs.\n\nThe paper proceeds through theory, method, worked scenarios and remedies. Theoretical background connects robot pacing, repetitive strain and recovery. The approach defines the composite station and the audit rules. Development compares five allocations of the saved seconds. It also examines downtime, quality, staffing and the distribution of gains. The conclusion states a reporting standard for future automation claims. Any claim of lighter work should publish force, repetition, recovery and output together. Without those four numbers, the claim remains advertising rather than evidence.\n\nGeneral knowledge readers meet this pattern far beyond factories. A washing machine saves labour, then wardrobes grow and laundry frequency rises. Email saves postage, then message volume consumes the saved afternoon. Each case asks whether convenience became leisure or merely more throughput. The assembly line makes the exchange unusually measurable. Seconds, screws and pauses can be counted without special instruments. That measurability turns a broad social question into a local audit. Readers can transfer the method to warehouses, kitchens, clinics and offices. Wherever a tool saves time, somebody allocates the saving.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Human-robot collaboration changes more than the division of physical tasks. It also changes who sets the pace and how much discretion the operator keeps. In an industrial assembly experiment, higher human autonomy accompanied lower perceived workload. Slowing the robot lead reduced cognitive and temporal demand as well [3]. Pace is therefore not a neutral background condition. It is a design variable with measurable consequences for the person nearby. A robot that waits for the worker creates one kind of job. A robot that presents the next housing every forty-five seconds creates another. Both installations can be photographed as collaboration.\n\nRecent physiological evidence points in the same direction. High workload intensity during collaborative assembly raised heart rate in experimental participants. It also reduced a heart-rate variability measure associated with recovery. Personalising robot motion to individual capacity preserved efficiency with lower stress [4]. That finding challenges the idea of one optimal speed for every operator. Capacity varies with age, experience, health, fatigue and time of day. A fixed takt treats those differences as private problems. An adaptive pace can treat them as design information. The audit below uses fixed scenarios, but its thresholds invite personalisation.\n\nRepetitive upper-limb work has its own established risk logic. The OCRA approach considers action frequency, force, posture, stereotypy and recovery periods. Its authors link combined exposure to work-related musculoskeletal disorders [5]. No single factor tells the whole story. Low force does not cancel unlimited frequency, just as moderate frequency does not excuse heavy lifting. Recovery periods belong inside the exposure model, not outside it. This is why deleting micro-pauses cannot be treated as pure efficiency. In OCRA terms, the pause is part of the dose calculation. Removing it raises exposure even when each movement stays gentle.\n\nWork pace experiments add an important caution about quality. Faster simulated light assembly did not clearly raise acute muscle fatigue in one study. Participants nevertheless made more errors at the higher pace [6]. A factory audit should therefore avoid two opposite simplifications. It should not assume that every speed increase immediately injures workers. It also should not assume that unchanged fatigue means unchanged cost. Errors create rework, inspection pressure and conflict with supervisors. Those consequences can return to the same station as extra handling. Quality belongs in the dividend allocation, alongside output and recovery.\n\nErgonomics reviews of collaborative workstations stress early human-factors involvement. Designing for musculoskeletal risk reduction works better than measuring harm afterwards [7]. The sequence matters because takt, layout and staffing harden quickly after purchase. Once a line is balanced around forty-five seconds, restoring pauses looks expensive. Before installation, the same pauses are simply one allocation among several. Early audit keeps the decision reversible and visible. It also lets operators identify informal recovery that engineers may miss. Workers know where they stretch, wait, rotate or slow down. That knowledge rarely appears in vendor cycle-time diagrams.\n\nLean manufacturing and ergonomics can support each other when indicators are defined jointly. One industrial human-robot workstation reduced production time while improving ergonomic conditions. Its authors linked the result to human-centred design and wellbeing indicators [8]. Such cases show that speed and health are not natural enemies. Conflict appears when productivity is measured alone and health is asserted verbally. Joint indicators force both claims into the same review meeting. Output per shift then sits beside repetition, posture and recovery. A manager can still choose output, but the cost becomes explicit. Explicit costs can be negotiated, compensated or redesigned.\n\nThe concept of takt deserves careful handling in this debate. Takt time is the available production time divided by required units. It is a planning rhythm, not a law of human physiology. When demand rises, takt falls unless staffing or hours change. When a robot saves task time, takt need not fall at all. The saved seconds can remain inside the cycle as slack. Confusing task-time saving with takt reduction is the core accounting error. One describes how long work takes; the other describes how often it repeats. Automation claims often merge them into a single improvement story.\n\nMicro-pauses are easy to undervalue because each one looks trivial. Six seconds cannot hold a coffee, a conversation or a meaningful rest. Multiplied by hundreds of cycles, however, they become three quarters of an hour. Their distribution also matters, because recovery arrives before fatigue accumulates. A single long break cannot fully replace pauses spread through repetitive work. This is why total break minutes alone make a weak audit measure. The timing of recovery inside the exposure period counts. Robot pacing can remove exactly those distributed fragments. The loss looks small per cycle and large per shift.\n\nRepetition has the opposite visibility problem. Four screws per unit sounds modest in a task description. Across six hundred units, it becomes twenty-four hundred screw-driving events. If each screw needs three wrist turns, the shift contains seventy-two hundred turns. Workers experience that accumulation in tendons, not in spreadsheet cells. Counting repetitions per shift translates a design choice into bodily exposure. It also reveals why output growth is never ergonomically free. Every extra unit carries its manual residue with it. The robot may lift the housing, but the wrist still pays per unit.\n\nForce remains genuinely important, and the robot's contribution should not be minimised. Removing a twelve-kilogram lift repeated hundreds of times is a real gain. It can reduce back and shoulder loading and open the job to more people. The audit does not ask factories to preserve heavy work for tradition's sake. It asks them to protect the gain from being spent twice. The same saved seconds cannot simultaneously prove lighter work and finance faster work. If output rises, some other compensation should be named. That compensation might be staffing, rotation, assist tools or pay. Honest accounting begins with admitting the exchange.\n\nSocial context completes the theoretical frame. Automation changes bargaining power as well as biomechanics. Workers may hesitate to request pauses beside an expensive new robot. Supervisors may treat the machine's rhythm as objective and the worker's fatigue as subjective. Data from the audit can rebalance that conversation. Repetitions and recovery minutes are objective enough to discuss. They do not settle fairness by themselves, but they prevent denial. A lighter-work claim should survive those numbers in public. If it cannot, the claim should be revised before the line speeds up."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not a field study. One invented workstation represents a common assembly pattern. A worker fastens a bracket to a housing with four screws. The housing weighs twelve kilograms and the bracket weighs eight hundred grams. The productive shift contains four hundred and fifty minutes after scheduled breaks. That equals twenty-seven thousand seconds available for cycles. All scenarios use the same shift length and product design. Only the allocation of robot-saved time changes between scenarios. This control makes differences attributable to takt and assistance choices.\n\nThe manual baseline divides sixty seconds into five elements. Lifting and positioning the housing takes eight seconds. Driving four screws takes thirty-two seconds. Inspection and pushing the unit onward takes eight seconds. Walking and repositioning around the pallet takes six seconds. A micro-pause of six seconds completes the cycle. Busy time therefore totals fifty-four seconds, or ninety percent of the cycle. The baseline produces four hundred and fifty units per shift. It also requires eighteen hundred screws and fifty-four hundred wrist turns. Distributed recovery reaches forty-five minutes across the shift.\n\nRobot assistance removes the lift and the walk to the pallet. The machine presents each housing already positioned for fastening. The worker places the light bracket, drives four screws and inspects the joint. Aligning the bracket and confirming the robot's position takes three seconds. Manual content therefore totals forty-three seconds before any pause. Screw driving still takes thirty-two seconds in the basic scenarios. Inspection still takes eight seconds, preserving the quality task. The fourteen saved seconds become the productivity dividend under audit. Each scenario decides how much of that dividend returns as pause.\n\nFive scenarios structure the comparison. The manual baseline keeps the sixty-second cycle without a robot. The output-first scenario sets takt at forty-five seconds. The split scenario sets takt at fifty seconds, sharing the dividend. The recovery-first scenario keeps sixty seconds despite robot assistance. The assisted scenario keeps forty-five seconds but adds a powered screwdriver. That tool cuts screw driving from thirty-two to twenty-six seconds. It also reduces wrist turns from three per screw to one. These options span the realistic choices facing a plant manager.\n\nFour audit metrics are computed for every scenario. Units per shift equal available seconds divided by takt time. Screws driven equal units multiplied by four. Wrist turns equal screws multiplied by turns per screw. Recovery minutes equal units multiplied by pause seconds, divided by sixty. Peak handled mass records the heaviest object the worker lifts. Busy share equals manual content divided by takt time. Together, the metrics show output, repetition, recovery, force and intensity. No metric is allowed to stand alone in the verdict. A scenario passes the lighter-work test only when its trade-offs are stated.\n\nTwo parity thresholds receive special attention. Repetition parity means screws per shift do not exceed the manual baseline. Because each unit needs four screws, parity requires baseline output. Recovery parity means distributed pause minutes at least match the baseline. That threshold can occur at higher output, because pauses repeat with cycles. Solving the recovery equation gives a takt near forty-eight seconds. The gap between thresholds defines a negotiation zone. Inside it, workers trade more repetitions for at least equal recovery. Outside it, the trade becomes one-sided against recovery.\n\nCase studies of cobot ergonomics inform the scenario design. Wire harness assembly research used posture and strain tools to evaluate assistance [9]. Reviews of ergonomic collaboration likewise combine physical and cognitive workload measures [10]. The present audit is simpler than those professional assessments. It is a screening device for claims, not a substitute for ergonomic evaluation. A real plant should add posture analysis, force measurement and worker interviews. It should also record pain reports, errors, absenteeism and turnover. The composite arithmetic tells investigators where to look first. It cannot certify a workstation as safe.\n\nEuropean guidance on advanced robotics supports that broader view. Automation affects physical, psychosocial and organisational dimensions of work together [11]. The audit therefore records organisational choices, not only body mechanics. Takt, staffing and rotation appear as variables rather than fixed constraints. This matters because engineering teams often optimise inside inherited targets. If output must rise by one third, the audit shows the ergonomic price. Decision-makers can then fund compensation instead of denying the cost. If output need not rise, the dividend can protect recovery. Either way, the choice becomes governable.\n\nSensitivity checks test the fragility of the conclusions. Robot downtime, defect rates and demand changes receive separate calculations. A thirty-minute stoppage creates a backlog at the faster takt. Recovering that backlog may demand overtime or manual lifting. Defect probability per screw converts repetition into expected rework. Demand growth shows how quickly a split dividend can be consumed. These checks prevent the main table from looking falsely precise. Real lines stumble, vary and renegotiate their targets. A robust audit should say which conclusions survive that messiness. The parity thresholds are arithmetic, so they survive unless inputs change.\n\nThe selection criteria for references favoured direct relevance to the audit. Sources cover cobot reviews, robot pacing, repetitive strain and work intensification. Preference went to peer-reviewed studies and recognised institutional guidance. Classic partial-automation evidence was retained because it matches the mechanism. Recent sources were included to reflect current collaborative technology. Each reference is cited where its claim enters the argument. No source is asked to prove the composite numbers themselves. Those numbers follow from stated assumptions and elementary division. Literature supplies mechanisms; arithmetic supplies the verdict.\n\nThe audit rules were fixed before computing the scenarios. A scenario could not be called lighter on force evidence alone. Repetition and recovery had to be reported with equal prominence. Output gains had to state the takt that produced them. Remedies had to name their payer, whether capital, staffing or units. These rules prevent selective reporting inside the paper itself. They also mirror the standard proposed for factory announcements. If the audit demanded less of itself than of managers, it would fail. Consistency between method and recommendation is part of the contribution.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The output-first scenario delivers exactly what its name promises. At a forty-five-second takt, the shift produces six hundred units. That is one hundred and fifty more than the manual baseline. Output rises by one third without extra hours or another worker. Peak handled mass falls from twelve kilograms to eight hundred grams. Judged by force and output alone, the project looks excellent. The remaining metrics tell a less comfortable story. Screw driving rises from eighteen hundred to twenty-four hundred events. Wrist turns climb from fifty-four hundred to seventy-two hundred per shift.\n\nRecovery moves in the opposite direction under output-first allocation. Manual content occupies forty-three of the forty-five seconds. Only two seconds remain as micro-pause in each cycle. Six hundred cycles multiply that fragment into twenty minutes. The baseline distributed forty-five minutes of recovery across the shift. Workers therefore lose twenty-five minutes, or about fifty-six percent. Busy share rises from ninety percent to roughly ninety-six percent. The job is lighter in the hand and denser in the minute. Calling it simply lighter hides the denser minute.\n\nThe split scenario shows how much a small takt concession buys. At fifty seconds, output reaches five hundred and forty units. That still beats the baseline by ninety units, or twenty percent. Seven seconds of pause remain inside every cycle. Distributed recovery totals sixty-three minutes, above the baseline forty-five. Repetition nevertheless rises to twenty-one hundred and sixty screws. Wrist turns reach sixty-four hundred and eighty per shift. The worker gains recovery and loses on repetition. Whether that trade feels lighter depends on which tissue was limiting. A sore back may celebrate; an irritated wrist may not.\n\nRecovery parity sits between the split and output-first scenarios. Solving the pause equation gives a takt of about forty-seven point eight seconds. Output then reaches roughly five hundred and sixty-five units. Recovery returns to forty-five distributed minutes. Repetition still exceeds the baseline by about one quarter. This threshold is useful because it separates two kinds of intensification. Above it, extra repetitions are at least compensated by pause time. Below it, workers perform more repetitions with less recovery. That region deserves the strongest scrutiny from safety committees. It converts the robot's gift entirely into throughput.\n\nThe recovery-first scenario keeps the sixty-second takt after automation. Output stays at four hundred and fifty units per shift. Seventeen seconds per cycle become available as pause or slack. Distributed recovery could reach one hundred and twenty-seven point five minutes. That figure overstates rest, because slack would attract extra tasks. Still, it reveals the size of the dividend being allocated. Fourteen saved seconds per unit are a substantial resource. They could fund inspection, rotation, training or slower fastening. A plant that chooses output instead should say so plainly. The choice may be commercially necessary, but it is not ergonomically neutral.\n\nPowered assistance changes the frontier rather than merely moving along it. A torque-controlled screwdriver cuts fastening to twenty-six seconds. Manual content falls to thirty-seven seconds per cycle. At a forty-five-second takt, eight seconds remain for recovery. Six hundred units then generate eighty distributed recovery minutes. Wrist turns fall to twenty-four hundred, one per screw. Output rises by one third while repetition and recovery both improve. This scenario passes the lighter-work test most convincingly. It also costs money, maintenance and tool-balancer design. The audit makes that investment comparable with the output gain.\n\nThe comparison exposes a hierarchy of remedies. Slowing takt is administratively simple but sacrifices units. Adding assist tools costs capital yet protects both output and recovery. Job rotation spreads repetition across people and muscle groups. A second worker alternating cycles halves individual repetition at the same output. Each remedy has a different payer and a different risk. Rotation can spread harm if every station is equally repetitive. Extra staffing can be eroded by later headcount targets. Tools can fail, vibrate or demand awkward grip forces. The table starts negotiation; it does not end engineering judgement.\n\nQuality effects strengthen the case for protecting slack. Suppose each screw carries an invented defect probability of one in a thousand. Expected defects rise from one point eight to two point four per shift. That increase follows repetition alone, before any pace effect. Faster work may also raise the probability itself, as experiments suggest [6]. Rework then returns units to human hands under time pressure. Inspection squeezed by takt can miss the defects that speed creates. A dividend spent partly on inspection may protect total cost. Output counted at the station is not output accepted by customers.\n\nDowntime creates another hidden claim on the dividend. If the robot stops for thirty minutes at the faster takt, forty units are lost. Recovering them requires thirty minutes of overtime at the same pace. Alternatively, workers may lift housings manually during the stoppage. The heavy task then returns precisely when the line is behind schedule. Fatigue, haste and an unfamiliar manual routine combine badly. A resilient plan keeps lifting aids and staffing for robot outages. It also forbids silent speed-ups after stoppages. Otherwise, average takt understates the peaks workers actually endure. Audits should examine bad hours, not only smooth shifts.\n\nLabour-market evidence reminds us that remaining workers are not the only stakeholders. Industrial robots have reduced employment and wages in exposed local markets [12]. A station audit cannot settle those wider effects. It can, however, prevent a narrow ergonomic claim from laundering them. If output rises by one third with the same crew, productivity has clearly increased. Workers may reasonably ask how that gain is shared. Sharing can take wages, hours, staffing, recovery or job security. The dividend framework gives those demands a common unit: seconds. Seconds saved by the robot can be traced into each use. That traceability is politically as well as ergonomically valuable.\n\nBrazilian research on repetitive work adds a worker-strategy perspective. Operators regulate rhythm through pauses, cooperation and changes in operating mode [13]. Those strategies protect health when formal design leaves room for them. A tightly paced robot station can remove that room. The worker cannot bank cycles, help a colleague or vary sequence. Autonomy findings from robot-pacing experiments echo this concern [3]. Preserving some operator control is therefore a design requirement. A buffer of parts, a pause button or human-led pacing can help. Each option loosens the coupling between machine rhythm and body rhythm. Looser coupling converts saved seconds into usable discretion.\n\nThe audit also clarifies what evidence managers should publish. Before installation, they should state baseline and target takt. They should report units, repetitions, recovery minutes and peak force. They should name the remedy if any metric worsens. After installation, they should measure actual cycle content and pauses. Pain, errors, overtime and turnover should be tracked by station. Workers should help interpret whether slack became recovery or extra tasks. This reporting standard is cheap compared with robot hardware. Its absence suggests that lighter was a slogan, not a finding. Its presence lets a good project prove itself.\n\nSeveral limitations bound the conclusions. The composite station omits posture angles, grip force and vibration. It treats every screw and pause as identical across the shift. Real fatigue is nonlinear, and recovery value depends on timing and activity. Individual workers differ in strength, skill and health history. The model also ignores learning effects that may shorten fastening time. Those omissions mean the thresholds are screening values, not safety limits. A plant near a threshold needs professional ergonomic assessment. A plant far below recovery parity already knows its direction. The arithmetic is simple because its purpose is accountability.\n\nThe strongest result is conceptual rather than numerical. Automation creates a dividend, and somebody allocates it. Force reduction is only the opening balance of that account. Takt decides how much of the balance workers keep. Repetition and recovery record whether they kept it. Once those ledgers are visible, lighter work becomes a testable claim. The robot took the lift in every scenario studied here. Only some scenarios let the worker keep the pause. That difference is the difference between assistance and intensification.\n\nStaffing arithmetic deserves the same transparency as takt arithmetic. At six hundred units, one worker drives twenty-four hundred screws. Two workers alternating cycles would drive twelve hundred each. Their individual recovery would also double inside the rotation. The plant would then employ two people at the assisted station. That may still be worthwhile if the robot removed a second job elsewhere. Honest comparison counts total labour per unit, not heads at one bench. Automation business cases often move labour between columns quietly. The dividend audit follows the people as carefully as the seconds.\n\nExperience and age complicate any single threshold. A veteran operator may fasten faster with less wrist deviation. A new hire may need the full thirty-two seconds and more inspection time. Older workers may value lift removal highly and pace increases poorly. Personalised robot pacing, suggested by recent experiments, addresses this spread [4]. It also raises questions about monitoring and fairness between operators. Slower pacing for one person must not become a disciplinary mark. Data collected for ergonomics should not migrate into performance punishment. Governance of pace data belongs in the installation agreement.\n\nThe dividend can also be spent outside the station. Saved seconds might shorten the shift or reduce overtime across the plant. They might fund maintenance that prevents the stoppages discussed earlier. They might support training for workers displaced from lifting tasks. Each use competes with output at the assisted bench. A narrow station audit could miss those plant-level benefits. Conversely, plant-level benefits should not excuse a harmful station design. Both ledgers need review, with neither used to silence the other. The four-number standard scales from bench to factory with care.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "This study audited a simple promise made for assembly robots. The objective was to test whether removing a heavy lift automatically lightens work. The method compared declared composite cycles under different takt allocations. The results separate force, repetition, recovery and output instead of merging them. Peak mass falls in every robot scenario. At a forty-five-second takt, however, repetitions rise by one third. Distributed recovery falls from forty-five minutes to twenty. The promise therefore passes on force and fails on density. Lighter describes the object, not the whole job.\n\nThresholds turn that verdict into a negotiation tool. Recovery parity arrives near a forty-eight-second takt. Repetition parity requires returning to sixty seconds or adding assistance. A powered screwdriver improves repetition and recovery while preserving faster output. Slower takt, rotation and extra staffing offer alternative allocations. Each option names a payer and a beneficiary. That naming is the contribution of the new approach. It prevents saved seconds from being spent twice in project reports. Output gains and ergonomic gains must draw on the same account honestly.\n\nManagers should publish four numbers before claiming lighter work. Those numbers are peak force, repetitions, recovery minutes and units per shift. Baseline and target values should appear side by side. Workers should verify whether planned slack survives real production. Downtime, defects and overtime belong in the follow-up audit. If repetition rises or recovery falls, compensation should be explicit. Compensation may be tools, staffing, rotation, pay or slower takt. Silence about the trade should disqualify the claim. Evidence, not machinery, earns the adjective lighter.\n\nThe conclusion is not anti-robot. Removing twelve-kilogram lifts repeated hundreds of times is valuable. Collaborative technology can widen access to assembly jobs and reduce injury risk. Those benefits deserve protection from careless speed targets. A robot that saves fourteen seconds creates choices, not obligations. Plants can spend those seconds on output, recovery, quality or discretion. The fairest allocation will vary with demand, health evidence and worker voice. What should not vary is the accounting. When the robot takes the lift, somebody must decide who keeps the pause.\n\nFuture work should test the audit on measured production lines. Researchers can record cycle elements, pauses, repetitions and pain reports together. They can compare promised allocations with the takt actually sustained. Worker interviews would reveal where slack really goes during busy weeks. Such evidence would refine thresholds beyond this composite model. It would also show whether powered assistance keeps its advantage over time. Tool wear, product variants and demand swings may erode early gains. Longitudinal audit matters because intensification often arrives gradually. Each small takt cut looks harmless until recovery has vanished.\n\nThe broader lesson concerns how societies judge helpful machines. A device can remove drudgery and still leave people more exhausted. The difference lies in institutions, targets and bargaining over saved time. Counting repetitions and recovery gives that bargaining a factual floor. It also honours the workers who remain after automation headlines fade. Their wrists, shoulders and pauses are part of technological progress. Progress that cannot describe their day honestly is incomplete. Let the robot lift the housing, by all means. Then let the people who fasten it keep a fair, visible and defensible share of the pause every single shift.\n"
+    }
+  ],
+  "slug": "assembly-robot-takt-compression-repetition-recovery-audit",
+  "tables": [
+    {
+      "caption": "Declared composite scenarios on one invented workstation: 450 productive minutes, four screws per unit, manual content 43 seconds with robot assistance.",
+      "rows": [
+        [
+          "Scenario",
+          "Units per shift",
+          "Screws driven",
+          "Wrist turns",
+          "Recovery minutes",
+          "Peak lift kg"
+        ],
+        [
+          "Manual cycle 60 seconds",
+          "450",
+          "1800",
+          "5400",
+          "45",
+          "12"
+        ],
+        [
+          "Robot, takt 45 seconds",
+          "600",
+          "2400",
+          "7200",
+          "20",
+          "0.8"
+        ],
+        [
+          "Robot, takt 50 seconds",
+          "540",
+          "2160",
+          "6480",
+          "63",
+          "0.8"
+        ],
+        [
+          "Robot, takt 60 seconds",
+          "450",
+          "1800",
+          "5400",
+          "127.5",
+          "0.8"
+        ],
+        [
+          "Robot plus powered driver, takt 45",
+          "600",
+          "2400",
+          "2400",
+          "80",
+          "0.8"
+        ]
+      ],
+      "source": "Invented composite inputs stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Ways to allocate the fourteen seconds saved per unit, with the main cost of each allocation.",
+      "rows": [
+        [
+          "Allocation",
+          "Output change",
+          "Recovery minutes",
+          "Main cost or risk"
+        ],
+        [
+          "All to output, takt 45",
+          "Plus 33 percent",
+          "20",
+          "Repetition rises, recovery falls"
+        ],
+        [
+          "Split dividend, takt 50",
+          "Plus 20 percent",
+          "63",
+          "Repetition still rises 20 percent"
+        ],
+        [
+          "Recovery parity, takt 47.8",
+          "Plus 26 percent",
+          "45",
+          "Repetition rises about 26 percent"
+        ],
+        [
+          "All to slack, takt 60",
+          "No change",
+          "127.5",
+          "Slack may attract extra tasks"
+        ],
+        [
+          "Powered driver, takt 45",
+          "Plus 33 percent",
+          "80",
+          "Tool cost, maintenance, grip design"
+        ]
+      ],
+      "source": "Invented composite inputs stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Robot Took the Lift, the Clock Took the Pause: Auditing Takt Compression, Repetition and Recovery on an Assembly Line"
+}
