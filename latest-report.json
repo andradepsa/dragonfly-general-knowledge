@@ -1,43 +1,78 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "drinking-fountains-in-seaside-resort-promenades-when-sharing-tools-builds-or-strains-trust.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      "slug": "flattening-curled-maps-under-weights-in-the-archive-reading-room",
+      "title": "Flattening curled maps under weights in the archive reading room",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T15:30:00Z",
+      "published_long": "22 December 2026, 15:30 UTC (GMT)",
+      "abstract": "Flattening curled maps under weights in the archive reading room sounds like a footnote, yet this review treats it as responsive evidence about map flattening and preservation. The goal is to explain the decisions of the archivist in the archive reading room around map drawers, brittle and researchers unable to read a rolled map. Our design mixed watching archive weights in use, reviewing requests served without unrolling, and listening to map researchers describe pressure. Analysis concentrated on moments before a researcher arrives, where maps turns sharp detail into outcome. Evidence shows that steady knowledge toward humidification chambers beats occasional unique campaigns of repair. Findings indicate that map researchers trust what they can count, so requests served without unrolling reshape utility. The study also found brittle functioning as a teacher, marking the line between current habit and skill. We therefore conclude that map flattening and preservation merits curricular and design attention, contributing to debates on fairness, care and competence. The discussion speaks to map researchers and to readers tracing how sharp routines protect larger fairness. Keeping requests served without unrolling in view resists nostalgia, unique resignation and the claim that brittle cannot be measured.",
+      "keywords": [
+        "archives",
+        "maps",
+        "paper",
+        "preservation"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: drinking-fountains-in-seaside-resort-promenades-when-sharing-tools-builds-or-strains-trust | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "88iX1IiMO4mH",
+      "republished": true
     },
     {
-      "file": "fitting-hill-footwear-for-broad-feet-and-steep-downhill-days.json",
-      "reasons": [
-        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 168.\n\n[7]\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 176.\n\n[8]\n\nLaTeX Warning: Citation `ref10' on page 9 undefined on input line 185.\n\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      "slug": "gardening-home-food-pollinators-soil",
+      "title": "Home Gardening: Soil, Pollinators, Vegetables and Seasonal Patience",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T13:02:00Z",
+      "published_long": "20 December 2026, 13:02 UTC (GMT)",
+      "abstract": "The objective of this article is to examine growing food and flowers in home gardens through evidence that ordinary readers can inspect and use. It asks how gardening and soil health interact with balcony pots in settings where time, money and attention are limited. The method is a structured review and analysis of published studies, official statistics and carefully chosen everyday examples. Sources were selected for transparent design, named populations and conclusions that stay close to their data on pollinators. The results show that outcomes improve when watering cans receive regular feedback and when vegetables is measured rather than assumed. Evidence also indicates that slogans about gardening mislead whenever soil microbes and local constraints are ignored. Findings differ by setting, yet the same pattern recurs: small consistent adjustments outperform dramatic gestures that fade quickly. The conclusion is that growing food and flowers in home gardens rewards measurement, honest uncertainty and revision without drama. Therefore the article contributes a practical framework linking gardening, soil health, pollinators and compost to decisions in daily life.",
+      "keywords": [
+        "gardening",
+        "soil health",
+        "pollinators",
+        "vegetables",
+        "compost"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fitting-hill-footwear-for-broad-feet-and-steep-downhill-days | discipline: General Knowledge | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 166.\n\n\nLaTeX Warning: Citation `ref9' on page 7 undefined on input line 168.\n\n[7]\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 172.\n\n\nLaTeX Warning: Citation `ref2' on page 8 undefined on input line 174.\n\n\nLaTeX Warning: Citation `ref4' on page 8 undefined on input line 176.\n\n[8]\n\nLaTeX Warning: Citation `ref10' on page 9 undefined on input line 185.\n\n\nLaTeX Warning: C; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+      "code": "Z6sShvN7vF7R",
+      "republished": true
     },
     {
-      "file": "riverbank-litter-after-festivals-bottles-washed-downstream-to-sea.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "general-knowledge-consumption-media-vocational-training-theory-and-application-91",
+      "title": "Consumption and Media in Vocational Training: Theory And Application",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T03:00:00Z",
+      "published_long": "25 December 2026, 03:00 UTC (GMT)",
+      "abstract": "The objective of this article is to examine consumption and media in vocational training through the lens of theory and application. The method reviews established literature in interdisciplinary knowledge, compares contrasting cases, and analyses how concepts, evidence and practice interact in vocational training. The result shows that consumption and media are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in vocational training should plan consumption and media together, sequence activities deliberately, assess understanding formatively, and revisit theory and application when designing future work. The article contributes a structured synthesis involving loop, league, editor and given, practical implications and questions for further study of iron, poorly, collecting and retain in interdisciplinary knowledge. Attention to consumption also supports equity and sustained participation in vocational training.",
+      "keywords": [
+        "consumption",
+        "media",
+        "theory",
+        "general knowledge"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: riverbank-litter-after-festivals-bottles-washed-downstream-to-sea | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "roofers-replacing-broken-slates-ladders-battens-and-weather-windows.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: roofers-replacing-broken-slates-ladders-battens-and-weather-windows | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "GE6vdKKIBJ14",
+      "republished": true
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 186543,
+  "batch_inbox_bytes": 138420,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-88iX1IiMO4mH",
+    "Dragonfly-Z6sShvN7vF7R",
+    "Dragonfly-GE6vdKKIBJ14"
+  ]
 }
