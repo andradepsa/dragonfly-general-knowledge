@@ -1,0 +1,312 @@
+{
+  "abstract": "The objective of this article is to audit who is left waiting when ride-hailing empties a bus station taxi rank during the first morning arrival surge. The method is a theoretical queue audit of a declared invented composite with 180 parties needing a car, 108 using an app and 72 depending on the rank, served in taxi waves every twelve minutes. The results show a mean rank wait of 48 minutes against 6 minutes for app parties, a last wait of 96 minutes, and a 30 minute mean for wheelchair parties even with priority boarding. A guaranteed reserve of sixteen taxis plus a dispatch trigger cuts mean rank waiting to 26.7 minutes and saves 1536 party-minutes per surge. The conclusion is that an empty rank can signal successful substitution for many travellers and concentrated exclusion for a smaller, more vulnerable remainder, so stations should guarantee surge supply rather than judge the rank by its quiet midday average.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the bus station, coaches, passengers, drivers, counts, waits and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Car parties: 108 app parties + 72 rank parties = 180 parties",
+    "Rank composition: 24 + 18 + 12 + 18 = 72 rank parties",
+    "App waiting: 108 x 6 = 648 party-minutes",
+    "Base rank waiting: 8 x (0 + 12 + 24 + 36 + 48 + 60 + 72 + 84 + 96) = 3456 party-minutes",
+    "Base mean rank wait: 3456 / 72 = 48 minutes, which is 48 / 6 = 8 times the app mean",
+    "Overall mean wait: (648 + 3456) / 180 = 22.8 minutes",
+    "Reserve waiting: 16 x 0 + 8 x (12 + 24 + 36 + 48 + 60 + 72 + 84) = 2688 party-minutes",
+    "Reserve plus trigger waiting: 16 x 0 + 12 x (12 + 24 + 36 + 48) + 8 x 60 = 1920 party-minutes",
+    "Saving: 3456 - 1920 = 1536 party-minutes = 25.6 party-hours",
+    "Marshal cost: 2 people x 2 hours x 25 units = 100 units, and 100 / 25.6 = 3.9 units per saved party-hour",
+    "Wheelchair base waiting: 2 x (0 + 12 + 24 + 36 + 48 + 60) = 360 party-minutes, mean 30 minutes"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "bus station taxi rank",
+    "ride-hailing",
+    "queue waiting time",
+    "wheelchair accessibility",
+    "luggage",
+    "digital inequality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:33:04Z",
+  "references": [
+    {
+      "authors": "Rayle, L.; Dai, D.; Chan, N.; Cervero, R.; Shaheen, S.",
+      "database": "elsevier",
+      "source": "Transport Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Just a better taxi? A survey-based comparison of taxis, transit, and ridesourcing services in San Francisco",
+      "url": "https://doi.org/10.1016/j.tranpol.2015.10.004",
+      "year": 2016
+    },
+    {
+      "authors": "Tirachini, A.",
+      "database": "springer",
+      "source": "Transportation",
+      "source_site": "https://link.springer.com/",
+      "title": "Ride-hailing, travel behaviour and sustainable mobility: an international review",
+      "url": "https://doi.org/10.1007/s11116-019-10070-2",
+      "year": 2020
+    },
+    {
+      "authors": "Bilgin, P.; Mattioli, G.; Morgan, M.; Wadud, Z.",
+      "database": "elsevier",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The impacts of ridesourcing services on the taxi market: Empirical evidence from England and Wales",
+      "url": "https://doi.org/10.1016/j.tra.2023.103880",
+      "year": 2023
+    },
+    {
+      "authors": "Misra, A.; Shirgaokar, M.; Weinstein Agrawal, A.; Dobbs, B.; Wachs, M.",
+      "database": "elsevier",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How older adults use ride-hailing booking technology in California",
+      "url": "https://doi.org/10.1016/j.tra.2021.10.022",
+      "year": 2022
+    },
+    {
+      "authors": "Chang, E.; Zhang, M.; Li, Z.; Hu, Y.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "When digital disadvantage meets transport disadvantage: The association between smartphone-based mobility services and perceived transport disadvantage among the elderly",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2025.104119",
+      "year": 2025
+    },
+    {
+      "authors": "Pasqual, F. M.; Vargas, J. C. B.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Ride-hailing apps and equity: an accessibility study in Porto Alegre/RS",
+      "url": "https://doi.org/10.1590/2236-9996.2024-6009",
+      "year": 2024
+    },
+    {
+      "authors": "Kameswaran, V.; Gupta, J.; Pal, J.; O'Modhrain, S.; Veinot, T. C.; Brewer, R. N.; Parameshwar, A.; Vidhya, Y.; O'Neill, J.",
+      "database": "acm",
+      "source": "Proceedings of the ACM on Human-Computer Interaction",
+      "source_site": "https://dl.acm.org/",
+      "title": "We can go anywhere: Understanding independence through a case study of ride-hailing use by people with visual impairments in metropolitan India",
+      "url": "https://doi.org/10.1145/3274354",
+      "year": 2018
+    },
+    {
+      "authors": "Kuehnel, N.; Zwick, F.; Kuhlen, T.-E.",
+      "database": "crossref",
+      "source": "European Journal of Transport and Infrastructure Research",
+      "source_site": "https://crossref.org/",
+      "title": "Revealed demand patterns of people with disabilities in on-demand ridepooling",
+      "url": "https://doi.org/10.59490/ejtir.2025.25.2.7742",
+      "year": 2025
+    },
+    {
+      "authors": "Hino, M. C.",
+      "database": "scielo",
+      "source": "Journal of Information Systems and Technology Management",
+      "source_site": "https://www.scielo.br/",
+      "title": "Change in consolidated business models: The study of radio taxi cooperatives in Brazil after the inclusion of mobile applications in the market",
+      "url": "https://doi.org/10.4301/S1807-1775201815009",
+      "year": 2018
+    },
+    {
+      "authors": "Medeiros, R. M.; Duarte, F.; Bojic, I.; Xu, Y.; Santi, P.; Ratti, C.",
+      "database": "springer",
+      "source": "Public Transport",
+      "source_site": "https://link.springer.com/",
+      "title": "Merging transport network companies and taxis in Curitiba's BRT system",
+      "url": "https://doi.org/10.1007/s12469-023-00342-7",
+      "year": 2024
+    },
+    {
+      "authors": "Pereira, R. H. M.; Herszenhut, D.; Saraiva, M.; Farber, S.",
+      "database": "elsevier",
+      "source": "Cities",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Ride-hailing and transit accessibility considering the trade-off between time and money",
+      "url": "https://doi.org/10.1016/j.cities.2023.104663",
+      "year": 2024
+    },
+    {
+      "authors": "Romero-Silva, R.; Hurtado, M.",
+      "database": "taylor francis",
+      "source": "Cogent Engineering",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The difference of mean waiting times between two classes of customers in a single-server FIFO queue: An experimental study",
+      "url": "https://doi.org/10.1080/23311916.2017.1321082",
+      "year": 2017
+    },
+    {
+      "authors": "Oviedo, D.; Granada, I.; Perez-Jaramillo, D.",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "https://crossref.org/",
+      "title": "Ridesourcing and travel demand: Potential effects of transportation network companies in Bogotá",
+      "url": "https://doi.org/10.3390/su12051732",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At half past five in the morning, a long-distance coach sighs into the bay. Doors open, luggage thuds onto the platform, and families blink in the fluorescent light. Some passengers already hold phones showing a car three minutes away. Others walk, bags in hand, toward the painted taxi rank outside. The rank looks almost empty. Eight taxis wait where a longer line once stood. Within minutes, those eight cars leave with the first parties. Behind them, a queue of travellers remains under the station canopy. This article asks a simple question about that queue. When app-based transport empties a bus station taxi rank, who is still waiting, and for how long?\n\nThe problem addressed here is not whether ride-hailing is good or bad in general. App-based services can shorten waits, reveal prices, and match riders with nearby drivers [1]. They can also substitute for taxis, buses, walking, or trips that would not otherwise happen [2]. The narrower problem is distributional and temporal. A service that works well on average may leave a concentrated remainder at particular places and times. A coach arrival is exactly such a moment. Demand does not arrive smoothly, one party every few minutes. It arrives in a pulse, with luggage, children, older relatives, and onward appointments. Judging the rank by a quiet midday photograph therefore misses the event that matters.\n\nResearch on ride-hailing and taxis shows why both readings can be true at once. Early survey work in San Francisco found ridesourcing replacing some taxi trips, but also replacing other modes and serving new demand [1]. A later international review found mixed evidence on substitution and complementarity with public transport, with stronger substitution in several updated city studies [2]. Evidence from England and Wales shows a gradual decline in traditional hackney carriages after ridesourcing arrived, alongside growth in pre-booked private hire vehicles [3]. None of those findings, by itself, tells a station manager how many taxis to guarantee at dawn. That operational question needs a queue, a clock, and a named remainder.\n\nThe remainder is not random. Passengers who can use an app need a charged phone, mobile data, an account, a payment method, and confidence with maps and pickup points. Older adults who are less confident with technology are more likely to book by phone or rely on other people for help [4]. Smartphone-based mobility can reduce perceived transport disadvantage for elderly users who actually use it, which also implies that non-users may not receive the same benefit [5]. In Brazil, ride-hailing accessibility gains have been shown to favour higher income groups, especially for frequent trips, even when occasional trips remain viable for poorer travellers [6]. A rank queue can therefore sort people by income, age, disability, luggage, and digital access at the same time.\n\nWheelchair users face an additional filter. A car that arrives quickly is not accessible if the passenger cannot board it, transfer safely, or fit a folded or powered chair. Work with people with visual impairments in India shows that ride-hailing accessibility is a collaborative achievement involving passenger, driver, and technology, not a property of the app alone [7]. Recent demand analysis of wheelchair-accessible on-demand ridepooling in Hamburg shows that accessible supply must be deliberately integrated and subsidised if it is to be available without advance booking [8]. At a bus station, the equivalent question is blunt. How many of the taxis actually staged at the rank can carry a wheelchair party, and how fast do more arrive?\n\nLuggage creates a quieter version of the same filter. A party with four suitcases, a boxed bicycle, or goods for resale may be refused by a small car or may need a larger boot. A family returning from a funeral, a trader carrying stock, and a student with a mattress all look like one party in a demand count. Their service time is longer, their vehicle requirement is stricter, and their ability to walk to a distant pickup point is smaller. Standard mode-share statistics rarely record boot size. A queue audit can, because it follows parties rather than abstract trips. It also records cash payment, which matters when a traveller has no card, no bank app, or a phone battery that died overnight on the coach.\n\nThe contribution of this article is a transparent, replicable audit protocol for that dawn surge. It separates app parties from rank-dependent parties, names four reasons for rank dependence, and serves the rank queue in explicit taxi waves. It then tests a guaranteed reserve and a dispatch trigger against the base case. Every number in the composite is invented and declared as invented. The arithmetic is deliberately simple enough to check with a pencil. That simplicity is the point. A station, a taxi cooperative, or a city regulator can replace the invented inputs with counted local values and rerun the same calculations. The article does not estimate demand for any real station.\n\nThree claims organise the argument. First, average waiting time across all car parties hides the rank remainder, because app parties are the majority in the composite. Second, the rank queue is governed less by total daily taxi supply than by staged supply and replenishment speed during a short pulse. Third, a modest guaranteed reserve changes the tail of the distribution more than it changes the average, and the tail is where missed appointments, unsafe waiting, and humiliation concentrate. Each claim is tested with counts, waiting-time sums, and sensitivity cases. The conclusion follows from those tests rather than from a general preference for taxis or apps.\n\nGeneral knowledge matters here because the scene joins several school subjects in one place. It involves technology and social dynamics, the BNCC theme behind this article, but also arithmetic, geography, civics, and reading a timetable. A student who can compute a mean wait can also ask who is inside the mean. A student who can read a queue can ask whether first-come-first-served is fair when some parties need an accessible vehicle. The station rank is therefore a small civic laboratory. It shows how a platform, a regulated taxi trade, and a public building meet at the kerb. The audit that follows treats that meeting as measurable without pretending that measurement exhausts its meaning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Ride-hailing, ridesourcing, and transport network companies are overlapping labels for app-based car services. The shared mechanism is digital matching between a rider request and a nearby driver, usually with electronic payment and a recorded route [1]. Traditional taxis differ in regulation, fare setting, street hailing, and rank access, although taxis have also adopted apps and electronic payment in many cities [9]. In Brazil, radio-taxi cooperatives changed their business models after mobile applications spread, with effects on response time, driver migration, and customer expectations [9]. The contrast at a station rank is therefore not simply old against new. It is between a visible, place-based queue and a dispersed, phone-based matching market.\n\nSubstitution and complementarity describe different relationships between that market and other modes. A ride-hailing trip substitutes for a taxi when the same party would otherwise have taken a taxi. It complements public transport when it carries a passenger to or from a station for the first or last mile [10]. Research in Curitiba found substantial potential for taxi and app trips to serve first- and last-mile access to bus rapid transit corridors [10]. Research in Rio de Janeiro found that ride-hailing could expand employment accessibility, but that affordability concentrated the benefits among higher income groups [11]. A bus station rank sits exactly on this boundary. The coach is public transport, the onward car is private, and the quality of the transfer decides whether the whole journey feels public or fragmented.\n\nQueueing theory gives the audit its grammar. A queue forms when arrivals in a short interval exceed service completions in that interval. First-come-first-served order is publicly checkable and restrains favouritism, but classes with different service needs can still experience different mean waits under the same nominal discipline [12]. That result matters at a rank where a wheelchair party, a luggage-heavy party, and a single passenger with a backpack are not identical service units. Treating them as identical is administratively tidy and substantively false. The audit therefore keeps a single visible queue for ordinary parties, while tracking wheelchair parties as a priority subqueue with its own accessible-vehicle supply.\n\nWaiting time is not a neutral pause. It is time taken from sleep, work, care, and onward connections, and it is spent in a place that may feel unsafe before dawn. Transport research increasingly treats accessibility as a combination of time and money, not distance alone [6][11]. A cheap ride that requires a smartphone, a card, and a walk to an unmarked pickup point may be inaccessible to the person standing at the rank. Conversely, a more expensive taxi that is present, visible, and able to take cash and luggage may be the accessible option. Equity analysis must therefore count the full cost of using each channel, including digital prerequisites and physical effort.\n\nDigital inequality has layers. The first layer is owning a device and having connectivity. The second is skill and confidence in using it under pressure, in the dark, with luggage, after a night journey. The third is whether the service design rewards that skill with faster, cheaper, or safer outcomes. Evidence on older adults booking ride-hailing in California shows technology confidence predicting app booking, while less confident respondents used phones or other people [4]. Evidence from Nanjing links actual use of smartphone mobility services, rather than mere access, with lower perceived transport disadvantage among elderly people [5]. A station that assumes every arriving passenger can summon a car has quietly made digital competence a condition of onward travel.\n\nDisability access adds a supply-side constraint that demand statistics can hide. If only a quarter of staged taxis are wheelchair accessible, then accessible parties face a thinner market even inside the rank queue. The Hamburg ridepooling case shows that on-demand wheelchair service became possible when accessible vehicles and subsidised fares were integrated into public transport, rather than left to spontaneous market supply [8]. The Indian case study of visually impaired ride-hailing users shows a different side of the same point [7]. Independence grew when drivers, passengers, and technology coordinated successfully. It did not grow from the existence of an app icon alone. Both studies warn against counting vehicles without asking which passengers those vehicles can actually serve.\n\nBrazilian evidence grounds the composite without turning it into a Brazilian estimate. In Porto Alegre, app-based accessibility was greater in time terms but strongly unequal by income when monetary cost was included [6]. In Curitiba, taxi and app trips showed large first- and last-mile potential relative to bus rapid transit [10]. Radio-taxi cooperatives in two Brazilian capitals adapted to apps by changing dispatch, customer relations, and driver affiliation [9]. These studies suggest a practical middle path for stations. Taxis and apps need not be enemies at the kerb. A station can contract or coordinate a guaranteed rank reserve, publish the rule, and let apps serve the majority who prefer them. The policy question is who bears the risk when the pulse arrives and the reserve is absent.\n\nRegulation shapes that risk. Taxi licences, rank permits, fare tables, and vehicle standards create obligations as well as privileges. App platforms create obligations through terms of service, surge pricing, driver incentives, and pickup geofences. When a coach arrives late at night or before dawn, neither system automatically owns the transfer. The station owns the building, the coach company owns the arrival, the platform owns the matching, and the taxi cooperative owns the rank. The passenger owns the wait. An audit makes that transfer of risk visible in party-minutes. It also gives each institution a number it can contest, replace, or improve, instead of exchanging general claims about innovation and decline.\n\nThe theoretical expectation is therefore specific. If app adoption removes the easiest-to-serve parties from the rank, the remaining rank queue will be smaller but more vulnerable and slower to serve. Total car waiting across all parties may fall while rank waiting rises. A policy judged only by the total will declare success. A policy judged by the remainder will ask for a reserve. This article tests that expectation in a declared composite. It does not claim that every station behaves this way. It claims that the mechanism is coherent, that the arithmetic is checkable, and that any station can test whether its own dawn queue resembles the composite or refutes it. Bogotá evidence similarly shows ridesourcing reallocating demand from taxis and public transport, with sustainability effects depending on which mode loses the trip [13]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite bus station during one first-arrival surge. The composite is not a disguised real place, and no passenger was observed or interviewed. Its purpose is to make assumptions explicit enough to be challenged. The surge window begins when three coaches have unloaded and 180 parties need an onward car. A party is a group travelling together to one destination, regardless of how many people it contains. Counting parties rather than passengers matches how taxis and app cars are hired. One party occupies one car, even if it contains four people and six bags.\n\nOf the 180 parties, 108 use an app and 72 depend on the rank. That split is 60 percent app and 40 percent rank. Rank dependence is divided into four mutually exclusive reasons for counting purposes. Twenty-four parties are older or lack a usable smartphone. Eighteen parties have heavy luggage needing a large boot or help loading. Twelve parties include a wheelchair user needing an accessible vehicle. Eighteen parties can pay only in cash or lack a working payment method for an app. The four groups sum to 72 parties. In reality, reasons overlap, and one party may be older, cash-paying, and luggage-heavy at once. The composite assigns each party to its binding constraint, meaning the reason that would still block app use if the others were removed.\n\nApp parties are assumed to wait a mean of 6 minutes from request to departure. That assumption is favourable to apps and is stated so it can be varied. It produces 648 app party-minutes of waiting. Rank parties are served in waves. In the base case, 8 taxis are staged at the rank when the surge begins. A further wave of 8 taxis becomes available every 12 minutes, through returning taxis, called taxis, or taxis released from nearby streets. Parties board in first-come-first-served order, except that wheelchair parties board accessible taxis with priority when one is present. Two of every eight taxis in each wave are wheelchair accessible. That proportion is an assumption, not a legal claim about any city.\n\nThe wave model is intentionally coarse. Real taxis arrive one by one, loading times vary, and some parties abandon the queue, share cars, or walk to a bus. A coarse model has one virtue that a detailed simulation can lose. Every waiting-time sum can be recomputed by hand from the wave table. The base case serves 8 parties at minute 0, 8 at minute 12, and so on until the final 8 at minute 96. Mean rank waiting is the sum of party waiting minutes divided by 72. The last wait, the median party, and the share waiting more than 30 minutes are reported alongside the mean. Those tail measures prevent a single average from carrying the whole argument.\n\nTwo interventions are tested against the base case. The first is a guaranteed reserve of 16 taxis staged before the first coaches arrive, with the same replenishment wave of 8 every 12 minutes. The second combines that reserve with a dispatch trigger, so replenishment rises to 12 taxis every 12 minutes once the queue is visible. The trigger could be a station marshal calling the cooperative, a contractual obligation tied to coach arrivals, or a shared display showing queue length. The audit does not choose the institution. It prices the waiting-time effect and then discusses institutional options. A sensitivity case also raises rank demand from 72 to 90 parties, to test whether conclusions survive a larger remainder.\n\nWheelchair waiting is computed separately inside the same waves. Twelve wheelchair parties need accessible taxis, and each wave of eight contains two accessible taxis in the base case. With priority boarding, two wheelchair parties depart at minute 0, two at minute 12, and so on until the last two depart at minute 60. Their mean wait is therefore 30 minutes. This is better than the overall rank mean, because priority helps, but it remains five times the app mean. In the reserve-plus-trigger scenario, the audit assumes four accessible taxis in the initial reserve and three in each replenishment wave of twelve. That assumption is declared in the results, because accessible supply does not improve automatically when total supply improves.\n\nCosts are expressed in neutral units rather than a currency. A station marshal team of two people for two hours at 25 units per person-hour costs 100 units per surge. That figure is invented and excludes any payment to taxi drivers for staging time. It is used only to compute cost per saved party-hour under the reserve-plus-trigger scenario. If a real station must also pay drivers to wait, the true cost will be higher and should be added openly. The audit refuses to hide that cost inside a waiting-time saving. It also refuses to monetise dignity, safety, or missed medical appointments. Those effects are discussed qualitatively and kept out of the unit calculation.\n\nValidity rests on three checks. First, internal arithmetic must reconcile: party groups sum to totals, wave departures sum to rank demand, and waiting sums divide into the reported means. Second, assumptions must be visible enough for a local manager to replace them with counted values. Third, the direction of each conclusion must survive reasonable sensitivity changes, especially higher rank demand and slower replenishment. The audit cannot prove that any real rank behaves like the composite. It can prove what follows if a rank does behave that way. That conditional proof is the appropriate standard for a theoretical article with invented composite data [2][12].\n\nEthical safeguards are simple because no real person is involved. The station, passengers, drivers, and costs are invented. Published studies are cited for mechanisms and context, not mined for personal data. Disability, age, and cash payment are treated as service constraints, not as defects in passengers. The language of remainder is used carefully. A remainder is not a residue of people who failed to modernise. It is the group left exposed when a system redesigns itself around the easiest transactions. Naming that exposure is the first step toward assigning responsibility for it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base case produces a stark split. App parties wait a mean of 6 minutes, by assumption. Rank parties wait a mean of 48 minutes, by wave arithmetic. The ratio is eight to one. Across all 180 car parties, total waiting is 648 app party-minutes plus 3456 rank party-minutes, giving 4104 party-minutes and an overall mean of 22.8 minutes. That overall mean is technically correct and managerially misleading. It blends a majority who left quickly with a minority who waited through eight taxi waves. A report that quoted only 22.8 minutes would sound moderate. A passenger in the final wave waited 96 minutes, longer than many coach journeys that brought her to the station.\n\nThe tail is not a handful of unlucky people. In the base case, parties departing after minute 30 are those in waves at 36, 48, 60, 72, 84, and 96 minutes. That is six waves of eight, or 48 parties. Two thirds of the rank queue therefore waits more than half an hour. The median rank party, the 36th party in order, departs in the wave at minute 48. Half the rank queue waits at least 48 minutes. These figures follow directly from staged supply of eight and replenishment of eight every twelve minutes. No behavioural assumption about driver laziness or passenger impatience is required. The queue is long because arithmetic makes it long.\n\nThis result clarifies what an empty rank means. At midday, eight staged taxis might be more than enough, and drivers waiting there would earn little. Before dawn, after three coaches unload, eight taxis are a ration. App adoption can make the midday rank emptier while making the dawn queue more selective. The parties who left the rank for apps were disproportionately those with phones, cards, light luggage, and standard vehicle needs [4][6]. The parties who remained need cash acceptance, boot space, accessible vehicles, or human help. A smaller queue can therefore be harder to serve per party. Counting queue length without counting composition understates the work that remains.\n\nWheelchair parties illustrate the composition effect inside the queue. Priority boarding gives them a mean wait of 30 minutes, better than the rank mean of 48 minutes. That improvement should not be mistaken for equality. Thirty minutes is five times the assumed app mean, and the last wheelchair parties depart at minute 60. If accessible taxis were only one per wave instead of two, the twelve parties would depart in six waves of one, then need six more waves, doubling the schedule. Accessible supply is thus a separate guarantee, not a by-product of total taxi supply. The Hamburg experience, where accessible on-demand service required deliberate integration and subsidy, supports that institutional reading [8].\n\nLuggage and cash constraints work differently but still bind. A luggage-heavy party may watch small taxis leave with single passengers because the boot cannot take its bags. A cash-only party may be unable to use a platform even if a relative could book remotely, because pickup identification, driver contact, and payment settlement still assume a phone at the kerb. Older parties may manage an app at home yet fail under dawn conditions, with low battery, poor light, noise, and a driver waiting at a different exit. Technology confidence is situational, not a fixed trait [4]. The audit categories should therefore be read as binding constraints at the moment of transfer, not as permanent labels for people.\n\nThe guaranteed reserve changes the tail before it changes the story. Staging 16 taxis instead of 8, with replenishment unchanged, serves 16 parties at minute 0 and then eight every twelve minutes until the last wave at minute 84. Total rank waiting falls from 3456 to 2688 party-minutes. Mean rank waiting falls from 48 to 37.3 minutes. That is a real improvement, but the last party still waits 84 minutes and the median party still waits 36 minutes. A reserve alone, without faster replenishment, front-loads relief and leaves a long tail. Station managers who photograph the fuller rank at dawn may overestimate what the reserve has solved.\n\nAdding a dispatch trigger changes the shape of the queue. With 16 staged taxis and replenishment of 12 every twelve minutes, departures occur as 16 at minute 0, then 12 at minutes 12, 24, 36, and 48, and the final 8 at minute 60. Total rank waiting falls to 1920 party-minutes. Mean rank waiting becomes 26.7 minutes. The last wait falls from 96 to 60 minutes. Parties waiting more than 30 minutes fall from 48 to 32, because waves after minute 30 contain 12 plus 12 plus 8 parties. The saving against the base case is 1536 party-minutes, or 25.6 party-hours, in a single surge.\n\nThat saving can be priced cautiously. A two-person marshal team for two hours at 25 units per person-hour costs 100 units. Dividing 100 units by 25.6 saved party-hours gives about 3.9 units per saved party-hour, before any payment for driver staging time. The figure is not a claim that waiting is worth only 3.9 units per hour. It is a break-even style calculation showing how cheap coordination can be relative to the waiting it removes. If drivers must be paid to stage, that payment belongs in the numerator. If the reserve prevents missed hospital appointments or unsafe walks, those benefits belong in a wider appraisal. The audit keeps the narrow calculation narrow so that wider values are not smuggled into it.\n\nAccessible supply must be specified inside the intervention, not assumed to follow. In the reserve-plus-trigger scenario, four of the sixteen staged taxis and three of each twelve replenishment taxis are accessible. Twelve wheelchair parties then depart as four at minute 0, three at minute 12, three at minute 24, and two at minute 36. Their waiting sum is 0 plus 36 plus 72 plus 72, giving 180 party-minutes and a mean of 15 minutes. That is half the base-case wheelchair mean and two and a half times the app mean. Equality is not reached, but the gap narrows because accessible vehicles were counted explicitly. A reserve contract that specifies total taxis without accessible taxis could improve the mean while leaving wheelchair parties behind.\n\nSensitivity analysis tests whether the argument depends on fragile inputs. If rank demand rises from 72 to 90 parties while base supply stays at eight per wave, departures need twelve waves, with the last six parties waiting 132 minutes. Total waiting becomes eight times the sum of wave times from 0 to 120, plus six times 132, which is 5760 plus 792, or 6552 party-minutes. Mean rank waiting rises to 72.8 minutes. The conclusion strengthens rather than weakens. If replenishment slows from every twelve minutes to every eighteen minutes at the original demand, wave times become 0, 18, 36, and so on to 144. Mean waiting rises to 72 minutes. Slow replenishment is as damaging as a small initial reserve.\n\nThe opposite sensitivity also matters. If app waiting were worse than assumed, say a mean of 15 minutes because drivers cancel or pickup points confuse passengers, the app-rank ratio would narrow. Rank waiting would still be 48 minutes in the base case, and the tail would still reach 96 minutes. The policy problem would become broader, covering pickup design for app users as well as rank supply. If some rank parties could be helped to use apps by a staffed desk, charging point, or cash-to-app voucher, rank demand would fall. That help must be genuine assistance, not an instruction to download an app while standing in the cold. Digital inclusion at the kerb means a person, a charged phone, a payment route, and a driver who can find the passenger [5][7].\n\nInstitutional design follows from the arithmetic. A station can tie rank guarantees to coach arrival times rather than to clock hours. A taxi cooperative can roster a dawn reserve in exchange for exclusive rank access, a staging fee, or priority for later airport work. A city can require a minimum number of accessible taxis in the reserve as a licence condition. A platform can share aggregated arrival-demand signals or fund a marshal, without receiving personal data. Each option assigns the cost of the pulse to an institution that benefits from the station. The base case assigns that cost to the waiting passenger by default. The audit shows that default is a choice, not a law of nature.\n\nThere are counterarguments that deserve respect. Guaranteeing taxis that may not be needed wastes driver time and fuel, and drivers are workers whose waiting also counts. A reserve that sits empty on quiet mornings imposes real costs on people with insecure incomes. App platforms may serve some disabled and older passengers better than a rank ever did, through door-to-door pickup, recorded routes, and help from relatives booking remotely [4][7]. Taxis themselves may refuse short trips, demand cash, or lack accessible vehicles despite formal rules. The audit does not romanticise the rank. It asks for a guarantee that can be monitored, whoever provides the cars, and for accessible supply to be counted rather than invoked.\n\nMeasurement in a real station would be straightforward. Count parties leaving each coach who need a car, classify binding constraints without recording identities, timestamp rank departures, and record accessible-vehicle arrivals separately. Repeat across weekdays, weekends, holidays, and late arrivals. Publish mean wait, median wait, last wait, and share waiting over thirty minutes for app and rank channels. Replace every invented input in this article with those counts. If the real rank mean is close to the app mean and the tail is short, the composite is refuted for that station and no reserve is needed. If the tail resembles the base case, the station has evidence for a contract rather than an anecdote for a meeting.\n\nThe wider lesson concerns how technological change is judged. A new service can raise total welfare while concentrating loss on a smaller group that is less visible in platform data. Those passengers do not appear as cancelled app trips, because they never entered the app. They appear, if at all, as a queue that managers walk past. General knowledge education should train students to look for that queue. It should also train them to compute its waiting time, question its composition, and design a remedy whose cost and benefit can be checked. The empty rank is not the end of the story. It is the beginning of an audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit who remains waiting when ride-hailing empties a bus station taxi rank during a first-arrival surge. The method was a theoretical queue audit of a declared invented composite with 180 car parties, 108 using an app and 72 depending on the rank. The results show a mean rank wait of 48 minutes against an assumed app mean of 6 minutes. The last rank party waits 96 minutes, two thirds of rank parties wait over thirty minutes, and wheelchair parties wait a mean of 30 minutes even with priority boarding. Those results support the central claim that an overall mean can hide a concentrated remainder, consistent with equity evidence on ride-hailing access [6][11].\n\nA guaranteed reserve of sixteen taxis helps, but replenishment speed decides the tail. Reserve alone cuts mean rank waiting to 37.3 minutes. Reserve plus a dispatch trigger cuts it to 26.7 minutes, saves 1536 party-minutes per surge, and brings the last departure forward to minute 60. When accessible taxis are specified inside the reserve, wheelchair mean waiting falls to 15 minutes, echoing the need for deliberately integrated accessible supply [8]. Sensitivity cases show that higher rank demand or slower replenishment makes the base case worse, not better. The conclusion therefore follows from the queue arithmetic rather than from nostalgia for taxis or hostility to apps.\n\nStations should judge the rank at the surge, not at midday. They should count parties by binding constraint, guarantee staged and accessible supply against coach arrivals, and publish tail measures alongside means. Platforms, cooperatives, cities, and station operators can share the cost of that guarantee in several ways. What they should not do is assign the whole cost by default to older, cash-paying, luggage-heavy, and wheelchair-using passengers standing under the canopy. An empty rank can be a sign of progress. It can also be a sign that progress has left a queue behind. The audit protocol in this article lets any station tell the difference with numbers it can check."
+    }
+  ],
+  "slug": "bus-station-taxi-rank-first-arrival-surge-luggage-wheelchair-queue-audit",
+  "tables": [
+    {
+      "caption": "Invented composite first-arrival surge demand and base-case rank queue at a bus station.",
+      "rows": [
+        [
+          "Group",
+          "Parties",
+          "Share of car parties",
+          "Mean wait",
+          "Waiting sum"
+        ],
+        [
+          "App parties",
+          "108",
+          "60 percent",
+          "6 minutes",
+          "648 party-minutes"
+        ],
+        [
+          "Rank: older or no usable smartphone",
+          "24",
+          "13.3 percent",
+          "51.6 minutes",
+          "1238.4 party-minutes"
+        ],
+        [
+          "Rank: heavy luggage",
+          "18",
+          "10 percent",
+          "51.6 minutes",
+          "928.8 party-minutes"
+        ],
+        [
+          "Rank: wheelchair party",
+          "12",
+          "6.7 percent",
+          "30 minutes with priority",
+          "360 party-minutes"
+        ],
+        [
+          "Rank: cash only or no app payment",
+          "18",
+          "10 percent",
+          "51.6 minutes",
+          "928.8 party-minutes"
+        ],
+        [
+          "All rank parties",
+          "72",
+          "40 percent",
+          "48 minutes",
+          "3456 party-minutes"
+        ],
+        [
+          "All car parties",
+          "180",
+          "100 percent",
+          "22.8 minutes",
+          "4104 party-minutes"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real station, passenger, driver or platform."
+    },
+    {
+      "caption": "Sensitivity and intervention tests in the invented composite bus station taxi rank audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Mean rank wait",
+          "Last wait",
+          "Waiting sum",
+          "Parties over 30 minutes"
+        ],
+        [
+          "Base: 8 staged, 8 every 12 minutes",
+          "48 minutes",
+          "96 minutes",
+          "3456 party-minutes",
+          "48 of 72"
+        ],
+        [
+          "Reserve: 16 staged, 8 every 12 minutes",
+          "37.3 minutes",
+          "84 minutes",
+          "2688 party-minutes",
+          "40 of 72"
+        ],
+        [
+          "Reserve plus trigger: 16 staged, 12 every 12 minutes",
+          "26.7 minutes",
+          "60 minutes",
+          "1920 party-minutes",
+          "32 of 72"
+        ],
+        [
+          "Wheelchair base: 2 accessible per wave",
+          "30 minutes",
+          "60 minutes",
+          "360 party-minutes",
+          "6 of 12"
+        ],
+        [
+          "Wheelchair reserve plus trigger",
+          "15 minutes",
+          "36 minutes",
+          "180 party-minutes",
+          "2 of 12"
+        ],
+        [
+          "Rank demand rises to 90 parties",
+          "72.8 minutes",
+          "132 minutes",
+          "6552 party-minutes",
+          "74 of 90"
+        ],
+        [
+          "Replenishment slows to every 18 minutes",
+          "72 minutes",
+          "144 minutes",
+          "5184 party-minutes",
+          "56 of 72"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the wave assumptions in the text."
+    }
+  ],
+  "title": "The Empty Rank at Dawn: Bus Station Taxi Queues, Ride-Hailing, Luggage and Wheelchair Waiting"
+}
