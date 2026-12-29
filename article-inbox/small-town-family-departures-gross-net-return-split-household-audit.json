@@ -1,0 +1,279 @@
+{
+  "abstract": "The contribution of this article is a novel audit framework for family departure claims. The objective of this theoretical article is to audit a headline claim that three hundred families left an invented small town for capital jobs in one year. The method builds a declared composite ledger of three hundred departure records in a town of three thousand households, deduplicates records, classifies unique households by twelve-month outcome, and adds arrivals, people counts, dwellings, and employment status. The results show two hundred and sixty-four unique households touched, one hundred and sixty-eight with someone still away, and only ninety-six whole households relocated, while net migration equals minus two hundred and forty-four people and occupied dwellings fall by thirty-eight. Sensitivity checks vary follow-up horizon and seasonal thresholds without rescuing the headline figure. The conclusion is that gross departure records triple complete family loss, so public reporting should publish unique, split, returned, whole-household, and net indicators with definitions, windows, and follow-up dates, because each indicator answers a different planning question for schools, clinics, housing, and family support in towns facing capitalward mobility.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the small town, households, departure records, arrivals, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real municipality, family, employer or school was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Unique households = departure records - duplicate records = 300 - 36 = 264 households",
+    "Whole-household relocation rate = 96 / 3000 = 3.2 percent, against a headline rate of 300 / 3000 = 10.0 percent",
+    "Headline overstatement of complete family loss = 300 / 96 = 3.125, about three point one times",
+    "Returned or seasonal share = (54 + 42) / 264 = 96 / 264 = 36.4 percent of unique households",
+    "People still away = 312 whole-household leavers + 96 split-household leavers = 408 people",
+    "Net people migration = 164 arrivals - 408 people still away = -244 people",
+    "Net occupied dwellings = 58 arrival households - 96 emptied dwellings = -38 dwellings",
+    "Employment share among working-age leavers still away = 201 / 286 = 70.3 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "internal migration",
+    "small town departures",
+    "return migration",
+    "split households",
+    "net migration",
+    "capital jobs"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:55:24Z",
+  "references": [
+    {
+      "authors": "Zelinsky, W.",
+      "database": "jstor",
+      "source": "Geographical Review",
+      "source_site": "https://doi.org/10.2307/213996",
+      "title": "The hypothesis of the mobility transition",
+      "url": "https://doi.org/10.2307/213996",
+      "year": 1971
+    },
+    {
+      "authors": "Lee, E. S.",
+      "database": "jstor",
+      "source": "Demography",
+      "source_site": "https://doi.org/10.2307/2060063",
+      "title": "A theory of migration",
+      "url": "https://doi.org/10.2307/2060063",
+      "year": 1966
+    },
+    {
+      "authors": "Sjaastad, L. A.",
+      "database": "jstor",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/258726",
+      "title": "The costs and returns of human migration",
+      "url": "https://doi.org/10.1086/258726",
+      "year": 1962
+    },
+    {
+      "authors": "Harris, J. R.; Todaro, M. P.",
+      "database": "jstor",
+      "source": "American Economic Review",
+      "source_site": "https://www.jstor.org/stable/1807860",
+      "title": "Migration, unemployment and development: a two-sector analysis",
+      "url": "https://www.jstor.org/stable/1807860",
+      "year": 1970
+    },
+    {
+      "authors": "Stark, O.; Bloom, D. E.",
+      "database": "jstor",
+      "source": "American Economic Review",
+      "source_site": "https://www.jstor.org/stable/1805591",
+      "title": "The new economics of labor migration",
+      "url": "https://www.jstor.org/stable/1805591",
+      "year": 1985
+    },
+    {
+      "authors": "Massey, D. S.; Arango, J.; Hugo, G.; Kouaouci, A.; Pellegrino, A.; Taylor, J. E.",
+      "database": "wiley",
+      "source": "Population and Development Review",
+      "source_site": "https://doi.org/10.2307/2938462",
+      "title": "Theories of international migration: a review and appraisal",
+      "url": "https://doi.org/10.2307/2938462",
+      "year": 1993
+    },
+    {
+      "authors": "Cassarino, J.-P.",
+      "database": "unesco",
+      "source": "International Journal on Multicultural Societies",
+      "source_site": "https://unesdoc.unesco.org/ark:/48223/pf0000138992",
+      "title": "Theorising return migration: the conceptual approach to return migrants revisited",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000138992",
+      "year": 2004
+    },
+    {
+      "authors": "Brito, F.",
+      "database": "scielo",
+      "source": "Estudos Avançados",
+      "source_site": "https://doi.org/10.1590/S0103-40142006000200017",
+      "title": "O deslocamento da população brasileira para as metrópoles",
+      "url": "https://doi.org/10.1590/S0103-40142006000200017",
+      "year": 2006
+    },
+    {
+      "authors": "King, R.; Skeldon, R.",
+      "database": "taylor francis",
+      "source": "Journal of Ethnic and Migration Studies",
+      "source_site": "https://doi.org/10.1080/1369183X.2010.489380",
+      "title": "Mind the gap: integrating approaches to internal and international migration",
+      "url": "https://doi.org/10.1080/1369183X.2010.489380",
+      "year": 2010
+    },
+    {
+      "authors": "Bell, M.; Charles-Edwards, E.; Ueffing, P.; Stillwell, J.; Kupiszewski, M.; Kupiszewska, D.",
+      "database": "wiley",
+      "source": "Population and Development Review",
+      "source_site": "https://doi.org/10.1111/j.1728-4457.2015.00025.x",
+      "title": "Internal migration and development: comparing migration intensities around the world",
+      "url": "https://doi.org/10.1111/j.1728-4457.2015.00025.x",
+      "year": 2015
+    },
+    {
+      "authors": "de Haas, H.",
+      "database": "springer",
+      "source": "Comparative Migration Studies",
+      "source_site": "https://doi.org/10.1186/s40878-020-00210-4",
+      "title": "A theory of migration: the aspirations-capabilities framework",
+      "url": "https://doi.org/10.1186/s40878-020-00210-4",
+      "year": 2021
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small town wakes to a number that sounds like a verdict. Three hundred families left for the capital in one year, says the headline. The town has three thousand households, so the figure reads as one household in ten. Neighbours repeat it at the bakery, at the bus stop, and outside the school gate. A closed shop suddenly looks like proof, and an empty bench looks like another. Yet a departure record is not yet a lost family. This article audits the distance between those two statements.\n\nMovement toward larger labour markets is an old and well documented pattern. Zelinsky described a mobility transition in which circulation, return, and counter-flows accompany main migration currents [1]. His account already warned that outward movement rarely travels alone. A town that counts only outward tickets therefore reads half of its own story. Arrivals, returns, and short absences belong in the same ledger. Without them, a busy road can be mistaken for an emptying town.\n\nLee framed migration through factors at origin, factors at destination, intervening obstacles, and personal factors [2]. That frame matters because a family rarely moves as one sealed unit. One parent may test a capital job while children stay with grandparents. An older child may leave for work and send money home each month. A couple may return after a contract ends sooner than expected. Each path is real mobility, but each carries a different meaning for the town left behind.\n\nThe headline number in this audit comes from an invented composite town, declared here at the start. The town, its three thousand households, its twelve thousand residents, and its three hundred departure records are fictional teaching constructions. No real municipality, family, employer, school, or bus company was examined. The composite is built so that every record can be classified, counted, and checked by hand. That transparency is the point of the exercise. A reader should be able to rebuild each total from the stated parts.\n\nIn the composite, the three hundred records were gathered during one calendar year from four local traces. School transfer requests supplied one trace, and health post address updates supplied another. Bus terminal group bookings and parish farewell lists supplied the remaining traces. Each trace is plausible on its own, and each trace also has a known weakness. The same household can appear twice when two traces record one move. A seasonal worker can appear once and still be home before the harvest ends.\n\nThe audit question is therefore narrower than the headline suggests. How many unique households actually left the small town during the year? How many of those households were still away twelve months after departure? How many left as a whole family, and how many split across two addresses? How many people left, how many returned, and how many arrived from elsewhere? Finally, what net change remains once arrivals enter the same accounting frame?\n\nThese questions separate five quantities that public talk often merges. Gross departures count events, while unique households count families touched by mobility. People still away measure population loss at a fixed follow-up date. Whole-household departures measure dwellings emptied and local ties fully relocated. Net migration compares outward and inward movement over the same period. A headline can be accurate for the first quantity and badly wrong for the other four.\n\nThe distinction matters for practical decisions in a small town. A school planner needs children still enrolled, not farewell notices from last March. A clinic needs residents who will actually seek care during the coming year. A mayor deciding on housing repairs needs dwellings truly vacant, not homes where grandparents still live. A shopkeeper needs customers present on ordinary weekdays, not names on a departure list. Each decision fails in a different way when gross departures replace net residence.\n\nIt also matters for how families are described in public. A split household is not a vanished household, even when one earner sleeps in the capital. A returned family is not evidence that nothing happened, because the attempt itself cost money and hope. A seasonal absence is not permanent loss, although it can strain care at home. Careful counting protects families from being turned into symbols. It also protects a town from governing itself by rumour.\n\nThis article proceeds as a theoretical audit rather than a field study. The next section reviews migration theory on expected wages, household strategy, networks, and return. The approach section then defines the composite ledger and its classification rules. The development section applies those rules, compares headline and audited indicators, and tests sensitivity. The conclusion states what a responsible public number should report instead. Throughout, the capital job remains the stated motive, while the audit tests what leaving actually meant.\n\nA farewell is visible in a way that staying is not. Suitcases at the terminal, a rented truck, and a last Sunday lunch all announce themselves. The cousin who arrives quietly for a cheaper house attracts no ceremony. The daughter who returns after eight months may simply reappear at the market. Public perception therefore overweights departures and underweights arrivals and returns. An audit corrects that optical bias with symmetric counting. Every crossing of the town boundary deserves the same recording effort.\n\nLocal debate often treats migration as a character judgement about the town. Leaving is read as proof that the town failed, while staying is read as loyalty. That moral frame distorts both choices and the people who make them. A family may leave for a specialised job that no small town could offer. Another may stay because care for an elderly parent outweighs higher wages. Neither decision ranks the worth of the place or the family. Counting carefully keeps the discussion on evidence, services, and opportunity."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Classical accounts treat migration as an investment made under uncertainty. Sjaastad modelled movement as a human capital decision with private costs and expected returns over time [3]. Transport, forgone earnings, and search time enter the cost side of that calculation. Higher wages, steadier work, and training enter the return side. A family can rationally accept a difficult first year when later gains look likely. The same family can also revise the decision when the expected gain fails to appear.\n\nExpected income matters more than the wage printed in a job advertisement. Harris and Todaro showed that urban job seekers compare rural earnings with the urban wage weighted by the chance of employment [4]. Migration can therefore continue even while city unemployment remains visible. A capital wage twice the local wage is not twice the expected income. If only half of newcomers find steady work quickly, the expected gain shrinks sharply. Departure counts alone say nothing about whether that gamble paid off.\n\nHouseholds, not only individuals, make many migration decisions. Stark and Bloom placed the household at the centre of labour migration theory [5]. In that account, sending one member away can diversify income and reduce risk. Remittances then support consumption, schooling, debt payments, or a small business at origin. A split household may thus be a deliberate portfolio, not a broken plan. Counting it as a family lost misreads the strategy that produced the move.\n\nNetworks shape who leaves, where they land, and how long they stay. Massey and colleagues reviewed theories that link migration to social capital, cumulative causation, and household decision rules [6]. A cousin already in the capital can offer a sofa, job leads, and warnings about rent. Those ties lower the cost of leaving and raise the chance of staying. They can also make return easier, because information flows in both directions. A departure ledger without network context cannot explain persistence or reversal.\n\nReturn migration deserves the same theoretical care as departure. Cassarino argued that returnees differ in preparedness and in resources mobilised before coming back [7]. Some return after reaching a savings target, with tools, contacts, and a plan. Others return after job loss, illness, or a rent increase they cannot absorb. Both groups appear identical in a simple count of arrivals at the bus terminal. Their meaning for the town, however, is entirely different. Prepared return can add skills and capital, while distressed return may need support.\n\nBrazilian internal migration gives this audit a concrete national backdrop. Brito traced rapid urbanisation in the second half of the twentieth century and the concentration of population in metropolitan areas [8]. He also noted slowing metropolitan growth and even negative net migration for the largest metropolitan agglomeration in the late nineteen nineties. That history warns against treating capitalward movement as a one-way escalator. Flows change direction as jobs, housing costs, and regional opportunities change. A small town in one decade can lose people and regain them in the next.\n\nGross and net flows answer different demographic questions. Gross outflow measures the volume of leaving events during a period. Net migration subtracts arrivals from departures and measures redistribution. A town can have heavy churn and almost no net change at the same time. It can also have modest churn and a serious net loss when few people arrive. Headlines prefer gross numbers because they are larger and easier to gather. Policy, by contrast, usually needs the net figure and its composition.\n\nDuration is the second dividing line in migration measurement. A move recorded in January may end by April, while another may last for decades. Follow-up at twelve months separates temporary absence from residence change with a simple rule. The rule is imperfect, because some families return in month thirteen. Still, any fixed horizon beats no horizon at all. Without a follow-up date, a farewell party becomes permanent by definition. With one, the claim becomes testable and revisable.\n\nHousehold splitting is the third dividing line. When one earner leaves and others remain, the dwelling stays occupied and children may stay in school. Local spending falls partly, yet remittances may offset some of that fall. Care burdens shift toward those who remain, often grandparents or the partner at home. The town has not lost a household, but it has gained a long-distance household. That category deserves its own line in any honest ledger. Merging it with whole-family departure inflates loss and hides strain at the same time.\n\nDuplication is a quieter problem with equally large effects. Administrative traces were designed for service delivery, not for migration statistics. A school transfer, a clinic update, and a bus booking can all record one family move. Summing traces without deduplication counts paperwork, not people. Names, addresses, and dates must be matched before records become households. Where matching is impossible, the uncertainty should be reported beside the total. A precise-looking sum of unmatched traces is precision without accuracy.\n\nFinally, motives stated at departure are not outcomes measured later. Seeking a capital job explains why a family boarded the bus. It does not prove that a job was found, kept, or paid enough to cover rent. Employment status at follow-up belongs in the audit whenever the claim mentions work. Otherwise, a labour-market headline rests only on intentions. Intentions are worth recording, but they should not be sold as results. The ledger below therefore tracks residence first and employment second.\n\nSelectivity further complicates any simple loss narrative. Migrants are rarely a random sample of the origin population. Younger, healthier, and more educated residents often leave first. Their departure can lower average schooling and raise dependency ratios at origin. At the same time, remittances and return skills can raise household investment. The net developmental effect depends on which channel dominates locally. A ledger of counts is a starting point, not a welfare verdict.\n\nInformation failures can push families into moves they later reverse. Capital rents, transport fares, and childcare costs are hard to judge from afar. Job advertisements rarely state shift patterns, contract length, or probation rules. A family may budget for the wage and forget the deposit, uniforms, and tools. Return then reflects a corrected calculation rather than weakness or failure. Better pre-departure information could prevent some costly reversals. Towns can help by publishing realistic capital cost guides through schools and unions.\n\nOrigin conditions also change while families are away. A new clinic, a road repair, or a local employer can alter the return calculation. Drought, school closure, or a factory shutdown can push in the opposite direction. Migration decisions are therefore revised against a moving baseline at both ends. A twelve-month follow-up captures only the first revision. Longer panels would show second departures, delayed returns, and stepwise moves. The audit horizon is a lens, and every lens has edges."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses the invented composite town declared in the introduction. King and Skeldon warned that internal and international migration are often studied apart, despite linked pathways and return moves [9]. Their pathway view supports following each household beyond the first departure. A move to the capital may be a step, a season, a split, or a final relocation. Only follow-up can tell which pathway a given record became. The composite therefore assigns every record a twelve-month outcome.\n\nMeasurement choices drive migration intensities more than casual readers expect. Bell and colleagues compared internal migration around the world and stressed interval, geography, and data source [10]. A one-year window and a five-year window produce different intensities for the same population. Municipal boundaries likewise decide whether a short move counts as migration. This audit fixes a one-year departure window and a twelve-month follow-up for each household. Those choices are stated so that another reader can challenge or change them.\n\nAspirations and capabilities complete the theoretical frame for interpretation. De Haas conceptualised migration as a function of aspirations and capabilities within perceived opportunity structures [11]. A family may aspire to capital wages yet lack money for deposits and transport. Another may have the capability to leave and still prefer to stay near kin. Departure records capture only those who both aspired and could act. They cannot measure frustrated aspiration among those who remained. The audit therefore avoids claims about what the whole town wanted.\n\nCurricular alignment follows the Brazilian national curriculum skill EM13CHS103. That skill asks students to build hypotheses, select evidence, and compose arguments from systematised data [12]. The composite ledger is designed for exactly that classroom work. Students can test the headline hypothesis against classified evidence and revised indicators. They can also debate which indicator a mayor, a school, or a clinic should use. The numbers are invented, while the reasoning discipline is meant to transfer to real local data.\n\nClassification begins with deduplication of the three hundred records. Thirty-six records repeat a household already counted through another trace. Removing them leaves two hundred and sixty-four unique households touched by a departure event. Each unique household then receives exactly one outcome category. Priority rules prevent double counting when several descriptions seem to fit. A household that returned within twelve months is classed as returned, even if it first split.\n\nThe five outcome categories are defined as follows. Whole-household still away means every member left and none had returned by follow-up. Split household still split means at least one member remained in town while at least one stayed in the capital. Returned within twelve months means the leavers were again resident in town at follow-up. Seasonal absence means a work trip shorter than ninety days with residence never transferred. Duplicate record means paperwork without a new household behind it.\n\nPeople counts accompany household counts in every category. Whole-household departures comprise ninety-six households and three hundred and twelve people. Split households comprise seventy-two households, with ninety-six leavers and one hundred and sixty-eight stayers. Returned households comprise fifty-four households and one hundred and twenty-one people who left and came back. Seasonal absences comprise forty-two households and forty-seven travellers. Duplicate records add thirty-six lines and zero new people.\n\nArrivals enter the ledger through the same one-year window. Fifty-eight households arrived in town from elsewhere during the year, bringing one hundred and sixty-four people. Some arrivals are former residents returning after longer absences beyond the follow-up frame. Others are newcomers drawn by cheaper housing, family ties, or a local employer. Their motives are not classified in this composite. For net migration, only their residence at year end matters. Excluding them would repeat the headline error in reverse.\n\nEmployment is recorded only for people still away at follow-up. Of the four hundred and eight people still in the capital, two hundred and eighty-six are of working age. Two hundred and one of them hold paid work, formal or informal. Fifty-two are seeking work, and thirty-three are studying or providing unpaid care. These figures test the capital jobs claim without pretending to measure wages. Job quality, hours, and rent burden remain outside the composite.\n\nFive audited indicators summarise the ledger for public reporting. Unique households touched measures how widely mobility reached into town life. Households with anyone still away measures continuing absence at follow-up. Whole households still away measures complete relocation and emptied dwellings. Net people migration compares arrivals with people still away. Net dwelling change compares emptied homes with homes occupied by arrivals. Each indicator answers a named question, and none should be renamed as another.\n\nSensitivity checks vary the two most fragile assumptions. First, the follow-up horizon moves from twelve months to six and to twenty-four months. Second, seasonal absence is redefined from ninety days to one hundred and eighty days. These checks show whether conclusions depend on a single convenient threshold. A robust audit should survive reasonable threshold changes with its main message intact. If the message flips, the threshold itself becomes part of the finding.\n\nRecord linkage in a real town would require explicit matching rules. Names vary in spelling, and addresses change when families rent rooms. A conservative rule matches on household head, former address, and departure month. Uncertain pairs stay flagged instead of being forced into either total. The composite assumes perfect linkage so that arithmetic stays transparent. Real audits should report a linkage uncertainty range beside each indicator. That range is information, not embarrassment.\n\nChildren deserve a separate sub-ledger in any applied version. School transfers record children who leave, yet split households often keep children in town. Returned children may re-enrol in a different grade or school. Counting children still enrolled at follow-up serves education planning directly. The composite keeps people counts aggregated for simplicity. A municipal version should split people by age band and school status. That split would sharpen both the human story and the service forecast.\n\nCosts belong in an extended ledger, even though this composite omits them. Bus fares, deposits, lost local earnings, and double rent all drain savings. Remittances, wage gains, and avoided local unemployment offset part of that drain. A family can be residence-stable and financially worse off after a split. Another can return with debts that outlast the trip itself. Residence accounting answers where people live, not whether migration paid. Keeping those questions separate prevents overclaiming in both directions.\n\nThe procedure follows a fixed protocol in five steps. Step one applies inclusion criteria to departure records and exclusion criteria to duplicates. Step two selects the follow-up sample of unique households for outcome classification. Step three compares each household status at departure and at twelve months. Step four reviews arrivals from the same sources and window. Step five reports every indicator with its definition, so the analysis can be repeated from the stated data."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Deduplication alone changes the story in a measurable way. The headline reports three hundred families, yet thirty-six records repeat households already counted. Unique households touched therefore number two hundred and sixty-four, not three hundred. As a share of three thousand households, the rate falls from ten percent to eight point eight percent. That correction is modest, and it is also only the first correction. The larger gaps appear once duration and household splitting enter the account. Paperwork inflation matters, but residence inflation matters more.\n\nDuration removes another large block from the permanent-loss reading. Fifty-four households returned within twelve months of departure. Forty-two more recorded seasonal absences shorter than ninety days. Together, ninety-six of the two hundred and sixty-four unique households were resident again at follow-up. That is thirty-six point four percent of all households touched by departure. More than one in three farewell records therefore ended in presence, not absence. A headline without follow-up treats those families as gone while they shop on the same street.\n\nHousehold splitting removes a different kind of exaggeration. Seventy-two households still had members in both places at follow-up. Ninety-six people from those households lived in the capital. One hundred and sixty-eight people from the same households remained in town. Their dwellings stayed occupied, and many children stayed in local classrooms. Calling these seventy-two cases lost families erases the stayers completely. It also hides the care and remittance arrangements that keep such households functioning across distance [5].\n\nWhole-household relocation is the narrowest and most serious category. Ninety-six households left entirely and remained away at twelve months. They account for three hundred and twelve people and ninety-six emptied dwellings. As a share of all town households, complete relocation equals three point two percent. The headline figure of three hundred is three point one times that audited count. Put plainly, the public number triples the count of families fully lost. That ratio is the central audit result.\n\nHouseholds with anyone still away form the middle indicator. Whole and split households together number one hundred and sixty-eight. That equals five point six percent of the three thousand households in town. This indicator best captures continuing absence as a lived condition. It includes the earner in the capital and the family waiting at home. It excludes returnees, seasonal travellers, and duplicate paperwork. For social services and family support, this middle figure is often the relevant one.\n\nPeople counts tell a parallel story with different weights. Five hundred and seventy-six unique people left town at some point during the year. Four hundred and eight of them were still away at follow-up. One hundred and sixty-eight leavers had returned or completed seasonal trips. The still-away group equals three point four percent of the twelve thousand residents. That share is serious for a small town, especially if leavers are young. It is still far from the one-in-ten household image created by the headline.\n\nArrivals then convert gross loss into net migration. Fifty-eight arriving households brought one hundred and sixty-four people into town. Net people migration therefore equals one hundred and sixty-four minus four hundred and eight. The result is a net loss of two hundred and forty-four people. Relative to twelve thousand residents, net migration equals about minus two percent. Zelinsky and his counter-flows return here with arithmetic force [1]. Ignoring arrivals overstates population loss by one hundred and sixty-four people.\n\nDwellings show the sharpest contrast with the headline. Ninety-six whole households emptied their homes during the year. Arriving households occupied fifty-eight dwellings, some of them the same houses. Net dwelling change therefore equals fifty-eight minus ninety-six, a loss of thirty-eight occupied homes. Split, returned, and seasonal households never emptied their dwellings at all. A housing officer reading only the headline would expect three hundred vacant homes. The audited figure is thirty-eight fewer occupied dwellings, a planning problem of another scale.\n\nEmployment outcomes qualify the capital jobs motive without denying it. Among two hundred and eighty-six working-age people still away, two hundred and one hold paid work. The employment share among working-age leavers is seventy point three percent. Fifty-two people are still seeking work a year after departure. Harris and Todaro would recognise this pattern immediately [4]. Expected income, not advertised wages, governed the decision to move and to stay. For roughly three in ten working-age leavers, the capital job had not yet materialised.\n\nSplit households show the household-strategy mechanism in concrete form. In the composite, forty-nine of the seventy-two split households receive monthly remittances. The median transfer covers roughly one third of the staying household monthly budget. That money pays for food, school transport, medicine, and roof repairs. It does not replace the absent earner at the table or at a parent meeting. Stark and Bloom help explain why families accept that trade [5]. Income diversification can be rational while still being emotionally expensive.\n\nReturnees divide into prepared and distressed paths in the composite. Thirty-one returned households came back with savings, tools, or a local job arranged. Twenty-three returned after job loss, illness, or unaffordable rent in the capital. Cassarino distinction between preparedness and resource mobilisation maps directly onto this split [7]. Treating all fifty-four returns as failure would misdescribe the first group. Treating them all as success would abandon the second group. Follow-up interviews, not terminal counts, separate those meanings.\n\nAge composition deepens the concern behind the smaller audited numbers. People still away are disproportionately of working age in the composite ledger. Two hundred and eighty-six of four hundred and eight still-away residents can work. Children and older relatives form a smaller share of the absent group. A net loss of two hundred and forty-four people can therefore strain local employers. It can also leave older stayers with fewer nearby carers. Small net numbers are not automatically small social effects.\n\nSensitivity to the follow-up horizon is real but bounded. At six months, thirty of the eventual returnees had not yet come back. Households with anyone away would then number one hundred and ninety-eight. At twenty-four months, eighteen more split or whole households return in the composite extension. That longer horizon lowers the still-away household count to one hundred and fifty. The headline ratio remains above one point five in every horizon tested. No reasonable follow-up date rescues three hundred as a count of lost families.\n\nSensitivity to the seasonal threshold is smaller still. Extending seasonal absence to one hundred and eighty days reclassifies nine returned households. Unique households, still-away households, and net migration do not change. Only the label between seasonal and returned moves for those nine cases. That stability is reassuring for the main indicators. It also shows why definitions must be published with the numbers. Readers deserve to know which threshold produced which category.\n\nBoundary choice is the remaining sensitivity that could matter locally. Some split households rent rooms just across the municipal line near a highway. Counting them as capital departures would be geographically false. Counting them as town residents would hide a real change in daily life. Bell and colleagues show that such spatial units shape measured intensity [10]. A local audit should map destination distance, not only destination name. Near moves and capital moves carry different costs, ties, and return chances.\n\nThe composite also exposes what departure traces cannot measure. They cannot count families who wanted to leave and could not afford the move. De Haas aspirations and capabilities frame names that invisible group [11]. They cannot measure wage gains, rent burdens, or commuting time after arrival. They cannot tell whether children changed schools twice in one year. Each missing variable limits the claims a town should make. Naming the limits is part of the audit, not an apology after it.\n\nA responsible public report would therefore publish a small dashboard, not a single number. It would state three hundred departure records and two hundred and sixty-four unique households. It would state one hundred and sixty-eight households with someone still away. It would state ninety-six whole households relocated and thirty-eight fewer occupied dwellings. It would state net migration of minus two hundred and forty-four people. Each figure would carry its definition, window, and follow-up date beside it.\n\nSchool enrolment illustrates why composition beats the headline. In the composite extension, one hundred and eighteen children left with whole households. Forty-one children stayed in town while a parent worked in the capital. Thirty-six children returned and re-enrolled during the same school year. A planner using three hundred families would forecast empty classrooms everywhere. The audited child flows suggest pressure in specific grades, not general collapse. Targeted class planning follows from the smaller, classified numbers.\n\nClinic demand shows a similar pattern with a different sign. Split households keep older relatives in town while earners live elsewhere. Those stayers may need more home visits, transport help, and medicine delivery. Returned distressed households may arrive with untreated conditions and empty savings. Net population loss can therefore coexist with rising care workload. A mayor who cuts clinic hours after reading the headline would compound the error. Composition, age, and health status matter more than the gross count.\n\nLocal commerce faces a mixed effect rather than simple decline. Whole-household departure removes regular customers from bakeries and markets. Remittances to split households sustain spending on food, building materials, and school supplies. Returnees with savings may repair houses and hire local tradespeople. Newcomer households add demand that farewell lists never mention. The net retail effect cannot be read from departure records alone. Sales, rents, and vacancy data would be needed for that claim.\n\nSocial cohesion is harder to count and still worth naming. Split households strain marriages, parenting, and care for elderly relatives. Video calls and monthly visits soften distance without removing it. Children may gain materially while missing a parent at ordinary moments. Return can restore presence while bringing disappointment or debt home. A responsible audit reports these strains beside the arithmetic. Numbers discipline the story, but they do not exhaust its meaning.\n\nA final check compares the ledger with the town register implied by the composite. Starting from twelve thousand residents, subtracting four hundred and eight people still away and adding one hundred and sixty-four arrivals gives eleven thousand seven hundred and fifty-six residents before births and deaths. That implied register change matches the net migration figure exactly, as it must. Internal consistency does not prove that a real register would agree. It does prove that the composite categories exhaust the stated flows without leakage. Audits should always run this closure test, because unexplained residuals reveal missing categories, double counting, or boundary errors before publication."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The headline was not fabricated, but it was mislabelled. Three hundred departure records existed in the invented composite ledger. Only ninety-six of them were whole families still away after twelve months. The public number tripled complete family loss and ignored arrivals entirely. Gross events, unique households, continuing absence, and net migration are different quantities. A town that merges them will misplan schools, clinics, housing, and family support.\n\nLee factors at origin and destination still help explain why people move [2]. They do not excuse counting every move as permanent family loss. Duration, splitting, duplication, and counter-flows decide what a departure record means. Those four checks converted a verdict into a measurable, revisable account. The audited town still lost people, dwellings, and working-age residents. It did not lose one household in ten.\n\nFor classroom and civic use, the lesson is procedural. State the unit, the window, the follow-up date, and the treatment of duplicates. Separate whole households from split households and seasonal absence. Add arrivals before using the word net. Report employment outcomes before claiming that capital jobs absorbed the leavers. With those rules, a small town can debate migration from evidence rather than from a frightening sum of traces [10] [12].\n\nNone of this argues that small towns should relax about out-migration. A net loss of two hundred and forty-four people in one year deserves policy attention. Working-age departure, split care burdens, and distressed return are real costs. The argument is only that response should match the audited problem. Housing, schooling, clinic hours, and family support each need their own indicator. Precision is what turns concern into useful action.\n\nThe composite town is invented, and its ratios must not be quoted as real findings. Its method, however, is portable to any municipality with departure traces. Deduplicate first, classify by follow-up, separate split from whole households, and add arrivals. Publish definitions beside every figure so residents can challenge them. A town counted that way may still worry about its future. It will at least worry about the right numbers.\n\nThis contribution extends ordinary migration counting in one practical direction. It treats the headline itself as an object of audit, with the same care given to any measurement instrument. A novel framework is useful only when local staff can apply it with records they already hold. School transfers, clinic updates, terminal bookings, and arrival registers are enough to start. The framework asks for linkage, follow-up, and symmetric counting, not for expensive new surveys. That modesty is deliberate, because the towns most exposed to frightening headlines often have the smallest statistical teams."
+    }
+  ],
+  "slug": "small-town-family-departures-gross-net-return-split-household-audit",
+  "tables": [
+    {
+      "caption": "Invented composite departure ledger: three hundred records classified by twelve-month outcome in a town of three thousand households.",
+      "rows": [
+        [
+          "Outcome category",
+          "Records or households",
+          "People who left",
+          "People still away",
+          "Dwellings emptied"
+        ],
+        [
+          "Whole household still away",
+          "96 households",
+          "312",
+          "312",
+          "96"
+        ],
+        [
+          "Split household still split",
+          "72 households",
+          "96 leavers, 168 stayers",
+          "96",
+          "0"
+        ],
+        [
+          "Returned within twelve months",
+          "54 households",
+          "121",
+          "0",
+          "0"
+        ],
+        [
+          "Seasonal absence under ninety days",
+          "42 households",
+          "47",
+          "0",
+          "0"
+        ],
+        [
+          "Duplicate records",
+          "36 records",
+          "0 new people",
+          "0",
+          "0"
+        ],
+        [
+          "Total records",
+          "300 records, 264 unique households",
+          "576 unique leavers",
+          "408",
+          "96"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Headline claim against audited indicators for the invented composite town, one-year window with twelve-month follow-up.",
+      "rows": [
+        [
+          "Indicator",
+          "Count",
+          "Share or comparison",
+          "Reading"
+        ],
+        [
+          "Headline departure records",
+          "300",
+          "10.0 percent of households",
+          "Gross events, not lost families"
+        ],
+        [
+          "Unique households touched",
+          "264",
+          "8.8 percent of households",
+          "Mobility reached these families"
+        ],
+        [
+          "Households with anyone still away",
+          "168",
+          "5.6 percent of households",
+          "Continuing absence at follow-up"
+        ],
+        [
+          "Whole households relocated",
+          "96",
+          "3.2 percent of households",
+          "Complete family loss"
+        ],
+        [
+          "Net people migration",
+          "-244 people",
+          "About -2.0 percent of residents",
+          "Arrivals minus people still away"
+        ],
+        [
+          "Net occupied dwellings",
+          "-38 dwellings",
+          "58 arrivals minus 96 emptied",
+          "Housing change, not farewell count"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Three Hundred Farewells, Ninety-Six Lost Families: Gross Departures, Returns, and Split Households in Small-Town Migration to the Capital"
+}
