@@ -1,0 +1,302 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the claim that a faster robot cycle means a faster assembly line. The method builds an invented composite ledger with stated inputs. The manual station needs sixty seconds per unit and two minutes per changeover. The robot station needs forty seconds per unit and twelve minutes per gripper changeover. Effective time per unit adds changeover divided by batch size. Operator minutes, minor stops, first pass yield, and a quick change repair are tested separately. The results show break even at thirty units per batch. Below thirty units, the robot station is slower per unit and produces less per shift. Above thirty units, it is faster, with savings approaching twenty seconds per unit. Operator minutes per hundred units fall even at twenty unit batches where output falls. Minor stops push the threshold to thirty four units. A small yield advantage lowers it only to about twenty nine units. Cutting internal changeover to four minutes lowers break even to six units. The conclusion is that automation claims must name batch size, stops, yield, and whose minutes are counted. Running speed alone cannot support an output claim on a mixed variant line.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the assembly line, robot, operator, batches, times and scenarios are invented composite teaching constructions declared as such in the text, and no real factory, worker or production record was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Effective time per unit = cycle time + changeover seconds / batch units; robot at 20 units: 40 + 720 / 20 = 76 s/unit",
+    "Break even batch = extra robot changeover / cycle saving per unit = 600 / 20 = 30 units",
+    "Output in 450 minutes = 27000 / effective time; robot at 50 units: 27000 / 54.4 = 496 whole units",
+    "Changeover share at 20 robot units = 720 / (720 + 20 x 40) = 720 / 1520 = 47.4 percent",
+    "Operator minutes per 100 units at 20-unit batches: robot (20 x 10 + 720) x 5 / 60 = 76.7 min, manual (20 x 45 + 120) x 5 / 60 = 85 min",
+    "Minor-stop inflated robot cycle = 40 / 0.95 = 42.1 s; break even = 600 / (60 - 42.1) = 33.5, so 34 units",
+    "Yield-adjusted break even solves (60 + 120/B)/0.98 = (40 + 720/B)/0.99, giving B = 29.0 units",
+    "Repaired break even batch = (240 - 120) / 20 = 6 units"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "assembly robot",
+    "gripper changeover",
+    "batch size",
+    "effective unit time",
+    "setup reduction",
+    "operator work"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:44:34Z",
+  "references": [
+    {
+      "authors": "Keshvarparast, A.; Battini, D.; Battaia, O.; Pirayesh, A.",
+      "database": "springer",
+      "source": "Journal of Intelligent Manufacturing",
+      "source_site": "https://doi.org/10.1007/s10845-023-02137-w",
+      "title": "Collaborative robots in manufacturing and assembly systems: literature review and future research agenda",
+      "url": "https://doi.org/10.1007/s10845-023-02137-w",
+      "year": 2024
+    },
+    {
+      "authors": "Dhanda, M.; Rogers, B.; Hall, S.; Dekoninck, E.; Dhokia, V.",
+      "database": "elsevier",
+      "source": "Robotics and Computer-Integrated Manufacturing",
+      "source_site": "https://doi.org/10.1016/j.rcim.2024.102937",
+      "title": "Reviewing human-robot collaboration in manufacturing: Opportunities and challenges in the context of industry 5.0",
+      "url": "https://doi.org/10.1016/j.rcim.2024.102937",
+      "year": 2025
+    },
+    {
+      "authors": "Autor, D. H.; Levy, F.; Murnane, R. J.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://doi.org/10.1162/003355303322552801",
+      "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
+      "url": "https://doi.org/10.1162/003355303322552801",
+      "year": 2003
+    },
+    {
+      "authors": "Acemoglu, D.; Restrepo, P.",
+      "database": "american economic association",
+      "source": "Journal of Economic Perspectives",
+      "source_site": "https://doi.org/10.1257/jep.33.2.3",
+      "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+      "url": "https://doi.org/10.1257/jep.33.2.3",
+      "year": 2019
+    },
+    {
+      "authors": "Graetz, G.; Michaels, G.",
+      "database": "mit press",
+      "source": "The Review of Economics and Statistics",
+      "source_site": "https://doi.org/10.1162/rest_a_00754",
+      "title": "Robots at Work",
+      "url": "https://doi.org/10.1162/rest_a_00754",
+      "year": 2018
+    },
+    {
+      "authors": "Acemoglu, D.; Restrepo, P.",
+      "database": "university of chicago press",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/705716",
+      "title": "Robots and Jobs: Evidence from US Labor Markets",
+      "url": "https://doi.org/10.1086/705716",
+      "year": 2020
+    },
+    {
+      "authors": "Garcia-Garcia, G.; Singh, Y.; Jagtap, S.",
+      "database": "MDPI",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su14148279",
+      "title": "Optimising Changeover through Lean-Manufacturing Principles: A Case Study in a Food Factory",
+      "url": "https://doi.org/10.3390/su14148279",
+      "year": 2022
+    },
+    {
+      "authors": "Otur, B.; Yildirim, I. S.; Ayhan, M. B.",
+      "database": "PressAcademia",
+      "source": "PressAcademia Procedia",
+      "source_site": "https://doi.org/10.17261/Pressacademia.2018.887",
+      "title": "Single Minutes Exchange of Die (SMED) Applications at the Color Changeover Process of Plastic Bottles",
+      "url": "https://doi.org/10.17261/Pressacademia.2018.887",
+      "year": 2018
+    },
+    {
+      "authors": "Ng Corrales, L. del C.; Lamban, M. P.; Hernandez Korner, M. E.; Royo, J.",
+      "database": "MDPI",
+      "source": "Applied Sciences",
+      "source_site": "https://doi.org/10.3390/app10186469",
+      "title": "Overall Equipment Effectiveness: Systematic Literature Review and Overview of Different Approaches",
+      "url": "https://doi.org/10.3390/app10186469",
+      "year": 2020
+    },
+    {
+      "authors": "Dalle Mura, M.; Dini, G.",
+      "database": "springer",
+      "source": "The International Journal of Advanced Manufacturing Technology",
+      "source_site": "https://doi.org/10.1007/s00170-021-08068-1",
+      "title": "Job rotation and human-robot collaboration for enhancing ergonomics in assembly lines by a genetic algorithm",
+      "url": "https://doi.org/10.1007/s00170-021-08068-1",
+      "year": 2022
+    },
+    {
+      "authors": "Lagomarsino, M.; Lorenzini, M.; Balatti, P.; De Momi, E.; Ajoudani, A.",
+      "database": "IEEE",
+      "source": "IEEE Transactions on Cognitive and Developmental Systems",
+      "source_site": "https://doi.org/10.1109/TCDS.2022.3182811",
+      "title": "Pick the Right Co-Worker: Online Assessment of Cognitive Ergonomics in Human-Robot Collaborative Assembly",
+      "url": "https://doi.org/10.1109/TCDS.2022.3182811",
+      "year": 2022
+    },
+    {
+      "authors": "Costa, G. de M.; Petry, M. R.; Moreira, A. P.",
+      "database": "MDPI",
+      "source": "Sensors",
+      "source_site": "https://doi.org/10.3390/s22072725",
+      "title": "Augmented Reality for Human-Robot Collaboration and Cooperation in Industrial Applications: A Systematic Literature Review",
+      "url": "https://doi.org/10.3390/s22072725",
+      "year": 2022
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A robot joins an assembly line and the demonstration is impressive. The arm repeats the same path without hesitation. Each housing lands in the fixture at the same angle. One unit leaves the station every forty seconds. The manual station before it needed sixty seconds per unit. Twenty seconds saved on every piece sounds like a decisive gain. If the line made one variant from morning to night, that reading would be correct. Output would rise, operator repetition would fall, and the purchase would look obvious.\n\nThe invented line in this article makes several variants, not one. Each variant needs a different gripper fitted to the robot arm. Swapping that gripper stops production for twelve minutes. The operator fetches the next tool and checks its fingers. The old gripper comes off and the new one is mounted and aligned. A reference point is taught and a test piece is inspected. Only then does the next batch begin. The manual station also changed fixtures between variants. Its swap took two minutes, because a person can adapt grip and alignment by feel.\n\nThat ten minute difference in changeover is the centre of this audit. Spread over two hundred units, it adds three seconds per unit. Spread over twenty units, it adds thirty seconds per unit. Spread over ten units, it adds sixty seconds per unit. The robot saves twenty seconds of running time on each piece. Small batches therefore cannot repay the extra stopped time. Large batches repay it easily and keep most of the running advantage. Batch size decides whether the faster arm creates a faster line.\n\nCollaborative and industrial robots are best understood as parts of assembly systems [1]. Reviews of human robot collaboration stress integration, task allocation, and operating conditions [2]. A gripper, a fixture, a part feeder, and a changeover routine belong to that system. Quoting arm cycle time alone leaves the system out of the claim. This article puts the missing minutes back into the denominator. It does so with invented composite numbers that any reader can recompute. No real factory or worker is described.\n\nThe worker question runs beside the output question. Before installation, the operator placed parts by hand all shift. After installation, the operator loads, supervises, inspects, and performs changeovers. Repetitive placement falls, while setup responsibility rises. Task based analysis predicts exactly this recomposition when machines take rule based work [3]. A job can lose continuous manual load and gain intermittent skilled pressure. Counting only units per hour hides that change. Counting only operator minutes hides output loss at small batches. Both ledgers are therefore reported.\n\nThe objective is to find the batch size where the robot station starts to win. The method states cycle times, changeover times, batch sizes, and operator work content. Effective time per unit adds changeover divided by batch size to cycle time. Sensitivity checks add minor stops and first pass defects. A repair scenario then cuts internal changeover through external preparation and quick change tooling. Each step changes one input at a time. The arithmetic stays visible enough for a student to challenge.\n\nThree results emerge. First, break even occurs at thirty units per batch. Below that size, the robot station is slower per unit than the manual station. Above that size, it is faster and the advantage grows toward twenty seconds. Second, operator minutes per hundred units fall even at twenty unit batches. Labour content and line output can therefore move in opposite directions. Third, cutting internal changeover to four minutes lowers break even to six units. A five unit batch still loses, so even the repaired claim has a boundary.\n\nAggregate evidence does not remove the need for this line level check. Robot adoption has raised productivity in industry studies, with varied effects on workers [4]. Those findings describe averages across firms, sectors, and years. They cannot tell a planner whether twenty unit orders will finish sooner after installation. Conversely, one invented line cannot overturn aggregate research. The levels answer different questions and should not be traded for each other. This article answers the planner question with explicit thresholds.\n\nThe curriculum link is skill EM13CHS202 in the Brazilian common core. That skill asks learners to evaluate how technologies reshape social and economic dynamics. An assembly robot is a compact case for that evaluation. It changes output, inventory pressure, skill value, and the rhythm of a working day. It also teaches a transferable suspicion of partial numbers. A true cycle time can still support a false output claim. Knowing which denominator was omitted is general knowledge in action.\n\nA short numerical preview shows why the threshold deserves attention. In a twenty unit batch, robot running time totals eight hundred seconds. Changeover adds seven hundred twenty seconds before those units can be made. Stopped time is therefore almost as large as running time. Manual running time for twenty units totals twelve hundred seconds. Its changeover adds only one hundred twenty seconds. The manual station spends most of its clock making units. The robot station spends nearly half its clock preparing to make them. Preparation is necessary work, but it is not output.\n\nThis distinction also protects good automation from bad salesmanship. A robot that wins above thirty units is genuinely useful for larger orders. A robot repaired to four minute changeover wins above six units. Neither fact needs exaggeration to justify investment. Exaggeration enters when a demonstration batch is silently larger than real orders. The audit replaces that silence with a threshold a planner can compare with the order book. Honest thresholds make automation easier to defend, not harder. The contribution of this article is a new framework for stating automation claims by batch threshold."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Work is a bundle of tasks, not a single indivisible job. Routine manual tasks follow explicit rules and repeat with little variation. Nonroutine tasks need judgement, diagnosis, communication, or adaptation [3]. Placing a housing component in a fixed fixture is routine manual work. Noticing that a gripper finger is bent before it ruins a batch is not. Teaching a reference point after a tool change sits between those poles. Automation usually enters through the routine part of the bundle. The human remainder then becomes more concentrated and more consequential.\n\nDisplacement and reinstatement describe the same movement at larger scale. Capital takes over tasks it can perform, displacing labour from them [4]. New tasks appear around programming, setup, inspection, maintenance, and coordination. Those tasks reinstate labour in altered form. On one line, displacement appears as fewer operator minutes per hundred units. Reinstatement appears as twelve minute changeovers that only the operator can perform. Whether that trade improves the job depends on training, pace, staffing, and respect for setup skill. Cycle time alone cannot answer that question.\n\nCross country evidence shows robots raising labour productivity and total factor productivity [5]. Local labour market evidence shows exposed places losing employment and wages [6]. Both can be true because output, prices, demand, and location adjust together. A factory planner faces a narrower decision than either literature. Given this order mix and this changeover, will finished units per shift rise? That question must be answered before wider effects are debated. If output falls, justification must come from quality, safety, ergonomics, or labour scarcity. It cannot come from a running speed demonstration.\n\nAssembly robot reviews classify collaboration by task and performance criterion [1]. A fenced robot with stopped access for tooling differs from a shared workspace cell. Safe speed, stopping distance, sensor coverage, and operator proximity all change. This audit assumes guarded running and stopped access for gripper changes. It does not assume hand guiding or contact during production. Results therefore should not be transferred to collaborative cells without new inputs. Naming the operating mode prevents a common category error in automation claims.\n\nIntegration decides whether nominal speed survives production. Recent collaboration reviews emphasise fixtures, sensing, software, training, and maintenance around the arm [2]. Gripper changeover sits in that integration layer. A fast arm with slow tooling is a fast component inside a slower system. Procurement that prices the arm but not quick change plates buys that mismatch. Engineering that stores variant offsets and presets tools removes it. The difference appears in effective unit time, not in brochure cycle time.\n\nSetup reduction theory gives the repair its structure. Single minute exchange of dies separates internal setup from external setup [7]. Internal work requires the machine to stop. External work proceeds while the previous batch still runs. Fetching and checking a gripper can be external. Unbolting it from a stopped arm cannot. Locating pins and quick clamps shrink the internal remainder. Case studies report large changeover reductions from this separation and standardisation [7][8].\n\nEquipment effectiveness language names the losses in order. Availability falls with breakdown, setup, and adjustment stops [9]. Performance falls with minor stops and reduced running speed. Quality falls with defects, rework, and start up scrap. Effective unit time compresses those losses into one teaching measure. Base arithmetic includes setup loss only. Sensitivity checks then add minor stops and yield loss one at a time. Compression is acceptable because each loss remains named and separable.\n\nErgonomics complicates any simple labour saving story. Job rotation with human robot collaboration can smooth energy expenditure across workers [10]. Cognitive workload can rise during collaborative assembly even as physical load falls [11]. Assistance technologies are studied partly because collaboration adds information demands [12]. In this ledger, the operator stops placing every part by hand. Instead, attention must stay ready for faults, and setup work arrives in concentrated bursts. Fewer minutes do not guarantee a kinder job. Design and staffing decide how the new burden feels.\n\nBatch size connects the station to commercial promises. Large batches amortise setup but raise inventory and delay other variants. Small batches follow orders closely but multiply changeovers. A robot that needs large batches to win pushes planning toward stock. Slow changeover thus taxes responsiveness as well as unit time. Quick change tooling relaxes that conflict. It lets varied orders keep the robot advantage. Flexibility is therefore an output property, not a separate luxury.\n\nThe theoretical relation is short enough to state in one sentence. Effective unit time equals running cycle time plus changeover seconds divided by batch units. The robot saves twenty seconds per unit while running. It pays six hundred extra changeover seconds per batch. Twenty seconds multiplied by thirty units repays six hundred seconds. Below thirty units, repayment is incomplete and the line slows. Above thirty units, repayment is complete and further units keep the saving. The rest of this article tests and repairs that relation.\n\nA final theoretical point concerns sequence. Changeover cost may depend on which variant follows which. Similar grippers might swap faster than dissimilar ones. A planner could sequence orders to group similar variants together. That grouping reduces setup loss without new hardware. It may also delay an urgent variant behind similar but less urgent work. Sequence optimisation therefore trades setup time against delivery priority. The base ledger assumes every changeover costs the same. That simplification is declared so readers can see where sequencing would enter. Real measurement should record variant pairs, not only average changeover.\n\nLearning has a similar effect over time. Operators usually become faster at repeated setup routines. Stored offsets, labelled tools, and shadow boards accelerate that learning. A changeover measured in the first week may overstate the steady state cost. Conversely, staff turnover can erase learned speed. Training records and standard work protect the gain. The threshold in this article is therefore a snapshot under stated inputs. Recomputing it after learning or repair is part of competent line management."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an invented composite audit with fixed stated inputs. No factory was visited and no production log was consulted. The manual station completes one unit in sixty seconds while running. The robot station completes one unit in forty seconds while running. Manual changeover between variants takes two minutes, or one hundred twenty seconds. Robot gripper changeover takes twelve minutes, or seven hundred twenty seconds. Batch sizes examined are ten, twenty, thirty, fifty, one hundred, and two hundred units. A four hundred fifty minute productive window is used for output counts. That window excludes breaks and planned meetings, which are equal in both scenarios.\n\nEffective time per unit is the central measure. It equals cycle time plus changeover time divided by batch size. For the manual station, effective time is sixty plus one hundred twenty divided by batch size. For the robot station, effective time is forty plus seven hundred twenty divided by batch size. The formula assumes one changeover per batch and no other stops in the base case. It also assumes every unit in the batch is good. Those assumptions are relaxed one at a time in sensitivity checks. Keeping the base case bare makes the break even point transparent.\n\nBreak even occurs where the two effective times are equal. Setting sixty plus one hundred twenty over batch equal to forty plus seven hundred twenty over batch gives a simple equation. Moving terms leaves twenty equals six hundred over batch. Batch therefore equals thirty units. Below thirty, the extra six hundred seconds of robot changeover outweigh twenty seconds saved per unit. Above thirty, the per unit saving has repaid the extra setup. At exactly thirty, both stations need sixty four seconds per unit. The equality is exact, not an approximation from rounded table values.\n\nOutput in the productive window is four hundred fifty minutes converted to seconds, divided by effective unit time. Four hundred fifty minutes is twenty seven thousand seconds. Counts are reported as whole units by rounding down, since a partial unit is not saleable output. This convention slightly penalises both stations equally in spirit. It can hide a fraction of a unit at the boundary. Effective unit time remains the primary comparison for that reason. Output counts translate the same result into a number managers recognise.\n\nOperator minutes are measured separately from line time. In the manual scenario, the operator is assumed busy for forty five of each sixty second cycle. The remaining fifteen seconds are machine waiting within the invented station design. Manual changeover occupies the operator for the full two minutes. In the robot scenario, supervision, loading, and inspection occupy ten seconds per unit. Robot changeover occupies the operator for the full twelve minutes. These work content inputs are invented and deliberately simple. They show why labour content and line output need not agree. A real study would replace them with observed task times.\n\nThe changeover itself is decomposed to make the repair auditable. Fetching and checking the next gripper takes three minutes. Removing the old gripper takes two minutes. Mounting and aligning the new gripper takes two minutes. Teaching the reference point takes three minutes. Running and inspecting a test piece takes two minutes. The parts sum to twelve minutes. Each part is classified as internal or external in the repair scenario. External work happens while the previous batch still runs, following setup reduction logic [7]. Internal work stops the line and enters effective unit time.\n\nThe repair scenario changes only robot changeover. External preparation removes fetching and checking from stopped time. A quick change plate with locating pins cuts removal and mounting from four minutes to one minute. Stored variant offsets cut teaching from three minutes to one minute. A prepared first piece gauge cuts test inspection from two minutes to two minutes, unchanged. The internal parts are stated explicitly so their sum can be checked. Internal removal and mounting take one minute together. Reference confirmation takes one minute. Test piece running and inspection take two minutes. Internal changeover therefore totals four minutes, or two hundred forty seconds.\n\nTwo sensitivity checks test fragility. The first adds minor robot stops totalling three minutes per running hour. That is a five percent loss of running time, a performance loss in equipment effectiveness terms [9]. The robot running cycle is inflated by dividing forty seconds by zero point nine five. The result is about forty two point one seconds per unit before changeover. The second check adds first pass defects. Manual yield is ninety eight percent and robot yield is ninety nine percent. Effective time per good unit divides effective time by yield. Each check changes one assumption while holding the others at base values. The procedure follows a fixed protocol in three steps, with explicit criteria for selection of the invented sample data, source values stated before analysis, and a compare step against the manual baseline.\n\nQuality, safety, and ergonomics are treated as boundaries, not scores. The audit does not claim the robot is safer because it is faster at large batches. It does not claim the job is better because operator minutes fall. It assumes guarded operation during production and stopped access for tooling changes. It assumes test pieces catch gross misalignment before a batch proceeds. Those assumptions would need risk assessment in any real cell. Collaborative operation would need its own speed, separation, and force analysis, as collaboration reviews emphasise [1][2]. The arithmetic here cannot substitute for that assessment.\n\nSeveral exclusions are declared. Energy use, robot purchase cost, maintenance cost, and gripper inventory cost are outside the ledger. Inventory holding cost from larger batches is discussed qualitatively, not priced. Learning effects are excluded, so changeover does not improve with practice in the base case. Variant sequence effects are excluded, so every changeover costs the same. Part shortages and upstream starvation are excluded. Downstream blocking is excluded. These exclusions keep the denominator visible. They also limit the claim to effective time and operator minutes under stated inputs.\n\nThe audit rule is strict. A claim passes only if it survives the denominator it implicitly promises. A claim about running speed may cite forty seconds. A claim about line output must cite effective time at a stated batch size. A claim about labour saving must cite operator minutes per hundred units. A claim about flexibility must state the smallest batch that still wins. Mixing those claims without naming the measure is treated as a reporting failure. This rule is the methodological contribution of the article. It can be applied to any automation proposal with setup time."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table one shows the base result across batch sizes. At ten units, manual effective time is seventy two seconds per unit. Robot effective time is one hundred twelve seconds per unit. The robot station is forty seconds per unit slower, despite running twenty seconds faster. Output in four hundred fifty minutes falls from three hundred seventy five units to two hundred forty one units. That is not a marginal disappointment. It is a reversal caused entirely by spreading seven hundred twenty seconds over ten units. Anyone who bought the robot for ten unit orders would have bought slower output.\n\nAt twenty units, the gap narrows but does not close. Manual effective time is sixty six seconds per unit. Robot effective time is seventy six seconds per unit. The robot is still ten seconds per unit slower, about fifteen percent above the manual figure. Output falls from four hundred nine units to three hundred fifty five units in the window. A manager watching only running cycles would see speed. A manager counting finished units at shift end would see loss. Both observations are accurate, but only the second answers the output claim.\n\nAt thirty units, the stations tie at sixty four seconds per unit. Each produces four hundred twenty one whole units in the window. The tie is instructive because nothing about the machines changed. Only the batch grew enough to repay extra setup. At fifty units, robot effective time falls to fifty four point four seconds. Manual effective time is sixty two point four seconds. The robot saves eight seconds per unit and produces four hundred ninety six units against four hundred thirty two. At one hundred units, the saving reaches fourteen seconds per unit. Output rises to five hundred seventy two units against four hundred forty one.\n\nAt two hundred units, robot effective time is forty three point six seconds. Manual effective time is sixty point six seconds. The saving is seventeen seconds per unit, approaching the twenty second running advantage. It never quite reaches twenty seconds at finite batch size. Changeover per unit remains positive, however small it becomes. This asymptote matters for honest reporting. The full twenty second advantage belongs to an infinite batch that never changes variant. Real mixed production always pays some setup tax. The tax shrinks with batch size but does not vanish.\n\nChangeover share explains the pattern in one ratio. In a twenty unit robot batch, changeover is seven hundred twenty of one thousand five hundred twenty total seconds. That share is about forty seven percent of batch time. Nearly half the station clock produces nothing. In a one hundred unit batch, changeover is seven hundred twenty of four thousand seven hundred twenty seconds. The share falls to about fifteen percent. Manual changeover share at twenty units is one hundred twenty of one thousand three hundred twenty seconds, about nine percent. The manual station was already flexible, so the robot had flexibility to lose.\n\nOperator minutes tell a different story at the same batch sizes. For one hundred units in a single batch, manual operator work is forty five hundred seconds of cycle work plus one hundred twenty seconds of changeover. That totals four thousand six hundred twenty seconds, or seventy seven operator minutes. Robot operator work is one thousand seconds of supervision plus seven hundred twenty seconds of changeover. That totals one thousand seven hundred twenty seconds, or about twenty eight point seven operator minutes. Labour content falls by almost two thirds while output rises. At large batches, both headlines favour the robot.\n\nAt twenty units, the headlines split. Manual operator work for the batch is nine hundred seconds plus one hundred twenty seconds, totalling seventeen minutes. Scaled to one hundred units, that is eighty five operator minutes. Robot operator work is two hundred seconds plus seven hundred twenty seconds, totalling about fifteen point three minutes. Scaled to one hundred units, that is about seventy six point seven operator minutes. The robot still saves operator time per hundred units. Yet line output per shift falls, as shown above. A labour saving claim and an output claim therefore have opposite truth values here.\n\nThat split has practical consequences. If operators are scarce and orders are not urgent, the robot may still help at twenty unit batches. One operator could supervise more than one cell during running time. If delivery dates are tight and the station is the bottleneck, the same robot hurts. The correct decision depends on which resource constrains the factory. Automation proposals often hide this choice inside a single productivity word. This audit refuses that compression. It names line time and operator time as separate resources with separate thresholds.\n\nMinor stops move the threshold against the robot. With three minutes of minor stops per running hour, the inflated robot cycle is about forty two point one seconds. Break even then solves seventeen point nine seconds against six hundred seconds of extra changeover. The threshold rises to about thirty three point five units, so thirty four whole units are needed. At twenty units, robot effective time becomes about seventy eight point one seconds. At fifty units, it becomes about fifty six point five seconds, still beating the manual sixty two point four. The robot advantage survives at moderate batches but needs a larger batch to appear. Reliability work is therefore part of output work, not a maintenance side issue [9].\n\nDefect rates move the threshold slightly in the robot favour. Dividing by yield, manual time per good unit at twenty units is sixty six over zero point nine eight, about sixty seven point three seconds. Robot time per good unit is seventy six over zero point nine nine, about seventy six point eight seconds. The robot still loses at twenty units. At fifty units, manual time per good unit is about sixty three point seven seconds. Robot time per good unit is about fifty four point nine seconds. Solving the yield adjusted equality gives a break even batch of about twenty nine units. Better quality helps, but one percentage point of yield cannot rescue tiny batches.\n\nThe repair scenario changes the decision more than either sensitivity. Cutting internal robot changeover to four minutes reduces extra changeover over manual to two minutes. Extra changeover is then one hundred twenty seconds. Twenty seconds saved per unit repays it after six units. Table two shows the result. At five units, robot effective time is eighty eight seconds against eighty four manual seconds. The robot still loses by four seconds per unit. At ten units, robot effective time is sixty four seconds against seventy two manual seconds. The robot now wins by eight seconds per unit at a batch that previously lost by forty.\n\nAt twenty units after repair, robot effective time is fifty two seconds. Manual effective time remains sixty six seconds. The saving is fourteen seconds per unit, equal to the unrepaired saving at one hundred units. At fifty units after repair, robot effective time is forty four point eight seconds. The saving reaches seventeen point six seconds per unit. Quick change tooling therefore buys the same output benefit as much larger batches. It does so without forcing inventory upward. That is the operational meaning of setup reduction research [7][8]. Flexibility and efficiency stop being simple opposites.\n\nThe repair also changes operator work, though less dramatically. External preparation still needs operator minutes while the previous batch runs. Fetching and checking three minutes of work does not disappear from the job. It disappears from stopped line time, which is a different ledger. If the operator is the scarce resource, external work must be counted in staffing. If the line is the bottleneck, moving work off stopped time is the win. Setup reduction literature makes exactly this internal external distinction [7]. Confusing the two ledgers would overstate labour saving from the repair.\n\nInventory pressure is the hidden variable behind batch size. Without repair, a planner who wants robot efficiency will enlarge batches toward one hundred units. Variants then wait longer between runs, and finished stock of each variant rises. Customers ordering a variant just after its run may wait through several other batches. With repair, twenty unit batches already beat manual output. The planner can follow order mix more closely. Responsiveness improves without new floor space or extra shifts. The value of changeover reduction thus appears in lead time as well as unit time.\n\nWork design consequences follow the same pattern. Long changeovers concentrate skilled work into stressful stopped minutes. Every extra minute is visibly lost output, so setup work feels rushed. External preparation spreads that work into running time at a calmer pace. Quick change plates reduce force, alignment fiddling, and tool searching. Stored offsets reduce dependence on one expert who knows the teaching routine. These changes can improve job quality while improving output. They are not automatic, however. Management could instead use saved minutes to tighten staffing and raise pace. Ergonomic and cognitive workload research warns that collaboration design decides that outcome [10][11].\n\nA fair procurement test follows from the audit. The supplier should demonstrate the robot on the factory batch mix, not on one long run. The demonstration should include at least one gripper change timed from last good piece to first good piece. It should report effective unit time at the smallest common batch. It should report operator minutes per hundred units separately. It should state minor stop assumptions and first pass yield. A proposal that reports only running cycle time should be returned as incomplete. That test costs little and prevents the exact reversal shown in table one.\n\nThe result also reframes training value. After robot installation, changeover skill becomes output critical. An operator who cuts internal setup by two minutes moves the break even batch substantially. With ten minute robot changeover, extra setup is four hundred eighty seconds and break even is twenty four units. With eight minute changeover, break even falls to eighteen units. Setup skill is therefore not residual work left after automation. It is a lever on whether automation pays. Task recomposition research predicts this rising value of complementary human tasks [3][4].\n\nLimits remain clear. The ledger is invented, so its thresholds illustrate a method rather than measure a factory. Real changeovers vary by variant pair, operator, and tooling condition. Real cycles vary with part presentation and inspection rules. Costs, energy, maintenance, and safety assessment are excluded. A real decision would measure last good piece to first good piece across representative changeovers. It would use the actual order mix instead of round batch sizes. It would then apply the same effective time formula to measured inputs. The formula travels; the numbers do not.\n\nThe discussion therefore supports a conditional claim, not a slogan. Robots on assembly lines change operator work and can raise output. They raise output only when batch size, changeover, reliability, and yield let running speed survive the denominator. In this ledger, that condition begins at thirty units before repair and six units after repair. Below those thresholds, the faster arm makes a slower line. Naming the threshold is the difference between an audit and an advertisement."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether a faster robot cycle means a faster assembly line. The method used an invented composite ledger with stated cycle times, changeovers, batch sizes, and operator work content. The results show a clear threshold rather than a universal gain. With sixty second manual cycles, forty second robot cycles, two minute manual changeover, and twelve minute robot gripper changeover, break even occurs at thirty units. Below thirty units, the robot station produces less per shift. Above thirty units, it produces more, with savings approaching but never reaching twenty seconds per unit.\n\nOperator minutes fall even where output falls, so labour saving and output gain must be reported separately. Minor stops raise the threshold to thirty four units. A one percentage point yield advantage lowers it only to about twenty nine units. External preparation and quick change tooling cut internal robot changeover to four minutes and lower break even to six units. A five unit batch still loses, which keeps the repaired claim honest. Setup reduction, not arm speed alone, makes the robot flexible [7][8].\n\nThe conclusion for general knowledge is a denominator habit. Before accepting an automation claim, ask over what batch, including which stops, counting which good units, and using whose minutes. That habit fits skill EM13CHS202, which asks learners to evaluate technology impacts on social and economic dynamics [13]. A robot changes work content, output, inventory pressure, and the value of setup skill together. The fastest moving part is not always the fastest system. Counting the whole batch is how a reader tells the difference.\n\nFor a manager, the practical instruction is to compare the threshold with the real order mix. If most batches exceed thirty units, the unrepaired robot already raises output. If most batches sit near twenty units, quick change tooling should precede or accompany installation. If batches routinely contain five units, even the repaired robot needs another justification. That justification might be quality consistency, hazardous manual handling, or scarce labour. It should be named plainly instead of borrowed from cycle time.\n\nFor a student, the transferable skill is denominator discipline. Ask what time was counted, over how many units, with which stops included. Ask whether good units or attempted units were counted. Ask whose minutes fell and whose responsibility rose. Those questions apply to software automation, hospital scheduling, and classroom technology as well. A partial number is not necessarily a lie. It becomes misleading when its boundary is hidden. This audit makes the boundary explicit and shows the conclusion changing at a computable point."
+    }
+  ],
+  "slug": "assembly-robot-gripper-changeover-small-batch-effective-output-audit",
+  "tables": [
+    {
+      "caption": "Invented composite ledger of effective time per unit and output in four hundred fifty minutes, by batch size; manual cycle sixty seconds with two minute changeover, robot cycle forty seconds with twelve minute gripper changeover.",
+      "rows": [
+        [
+          "Batch units",
+          "Manual effective s/unit",
+          "Robot effective s/unit",
+          "Robot minus manual s/unit",
+          "Manual units in 450 min",
+          "Robot units in 450 min"
+        ],
+        [
+          "10",
+          "72",
+          "112",
+          "+40",
+          "375",
+          "241"
+        ],
+        [
+          "20",
+          "66",
+          "76",
+          "+10",
+          "409",
+          "355"
+        ],
+        [
+          "30",
+          "64",
+          "64",
+          "0",
+          "421",
+          "421"
+        ],
+        [
+          "50",
+          "62.4",
+          "54.4",
+          "-8",
+          "432",
+          "496"
+        ],
+        [
+          "100",
+          "61.2",
+          "47.2",
+          "-14",
+          "441",
+          "572"
+        ],
+        [
+          "200",
+          "60.6",
+          "43.6",
+          "-17",
+          "445",
+          "619"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Repair scenario with internal robot gripper changeover cut from twelve minutes to four minutes by external preparation and quick change tooling; manual station unchanged.",
+      "rows": [
+        [
+          "Batch units",
+          "Manual effective s/unit",
+          "Repaired robot s/unit",
+          "Robot minus manual s/unit",
+          "Judgment"
+        ],
+        [
+          "5",
+          "84",
+          "88",
+          "+4",
+          "Robot still slower"
+        ],
+        [
+          "6",
+          "80",
+          "80",
+          "0",
+          "Break even"
+        ],
+        [
+          "10",
+          "72",
+          "64",
+          "-8",
+          "Robot faster"
+        ],
+        [
+          "20",
+          "66",
+          "52",
+          "-14",
+          "Robot faster"
+        ],
+        [
+          "30",
+          "64",
+          "48",
+          "-16",
+          "Robot faster"
+        ],
+        [
+          "50",
+          "62.4",
+          "44.8",
+          "-17.6",
+          "Robot faster"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Faster Arm, Slower Line: Gripper Changeover, Batch Size, and Effective Output When a Robot Joins the Assembly Line"
+}

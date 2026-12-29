@@ -1,0 +1,346 @@
+{
+  "abstract": "The objective of this theoretical article is to audit how one control point can bend the verdict on a crooked-coastline historical map. The method builds an invented composite old map with twelve control-point residuals, six independent check points, six distance pairs, and six bearing differences. Every number is declared as a teaching construction, and every calculation can be repeated from the stated inputs. The audit compares root mean square error, mean residual, median residual, squared-residual shares, and a transparent leave-one-out deletion diagnostic. The results show a control-point root mean square error of 11.73 kilometres, against a median residual of only 7.65 kilometres. One point contributes 42.2 percent of the total squared residual, and deleting it lowers the diagnostic value to 9.32 kilometres. The two largest points together contribute 63.1 percent, although ten of twelve residuals remain at or below 15 kilometres. Independent check points give 12.96 kilometres, so the map is not rescued by removing the awkward point. The conclusion is that historical map accuracy should be reported as a small panel, never as one root mean square number. That panel should show median, maximum, dominant-point share, leave-one-out range, and independent check error beside the headline value.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite residuals, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the historical map, coastline, control points, check points, residuals, distances, bearings and scenarios are invented composite teaching constructions declared as such in the text, and no real map, place or surveyor was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Root mean square error = sqrt(1652.48 / 12) = sqrt(137.7067) = 11.73 km",
+    "Median residual = (7.3 + 8.0) / 2 = 7.65 km",
+    "Squared share of P12 = 696.96 / 1652.48 x 100 = 42.2 percent",
+    "Leave-one-out diagnostic without P12 = sqrt((1652.48 - 696.96) / 11) = 9.32 km",
+    "Independent check error = sqrt(1008 / 6) = sqrt(168) = 12.96 km",
+    "Coastline length ratio = 1840 / 1600 = 1.15, so the invented old shore is 15 percent longer",
+    "Sensitivity with P12 residual 8.0 km: sqrt(1019.52 / 12) = 9.22 km"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "historical map",
+    "crooked coastline",
+    "control point residuals",
+    "leave-one-out audit",
+    "georeferencing accuracy",
+    "cartometric distortion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:52:00Z",
+  "references": [
+    {
+      "authors": "Jenny, B.; Hurni, L.",
+      "database": "elsevier",
+      "source": "Computers and Graphics",
+      "source_site": "https://doi.org/10.1016/j.cag.2011.01.005",
+      "title": "Studying cartographic heritage: Analysis and visualization of geometric distortions",
+      "url": "https://doi.org/10.1016/j.cag.2011.01.005",
+      "year": 2011
+    },
+    {
+      "authors": "Hackeloeer, A.; Klasing, K.; Krisp, J. M.; Meng, L.",
+      "database": "taylor francis",
+      "source": "Annals of GIS",
+      "source_site": "https://doi.org/10.1080/19475683.2013.868826",
+      "title": "Georeferencing: a review of methods and applications",
+      "url": "https://doi.org/10.1080/19475683.2013.868826",
+      "year": 2014
+    },
+    {
+      "authors": "Jenny, B.; Weber, A.; Hurni, L.",
+      "database": "crossref",
+      "source": "Cartographica",
+      "source_site": "https://doi.org/10.3138/carto-v42-1-089",
+      "title": "Visualizing the planimetric accuracy of historical maps with MapAnalyst",
+      "url": "https://doi.org/10.3138/carto-v42-1-089",
+      "year": 2007
+    },
+    {
+      "authors": "Claeys Bouuaert, M.; De Baets, B.; Vervust, S.; Neutens, T.; De Maeyer, P.; Van de Weghe, N.",
+      "database": "taylor francis",
+      "source": "International Journal of Geographical Information Science",
+      "source_site": "https://doi.org/10.1080/13658816.2015.1127377",
+      "title": "Computation and visualisation of the accuracy of old maps using differential distortion analysis",
+      "url": "https://doi.org/10.1080/13658816.2015.1127377",
+      "year": 2016
+    },
+    {
+      "authors": "Vervust, S.; Claeys Bouuaert, M.; De Baets, B.; Van de Weghe, N.; De Maeyer, P.",
+      "database": "taylor francis",
+      "source": "The Cartographic Journal",
+      "source_site": "https://doi.org/10.1080/00087041.2017.1323148",
+      "title": "A study of the local geometric accuracy of Count de Ferraris's Carte de cabinet (1770s) using differential distortion analysis",
+      "url": "https://doi.org/10.1080/00087041.2017.1323148",
+      "year": 2018
+    },
+    {
+      "authors": "Krejci, J.; Cajthaml, J.",
+      "database": "springer",
+      "source": "Acta Geodaetica et Geophysica Hungarica",
+      "source_site": "https://doi.org/10.1556/AGeod.44.2009.1.4",
+      "title": "Muller's maps of the Czech lands and their analysis",
+      "url": "https://doi.org/10.1556/AGeod.44.2009.1.4",
+      "year": 2009
+    },
+    {
+      "authors": "Alvares-Sanches, T.; Osborne, P. E.; James, P. A. B.; Bahaj, A. S.",
+      "database": "taylor francis",
+      "source": "Cartography and Geographic Information Science",
+      "source_site": "https://doi.org/10.1080/15230406.2020.1774420",
+      "title": "Tracking a city's center of gravity over 500 years of growth from a time series of georectified historical maps",
+      "url": "https://doi.org/10.1080/15230406.2020.1774420",
+      "year": 2020
+    },
+    {
+      "authors": "Luft, J.; Schiewe, J.",
+      "database": "wiley",
+      "source": "Transactions in GIS",
+      "source_site": "https://doi.org/10.1111/tgis.12794",
+      "title": "Automatic content-based georeferencing of historical topographic maps",
+      "url": "https://doi.org/10.1111/tgis.12794",
+      "year": 2021
+    },
+    {
+      "authors": "Timar, G.; Kiss, E.",
+      "database": "crossref",
+      "source": "ISPRS International Journal of Geo-Information",
+      "source_site": "https://doi.org/10.3390/ijgi13060207",
+      "title": "Web publication of Schmitt's map of Southern Germany (1797): The projection of the map based on archival documents and geospatial analysis",
+      "url": "https://doi.org/10.3390/ijgi13060207",
+      "year": 2024
+    },
+    {
+      "authors": "Brites, P. M.; Fernandes, M. C.",
+      "database": "scielo",
+      "source": "Sociedade e Natureza",
+      "source_site": "https://doi.org/10.14393/SN-v37-2025-75600x",
+      "title": "Historical cartography as a tool for analyzing landscape transformations of the Paquequer River in the genesis area of Teresopolis, Rio de Janeiro, Brazil",
+      "url": "https://doi.org/10.14393/SN-v37-2025-75600x",
+      "year": 2025
+    },
+    {
+      "authors": "Kratochvilova, D.; Cajthaml, J.",
+      "database": "nature",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-025-12235-9",
+      "title": "Accuracy assessment of old large-scale maps and reducing positional error in land use change analyses",
+      "url": "https://doi.org/10.1038/s41598-025-12235-9",
+      "year": 2025
+    },
+    {
+      "authors": "Vaienti, B.; di Lenardo, I.; Kaplan, F.",
+      "database": "taylor francis",
+      "source": "Cartography and Geographic Information Science",
+      "source_site": "https://doi.org/10.1080/15230406.2025.2566789",
+      "title": "Georeferencing historical maps using local feature matching and Delaunay consistency",
+      "url": "https://doi.org/10.1080/15230406.2025.2566789",
+      "year": 2025
+    },
+    {
+      "authors": "Miura, T.",
+      "database": "crossref",
+      "source": "Journal of Information Processing",
+      "source_site": "https://doi.org/10.2197/ipsjjip.32.1125",
+      "title": "Quantitative estimation of local distortions in historical maps by moving least squares technique",
+      "url": "https://doi.org/10.2197/ipsjjip.32.1125",
+      "year": 2024
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A centuries-old map with a crooked coastline invites a quick verdict. The shore bends where a modern chart runs straighter, headlands lean, and a bay seems poured into the wrong place. A reader may call the whole sheet careless. That judgment feels visual and immediate, yet it mixes several different failures into one impression. The coastline may be surveyed badly, copied badly, rotated as a sheet, stretched by paper, or identified against the wrong modern features. Cartometric analysis exists precisely to separate those possibilities before praise or blame is assigned [1].\n\nThe problem studied here is narrower than the general accuracy of old maps. When a historical map is aligned to a modern reference, a summary error is often reported as one root mean square value. That single number can hide whether error is spread evenly across the sheet or concentrated in one disputed control point. The research question is therefore practical: how much can one point bend the accuracy verdict, and what should be reported so that readers can see the bending? Georeferencing reviews likewise treat transformation choice and control points as decisions, not as neutral plumbing [2].\n\nThis article makes a novel contribution by turning that reporting problem into a leave-one-out audit with fully checkable arithmetic. The contribution is original in its audit design, not in claiming a newly discovered archive sheet. All map values are invented composite teaching data. They are declared as invented wherever they appear, and no real coastline, town, harbour, or surveyor is being judged. The point of the construction is to expose a mechanism that also matters when real residuals are placed on the table.\n\nThree distinctions organise the argument. First, a residual is a disagreement after alignment, not a direct photograph of the original surveyor's mistake. Second, a root mean square error squares each disagreement, so large residuals receive disproportionate weight. Third, deleting a point for diagnosis is different from deleting it from history. A point may be misidentified, badly copied, genuinely distorted, or evidence that the coastline itself changed. The audit can flag influence; it cannot by itself choose among those explanations [1][3].\n\nReaders of general knowledge often meet old maps through reproduction rather than through measurement. A caption may say that a coastline was drawn crooked, and the eye accepts the sentence. The present audit slows that moment down. It asks which places were matched, how far each match moved after alignment, whether independent places behaved similarly, and whether scale or direction also drifted. Those questions convert a vague visual surprise into evidence that another reader can inspect, dispute, and recompute.\n\nThe stakes are not merely statistical tidiness. If one influential point is a misidentified cape, keeping it may make a competent map look incompetent. If that point records a real local distortion, removing it may flatter the sheet and erase the most interesting historical signal. If the point marks a river mouth that migrated, both simple verdicts fail. Influence diagnostics therefore protect interpretation in two directions: against domination by an error in matching, and against cosmetic cleaning of inconvenient evidence.\n\nThe article proceeds as a theoretical audit. The next section reviews cartometric distortion, differential distortion, transformation choice, and independent checking. The approach then states the invented residuals and every formula used. Development and discussion apply the audit, test sensitivity to the largest point, and propose a compact reporting panel. The conclusion returns to the crooked coastline and states what a responsible caption may claim, what it must qualify, and what it should never infer from one summary number alone.\n\nA useful analogy is a choir judged by its loudest wrong note. One singer far from the pitch can dominate a recording, even when the remaining voices hold the line. The analogy is imperfect, because a map point is not a performer and a residual is not a sound. Still, it captures the reporting danger. A summary built from squares listens hardest to the largest disagreement. Readers deserve to know whether they are hearing the choir or mainly the outlier.\n\nGeneral knowledge writing has a special duty here, because its audience may not know cartometric vocabulary. Terms such as residual, transformation, and check point should be explained through the audit itself rather than assumed. That is why the invented numbers are small enough to follow and large enough to matter. A reader can square 26.4, compare it with 696.96, and see the domination without trusting software. Transparency becomes a form of hospitality toward the non-specialist reader.\n\nThe argument also resists a fashionable opposite error. Discovering that one point dominates does not make the old map secretly modern, precise, or innocent. The check points remain worse than the control summary, and the median residual is still several kilometres. Influence analysis refines judgment; it does not reverse it automatically. The mature conclusion is layered: typical agreement is moderate, extreme disagreement is concentrated, and independent agreement is not reassuring enough to close the case.\n\nA final framing point concerns respect for earlier knowledge. A map drawn before satellite positioning could still encode careful observation, local pilot knowledge, and intelligent compilation. Its errors may reveal the limits of instruments and information rather than a lack of seriousness. Measuring influence helps preserve that nuance. The audit criticises a reporting habit in the present more than it criticises a cartographer in the past. That distinction keeps general knowledge humane as well as exact."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Cartometry compares an old map with a modern reference through corresponding points. Jenny and Hurni describe transformations that bring control points into a common frame, followed by measures and visualisations of deformation [1]. Distortion grids and displacement vectors matter because a global average can conceal local stretching. A coastline may be faithful near a surveyed port and increasingly displaced toward a remote headland. The geography of error is therefore part of the evidence, not decoration around a mean.\n\nMapAnalyst popularised accessible indicators of planimetric accuracy, including scale, rotation, displacement, and distortion visualisations [3]. Those outputs answer different questions. Scale asks whether distances expand or shrink overall. Rotation asks whether the sheet is turned relative to the reference. Displacement asks where matched places land after alignment. A map can have a sensible average scale and still place one cape far from its modern counterpart. Conversely, one bad match can inflate a summary while most local relations remain orderly.\n\nDifferential distortion analysis goes further by estimating local scale and angular distortion across the surface [4]. That local view is important for coastlines, because a shore is a sequence of direction changes rather than a cloud of independent points. Vervust and colleagues applied differential methods to an eighteenth-century topographic map and related accuracy patterns to production history [5]. Their example warns against treating every large residual as random noise. Spatial pattern may reveal survey routes, compilation joins, or uneven source material.\n\nTransformation choice can manufacture or suppress apparent crookedness. A similarity transformation preserves shape while allowing translation, rotation, and uniform scale. An affine transformation also allows different stretching along axes and shear. Polynomial and spline methods can bend the old sheet until control points nearly coincide. Krejci and Cajthaml showed for early Czech maps that higher-order transformations reduced positional error while increasing deformation of the map itself [6]. A smaller residual after aggressive warping is not automatically a truer reading of the artefact.\n\nGeoreferencing is thus an interpretive act with technical consequences. Hackeloeer and colleagues review methods and applications across raster and vector settings [2]. The audit here deliberately uses residuals after a simple alignment, rather than hiding disagreement inside a flexible warp. That choice keeps the historical object visible. It also makes the arithmetic teachable: each residual can be squared, summed, shared, and deleted in turn without specialist software. Simplicity is a limitation, but it is a declared limitation with a clear purpose.\n\nHistorical maps are also used as evidence for change through time. Alvares-Sanches and colleagues georectified maps across five centuries and reported mean accuracy alongside the range across sheets [7]. That pairing is instructive. A mean without a range invites false confidence, while a range without a typical value invites melodrama. The same logic applies within one sheet: median, maximum, and dominant share should travel together. Otherwise the most extreme point silently becomes the narrator of the whole coastline.\n\nAutomation changes the scale of matching but not the need for audit. Luft and Schiewe aligned historical topographic maps by content-based retrieval and reported median georeferencing error [8]. Timar and Kiss combined archival documents with geospatial analysis to recover the projection behind an eighteenth-century regional map [9]. Both lines of work show that matching, projection, and documentary context interact. A residual table detached from provenance can look precise while resting on a wrong identification.\n\nBrazilian historical cartography offers a further reminder that old maps can support landscape interpretation when georeferencing is explicit. Brites and Fernandes compared historical maps with contemporary cartographic data and reported root mean square values for different dates [10]. Kratochvilova and Cajthaml assessed old large-scale maps through control points and showed how positional inconsistency can create false change in overlays [11]. The lesson transfers directly: overlay disagreement is not automatically landscape change, and coastline mismatch is not automatically cartographer error.\n\nRecent automated georeferencing still reports root mean square error and maximum deviation, often relative to map diagonal [12]. Local distortion methods can separate rotation-like and scaling-like behaviour in small areas [13]. Those advances strengthen, rather than replace, a basic influence audit. Before asking a model to bend a sheet, a reader should know whether one match dominates the evidence. Before celebrating a low summary error, a reader should know whether independent check points agree.\n\nCurricularly, the exercise fits source criticism: compare representations, identify evidence, and qualify conclusions. The Brazilian national curriculum frames such work through analysis of sources and narratives across languages and media [14]. In classroom terms, the crooked coastline becomes a disciplined question rather than a joke about past ignorance. Students can compute the panel by hand, argue about the dominant point, and learn why deleting evidence requires a reason stronger than embarrassment.\n\nSource criticism adds a documentary layer that geometry alone cannot supply. A matched cape may carry the same name in two centuries while referring to different features. A harbour symbol may mark an anchorage rather than a surveyed point. A river mouth may be drawn where pilots expected shelter, not where a modern coastline algorithm places the junction. Those possibilities explain why provenance and toponymy belong beside residuals. Numbers locate disagreement; documents help explain what kind of disagreement it is [9][14].\n\nProjection history creates another layer of caution. Early maps may combine observations gathered under different assumptions, then present them on one handsome sheet. Compilation can smooth joins in the drawing while leaving geometric seams underneath. A residual cluster near a seam would mean something different from the same residuals scattered evenly. That is why local distortion mapping matters even when a global audit is the first step [4][13]. Pattern, not only magnitude, carries historical information.\n\nPaper, engraving, scanning, and digitising also leave fingerprints. A sheet can shrink unevenly, a plate can be copied with drift, and a scan can introduce small axis errors. Those processes usually produce modest effects beside a 26.4 kilometre residual in this construction. Naming them still matters, because a serious audit lists rival explanations before choosing one. The largest point should trigger a checklist, not a headline about ignorance.\n\nThe literature also suggests a sequence for responsible interpretation. Begin with provenance and identification, because wrong matches poison every later statistic. Continue with transformation and local distortion, because geometry can redistribute disagreement. End with influence and independent checking, because summaries can hide concentration and optimism. Reversing that sequence invites trouble. A polished panel built on a misidentified cape is still polished error, however elegant its arithmetic may look [2][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses an invented composite historical map, declared here as fictional teaching data. Twelve control points, labelled P1 to P12, represent matched coastal features after a similarity alignment. Their residual distances, in kilometres, are 2.1, 3.4, 4.0, 5.2, 6.1, 7.3, 8.0, 9.4, 11.2, 13.5, 18.6, and 26.4. The values rise smoothly by design so that concentration can be seen without random clutter. No archive, coastline, or named place corresponds to these labels.\n\nSix independent check points are also invented. They were not used to fit the alignment in the story of the exercise, and their residuals are 5, 7, 9, 12, 15, and 22 kilometres. Independence matters because control residuals can look reassuring merely because the transformation was chosen to please them. Check points test whether the alignment travels to places that did not steer it. Their inclusion prevents the audit from becoming a celebration of internal consistency alone.\n\nThe first criterion is the ordinary root mean square error. Each residual is squared, the squares are summed, the sum is divided by twelve, and the square root is taken. The squared residuals sum to 1652.48 square kilometres. Division gives 137.7067, and the square root gives 11.73 kilometres when rounded to two decimals. The mean residual is 115.2 divided by 12, namely 9.60 kilometres. The median is the average of 7.3 and 8.0, namely 7.65 kilometres.\n\nThe second criterion is squared-residual share. For each point, its squared residual is divided by 1652.48 and multiplied by 100. This share shows how much of the root mean square machinery each point supplies. P12 contributes 696.96 divided by 1652.48, or 42.2 percent. P11 contributes 345.96 divided by 1652.48, or 20.9 percent. Together they supply 63.1 percent, although they are only two of twelve points, or 16.7 percent of the sample.\n\nThe third criterion is a transparent leave-one-out deletion diagnostic. For point i, the diagnostic removes that point's squared residual from the total, divides by eleven, and takes the square root. This is not a full refit of the transformation. It is a residual-deletion measure with an explicit formula, chosen so that every reader can verify it. A full refit would also move the remaining residuals, and that stronger analysis should be reported separately when real coordinates are available.\n\nThe deletion diagnostic has a counterintuitive property that must be stated plainly. Removing a very small residual can raise the diagnostic value, because the denominator falls from twelve to eleven while the squared total barely changes. Removing P1 gives 12.24 kilometres, higher than the full 11.73. That increase does not mean P1 was harmful. It means the diagnostic is a concentration measure, not a reward for deleting accurate points. Interpretation must focus on large downward moves and on squared shares.\n\nTwo auxiliary invented datasets test whether the whole sheet is turned or stretched. Six old-to-modern distance ratios are 0.980, 0.980, 1.005, 0.988, 1.033, and 0.950. Their mean is 0.989, close to one, with a population standard deviation of about 0.026. Six bearing differences, in degrees, are minus 2.4, minus 1.8, minus 0.9, plus 0.4, plus 1.1, and plus 2.9. Their mean is minus 0.12 degrees, again close to zero, while the range spans 5.3 degrees.\n\nA final invented comparison concerns coastline length. The old drawn shore measures 1840 kilometres under a stated digitising rule, while the modern reference shore measures 1600 kilometres under the same rule. The ratio is 1.15, so the old line is 15 percent longer. Length alone cannot prove error, because generalisation, tidal datum, estuary inclusion, and digitising step all change measured length. It is included as a warning against mixing line-length crookedness with point-position accuracy.\n\nThe selection criteria for the proposed reporting panel are compactness, recomputability, and resistance to cosmetic deletion. Inclusion requires that a statistic reveal typical error, extreme error, concentration, or out-of-fit behaviour. Exclusion removes any statistic that needs hidden coordinates or unstated software settings. The protocol therefore reports root mean square error, median, maximum, largest squared share, leave-one-out minimum, and independent check root mean square error. Each item answers a question that the others cannot answer alone.\n\nThe audit sequence is fixed in advance to prevent selective reporting. First, compute the full panel from all twelve control points. Second, rank squared shares from largest to smallest. Third, delete each point once and record the diagnostic. Fourth, compare independent check error with control error. Fifth, inspect scale and bearing auxiliaries. Only after those steps may an analyst propose excluding a point, and the proposal must cite evidence outside the residual itself. This ordering follows the spirit of georeferencing review practice, where method choices are declared rather than improvised [2].\n\nRounding rules are also stated before interpretation. Residuals are given to one decimal place, summaries to two decimals, and percentages to one decimal. Small differences in the final digit should not change any conclusion. The dominant share remains near forty-two percent under ordinary rounding. The leave-one-out minimum remains near 9.3 kilometres. If a conclusion depended on the second decimal, the audit would be too fragile for the historical claim being made.\n\nA reproducibility check is built into the tables. Any reader can recover the squared total from the twelve residuals, then recover each share and deletion value. The check-point total is likewise recoverable from six stated residuals. Distance ratios and bearing differences are listed in full rather than summarised only. That completeness is deliberate. In a theoretical article with invented data, hiding inputs would defeat the purpose, because the method is the object being tested [1][3].\n\nTwo alternative analyses were considered and set aside for this minimum audit. A full refit after each deletion would be stronger with real coordinates, but it cannot be verified from residuals alone. A robust estimator, such as a median-based scale, would reduce outlier influence automatically, yet it might hide the very concentration readers need to see. The chosen diagnostic keeps the awkward point visible while measuring its leverage. Visibility is the point of the exercise.\n\nThe audit thresholds were chosen as transparent triggers rather than discovered constants of nature. Twenty-five percent concentration means one point supplies a quarter of squared evidence. Fifteen percent deletion movement means the headline changes materially when one match is questioned. Twenty-five percent check inflation means out-of-fit behaviour is much worse than in-fit behaviour. Other fields could choose other triggers, provided they state them before applying them and explain what action each trigger starts."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results first show a gap between typical and squared summaries. The median residual is 7.65 kilometres, the mean is 9.60, and the root mean square error is 11.73. The root mean square value is about 1.53 times the median. That ratio already signals a right-hand tail: a minority of large residuals pulls the squared summary upward. A caption reporting only 11.73 kilometres would make the typical matched place sound worse than it is in this invented set [1][3].\n\nCounts reinforce the same finding. Eight of twelve residuals are at or below 10 kilometres, which is 66.7 percent. Ten of twelve are at or below 15 kilometres, which is 83.3 percent. Only P11 and P12 exceed 15 kilometres. Yet those two points dominate the squared total. The evidence therefore supports two statements at once: most matches are moderate, and the headline error is governed by a small tail. Neither statement cancels the other.\n\nLeave-one-out deletion makes the domination concrete. Removing P12 lowers the diagnostic from 11.73 to 9.32 kilometres, a fall of 2.41 kilometres or about 20.6 percent. Removing P11 lowers it to 10.90 kilometres. Removing P10 gives 11.56, while removing any point from P1 to P9 leaves the diagnostic between 11.78 and 12.24. The influence is therefore not diffuse. It is concentrated exactly where the squared shares predicted it would be.\n\nRemoving both P11 and P12, which goes beyond leave-one-out, gives a diagnostic of 7.81 kilometres. That number is close to the median and may tempt a reader to declare the map accurate after cleaning. The temptation should be resisted. The calculation proves sensitivity, not innocence. Unless documentary or geographic evidence shows that both matches are wrong, deleting them merely chooses a friendlier subset. Influence is a reason to investigate points, not a licence to erase them [4][5].\n\nIndependent check points block the cosmetic rescue from another direction. Their squared residuals sum to 1008, division by six gives 168, and the square root is 12.96 kilometres. That check value is about 1.10 times the control root mean square error. In this invented case, places outside the fit behave slightly worse than places inside it. Even if P12 were questioned, the broader alignment would still need explanation. A single awkward cape cannot carry all the blame.\n\nSensitivity analysis shows how identification quality changes the verdict. If P12 had been matched to a feature giving a residual of 13.2 kilometres, exactly half the stated value, the squared total would fall to 1129.76. The root mean square error would become 9.70 kilometres. If a corrected identification gave P12 a residual of 8.0 kilometres, the total would be 1019.52 and the summary would become 9.22 kilometres. Identification is therefore not clerical detail; it is part of measurement.\n\nScale and bearing auxiliaries argue against a simple whole-sheet explanation. The mean distance ratio is 0.989, only about one percent below unity. The mean bearing difference is minus 0.12 degrees, close to no average rotation. Those averages do not prove local fidelity, because positive and negative deviations can cancel. They do, however, weaken the story that the entire coastline is merely turned or uniformly shrunk. The crookedness in this construction is local and uneven rather than global and tidy [3][6].\n\nCoastline length adds a separate caution. The invented old shore is 15 percent longer than the modern shore under the same digitising rule. A longer line can look more crooked while its matched points remain moderately placed. Extra bends may reflect drawing convention, estuary detail, or a different tidal line. Conversely, a smooth generalised shore can hide positional displacement. Length, position, scale, and direction are four claims, and evidence for one should not be smuggled into another.\n\nComparison with published practice supports the panel approach. Studies of historical maps report accuracy with ranges, transformation details, and attention to local distortion rather than with one naked number [7][10][11]. Automated work likewise distinguishes matching success from positional error and reports maximum deviation beside root mean square error [12]. The proposed panel is therefore not statistical decoration. It aligns a classroom audit with habits that serious cartometric work already treats as necessary.\n\nThe panel proposed here has six entries. Report the number of control points and the transformation family. Report root mean square error and median residual together. Report the maximum residual and the largest squared share. Report the leave-one-out minimum and name the point that produces it. Report independent check error when check points exist. Finally, state whether any point was excluded, and give the documentary reason before giving the improved number.\n\nThree decision rules make the panel operational without pretending to be universal law. Flag concentration when one point supplies more than 25 percent of squared residual. Flag fragility when deleting one point changes the diagnostic by more than 15 percent. Flag optimism when check error exceeds control error by more than 25 percent. In the invented data, concentration is flagged at 42.2 percent, fragility is flagged at about 20.6 percent, and optimism is not flagged because the check ratio is about 1.10.\n\nThese thresholds are audit triggers, not verdicts on historical worth. Crossing one should start questions about identification, projection, paper deformation, compilation joins, and coastal change. It should not start automatic deletion. Timar and Kiss show how archival evidence can change the geometric story of a map [9]. Brites and Fernandes show how dated maps can still inform landscape reading when alignment is explicit [10]. The trigger protects both the artefact and the reader from premature certainty.\n\nLimitations remain substantial. The residuals are invented, the deletion diagnostic is not a refit, and no coordinates are supplied for a true transformation. Real work should refit after each deletion, map displacement vectors, and examine whether large residuals cluster geographically. It should also test alternative identifications and report how conclusions move. The present contribution is a transparent minimum audit: the least a reader should demand before accepting that a crooked coastline proves a careless map.\n\nThe ranked shares show a steep staircase rather than a gentle slope. P12 supplies 42.2 percent, P11 supplies 20.9 percent, and P10 supplies 11.0 percent. The remaining nine points together supply only about a quarter of the squared total. That shape is the clearest single picture in the audit. It tells a reader that the squared summary is mostly a story about three places, with one place holding the pen. A mean residual alone would never reveal that authorship.\n\nGeographic clustering would decide the next investigation in real work. If P11 and P12 were neighbours, a local compilation seam or unsurveyed stretch would become plausible. If they lay at opposite ends of the sheet, rotation, projection mismatch, or two separate identification errors would move up the list. If P12 sat beside a migrating estuary, coastal change would deserve priority. The invented labels deliberately withhold geography, so the audit stops at flagging influence and refuses to invent a cause.\n\nTeaching use follows naturally from that refusal. Students can first compute the panel, then debate which additional evidence they would request. One group may ask for the map's provenance and copying history. Another may ask for alternative identifications of P12. A third may request displacement vectors for every point. The debate teaches that a number can be exact and still incomplete. Precision in arithmetic must not be confused with completeness in explanation [14].\n\nEditors and caption writers can use the panel in one sentence without overwhelming readers. A responsible caption might say that typical residual was 7.65 kilometres, while one disputed point supplied 42.2 percent of squared error. It might add that independent check error was 12.96 kilometres. Those three facts prevent both ridicule and romance. The old coastline is neither dismissed as fantasy nor praised as secretly exact. It is presented as a source with measurable, uneven agreement.\n\nThe audit also clarifies what improvement would mean. Better identification of P12 could lower the headline summary, as the sensitivity calculations show. Better transformation choice could redistribute residuals, but flexible warping might merely hide disagreement. More check points could narrow uncertainty about places outside the fit. Documentary research could explain why the tail exists. Each improvement answers a different weakness, so progress should be reported by component rather than by a single falling number [6][12].\n\nThere is a broader lesson for general knowledge claims built on averages. Whenever a summary squares, exponentiates, or otherwise amplifies extremes, concentration should be reported beside the headline. The same habit helps with income means, rainfall totals, examination scores, and error rates. The map case is concrete, but the reporting principle travels. A dominant contributor is not a footnote to an average; it is part of what the average means."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit how one control point can bend the verdict on a crooked-coastline historical map. The method used invented composite residuals, independent check points, distance ratios, bearing differences, and a leave-one-out deletion diagnostic. The results show a root mean square error of 11.73 kilometres beside a median residual of 7.65 kilometres. One point supplied 42.2 percent of squared residual, and deleting it lowered the diagnostic to 9.32 kilometres.\n\nThe conclusion is that historical map accuracy should be reported as a panel, never as one root mean square number. That panel should include median, maximum, dominant-point share, leave-one-out range, transformation family, and independent check error. In the invented case, check points gave 12.96 kilometres, so removing the awkward point would not rescue the alignment. Concentration flags investigation; it does not authorise deletion without documentary or geographic evidence.\n\nFor a general reader, the crooked coastline remains interesting, but its meaning becomes sharper. Most matched places can be moderate while a small tail governs the headline error. Scale and bearing averages can look calm while local displacement remains uneven. A responsible caption should therefore say where the map disagrees, how typical that disagreement is, and whether one disputed match controls the summary. That is the difference between looking at an old coastline and reading it as evidence.\n\nThe proposed panel also gives future readers a fair basis for disagreement. Someone who believes P12 is misidentified can state the alternative match and recompute the summary. Someone who believes the point records real distortion can defend keeping it while acknowledging its leverage. Someone with documentary evidence can change the interpretation without changing the arithmetic. That separation between calculation and explanation is the audit's main gift to historical reading.\n\nApplied beyond this invented sheet, the minimum standard is modest and achievable. Name the transformation, count the points, show typical and extreme residuals, reveal concentration, test deletion, and check places outside the fit. Those steps require discipline more than expensive equipment. They also honour the makers of old maps, whose work may be uneven without being foolish. A crooked coastline deserves measurement before mockery, and qualification before celebration.\n\nThe final verdict is therefore deliberately double. In this construction, the historical map is moderately aligned for most matched places and badly disagreed at one dominant point. Independent check points prevent a clean rescue, while scale and bearing averages prevent a simple whole-sheet condemnation. Reporting that doubleness is not indecision. It is the accurate form of the evidence, and it is what a leave-one-out audit is for.\n\nThat standard also protects the reader who meets the map only through a short caption. Three numbers can carry the essential caution without turning a caption into a methods section. Typical residual shows ordinary agreement, dominant share shows concentration, and check error shows whether the fit travels. With those anchors, curiosity about the crooked coastline becomes informed rather than merely amused. The old sheet can then be studied as evidence, artefact, and achievement at the same time."
+    }
+  ],
+  "slug": "crooked-coastline-old-map-leave-one-out-control-point-influence-audit",
+  "tables": [
+    {
+      "caption": "Invented composite control-point residuals after similarity alignment, with squared shares and leave-one-out deletion diagnostic in kilometres.",
+      "rows": [
+        [
+          "Point",
+          "Residual km",
+          "Squared share percent",
+          "Leave-one-out diagnostic km",
+          "Reading"
+        ],
+        [
+          "P1",
+          "2.1",
+          "0.3",
+          "12.24",
+          "Small residual"
+        ],
+        [
+          "P2",
+          "3.4",
+          "0.7",
+          "12.21",
+          "Small residual"
+        ],
+        [
+          "P3",
+          "4.0",
+          "1.0",
+          "12.20",
+          "Small residual"
+        ],
+        [
+          "P4",
+          "5.2",
+          "1.6",
+          "12.16",
+          "Moderate residual"
+        ],
+        [
+          "P5",
+          "6.1",
+          "2.3",
+          "12.12",
+          "Moderate residual"
+        ],
+        [
+          "P6",
+          "7.3",
+          "3.2",
+          "12.06",
+          "Near median"
+        ],
+        [
+          "P7",
+          "8.0",
+          "3.9",
+          "12.02",
+          "Near median"
+        ],
+        [
+          "P8",
+          "9.4",
+          "5.3",
+          "11.92",
+          "Moderate residual"
+        ],
+        [
+          "P9",
+          "11.2",
+          "7.6",
+          "11.78",
+          "Larger residual"
+        ],
+        [
+          "P10",
+          "13.5",
+          "11.0",
+          "11.56",
+          "Larger residual"
+        ],
+        [
+          "P11",
+          "18.6",
+          "20.9",
+          "10.90",
+          "Influential point"
+        ],
+        [
+          "P12",
+          "26.4",
+          "42.2",
+          "9.32",
+          "Dominant point"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented composite accuracy panel for the crooked-coastline historical map audit.",
+      "rows": [
+        [
+          "Panel entry",
+          "Value",
+          "Interpretation"
+        ],
+        [
+          "Control points",
+          "12",
+          "Matched coastal features"
+        ],
+        [
+          "Root mean square error",
+          "11.73 km",
+          "Squared headline summary"
+        ],
+        [
+          "Median residual",
+          "7.65 km",
+          "Typical matched place"
+        ],
+        [
+          "Maximum residual",
+          "26.4 km",
+          "Largest single disagreement"
+        ],
+        [
+          "Largest squared share",
+          "42.2 percent",
+          "One point dominates"
+        ],
+        [
+          "Leave-one-out minimum",
+          "9.32 km",
+          "After deleting P12"
+        ],
+        [
+          "Independent check error",
+          "12.96 km",
+          "Six check points"
+        ],
+        [
+          "Mean distance ratio",
+          "0.989",
+          "Near uniform scale"
+        ],
+        [
+          "Mean bearing difference",
+          "-0.12 degrees",
+          "Near no average rotation"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "One Point Bends the Coast: A Leave-One-Out Audit of Control-Point Residuals on a Crooked-Coastline Historical Map"
+}
