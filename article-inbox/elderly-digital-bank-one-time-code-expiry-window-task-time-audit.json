@@ -1,0 +1,287 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the expiry window of a six digit one time bank code used by an older woman who depends on her son when digital banking fails. The method builds an invented composite set of one hundred twenty fictional attempts in four task profiles, from practised to interrupted, with total task times of thirty eight, seventy four, one hundred thirty eight and two hundred twelve seconds. Windows of sixty, one hundred twenty, three hundred and six hundred seconds are tested after subtracting message delivery delays of zero, fifteen and forty five seconds. The results show that a sixty second window allows only thirty attempts without delay and none after a forty five second delay, while one hundred twenty seconds allows seventy attempts with a fragile one second margin and three hundred seconds allows all attempts. Guessing risk depends on the attempt limit, not on window length, whereas longer windows increase interception exposure. The conclusion is that expiry should be chosen by task time, delay, margin and threat model together, because a window that repeatedly expires pushes users to share codes aloud and weakens the security it claims to protect.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite profiles, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the older woman, her son, the bank, the attempts, task times, delays and scenarios are invented composite teaching constructions declared as such in the text, and no real customer, account or payment was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Task time T = notice + open + read + return + type + check; profile C: 16 + 20 + 34 + 18 + 32 + 18 = 138 s",
+    "Effective window W = stated window - delivery delay; 120 s window with 45 s delay: 120 - 45 = 75 s",
+    "Margin M = effective window - task time; profile B at 75 s effective window: 75 - 74 = 1 s",
+    "Margin M for profile D at 300 s window and 45 s delay: (300 - 45) - 212 = 43 s",
+    "Weighted mean task time = (30x38 + 40x74 + 30x138 + 20x212) / 120 = 12480 / 120 = 104 s",
+    "Success rate at 120 s window = 70 / 120 = 0.583, that is 58.3 percent of invented attempts",
+    "Guessing chance with 3 allowed guesses = 3 / 1000000 = 0.0003 percent for a uniform six digit code",
+    "Exposure ratio = 600 / 60 = 10, so a ten minute window exposes an intercepted code ten times longer"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "one-time code",
+    "expiry window",
+    "older adults",
+    "digital banking",
+    "task time",
+    "authentication audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:01Z",
+  "references": [
+    {
+      "authors": "Choudrie, J.; Junior, C.-O.; McKenna, B.; Richter, S.",
+      "database": "elsevier",
+      "source": "Journal of Business Research",
+      "source_site": "https://doi.org/10.1016/j.jbusres.2017.11.029",
+      "title": "Understanding and conceptualising the adoption, use and diffusion of mobile banking in older adults: a research agenda and conceptual framework",
+      "url": "https://doi.org/10.1016/j.jbusres.2017.11.029",
+      "year": 2018
+    },
+    {
+      "authors": "Panetta, I. C.; Anjomrouz, E.; Paiardini, P.; Leo, S.",
+      "database": "MDPI",
+      "source": "Journal of Risk and Financial Management",
+      "source_site": "https://doi.org/10.3390/jrfm18060313",
+      "title": "Digital by default? A critical review of age-driven inequalities in payment innovation",
+      "url": "https://doi.org/10.3390/jrfm18060313",
+      "year": 2025
+    },
+    {
+      "authors": "Depine, F. M.; Ferneda, E.; Prado, H. A.; Silva, K. H. C. V.; Hedler, H. C.",
+      "database": "UTFPR",
+      "source": "Revista Tecnologia e Sociedade",
+      "source_site": "https://doi.org/10.3895/rts.v21n65.18509",
+      "title": "Fatores que influenciam a adesao ao mobile banking por idosos",
+      "url": "https://doi.org/10.3895/rts.v21n65.18509",
+      "year": 2025
+    },
+    {
+      "authors": "Das, S.",
+      "database": "oxford academic",
+      "source": "Innovation in Aging",
+      "source_site": "https://doi.org/10.1093/geroni/igz038.1186",
+      "title": "Why don't elders adopt two-factor authentication? Because they are excluded by design",
+      "url": "https://doi.org/10.1093/geroni/igz038.1186",
+      "year": 2019
+    },
+    {
+      "authors": "Msweli, N. T.",
+      "database": "springer",
+      "source": "Lecture Notes in Computer Science",
+      "source_site": "https://doi.org/10.1007/978-3-030-45002-1_27",
+      "title": "Enablers and barriers for mobile commerce and banking services among the elderly in developing countries: a systematic review",
+      "url": "https://doi.org/10.1007/978-3-030-45002-1_27",
+      "year": 2020
+    },
+    {
+      "authors": "Ophoff, J.; Renaud, K. V.",
+      "database": "IEEE",
+      "source": "Proceedings of the 2023 IEEE/ACM International Conference on Automated Software Engineering Workshops",
+      "source_site": "https://doi.org/10.1109/ASEW60602.2023.00011",
+      "title": "Universal design for website authentication: views and experiences of senior citizens",
+      "url": "https://doi.org/10.1109/ASEW60602.2023.00011",
+      "year": 2023
+    },
+    {
+      "authors": "Abraham, M.; Crabb, M.; Radomirovic, S.",
+      "database": "springer",
+      "source": "Lecture Notes in Computer Science",
+      "source_site": "https://doi.org/10.1007/978-3-031-10183-0_5",
+      "title": "I'm doing the best I can: understanding technology literate older adults' account management strategies",
+      "url": "https://doi.org/10.1007/978-3-031-10183-0_5",
+      "year": 2022
+    },
+    {
+      "authors": "National Institute of Standards and Technology",
+      "database": "NIST",
+      "source": "NIST Special Publication 800-63B",
+      "source_site": "https://doi.org/10.6028/NIST.SP.800-63b",
+      "title": "Digital identity guidelines: authentication and lifecycle management",
+      "url": "https://doi.org/10.6028/NIST.SP.800-63b",
+      "year": 2017
+    },
+    {
+      "authors": "World Wide Web Consortium",
+      "database": "W3C",
+      "source": "Web Accessibility Initiative",
+      "source_site": "https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html",
+      "title": "Understanding success criterion 2.2.1: timing adjustable",
+      "url": "https://www.w3.org/WAI/WCAG21/Understanding/timing-adjustable.html",
+      "year": 2023
+    },
+    {
+      "authors": "Carvalho, E.; Arantes, R. C.; Cintra, A. S. R.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Geriatria e Gerontologia",
+      "source_site": "https://doi.org/10.1590/1809-98232016019.150036",
+      "title": "A insercao de idosos do Instituto Henrique da Silva Semente no municipio de Indaiatuba/SP na era digital: contribuicoes fisiogerontologicas",
+      "url": "https://doi.org/10.1590/1809-98232016019.150036",
+      "year": 2016
+    },
+    {
+      "authors": "Msweli, N. T.; Mawela, T.",
+      "database": "Prague University of Economics and Business",
+      "source": "Acta Informatica Pragensia",
+      "source_site": "https://doi.org/10.18267/j.aip.143",
+      "title": "Financial inclusion of the elderly: exploring the role of mobile banking adoption",
+      "url": "https://doi.org/10.18267/j.aip.143",
+      "year": 2021
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    },
+    {
+      "authors": "Das, S.; Kim, A.; Jelen, B.; Huber, L.; Camp, L. J.",
+      "database": "SSRN",
+      "source": "Proceedings of the 54th Hawaii International Conference on System Sciences",
+      "source_site": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3725888",
+      "title": "Non-inclusive online security: older adults' experience with two-factor authentication",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3725888",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An older woman sits at her kitchen table with a telephone in her hand. Her pension has arrived in her digital bank account. She wants to pay a small electricity bill before lunch. The application asks her to confirm the payment. A six digit code arrives by message. The screen warns that the code will expire soon. She looks for her glasses. She opens the message. She reads the digits slowly, twice. She returns to the bank application. She types the digits with one finger. The application answers that the code has expired. She asks for another code. The same race begins again. After the second failure, she calls her son. She reads the new code aloud to him. He types it on another telephone, or tells her what to press. The bill is paid. The family calls this help. This article asks a narrower question. Was the expiry window long enough for the task it imposed?\n\nThe scene is an invented composite teaching construction. The woman, her son, the bank, the bill and every count in this article are fictional. No real customer, account, message or payment was examined. The composite exists so that a common claim can be checked with arithmetic. The claim is simple and often repeated. A short expiry window is said to be safer. A longer window is said to be weaker. That sentence sounds complete, but it hides the human task. A code is not used by a clock. It is used by a person who must notice, read, remember, switch screens and type. If the window is shorter than that chain of actions, the code fails before any attacker appears. The failure is then recorded as user error. The design choice disappears from the record.\n\nResearch on older adults and mobile banking repeatedly separates adoption from mere availability. Choudrie and colleagues built a framework around trust, diffusion, quality and age [1]. Their review warns against treating older adults as one uniform group. A recent critical review of payment innovation reaches a similar point. It describes usability problems, cognitive and physical limits, skill gaps and perceived security risks together [2]. The same review links those barriers to income, place and infrastructure. A window measured in seconds sits inside that wider system. It can convert a small difference in reading speed into a complete failure to pay. It can also convert independence into dependence on a relative. That conversion is the object of this audit.\n\nBrazilian evidence makes the scene plausible without making it real. Depine and colleagues studied older adults in a small town and in Brasilia [3]. Education, income, device ownership and mobile banking use differed between the two settings. Their result matters here because task time is not a personal trait alone. It depends on schooling, practice, eyesight, handset quality and connection quality. It also depends on whether the person has done the same task many times. A single expiry rule meets very different users. Judging the rule only by the fastest user is a sampling error. Judging it only by security language is a category error. Both errors can coexist in one confident sentence about safety.\n\nTwo factor authentication research shows why the workaround matters. Das reported that older adults were excluded by the design of some security tokens [4]. Small devices, device dependence and inconsistent instructions reduced adoption. The lesson is not that older adults reject security. The lesson is that a security step can fail socially before it fails technically. When a code expires repeatedly, asking a son or daughter feels reasonable. Reading the code aloud then becomes the practical route. Yet a one time code is meant to prove possession by one person. Sharing it aloud weakens exactly the property the short window was meant to protect. A design that pushes users toward sharing cannot claim its full theoretical security.\n\nThis article therefore audits the expiry window as a time budget. It builds four invented task profiles, from practised to interrupted. It compares those profiles with windows of sixty, one hundred twenty, three hundred and six hundred seconds. It subtracts message delivery delay from each window. It counts how many of one hundred twenty invented attempts finish in time. It then separates two different security controls. The attempt limit controls guessing. The expiry window controls how long a stolen or overheard code remains usable. Those controls are related, but they are not interchangeable. Confusing them produces bad design and bad teaching.\n\nThe objective is not to recommend one universal number. Banks face different threats, channels and customer groups. The objective is to give a checkable method for judging a chosen number. The method asks four questions in order. How long does the whole human task take? How much of the window is consumed before the person can start? How many attempts fail for time alone? What security is actually bought by shortening the window further? A window that fails the first three questions needs a strong answer to the fourth. Without that answer, shortness is only a gesture.\n\nThe article is theoretical and educational. It fits a general knowledge discussion about technology and social transformation. Older people are subjects of that transformation, not passive obstacles to it. The son in the composite is also part of the system. His help solves the bill and creates a new risk. The bank, the message network and the handset are also part of the system. No single actor carries the whole explanation. The audit keeps those parts separate so that responsibility can be assigned fairly. A fair assignment is the first step toward a better rule.\n\nThe contribution of this article is a small new framework for a familiar screen. It treats the expiry window as a budget that must pay for six human actions. That framing is novel in one specific sense. It refuses to discuss minutes before discussing the task that minutes must contain. Security language usually starts with the attacker. This audit starts with the legitimate customer and only then prices the attacker. The order matters because the customer is certain to arrive. The attacker is a possibility that must be modelled, not a certainty that ends discussion. A framework that begins with certainty and then handles possibility gives calmer design.\n\nThe son also deserves a fair description. He is not a villain in the composite and he is not a solution. He is a relative absorbing a cost that the interface created. Families absorb many such costs quietly. They read letters, fill forms, remember passwords and travel to branches. Each absorbed cost looks like love from inside the family. From outside, the pattern can look like dependence. Policy should distinguish chosen help from forced help. Help chosen freely can be dignified and safe. Help forced by a timer is different. It arrives under urgency, with a secret spoken aloud. The audit keeps that distinction at the centre."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mobile banking adoption by older adults is not explained by age alone. Choudrie and colleagues reviewed the literature and proposed a conceptual framework [1]. Trust, service quality and diffusion conditions interact with age related differences. A person may trust the bank and still fail a timed screen. A person may distrust the channel and still complete every step quickly. Adoption research therefore needs task level evidence, not only attitude surveys. The expiry window is a task level variable. It can be measured in seconds. It can also be changed by a design decision. That makes it a useful audit object.\n\nPanetta and colleagues reviewed sixty six studies of age and payment innovation [2]. They grouped barriers into demographic, behavioural, structural and neurofinancial themes. Usability challenges appeared beside cognitive and physical limitations. Perceived security risk appeared beside skill gaps. This combination matters for a one time code. The user must believe the code is worth entering. The user must also be able to enter it before it dies. Fear can slow the task because the person checks every digit. Slowness then causes expiry. Expiry then confirms the fear that the system is not made for them. A security control can thus damage the trust it needs.\n\nMsweli reviewed mobile commerce and banking among elderly people in developing countries [5]. Security concerns, trust, privacy, personalisation and limited technical knowledge were central barriers. Ease of use, perceived value, convenience and attitude were enablers. The expiry window touches both lists at once. A very short window raises security concern in the name of security. A calmer window can raise perceived ease of use. Neither effect should be asserted without a task model. The composite profiles in this article supply that model in invented form. They do not estimate any real population. They show how a conclusion changes when task time changes.\n\nAuthentication design has its own literature. Ophoff and Renaud studied senior citizens and website authentication through universal design [6]. Their respondents described barriers across phases of authentication. Coping strategies appeared when the design did not accommodate age related changes. That finding is directly relevant to the composite son. Coping is evidence about the system, not only about the user. If the coping strategy is to share a code, the system has exported its cost. The cost lands on family trust and on account security. A universal design lens asks whether the barrier was necessary at all.\n\nDas made a sharper claim about two factor authentication and elders [4]. The title of that work says elders are excluded by design. Hardware tokens were small, easy to lose and dependent on particular devices. Instructions were inconsistent. The present article changes the object from a token to a timer. The mechanism is similar. A requirement that looks neutral can select against slower readers. It can select against people who need glasses. It can select against people whose message arrives late. Neutrality in wording is not neutrality in effect.\n\nAbraham, Crabb and Radomirovic studied technology literate older adults and account management [7]. Their participants knew some good practices, such as not reusing passwords. Lack of trust in their own memory shaped their strategies. Finance accounts were treated as especially important. This matters because a careful user may be slower for good reasons. Checking digits is not incompetence. Refusing to rush is often prudent in banking. A window that punishes checking rewards haste. Haste is also what fraudsters try to produce. Design should not train customers to obey urgency.\n\nThe security side also has authoritative guidance. NIST digital identity guidance treats out of band codes as a defined authenticator type [8]. Authentication must be completed within ten minutes in that guidance. A given secret is accepted only once during its validity period. Rate limiting is required because short secrets have limited entropy. Three ideas should be kept apart. Single use prevents replay after successful entry. Attempt limits control guessing. Expiry limits the period in which an intercepted secret can be used. A sixty second window and a six hundred second window differ mainly in the third idea. They do not differ in the number of possible six digit codes.\n\nAccessibility guidance adds a fourth idea. The Web Content Accessibility Guidelines require enough time to complete tasks [9]. Timing adjustable is the relevant success criterion. Users may need more time because of low vision, dexterity or cognitive limits. The criterion allows exceptions where timing is essential. A bank code is a strong candidate for an essential limit. Even then, essential does not mean as short as possible. It means the limit must be justified by the activity. The justification should name the threat that extra minutes would enable. It should also count the failures that fewer minutes would cause.\n\nBrazilian studies ground the discussion in unequal conditions. Carvalho and colleagues described older adults entering the digital age in Indaiatuba [10]. Participants valued large keys and clear figures on bank machines. Visibility and handling were not decorative details. They were conditions of independent use. Depine and colleagues found different mobile banking realities between a small town and a capital [3]. Schooling and income shaped device access and use. A timer rule imported from a fast, rich, practised user base may fail elsewhere. General knowledge teaching should make that transfer visible.\n\nMsweli and Mawela studied financial inclusion of the elderly through mobile banking adoption [11]. Low adoption was linked to information gaps, security and trust issues, language and application complexity. Convenience and cost effectiveness enabled adoption. The expiry window is a small part of application complexity. Small parts can still be decisive at the moment of payment. A chain fails at its weakest link, not at its average link. The audit therefore follows the whole chain in seconds. It refuses to average away the slowest necessary step.\n\nA further theoretical point concerns time itself. Clock time is equal for every user. Task time is not. Reading six digits can be a glance or a search. Typing can be automatic or a sequence of corrections. Switching applications can preserve context or destroy it. The same sixty seconds therefore contain different amounts of usable time. Equality of the timer can produce inequality of access. That sentence is the theoretical core of the article. It explains why a rule can be formally identical and practically selective. It also explains why testing with fast users gives false confidence.\n\nTrust has a temporal dimension as well. A customer who succeeds calmly learns that the bank is usable. A customer who fails twice learns to expect humiliation. The second lesson is remembered at the next payment. It may lead to cash, queues or dependence on relatives. Those alternatives carry their own risks and costs. Branch travel can be expensive and tiring. Cash can be lost or stolen. Dependence can expose the account to family conflict. Digital exclusion is therefore not a safe default. Pushing a customer out of the application does not remove risk. It moves risk to places the bank measures less well."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit with invented composite data. Every person, attempt, delay and task time is fictional. The numbers were chosen to be round, visible and easy to recompute. They are not measurements. They are not estimates for Brazil or for any bank. Their purpose is to test the logic of a claim. If the logic fails on clear invented numbers, it needs repair before real data are collected. If the logic holds, real measurement can replace the composite values later.\n\nFour task profiles represent four ways of completing the same payment confirmation. Profile A is practised and uninterrupted. Profile B is careful and checks the digits. Profile C needs glasses, reads slowly and types with difficulty. Profile D is interrupted, searches for the message and restarts part of the task. Each profile has six components. The components are noticing the message, opening it, reading the digits, returning to the bank application, typing the digits and checking before confirmation. The components follow the composite scene in the introduction. They also follow the authentication phases discussed by Ophoff and Renaud [6].\n\nProfile A takes five, six, eight, five, nine and five seconds. The total is thirty eight seconds. Profile B takes nine, eleven, sixteen, nine, nineteen and ten seconds. The total is seventy four seconds. Profile C takes sixteen, twenty, thirty four, eighteen, thirty two and eighteen seconds. The total is one hundred thirty eight seconds. Profile D takes twenty four, thirty one, fifty two, twenty seven, forty eight and thirty seconds. The total is two hundred twelve seconds. Table one states the same values. Any reader can add each row and check the total.\n\nThe invented attempt mix contains one hundred twenty attempts. Profile A contributes thirty attempts. Profile B contributes forty attempts. Profile C contributes thirty attempts. Profile D contributes twenty attempts. The mix is deliberately unfavourable to a short window. It contains many careful and slow attempts. That choice is declared so that readers can change it. A bank with a younger and more practised base would use a different mix. A rural service with weak signal might use a slower mix. The method survives those changes because the arithmetic is explicit.\n\nFour expiry windows are tested. They are sixty, one hundred twenty, three hundred and six hundred seconds. Six hundred seconds is ten minutes. That upper value matches the outer limit in NIST guidance for out of band authentication [8]. The lower values represent stricter local choices. Three delivery delays are tested for each window. The message may arrive at once, after fifteen seconds or after forty five seconds. Delay is subtracted from the window before the human task begins. This subtraction is the heart of the audit. A customer cannot use seconds that were spent inside the network.\n\nAn attempt succeeds when task time is less than or equal to the effective window. The effective window is the stated window minus delivery delay. The margin is the effective window minus task time. A positive margin means time remains. A negative margin means the code expires during the task. Success counts are weighted by the invented attempt mix. Failure counts are the complement within one hundred twenty attempts. Percentages use one hundred twenty as the denominator. No sampling error is claimed because no sample exists.\n\nThe security calculation is kept separate. A six digit code has one million possible values, from zero zero zero zero zero zero to nine nine nine nine nine nine. If three guesses are allowed, the guessing chance is three in one million. That is nought point nought nought nought three percent. If five guesses are allowed, the chance is five in one million. That is nought point nought nought nought five percent. These values assume a uniform random code and no other information. They also assume the attempt limit is enforced. Under those assumptions, window length does not change guessing chance. Only the number of allowed guesses changes it.\n\nExposure time is calculated as a ratio. A six hundred second window exposes an intercepted code ten times longer than a sixty second window. A three hundred second window exposes it five times longer. That ratio is real, but it is not a probability. Turning it into risk requires a threat model. The model must say how interception happens. It must say how quickly an attacker can use the code. It must say whether the code is bound to one transaction. A code bound to amount and payee is less useful to an interceptor. The audit therefore treats exposure ratio as a warning, not as a verdict.\n\nTwo qualitative checks complete the method. The first check asks what a failed user does next. Requesting a new code is the intended path. Calling a relative and reading the code aloud is the risky path. The second check asks whether the interface explains the limit. A visible countdown, a warning and a calm restart differ from a sudden refusal. Accessibility guidance on timing supports that distinction [9]. The curricular anchor is EM13CHS401 in the Brazilian national curriculum [12]. That skill concerns subjects and technological transformations. The older woman and her son are exactly such subjects.\n\nThe procedure can be repeated by any reader with paper and pencil. The selection criteria for profiles were declared before the arithmetic. A profile had to differ in a named component, not only in total time. Inclusion required a complete chain from noticing to checking. Exclusion removed profiles that needed another person, because dependence is the outcome being studied. The analysis protocol then applied the same subtraction to every window and delay. This protocol is deliberately plain. Plainness is a virtue in an audit that families and students should be able to check.\n\nSensitivity checks are also part of the method. A reader may move ten attempts from profile B to profile C. The one hundred twenty second window then succeeds for sixty attempts instead of seventy. A reader may shorten profile D by thirty seconds. The three hundred second conclusion still holds, with a larger margin. A reader may raise delivery delay to ninety seconds. The three hundred second window then leaves two hundred ten seconds, and profile D fails by two seconds. That last check is instructive. It shows that delay assumptions deserve the same care as task assumptions. A bank that cannot control message delay should not pretend that the stated window is the received window."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Table two gives the central result. With a sixty second window and no delivery delay, only profile A finishes. Thirty of one hundred twenty invented attempts succeed. The success rate is twenty five percent. Ninety attempts fail for time alone. With a fifteen second delay, the effective window is forty five seconds. Profile A still finishes with seven seconds to spare. The success count remains thirty. With a forty five second delay, the effective window is fifteen seconds. No profile finishes. The success rate falls to zero. The customer did nothing slower in that last case. The network consumed the window.\n\nA one hundred twenty second window changes the picture partly. With no delay, profiles A and B finish. Seventy attempts succeed, or fifty eight point three percent. With a fifteen second delay, the effective window is one hundred five seconds. Profiles A and B still finish. With a forty five second delay, the effective window is seventy five seconds. Profile B finishes with one second to spare. The success count remains seventy in all three delay cases. That stability is fragile. One extra second of reading would move forty attempts into failure. A design balanced on one second is not robust.\n\nA three hundred second window allows every profile to finish. Even with a forty five second delay, the effective window is two hundred fifty five seconds. Profile D needs two hundred twelve seconds. The margin is forty three seconds. All one hundred twenty invented attempts succeed. A six hundred second window also allows every attempt. Its smallest margin in this audit is three hundred forty three seconds. That margin may be more than the task needs. The audit does not prove that ten minutes is optimal. It proves that, for these profiles, five minutes already removes time failure. The choice between five and ten minutes must be argued on threat grounds.\n\nThe margins show why averages mislead. The weighted mean task time can be computed from the mix. Thirty attempts at thirty eight seconds give one thousand one hundred forty seconds. Forty attempts at seventy four seconds give two thousand nine hundred sixty seconds. Thirty attempts at one hundred thirty eight seconds give four thousand one hundred forty seconds. Twenty attempts at two hundred twelve seconds give four thousand two hundred forty seconds. The sum is twelve thousand four hundred eighty seconds. Divided by one hundred twenty, the mean is one hundred four seconds. A one hundred twenty second window looks generous against that mean. Yet fifty invented attempts still fail. The mean hides the tail. Banking access is decided in the tail.\n\nRetry behaviour deepens the problem. Suppose a profile C user faces a sixty second window. The task needs one hundred thirty eight seconds. A second code does not make the user faster by itself. Practice may help a little. Anxiety may hurt a little. The structural gap remains seventy eight seconds before delay. Repeating an impossible task is not a remedy. It is a loop. Each loop raises the chance of calling a relative. Each loop also teaches that the bank application is a place of failure. Panetta and colleagues link such experiences to distrust and resistance [2]. The timer can manufacture the attitude that adoption studies later measure.\n\nThe son workaround deserves exact treatment. In the composite, the woman reads the code aloud. The son may be honest and careful. The risk is not his character. The risk is the new habit. A code that can be read to a son can be read to a stranger. Fraud often works by imitating a trusted helper. Training customers to share codes under time pressure is dangerous training. Das and colleagues found that two factor adoption by older adults suffered from non inclusive design [13]. Non inclusion does not stay inside the device. It moves into family practice. Family practice then becomes part of the security system, without being designed as one.\n\nSecurity arithmetic prevents an easy opposite conclusion. Longer is not automatically safe. A six hundred second window gives an intercepted code ten times the exposure of a sixty second window. If interception is common and use is instant, that matters. If the code is bound to one payee and one amount, it matters less. If attempts are limited to three, guessing remains three in one million. Shortening the window does not improve that guessing figure. Lengthening the window does not worsen it. The honest trade is therefore narrow. Extra minutes buy completion for slower users. Extra minutes also buy time for an interceptor. Both sides must be named in the same sentence.\n\nTransaction binding changes the trade again. A code that only confirms a named payment is less transferable. The screen can show amount, payee and code purpose together. The user checks one coherent action. An interceptor who obtains the code cannot easily redirect the money. Binding is not a complete defence. It is a way to reduce the value of extra minutes to an attacker. Designers should prefer controls that reduce attacker value without reducing user time. Attempt limits, single use, binding and anomaly checks belong to that family. A very short timer belongs to the opposite family. It reduces user time first and attacker value only indirectly.\n\nInterface details can recover seconds without touching the window. The code can be grouped as three digits and three digits. The message can place the code first, before warnings. The bank application can keep the payment context while the user switches screens. A paste function can remove typing where the platform allows it safely. Large digits and strong contrast help profile C. A visible countdown helps every profile plan. A warning before expiry is better than a silent death. Accessibility guidance treats warning and extension as central ideas [9]. Even where extension is unsafe, warning and calm restart remain possible.\n\nDepine and colleagues remind us that context changes the mix [3]. A capital city user with higher schooling may resemble profile A or B. A small town user with a cheaper handset may resemble profile C. Neither person is a stereotype. The profiles are scenarios, not labels for places. A national bank serving both contexts needs a rule that survives both. Testing only with employees or young volunteers would miss the tail. Testing with older customers, glasses, interruptions and delayed messages would find it. The composite audit is a rehearsal for that test.\n\nMsweli and Mawela connect adoption to information, language and complexity [11]. The expiry message is information under pressure. Its wording should say what the code does. It should say when it expires. It should say that bank staff will never ask for it. It should not threaten account closure. Threat language imitates fraud and speeds the user in the wrong direction. Calm language is a security feature. It gives the careful user permission to check. Abraham and colleagues show that careful account management is already a strategy of older adults [7]. Design should cooperate with that strategy.\n\nA practical decision rule follows. First, measure or model the full task time for slower legitimate users. Second, subtract realistic delivery delay. Third, require a positive margin for a declared share of attempts. Fourth, set attempt limits and single use before arguing about minutes. Fifth, bind the code to the transaction where possible. Sixth, choose the shortest window that still passes the margin test. That rule respects both sides of the trade. It does not worship shortness. It does not ignore interception. It makes the chosen number answerable to evidence.\n\nUnder the invented numbers, sixty seconds fails the rule badly. One hundred twenty seconds passes only the faster half and sits on a one second margin under delay. Three hundred seconds passes every profile with margin. Six hundred seconds passes with a large margin and the largest exposure. A designer using this composite would start discussion near three hundred seconds. Real measurement could move that point. Faster real tasks could justify less. Slower real tasks or worse delays could require more, within the ten minute outer guidance [8]. The number is provisional. The method is the contribution.\n\nConsider a bank that chooses one hundred eighty seconds as a compromise. The effective window after a forty five second delay is one hundred thirty five seconds. Profiles A and B finish comfortably. Profile C fails by three seconds. Seventy attempts still succeed, and fifty fail. The compromise looks moderate in a meeting. At the kitchen table it still excludes the low vision profile. Numbers between the tested windows do not remove the cliff. They move the cliff to a different profile. Designers should therefore ask which profile a chosen window abandons. Naming the abandoned profile is more honest than naming only the average success rate.\n\nConsider also a code delivered inside the bank application itself. Delivery delay may fall almost to zero. Switching cost may fall as well. Profile C might then need far less than one hundred thirty eight seconds. The same customer becomes capable under a different channel design. Capability is partly a property of the channel. That insight prevents a cruel misreading of the profiles. Profile C is not an incapable person. Profile C is a person meeting a demanding arrangement of message, glasses, screen and timer. Change the arrangement and the profile changes. Good design works on the arrangement before judging the person.\n\nWarnings and restart design deserve the same quantitative respect. A warning at thirty seconds remaining can save a careful user. It can also panic a slow user into typing errors. The effect depends on wording, sound and placement. A calm restart that preserves payee and amount saves the whole payment context. A restart that returns to the home screen multiplies the task. Those differences are measurable in seconds. They belong in the same audit table as the window itself. A bank may gain more completion from preserving context than from adding minutes. The cheapest second is often the second the interface stopped wasting."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The expiry window is a time budget for a human chain. In this invented composite audit, that chain took thirty eight to two hundred twelve seconds. A sixty second window allowed only the practised profile to finish. Ninety of one hundred twenty attempts failed before any attacker was considered. A forty five second delivery delay made the sixty second window impossible for every profile. A one hundred twenty second window allowed seventy attempts and depended on a one second margin under delay. A three hundred second window allowed all attempts with margin to spare. Those results are arithmetic consequences of declared fictional inputs. They are not measurements of any real bank or population.\n\nThe security conclusion is equally specific. Guessing a six digit code depends on the attempt limit. Three guesses give three chances in one million. Five guesses give five chances in one million. Window length does not change those figures under the stated assumptions. Window length changes exposure time for an intercepted code. Ten minutes expose a code ten times longer than one minute. That exposure must be weighed honestly. It must also be weighed against the risky workaround that repeated expiry produces. Reading a code aloud to a relative is not a harmless family custom. It trains the exact sharing behaviour that fraud exploits.\n\nOlder adults should not be treated as the weak point in this system. The literature shows trust, quality, language, complexity and design shaping adoption [1][2]. It also shows careful strategies and a desire to protect finance accounts [7]. A timer that punishes checking works against those strategies. Accessibility guidance asks for enough time and warns against unexpected timeouts [9]. NIST guidance sets an outer bound and requires single use and rate limiting [8]. Between those bounds, designers still have a choice. The choice should be justified by task time, delay, margin and threat model together.\n\nFor teaching, the composite offers a clear general knowledge lesson. A number on a screen is a social decision. Sixty, one hundred twenty, three hundred and six hundred seconds distribute success differently. They also distribute dependence differently. The woman who pays alone and the woman who must call her son live under different rules. Both rules may be described as secure. Only one description survives the arithmetic. Students can change the profiles, the mix and the delays. They can then defend a window with evidence instead of adjectives. That defence is the habit this article recommends.\n\nFuture real work should measure task components with older customers. It should record delivery delay separately from human time. It should report the tail, not only the mean. It should count code sharing as an outcome, not as a private family matter. It should test grouping, paste, countdown and transaction binding. Until such evidence exists, shortness alone proves nothing. A code that expires before a careful customer can use it has not protected the payment. It has merely prevented it.\n\nThe new framework can be stated in one line. Minutes must be bought for the customer before they are denied to the attacker. That line is the contribution offered to designers, teachers and families. It does not settle every banking decision. It settles the order in which questions should be asked. Task, delay and margin come first. Attempt limits, single use and transaction binding come next. Exposure time is then priced with a named threat model. A window chosen in that order can be defended. A window chosen by habit cannot.\n\nFor the older woman in the composite, success has a simple meaning. She pays the bill alone, calmly, without speaking a secret aloud. Her son remains her son, not her password manager. That outcome is not a concession against security. It is security working in the life it was meant to protect."
+    }
+  ],
+  "slug": "elderly-digital-bank-one-time-code-expiry-window-task-time-audit",
+  "tables": [
+    {
+      "caption": "Invented composite task profiles for entering a six digit one time code, in seconds per component.",
+      "rows": [
+        [
+          "Profile",
+          "Notice",
+          "Open",
+          "Read",
+          "Return",
+          "Type",
+          "Check",
+          "Total",
+          "Attempts"
+        ],
+        [
+          "A practised",
+          "5",
+          "6",
+          "8",
+          "5",
+          "9",
+          "5",
+          "38",
+          "30"
+        ],
+        [
+          "B careful",
+          "9",
+          "11",
+          "16",
+          "9",
+          "19",
+          "10",
+          "74",
+          "40"
+        ],
+        [
+          "C low vision",
+          "16",
+          "20",
+          "34",
+          "18",
+          "32",
+          "18",
+          "138",
+          "30"
+        ],
+        [
+          "D interrupted",
+          "24",
+          "31",
+          "52",
+          "27",
+          "48",
+          "30",
+          "212",
+          "20"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented success counts out of one hundred twenty attempts by expiry window and message delivery delay.",
+      "rows": [
+        [
+          "Window",
+          "Delay 0 s",
+          "Delay 15 s",
+          "Delay 45 s",
+          "Profiles finishing at 45 s delay"
+        ],
+        [
+          "60 s",
+          "30 (25.0%)",
+          "30 (25.0%)",
+          "0 (0%)",
+          "none"
+        ],
+        [
+          "120 s",
+          "70 (58.3%)",
+          "70 (58.3%)",
+          "70 (58.3%)",
+          "A and B"
+        ],
+        [
+          "300 s",
+          "120 (100%)",
+          "120 (100%)",
+          "120 (100%)",
+          "A, B, C and D"
+        ],
+        [
+          "600 s",
+          "120 (100%)",
+          "120 (100%)",
+          "120 (100%)",
+          "A, B, C and D"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Sixty Seconds to Read Six Digits: One-Time Code Expiry Windows, Task Time and an Older Woman's Dependence on Her Son in Digital Banking"
+}

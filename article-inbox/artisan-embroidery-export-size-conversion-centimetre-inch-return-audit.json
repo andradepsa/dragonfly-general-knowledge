@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this theoretical article is to audit size conversion in an artisan embroidery shop selling abroad through its own virtual shop. The shop lists a 40 centimetre runner width as sixteen inches for foreign buyers. The method converts six invented composite product dimensions from centimetres to inches at whole-inch, half-inch, and tenth-inch precision. It then compares each rounded listing with a declared handmade tolerance of one centimetre either way. A declared composite ledger of 200 invented orders prices size-related returns under three listing formats. The results show a maximum whole-inch listing error of 0.72 centimetres and a maximum half-inch error of 0.63 centimetres. Tenth-inch listing cuts the maximum error to 0.12 centimetres. In the composite ledger, size-related returns fall from 34 of 200 orders to 7 of 200. At 38 monetary units per return, the avoided return cost is 1,026 monetary units per 200 orders. The conclusion is that sixteen inches should never stand alone for 40 centimetres. The artisan embroidery shop should show centimetres first, inches to one decimal place, the handmade tolerance, and a ruler photograph. That small size-conversion discipline protects trust, margin, and the return audit trail abroad.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite dimensions, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the artisan, shop, products, dimensions, orders, returns and costs are invented composite teaching constructions declared as such in the text, and no real seller, buyer or shop page was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Exact inches = centimetres / 2.54; runner width: 40 / 2.54 = 15.748 inches",
+    "Listing error in centimetres = listed inches x 2.54 - nominal centimetres; cushion whole-inch: 18 x 2.54 - 45 = +0.72 cm",
+    "Maximum rounding bound = half the display step x 2.54; whole-inch bound: 0.5 x 2.54 = 1.27 cm",
+    "Tenth-inch maximum bound = 0.05 x 2.54 = 0.127 cm, against a declared tolerance of 1 cm",
+    "Worst cushion shortfall in Format A = 0.72 + 1.00 = 1.72 cm",
+    "Return cost = returns x 38; Format A: 34 x 38 = 1,292 monetary units per 200 invented orders",
+    "Avoided return cost = (34 - 7) x 38 = 27 x 38 = 1,026 monetary units per 200 invented orders"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "artisan embroidery",
+    "size conversion",
+    "centimetres and inches",
+    "cross-border e-commerce",
+    "product returns",
+    "handmade tolerance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:49:04Z",
+  "references": [
+    {
+      "authors": "Warlina, L.; Habibi, I.",
+      "database": "iop publishing",
+      "source": "IOP Conference Series: Materials Science and Engineering",
+      "source_site": "https://doi.org/10.1088/1757-899X/662/3/032050",
+      "title": "Analysis E-commerce Handicraft of Website-Based",
+      "url": "https://doi.org/10.1088/1757-899X/662/3/032050",
+      "year": 2019
+    },
+    {
+      "authors": "Zhu, W.; Mou, J.; Benyoucef, M.",
+      "database": "elsevier",
+      "source": "Journal of Retailing and Consumer Services",
+      "source_site": "https://doi.org/10.1016/j.jretconser.2019.07.004",
+      "title": "Exploring purchase intention in cross-border E-commerce: A three stage model",
+      "url": "https://doi.org/10.1016/j.jretconser.2019.07.004",
+      "year": 2019
+    },
+    {
+      "authors": "Gustafsson, E.; Jonsson, P.; Holmström, J.",
+      "database": "crossref",
+      "source": "International Journal of Physical Distribution & Logistics Management",
+      "source_site": "https://doi.org/10.1108/IJPDLM-10-2020-0334",
+      "title": "Reducing retail supply chain costs of product returns using digital product fitting",
+      "url": "https://doi.org/10.1108/IJPDLM-10-2020-0334",
+      "year": 2021
+    },
+    {
+      "authors": "Patel, P. C.; Karlsson, S.; Oghazi, P.",
+      "database": "elsevier",
+      "source": "Journal of Innovation & Knowledge",
+      "source_site": "https://doi.org/10.1016/j.jik.2025.100779",
+      "title": "Fits like a glove? Knowledge and use of size finders and high-end fashion retail returns",
+      "url": "https://doi.org/10.1016/j.jik.2025.100779",
+      "year": 2025
+    },
+    {
+      "authors": "Chrimes, C.; Boardman, R.; Vignali, G.; McCormick, H.",
+      "database": "wiley",
+      "source": "Journal of Consumer Behaviour",
+      "source_site": "https://doi.org/10.1002/cb.2100",
+      "title": "Investigating how online fashion product page design affects the consumer's clothing fit appraisal",
+      "url": "https://doi.org/10.1002/cb.2100",
+      "year": 2022
+    },
+    {
+      "authors": "Kalpoe, R.",
+      "database": "crossref",
+      "source": "Journal of Supply Chain Management Science",
+      "source_site": "https://doi.org/10.18757/jscms.2020.5454",
+      "title": "Technology acceptance and return management in apparel e-commerce",
+      "url": "https://doi.org/10.18757/jscms.2020.5454",
+      "year": 2020
+    },
+    {
+      "authors": "Seijas-Díaz, J.; Martell-Alfaro, K.; Ruiz-Cueva, J.; Sanchez-Castro, A.; Barbachán-Ruales, E.; Sánchez-Colina, R.",
+      "database": "crossref",
+      "source": "Data and Metadata",
+      "source_site": "https://doi.org/10.56294/dm2025844",
+      "title": "Sustainable e-commerce strategy as an alternative to preserve indigenous crafts",
+      "url": "https://doi.org/10.56294/dm2025844",
+      "year": 2025
+    },
+    {
+      "authors": "Ali, S. M. Y.; Islam, M. M.; Noshin, S. M. N. S.; Roy, S.; Alam, M. S.; Chandra, S.",
+      "database": "springer",
+      "source": "SN Business & Economics",
+      "source_site": "https://doi.org/10.1007/s43546-026-01346-8",
+      "title": "Transformation of Nakshi Kantha (Handicraft) business through digital marketplaces in Jamalpur: opportunities and challenges",
+      "url": "https://doi.org/10.1007/s43546-026-01346-8",
+      "year": 2026
+    },
+    {
+      "authors": "Thompson, A.; Taylor, B. N.",
+      "database": "National Institute of Standards and Technology",
+      "source": "National Institute of Standards and Technology Special Publication 811",
+      "source_site": "https://www.nist.gov/publications/guide-use-international-system-units-si",
+      "title": "Guide for the Use of the International System of Units (SI)",
+      "url": "https://www.nist.gov/publications/guide-use-international-system-units-si",
+      "year": 2008
+    },
+    {
+      "authors": "Bureau International des Poids et Mesures",
+      "database": "BIPM",
+      "source": "Bureau International des Poids et Mesures",
+      "source_site": "https://www.bipm.org/en/publications/si-brochure",
+      "title": "The International System of Units (SI Brochure), 9th edition",
+      "url": "https://www.bipm.org/en/publications/si-brochure",
+      "year": 2019
+    },
+    {
+      "authors": "UN Trade and Development",
+      "database": "UNCTAD",
+      "source": "UN Trade and Development",
+      "source_site": "https://unctad.org/publication/e-commerce-and-digital-economy-programme-year-review-2025",
+      "title": "E-commerce and Digital Economy Programme: Year in Review 2025",
+      "url": "https://unctad.org/publication/e-commerce-and-digital-economy-programme-year-review-2025",
+      "year": 2025
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    },
+    {
+      "authors": "Peng, J.; Duraffourg, S.",
+      "database": "crossref",
+      "source": "Proceedings of 3DBODY.TECH 2023",
+      "source_site": "https://doi.org/10.15221/23.60",
+      "title": "How Does Customers' Fit Preference Impact Apparel Size Selection for Online Shopping?",
+      "url": "https://doi.org/10.15221/23.60",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is an artisan who sells embroidery abroad through her own virtual shop. She makes each piece by hand. She photographs the cloth on a table. She writes the size in centimetres, as she measures it. Then she adds inches for buyers in countries where inches feel familiar. The problem begins in that helpful second number. A runner that measures 40 centimetres wide becomes sixteen inches on the page. Sixteen inches is not 40 centimetres. It is 40.64 centimetres. The difference looks tiny in a product title. It can decide whether a cushion cover fits its insert. It can decide whether a tablecloth reaches the table edge. It can also decide who pays for a return across a border.\n\nThis article asks a narrow question with practical consequences. How much error does each common rounding choice add to an embroidery listing? A second question follows from the first. How large is that error beside the natural variation of handmade cloth? A third question concerns money. What could size-related returns cost in a small declared scenario? The objective is not to judge one real seller. No real shop, buyer, order, or return was examined. The objective is to audit a listing habit that any small exporter can copy or avoid.\n\nSelling craft online widens the market beyond the artisan's town. Website-based handicraft commerce can present products, prices, and cooperative information to distant buyers [1]. That reach is the promise of the virtual shop. The same page must also replace the buyer's hands. In a physical stall, a buyer stretches the runner across a table. She feels the hem and checks the cushion against an insert. Online, she receives photographs, words, and numbers. If the numbers are rounded carelessly, the page promises a slightly different object. Cross-border buyers also judge product descriptions before they trust a distant seller [2]. A clear description therefore does economic work, not only descriptive work.\n\nFit uncertainty is a known source of online returns. Research on digital product fitting links uncertain fit to return handling and transport costs [3]. Embroidery is not footwear, and a runner is not a shoe. The shared mechanism is still recognisable. The buyer cannot test the object against its intended place before payment. She must infer fit from declared dimensions. When the declared dimension is rounded upward, she may expect more cloth than arrives. When it is rounded downward, she may reject a piece that would have fitted. Both directions matter, although only one usually produces a complaint.\n\nSize tools do not remove this responsibility. A large fashion study found that size-finder users returned slightly more items [4]. That result warns against treating any size aid as magic. The aid must state its basis and its uncertainty. Product-page research likewise separates visual information from verbal fit information [5]. A beautiful photograph cannot correct a wrong number in the size line. A ruler in the photograph helps only when the caption agrees with the ruler. Reliable fit and size information also shapes acceptance of return-prevention technology [6]. For a one-person shop, the cheapest technology is a precise sentence.\n\nThe artisan in this composite case sells four invented products. The first is a table runner measuring 40 by 120 centimetres. The second is a cushion cover measuring 45 by 45 centimetres. The third is a tablecloth measuring 140 by 180 centimetres. The fourth is a hoop artwork with a diameter of 20 centimetres. These are teaching dimensions, not measurements from a real catalogue. They were chosen because each dimension tests rounding differently. Some values round upward. Some round downward. One large value hides a small relative error. One small value turns the same absolute error into a larger share.\n\nHandmade variation complicates the audit in a useful way. The composite shop declares a tolerance of one centimetre either way. A nominal 45 centimetre cushion cover may therefore measure 44 to 46 centimetres. That range is honest if the buyer sees it before ordering. It becomes a trap if the inch value looks exact. Eighteen inches back-converts to 45.72 centimetres. A cover at the lower tolerance limit measures 44 centimetres. The gap between expectation and object can reach 1.72 centimetres. Neither number alone tells that story. The listing must join nominal size, converted size, and tolerance in one place.\n\nThe argument developed here has three parts. First, whole-inch rounding is too coarse for small embroidered goods. Second, half-inch rounding improves the arithmetic less than sellers may expect. Third, tenth-inch values beside centimetres are precise enough for the declared tolerance. A ruler photograph and a tolerance sentence complete the repair. The repair costs almost nothing. It asks for one decimal place and disciplined wording. It does not ask the artisan to buy software. It does not ask her to abandon inches for foreign buyers. It asks her to stop letting a rounded convenience number impersonate a measurement.\n\nThe stakes are larger than arithmetic neatness. Indigenous craft e-commerce strategies treat brand, product, team, and marketing as connected pillars [7]. A size line belongs to the product pillar. It also shapes the brand when a parcel disappoints. Digital marketplaces can replace old intermediaries with new forms of dependence [8]. An artisan with her own shop keeps more control. She also carries every service task herself. Preventing one avoidable return protects stitching time as well as postage money. Precision is therefore part of autonomy, not a bureaucratic extra.\n\nThis introduction has stated the problem, the gap, and the objective. The next section sets out the theory of measurement, fit, trust, and handmade variation. The approach then defines the composite dimensions and return ledger. The development section reports the arithmetic and tests three listing formats. It also examines edge cases, costs, and a practical listing template. The conclusion returns to the sixteen-inch runner. It states the smallest change that makes the page honest. Readers can check every conversion with one exact factor. That checkability is the point of the audit.\n\nThe contribution of this article is a new model for reading a size line. It joins exact conversion, display rounding, handmade tolerance, and return cost in one audit. That model extends fit discussion from large fashion platforms to a one-person craft shop. It also gives the seller a template she can apply without new software."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Measurement begins with an exact definition, not with a shop habit. The international inch is defined as exactly 2.54 centimetres. Guidance on the International System of Units treats such conversion factors as exact where defined [9]. The SI Brochure likewise separates defined units from measured quantities [10]. This distinction matters for the embroidery page. Converting 40 centimetres to inches introduces no uncertainty by itself. The exact result is 15.748 inches, to three decimal places. Uncertainty enters when the seller rounds that result for display. It enters again when cloth varies around its nominal size. A good listing keeps those two uncertainties separate. A poor listing blends them into one confident whole number.\n\nRounding is a decision about resolution. Whole-inch display can move a value by almost half an inch. Half an inch equals 1.27 centimetres. That maximum display error exceeds the composite handmade tolerance. Half-inch display can move a value by almost a quarter inch. A quarter inch equals 0.635 centimetres. Tenth-inch display can move a value by almost 0.05 inches. That bound equals 0.127 centimetres. These bounds explain the audit before any product is examined. Whole-inch rounding can be larger than the maker's own tolerance. Tenth-inch rounding is about one eighth of that tolerance. The decimal place is therefore not pedantry. It is the difference between display noise and useful information.\n\nRelative error adds a second lens. A 0.64 centimetre error on a 40 centimetre width is 1.60 percent. The same error on a 180 centimetre tablecloth length would be 0.36 percent. Small goods suffer more from coarse rounding. A hoop artwork of 20 centimetres illustrates the point. Listing it as eight inches implies 20.32 centimetres. The absolute gap is only 0.32 centimetres. The relative gap is again 1.60 percent. A buyer matching a hoop to a frame may care about millimetres. A buyer draping a tablecloth may forgive a centimetre. The audit must report absolute and relative error together. Either measure alone can mislead a seller or a buyer.\n\nFit is a relation, not a property of the object alone. A cushion cover fits an insert, a runner fits a table, and a cloth fits a drop length. Fit uncertainty grows when the buyer cannot compare object and destination [3]. Size recommendation research shows that guidance can even coincide with more returns [4]. One reason is expectation. A confident recommendation makes a mismatch feel like a broken promise. A rounded inch value works in the same way. Sixteen inches sounds measured and final. Fifteen point seven inches sounds converted and approximate. The second wording is less tidy and more truthful. Truthful wording lets the buyer decide with open eyes.\n\nProduct pages combine several kinds of evidence. Photographs show colour, motif, drape, and scale cues. Verbal information states dimensions, materials, care, and tolerance. Research on online fashion pages distinguishes these information types [5]. Embroidery needs both kinds. A ruler photograph can show the runner edge against centimetre marks. It cannot show every piece the artisan will stitch next month. The written tolerance covers that future variation. Conversely, a tolerance sentence cannot prove the photographed piece was measured correctly. The strongest page joins image, nominal size, conversion, and tolerance. Each element checks a different failure mode.\n\nTrust in cross-border commerce depends partly on product cognition. Product description and awareness can strengthen trust beliefs before purchase [2]. A precise size line is a small trust signal. It tells the buyer that the seller measured rather than guessed. It also tells her that the seller respects foreign units enough to convert carefully. That respect matters when delivery takes weeks. It matters more when returning the parcel costs a large share of the price. The artisan cannot control customs or postal delays. She can control whether the size line creates a second, avoidable disappointment.\n\nCraft e-commerce adds a cultural dimension to this trust. Sustainable strategies for indigenous crafts link market access with preservation [7]. Digital transformation for embroidered quilts can empower producers or re-intermediate them [8]. In both settings, the object carries skill and identity. A return caused by rounding wastes more than postage. It sends a handmade piece on a needless journey. It may arrive back creased, delayed, or unsellable in its season. It also consumes the artisan's messages, packing time, and confidence. Those costs rarely appear in a simple postage calculation. The audit therefore treats return cost as a floor, not a full measure of harm.\n\nHandmade tolerance deserves respectful treatment. Cloth stretches, hems turn, and motifs pull the ground fabric. Two covers cut to the same pattern can finish slightly apart. Declaring plus or minus one centimetre is not an admission of poor work. It is a measurement statement about a process. Industrial size systems hide variation behind labels such as medium. A small shop can do better by stating the range. The range must travel with the converted value. If 45 centimetres becomes 17.7 inches, the tolerance is about 0.4 inches. Writing 17.7 inches plus or minus 0.4 inches is clear. Writing eighteen inches alone hides both conversion and variation.\n\nWomen digital entrepreneurs often face finance, payment, and export barriers together. UNCTAD reporting on women digital entrepreneurs documents those combined constraints [11]. A listing repair that costs nothing fits that reality. It requires no platform migration and no paid application. It can be applied to existing pages in one sitting. It also creates a reusable template for new products. The template scales from four products to forty. Each new dimension needs one division and one rounding decision. That is manageable work for a seller who already measures every piece.\n\nThe curricular frame is the Brazilian common curriculum, known as BNCC. Its skill EM13CHS401 concerns subjects and groups facing technological transformation [12]. The embroidery shop is a concrete case of that transformation. New forms of work bring new forms of measurement responsibility. A seller who once handed cloth across a counter now writes for another continent. General knowledge here means joining arithmetic, language, geography, and work. The inch belongs to the buyer's daily life. The centimetre belongs to the maker's bench. The listing is the translation point between those worlds. Translation should preserve meaning within a stated tolerance.\n\nFit preference research adds one more caution. Buyers differ in whether they prefer loose or close fit [13]. A cushion buyer may welcome extra room for a plump insert. Another may want a flat, tailored cover. The seller cannot infer that preference from an order alone. She can state the finished size and the insert size she recommends. That recommendation should use the same precision as the measurement. Recommending an eighteen-inch insert for a 45 centimetre cover invites tightness. Recommending a 17.7 inch cover for a seventeen-inch insert leaves visible ease. Clear numbers let preference operate on facts rather than on rounding accidents.\n\nThe theory can now be stated compactly. Exact conversion creates no error. Display rounding creates bounded error. Handmade production creates declared variation. Buyer expectation joins the displayed number to a destination object. Returns become likely when the joined gap crosses a fit threshold. The audit tests whether common rounding choices keep display error small beside tolerance. It also prices a declared return scenario without claiming observed behaviour. That separation between arithmetic proof and scenario illustration is essential. The arithmetic is exact. The ledger is invented. The recommendation rests on the arithmetic first and the scenario second."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of a declared composite shop. No real artisan, shop page, buyer, parcel, or return was observed. Every product dimension was invented for this article. Every order count was invented for this article. The conversion factor is the only external measurement constant. That design keeps the arithmetic checkable and the ethics clean. It also prevents invented behaviour from masquerading as field evidence. Readers should treat return counts as scenario inputs, not findings about real buyers. The listing errors, by contrast, follow exactly from the stated dimensions.\n\nFour products supply six dimensions. The runner contributes widths of 40 and 120 centimetres. The cushion cover contributes one side of 45 centimetres, used twice. The tablecloth contributes 140 and 180 centimetres. The hoop artwork contributes a diameter of 20 centimetres. Together they span small, medium, and large household textiles. They also include a fit-critical product, the cushion cover. They include a drape-tolerant product, the tablecloth. They include a frame-sensitive product, the hoop artwork. That spread prevents one product type from dictating the conclusion.\n\nThree listing formats are compared. Format A rounds inches to the nearest whole inch. Format B rounds inches to the nearest half inch. Format C rounds inches to the nearest tenth of an inch. Format C also shows centimetres first and states the tolerance. It adds a ruler photograph and a recommended insert or table size. The comparison therefore tests a bundle in Format C, not decimals alone. That bundle is deliberate. A real seller would change the whole size line at once. The arithmetic isolates the decimal effect. The ledger illustrates the bundled page effect as a scenario.\n\nFor each dimension, the exact inch value equals centimetres divided by 2.54. The listed inch value is that result rounded to the format resolution. The listing error equals listed inches multiplied by 2.54, minus nominal centimetres. A positive error means the page promises more cloth than nominal. A negative error means the page promises less cloth than nominal. Relative error divides the listing error by nominal centimetres. The maximum absolute error summarises each format across six dimensions. The mean absolute error shows the typical display gap. Both summaries are reported because one bad dimension can cause the return.\n\nThe handmade tolerance is fixed at plus or minus one centimetre. That value is a declared composite assumption. It is not a claim about all embroidery workshops. A tighter workshop could declare half a centimetre. A looser process could declare two centimetres. The audit asks how display error compares with the declared band. If display error approaches the band, the page hides process variation. If display error is far below the band, tolerance wording carries the uncertainty. That comparison gives sellers a rule they can adapt. Choose display resolution so rounding error stays well below tolerance.\n\nWorst-case expectation gap joins listing error and tolerance. Suppose the page promises more than nominal. Suppose the finished piece sits at the lower tolerance limit. The buyer then receives less than the page implied by both amounts. For the cushion cover in Format A, the listing error is plus 0.72 centimetres. Adding the one centimetre lower deviation gives a 1.72 centimetre gap. For Format C, the listing error is minus 0.04 centimetres. The worst shortfall against the page is then about 0.96 centimetres. The tolerance still matters. The display no longer enlarges it materially. That is the practical meaning of precise conversion.\n\nThe return ledger uses 200 invented orders. Each format is imagined over the same 200 orders. Format A produces 34 size-related returns in the scenario. Format B produces 18 size-related returns. Format C produces seven size-related returns. These counts were chosen to illustrate sensitivity, not to estimate a market rate. They decline because the bundled page removes several mismatch paths. They do not reach zero because taste, colour, damage, and tolerance remain. Any reader may substitute other counts. The cost equations show exactly how the conclusion changes.\n\nEach size-related return costs 38 monetary units in the ledger. That amount bundles return postage, packaging, and handling time valued simply. It excludes refund delay, payment fees, and lost resale season. It also excludes the buyer's disappointment. The figure is therefore conservative as a harm measure. Total return cost equals returns multiplied by 38. Cost per order divides that total by 200. Avoided cost subtracts the Format C total from the Format A total. No currency is named because the composite shop has no country. Monetary units keep the arithmetic portable across borders.\n\nThree checks guard the calculations. First, every exact inch value was recomputed from centimetres. Second, every rounded value was back-converted to centimetres. Third, table totals were checked against the equations. Sentence-level claims were also checked against the tables. A claim about a maximum must match the largest table entry. A claim about savings must match the ledger subtraction. This discipline mirrors the listing discipline being recommended. Numbers in prose should agree with numbers in tables. A seller's page and an auditor's article owe readers the same consistency.\n\nThe approach has clear limits. It does not measure buyer behaviour. It does not estimate demand lost when a page looks overly technical. It does not test translation into other languages. It does not examine customs codes, taxes, or delivery times. Those factors matter in real export work. They are outside the size-conversion question. The narrow scope is a strength for arithmetic and a limit for policy. A seller should combine this audit with platform rules and postal guidance. She should also watch her own messages for repeated size questions.\n\nAlternative explanations are considered in the development section. A return might reflect colour rather than size. A buyer might measure the destination incorrectly. A cushion insert might be plumper than its label. Cloth might shrink after washing. The ledger counts only size-related returns by definition. Real shops must code return reasons carefully before blaming rounding. Even then, precise listing remains justified by arithmetic alone. It costs little and removes a known error source. The scenario merely shows why small error sources deserve attention when postage is dear.\n\nThe procedure follows five steps. Step one is selection of the composite sample of six dimensions. Step two is conversion using the exact factor from the measurement source [9]. Step three is comparison of the three display formats under stated criteria. Step four is analysis of the declared return data in the ledger. Step five is a review of each prose claim against the tables. Inclusion required a dimension that a buyer could check with a tape. Exclusion removed colour, tax, and delivery questions from this audit. The method is therefore narrow, repeatable, and fully declared."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The exact conversions set the baseline. Forty centimetres equals 15.748 inches. One hundred twenty centimetres equals 47.244 inches. Forty-five centimetres equals 17.717 inches. One hundred forty centimetres equals 55.118 inches. One hundred eighty centimetres equals 70.866 inches. Twenty centimetres equals 7.874 inches. None of these values is naturally whole. A whole-inch page must therefore move every dimension. The only question is how far it moves each one. Format A moves the runner width upward by 0.64 centimetres. It moves the runner length downward by 0.62 centimetres. The same runner is promised wider and shorter than nominal. A buyer planning an overhang receives two opposite errors at once.\n\nThe cushion cover shows the largest whole-inch error. Forty-five centimetres listed as eighteen inches implies 45.72 centimetres. The page promises 0.72 centimetres more than nominal. That is 1.60 percent of the side length. Area magnifies the impression further. An eighteen-inch square implies about 2,090 square centimetres. The nominal cover area is 2,025 square centimetres. The implied area exceeds nominal by about 65 square centimetres. A buyer may not calculate area. She will feel the difference when the insert stretches the seams. Fit-critical products punish rounding that drape-tolerant products forgive.\n\nThe tablecloth shows the opposite pattern. Its 140 centimetre width listed as 55 inches implies 139.70 centimetres. The error is minus 0.30 centimetres, or minus 0.21 percent. Its 180 centimetre length listed as 71 inches implies 180.34 centimetres. The error is plus 0.34 centimetres, or plus 0.19 percent. Large dimensions dilute rounding error in relative terms. A tablecloth also drapes, folds, and shifts in use. Whole-inch rounding is least harmful here. Even here, tenth-inch values cost nothing extra. Consistency across the catalogue argues for one format everywhere. Buyers learn where to look and how to read.\n\nThe hoop artwork returns to small-object sensitivity. Twenty centimetres listed as eight inches implies 20.32 centimetres. The gap is 0.32 centimetres, again 1.60 percent. A frame rebate may allow only a few millimetres. A wall arrangement may align several hoops in a row. The buyer who orders three hoops expects matching diameters. Handmade tolerance already permits variation between pieces. Rounded listing adds a shared bias on top of that variation. Stating 7.9 inches beside 20 centimetres keeps expectation centred. The tolerance sentence then explains why one hoop may differ slightly.\n\nFormat B, the half-inch page, disappoints as a repair. Its runner width becomes 15.5 inches, implying 39.37 centimetres. The error is minus 0.63 centimetres. Format A erred upward by 0.64 centimetres. The half-inch choice merely flips the sign. Its cushion side becomes 17.5 inches, implying 44.45 centimetres. The error is minus 0.55 centimetres. That is better than plus 0.72, yet still large beside tolerance. Its hoop remains eight inches, with the same 0.32 centimetre error. Across six dimensions, the maximum half-inch error is 0.63 centimetres. The maximum whole-inch error is 0.72 centimetres. Halving the display step barely improves the worst case here.\n\nFormat C changes the scale of display error. The runner becomes 15.7 by 47.2 inches. Those values imply 39.88 by 119.89 centimetres. Errors are minus 0.12 and minus 0.11 centimetres. The cushion cover becomes 17.7 inches, implying 44.96 centimetres. Its error is only minus 0.04 centimetres. The tablecloth becomes 55.1 by 70.9 inches. Errors are minus 0.05 and plus 0.09 centimetres. The hoop becomes 7.9 inches, implying 20.07 centimetres. Its error is plus 0.07 centimetres. The maximum tenth-inch error is 0.12 centimetres. That is about one sixth of the whole-inch maximum.\n\nMean absolute error tells the same story. Format A averages about 0.50 centimetres across six dimensions. Format B averages about 0.42 centimetres. Format C averages about 0.08 centimetres. The typical page promise moves from half a centimetre away to under a millimetre away. Handmade tolerance remains one centimetre either way. Display error no longer competes with process variation. The buyer can focus on the declared range. The seller can focus on stitching within that range. Each uncertainty now has one owner and one sentence.\n\nWorst-case gaps sharpen the practical meaning. For the cushion cover, Format A can leave a 1.72 centimetre shortfall. That joins plus 0.72 listing error with minus one centimetre production deviation. Format B promises less than nominal, so shortfall risk falls. Its opposite risk rises instead. A cover at the upper tolerance limit measures 46 centimetres. The page implied 44.45 centimetres. The buyer receives 1.55 centimetres more than implied. Extra cloth can pucker around a flat insert. Format C keeps both directions near the tolerance band itself. Its worst gap is about 1.04 centimetres in the fuller direction. Precision centres the range instead of shifting it.\n\nThe return ledger translates that centring into scenario money. Format A yields 34 size-related returns from 200 invented orders. That is a 17.0 percent size-return rate in the scenario. At 38 monetary units each, those returns cost 1,292 units. Spread over all orders, the cost is 6.46 units per order. Format B yields 18 returns, or 9.0 percent. Its return cost is 684 units, or 3.42 per order. Format C yields seven returns, or 3.5 percent. Its return cost is 266 units, or 1.33 per order. The avoided cost from Format A to Format C is 1,026 units. That equals 27 avoided returns multiplied by 38 units.\n\nThese ledger numbers must not be read as market evidence. They are declared inputs that show sensitivity. If Format C prevented only ten returns, savings would be 380 units. If each return cost 20 units, 27 avoided returns would save 540 units. If each return cost 60 units, the same avoidance would save 1,620 units. The seller can insert her own postage and handling values. She can also insert her own return counts after a trial period. The equations remain useful when the inputs change. That is the proper role of a composite ledger in a theoretical article.\n\nBreak-even reasoning makes the repair still clearer. Editing four product pages might take one hour. Valuing that hour at 20 monetary units gives a 20-unit repair cost. Avoiding a single 38-unit return already exceeds that cost. Even valuing the hour at 38 units, one avoided return breaks even. The template then serves every future product at near-zero marginal cost. Few export improvements offer that profile. Photography, translation, and advertising all demand recurring effort. A size template demands effort once and discipline thereafter. For a seller facing finance and payment barriers [11], that profile matters.\n\nA practical listing template follows from the audit. Line one states finished size in centimetres first. Line two states inches to one decimal place in parentheses. Line three states handmade tolerance in both units. Line four recommends the destination size where fit matters. A photograph shows a ruler along the longest edge. The caption repeats the nominal size without rounding it away. For the runner, the template reads as follows. Finished size: 40 by 120 centimetres (15.7 by 47.2 inches). Handmade tolerance: plus or minus one centimetre (about 0.4 inches). That wording is short enough for a phone screen. It is precise enough for a buyer with a tape measure.\n\nFor the cushion cover, the template adds insert guidance. Finished cover: 45 by 45 centimetres (17.7 by 17.7 inches). Recommended insert: 45 centimetres, or a plump 17 to 18 inch insert. Tolerance remains plus or minus one centimetre. The recommendation acknowledges fit preference [13]. A buyer who likes a full cushion chooses the plumper insert. A buyer who likes a flat cover chooses the smaller one. Neither buyer is misled into thinking the cover itself is eighteen inches. Preference operates after measurement, where it belongs.\n\nFor the hoop artwork, the template states diameter twice. Diameter: 20 centimetres (7.9 inches), tolerance plus or minus one centimetre. A buyer matching a frame can compare 19 to 21 centimetres. She can also compare about 7.5 to 8.3 inches. That range is wide because the declared tolerance is wide. If the artisan can hold half a centimetre on hoops, she should declare that. Tighter honest tolerance is a selling point. Loose tolerance hidden by whole inches is a dispute waiting to happen. The audit rewards declared capability, not optimistic rounding.\n\nSeveral objections deserve direct answers. One objection says buyers dislike decimals. Some buyers may skim them, yet skimming differs from being misled. The centimetre value remains first for metric buyers. The decimal inch value waits for buyers who measure in inches. Those buyers are exactly the ones who need precision. Another objection says handmade goods should not sound industrial. Tolerance wording protects the handmade character. It says a person made this cloth within a stated range. That is warmer and more credible than a false exact integer.\n\nThe audit also speaks to general knowledge education. Students often meet unit conversion as a school exercise. The embroidery page shows conversion as a social act. A number crosses language, currency, postal, and measurement systems. Rounding choices distribute cost between seller and buyer. Tolerance language distributes responsibility fairly. That is why skill EM13CHS401 fits the case [12]. Technological transformation changes who must measure for whom. The artisan now writes measurements for strangers she will never meet. Her page must carry the trust that a market stall once carried in person.\n\nSensitivity to tolerance choice completes the development. If tolerance were plus or minus 0.5 centimetres, whole-inch error would dominate. The cushion listing error of 0.72 would exceed the whole half-band. Tenth-inch error of 0.12 would remain safely below it. If tolerance were plus or minus two centimetres, display error would matter less. Tolerance wording would then matter more. Buyers would need the wide range stated plainly. In both cases, Format C remains the right display choice. It never hides the process band. It lets the seller advertise tight work or explain loose work honestly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit size conversion for an artisan embroidery shop selling abroad. The method converted six invented composite dimensions at three display precisions. It compared listing error with a declared handmade tolerance. It priced size-related returns in a declared ledger of 200 invented orders. The results are clear in arithmetic terms. Whole-inch listing erred by up to 0.72 centimetres. Half-inch listing still erred by up to 0.63 centimetres. Tenth-inch listing erred by at most 0.12 centimetres. Sixteen inches for 40 centimetres was therefore a promise the cloth had not made.\n\nThe return ledger illustrates why that promise matters. In the composite scenario, size-related returns fell from 34 to seven per 200 orders. At 38 monetary units per return, avoided cost reached 1,026 units. Those counts are scenario inputs, not observed market evidence. The arithmetic errors, by contrast, are exact consequences of rounding. A seller needs no field study to justify removing them. She needs one division by 2.54 for each dimension. She needs one decimal place in the inch value. She needs a tolerance sentence and a ruler photograph.\n\nThe conclusion for the virtual shop is a template, not a slogan. State centimetres first, because the maker measures in centimetres. Add inches to one decimal place for foreign buyers. State handmade tolerance in both units. Recommend the insert, table, or frame size where fit matters. Explain any platform size bucket that forces whole-inch rounding. That template protects trust before payment and margin after delivery. It also respects the artisan's skill by declaring its real variation.\n\nGeneral knowledge grows when a small number is followed across borders. The runner width joins arithmetic to work, language, and trust. Precise conversion lets embroidery travel without a false sixteen-inch promise. The cloth remains handmade. The page becomes exact about what handmade means.\n\nThree practical checks can keep the template honest after publication. First, the seller should remeasure one finished piece from each product line. She should compare that measurement with the nominal size on the page. If the piece sits outside the declared tolerance, the page or the process must change. Second, she should read buyer messages for repeated size questions. A repeated question signals a sentence that buyers cannot find or cannot parse. The answer belongs on the product page, not only in private messages. Third, she should code every return by its main reason. Size, colour, damage, delay, and changed mind should not share one vague label. After a season, her own counts can replace the composite ledger. The equations in this article will then price her real experience. Until then, the arithmetic alone justifies the repair.\n\nThe wider lesson concerns translation between measurement cultures. Centimetres and inches are both legitimate languages of length. Trouble begins when translation rounds away the meaning a buyer needs. One decimal place preserves that meaning at almost no cost. Tolerance wording preserves the handmade truth beside it. Together they let a small embroidery shop sell abroad with confidence. The buyer receives the size she was promised, within a range she accepted. The artisan keeps the value of her stitching instead of spending it on return postage. That is the final measure of the audit. Careful measurement protects both maker and buyer every time."
+    }
+  ],
+  "slug": "artisan-embroidery-export-size-conversion-centimetre-inch-return-audit",
+  "tables": [
+    {
+      "caption": "Invented composite embroidery dimensions converted to inches at three display precisions; error is listed inches back-converted minus nominal centimetres.",
+      "rows": [
+        [
+          "Dimension",
+          "Nominal",
+          "Exact inches",
+          "Whole-inch error",
+          "Half-inch error",
+          "Tenth-inch error"
+        ],
+        [
+          "Runner width",
+          "40 cm",
+          "15.748 in",
+          "+0.64 cm",
+          "-0.63 cm",
+          "-0.12 cm"
+        ],
+        [
+          "Runner length",
+          "120 cm",
+          "47.244 in",
+          "-0.62 cm",
+          "-0.62 cm",
+          "-0.11 cm"
+        ],
+        [
+          "Cushion cover side",
+          "45 cm",
+          "17.717 in",
+          "+0.72 cm",
+          "-0.55 cm",
+          "-0.04 cm"
+        ],
+        [
+          "Tablecloth width",
+          "140 cm",
+          "55.118 in",
+          "-0.30 cm",
+          "-0.30 cm",
+          "-0.05 cm"
+        ],
+        [
+          "Tablecloth length",
+          "180 cm",
+          "70.866 in",
+          "+0.34 cm",
+          "+0.34 cm",
+          "+0.09 cm"
+        ],
+        [
+          "Hoop diameter",
+          "20 cm",
+          "7.874 in",
+          "+0.32 cm",
+          "+0.32 cm",
+          "+0.07 cm"
+        ],
+        [
+          "Maximum absolute error",
+          "6 dimensions",
+          "-",
+          "0.72 cm",
+          "0.63 cm",
+          "0.12 cm"
+        ]
+      ],
+      "source": "Invented composite dimensions stated in the text; exact conversion at 2.54 centimetres per inch, calculations by the author."
+    },
+    {
+      "caption": "Declared composite return ledger over 200 invented orders per listing format; each size-related return costs 38 monetary units.",
+      "rows": [
+        [
+          "Listing format",
+          "Size returns",
+          "Return rate",
+          "Return cost",
+          "Cost per order"
+        ],
+        [
+          "A: whole inches only",
+          "34 of 200",
+          "17.0 percent",
+          "1,292 units",
+          "6.46 units"
+        ],
+        [
+          "B: half inches only",
+          "18 of 200",
+          "9.0 percent",
+          "684 units",
+          "3.42 units"
+        ],
+        [
+          "C: centimetres, tenth inches, tolerance, ruler photo",
+          "7 of 200",
+          "3.5 percent",
+          "266 units",
+          "1.33 units"
+        ],
+        [
+          "Avoided, A to C",
+          "27 returns",
+          "13.5 points",
+          "1,026 units saved",
+          "5.13 units saved"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the text; counts are scenario inputs, not observed orders, calculations by the author."
+    }
+  ],
+  "title": "Sixteen Inches That Measure 40 Centimetres: A Size-Conversion and Return Audit of an Artisan Embroidery Shop Selling Abroad"
+}
