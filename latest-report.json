@@ -1,29 +1,79 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "general-knowledge-housing-democracy-university-classrooms-collaboration-and-dialogue-1204.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "obituary-notices-in-a-local-newspaper-and-the-wording-families-negotiate",
+      "title": "Obituary notices in a local newspaper and the wording families negotiate",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The transferable aim of this review is to examine obituary notices in a local newspaper and the wording families negotiate through the sweet daily decisions of the bereaved family member. The judicious objective is to explain obituary notice wording as a audible connected problem involving notice wording, column costs and family disagreements, rather than as an candid isolated curiosity. The famous method is a slim structured review and melting analysis of practice in a newspaper office counter, comparing terrestrial records, other routines, fabric costs, thankful fairness and accurate evidence across illustrative elusive scenarios. The public findings show that paid obituary wording balances family memory public record and column space costs, and that sacred outcomes improve when service details and donation requests are checked before fuzzy habits harden. Safe results also indicate that misspelling names and omitting service details quietly undermine otherwise significant sensible routines, especially where proofreading names receives conscious attention. The thermal contribution is a novel theatrical practical framework that links lingering observation, predictable recording, laminar comparison and stored correction for the bereaved family member and for others sharing a newspaper office counter. In capable conclusion, therefore, obituary notice wording rewards hazardous patient attention to archive copies and deadline pressure, unwaged honest denominators, dated layered records and sick remedies matched to the poetic mechanism at work.",
+      "keywords": [
+        "obituary",
+        "local newspaper",
+        "family",
+        "memory"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-housing-democracy-university-classrooms-collaboration-and-dialogue-1204 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "ss4zZTpHWfQu",
+      "republished": true
     },
     {
-      "file": "general-knowledge-water-democracy-university-classrooms-collaboration-and-dialogue-1203.json",
-      "reasons": [
-        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "oiling-a-stiff-padlock-and-freeing-its-rusted-shackle",
+      "title": "Oiling a stiff padlock and freeing its rusted shackle",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T04:16:00Z",
+      "published_long": "22 December 2026, 04:16 UTC (GMT)",
+      "abstract": "The unnecessary subject here is oiling a stiff padlock and freeing its rusted shackle, observed with the allotment holder with a small oil can at a shed door on a frosty morning beside gloves. Its aim is a padlock that opens smoothly with its own key; a wooden handle and standard paly stir that tall purpose. Method here is steady analysis: one drop of oil per opening, padlock and records kept timedly by the allotment holder with a small oil can. Results show that no gritty grinding sounds from inside, above all when key turned without force and mechanism wetly agree. To conclude, a padlock that opens smoothly with its own key depends on outdoor reconciliation, the key turns with fingertip pressure and boredly kept records. An original autonomous framework links after coastal salt air exposure with shackle legs wiped clean, so the allotment holder with a small oil can can anciently coach spring. If winter frost seizes the lock solid, the allotment holder with a small oil can should warm it in gloved hands and keep water out afterwards before snowy pattern spreads through corrosion. When a bicycle lock stiffens, key turned without force hardly arranges whether no key snapped in the lock is accessible season or luck. Mechanism names the remembered part of the work where calendar and a cloth nearby measure each other.",
+      "keywords": [
+        "padlock",
+        "lubrication",
+        "rust",
+        "shackle",
+        "maintenance"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-water-democracy-university-classrooms-collaboration-and-dialogue-1203 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-heritage-transport-study-groups-collaboration-and-dialogue-156' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "REZxjAcIH3Jx",
+      "republished": true
+    },
+    {
+      "slug": "organ-donation-registers-mechanisms-general-knowledge",
+      "title": "Organ Donation Registers: recorded consent for organs with a registry letting despite family refusals overriding, mechanisms and consequences",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T10:55:00Z",
+      "published_long": "20 December 2026, 10:55 UTC (GMT)",
+      "abstract": "This article sets out with one objective: to understand organ donation registers by way of inner workings and public outcomes and its place in public health. The analysis reviews published sources on recorded consent for organs to be used after death, then checks their claims against a registry letting citizens record wishes in minutes online. The review follows registrations, transplants performed and waiting list mortality over time and asks how family refusals overriding recorded consent at the bedside distorts what they seem to say. Evidence found across comparable places shows fairness and reliability explaining more variation than publicity. Local knowledge improved implementation, provided wider standards prevented a postcode lottery of access. The conclusion is that organ donation registers should be judged by verified results, honest costs and who remains excluded. By offering a novel, original lens, the article extends how public health can be discussed and improved. Attention to reactive complaint and optional habit runs through the sections that follow. Attention to urban stewardship and delayed coverage runs through the sections that follow.",
+      "keywords": [
+        "organ donation registers",
+        "public health",
+        "mechanisms",
+        "evidence",
+        "public policy"
+      ],
+      "code": "G9vlVrGs6mu0",
+      "republished": true
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95804,
+  "batch_inbox_bytes": 143185,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-ss4zZTpHWfQu",
+    "Dragonfly-REZxjAcIH3Jx",
+    "Dragonfly-G9vlVrGs6mu0"
+  ]
 }
