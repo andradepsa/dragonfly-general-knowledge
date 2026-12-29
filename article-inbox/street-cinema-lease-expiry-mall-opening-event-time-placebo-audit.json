@@ -1,0 +1,254 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the claim that a shopping mall opening, by itself, closed a street cinema. The method aligns three clocks in an invented composite ledger: mall opening, lease expiry with a rent step, and monthly cinema admissions. It adds event-time placebo dates, a no-mall benchmark, a twelve-cinema lease-timing panel, and a four-cell break-even audit. The results show a ten percent admissions fall after the mall opening, against two percent in the benchmark. Placebo opening dates produced differences of only 0.3 and 0.5 percentage points, so the admissions shock looks timed to the mall. Yet monthly profit stayed positive under either change alone, at 11,600 units with the old rent and 10,800 units without the mall. Only the joint case turned negative, losing 3,600 units after admissions fell and rent rose by thirty-eight percent. Cinemas whose leases expired soon after a mall opening also closed far more often than equally affected late-expiry cinemas. The conclusion is that the mall was a necessary pressure, not a sufficient explanation, for this street cinema closure. This new approach contributes a lease-expiry audit that separates audience loss, rent timing, and threshold crossing before assigning blame.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the focal cinema, mall, benchmark cinemas, timing panel, admissions, rents and scenarios are invented composite teaching constructions declared as such in the text, and no real cinema, landlord, mall or town was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Benchmark-adjusted admissions change = -10.0 - (-2.0) = -8.0 percentage points",
+    "Monthly profit = 8 x admissions - 78000 - rent; joint case: 8 x 16200 - 78000 - 55200 = -3600",
+    "Break-even admissions at new rent = (78000 + 55200) / 8 = 16650 per month",
+    "Maximum sustainable rent after mall = 129600 - 78000 = 51600 currency units",
+    "Rent step = (55200 - 40000) / 40000 = 38 percent, above the 29 percent ceiling",
+    "Closure-rate difference = 5/6 - 1/6 = 66.7 percentage points",
+    "Admissions shortfall at new rent = 16650 - 16200 = 450 admissions per month"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "street cinema closure",
+    "shopping mall opening",
+    "lease expiry and rent",
+    "event-time placebo",
+    "cinema admissions market",
+    "movie theater audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:01:07Z",
+  "references": [
+    {
+      "authors": "Chisholm, D. C.; Norman, G.",
+      "database": "springer",
+      "source": "Journal of Cultural Economics",
+      "source_site": "https://doi.org/10.1007/s10824-012-9168-4",
+      "title": "Spatial competition and market share: an application to motion pictures",
+      "url": "https://doi.org/10.1007/s10824-012-9168-4",
+      "year": 2012
+    },
+    {
+      "authors": "Davis, P.",
+      "database": "wiley",
+      "source": "RAND Journal of Economics",
+      "source_site": "https://doi.org/10.1111/j.1756-2171.2006.tb00066.x",
+      "title": "Spatial competition in retail markets: movie theaters",
+      "url": "https://doi.org/10.1111/j.1756-2171.2006.tb00066.x",
+      "year": 2006
+    },
+    {
+      "authors": "Ooi, J. T. L.; Sim, L.-L.",
+      "source": "Journal of Property Investment and Finance",
+      "source_site": "https://doi.org/10.1108/14635780710733816",
+      "title": "The magnetism of suburban shopping centers: do size and Cineplex matter?",
+      "url": "https://doi.org/10.1108/14635780710733816",
+      "year": 2007
+    },
+    {
+      "authors": "Guven, G.; Inci, E.; Russo, A.",
+      "database": "wiley",
+      "source": "Real Estate Economics",
+      "source_site": "https://doi.org/10.1111/1540-6229.12288",
+      "title": "Competition, concentration and percentage rent in retail leasing",
+      "url": "https://doi.org/10.1111/1540-6229.12288",
+      "year": 2022
+    },
+    {
+      "authors": "Ankenbauer, S. A.; Lu, A. J.",
+      "database": "acm digital library",
+      "source": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://doi.org/10.1145/3491102.3501840",
+      "title": "Making space for cultural infrastructure: the breakdown and maintenance work of independent movie theaters during crisis",
+      "url": "https://doi.org/10.1145/3491102.3501840",
+      "year": 2022
+    },
+    {
+      "authors": "Bertrand, M.; Duflo, E.; Mullainathan, S.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://doi.org/10.1162/003355304772839588",
+      "title": "How much should we trust differences-in-differences estimates?",
+      "url": "https://doi.org/10.1162/003355304772839588",
+      "year": 2004
+    },
+    {
+      "authors": "Roth, J.; Sant'Anna, P. H. C.; Bilinski, A.; Poe, J.",
+      "database": "elsevier",
+      "source": "Journal of Econometrics",
+      "source_site": "https://doi.org/10.1016/j.jeconom.2023.03.008",
+      "title": "What's trending in difference-in-differences? A synthesis of the recent econometrics literature",
+      "url": "https://doi.org/10.1016/j.jeconom.2023.03.008",
+      "year": 2023
+    },
+    {
+      "authors": "Rambachan, A.; Roth, J.",
+      "database": "oxford academic",
+      "source": "The Review of Economic Studies",
+      "source_site": "https://doi.org/10.1093/restud/rdad018",
+      "title": "A more credible approach to parallel trends",
+      "url": "https://doi.org/10.1093/restud/rdad018",
+      "year": 2023
+    },
+    {
+      "authors": "Callaway, B.; Sant'Anna, P. H. C.",
+      "database": "elsevier",
+      "source": "Journal of Econometrics",
+      "source_site": "https://doi.org/10.1016/j.jeconom.2020.12.001",
+      "title": "Difference-in-differences with multiple time periods",
+      "url": "https://doi.org/10.1016/j.jeconom.2020.12.001",
+      "year": 2021
+    },
+    {
+      "authors": "Abadie, A.; Diamond, A.; Hainmueller, J.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://doi.org/10.1198/jasa.2009.ap08746",
+      "title": "Synthetic control methods for comparative case studies: estimating the effect of California's tobacco control program",
+      "url": "https://doi.org/10.1198/jasa.2009.ap08746",
+      "year": 2010
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    },
+    {
+      "authors": "Brazilian Film Agency (ANCINE)",
+      "source": "Brazilian Film Agency (ANCINE)",
+      "source_site": "https://www.gov.br/ancine/pt-br/oca/publicacoes/arquivos.pdf/brazilianfilmstatisticalyearbook_2013.pdf/@@display-file/file",
+      "title": "Brazilian Film Statistical Yearbook 2013",
+      "url": "https://www.gov.br/ancine/pt-br/oca/publicacoes/arquivos.pdf/brazilianfilmstatisticalyearbook_2013.pdf/@@display-file/file",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A notice appears on the door of a one-screen street cinema. The final session is announced for Sunday evening. A shopping mall opened four months earlier, two bus stops away. Its multiplex has eight screens, reclining seats, and a food court. Local conversation quickly settles on one sentence. The mall killed the street cinema. That sentence may contain an important truth. It may also hide the date on which the cinema lease expired. It may hide the rent demanded for renewal. It may hide whether admissions had already been falling. A closure is an outcome with several clocks. The mall opening is the most visible clock. The lease calendar is usually private and much less photogenic. This article asks which clock actually pushed the business across its survival threshold. The problem is therefore one of causal timing, not simple chronology. The research question is direct: was the mall sufficient to close the cinema, or was it only one necessary pressure?\n\nThe gap addressed here is familiar in public argument. A new competitor arrives, an older venue closes, and sequence becomes explanation. Yet a business rarely closes at the exact moment demand changes. It closes when a contract, a loan, a licence, or a cash reserve forces a decision. Lease expiry is such a decision point. Before expiry, a weakened cinema may keep trading under an old rent. At renewal, the owner must compare expected contribution with a new fixed obligation. The same admissions fall can be survivable under one rent and fatal under another. Conversely, a large rent rise can be absorbed while the audience remains intact. The objective is to separate those possibilities with explicit arithmetic. The contribution is a new approach called a lease-expiry alignment audit. It is original in combining placebo opening dates, lease-timing groups, and a four-cell profit threshold in one checkable procedure.\n\nSpatial competition gives the mall hypothesis a credible starting point. Research on motion picture markets finds that nearby theatres compete for attendance, although clustering can also create some shared attraction [1]. Location-specific demand means that price, quality, distance, and the attributes of rivals all shape a theatre's market share [2]. A multiplex inside a mall adds more than extra screens. It bundles film choice with parking, shops, restaurants, air conditioning, and a longer leisure trip. Evidence from suburban shopping centres indicates that size and a cineplex can strengthen a mall's drawing power [3]. None of that proves that a particular street cinema had to close. It establishes a mechanism through which admissions could fall. The audit must still measure the fall, compare it with a benchmark, and test whether its timing matches the opening. It must also ask what else changed before the doors shut.\n\nThe invented focal case is deliberately simple. Monthly admissions averaged 18,000 during the twelve months before the mall opened. They averaged 16,200 during the first three months afterwards. That is a fall of 1,800 admissions, or ten percent. The lease then expired at the end of month three. Renewal rent was offered at 55,200 currency units per month, instead of 40,000. The increase was 15,200 units, or thirty-eight percent. The owner closed one month later. A headline using only the first and last dates would miss the middle event. A landlord-centred story using only the rent rise would miss the audience loss. The numbers below show that neither single-cause story survives the profit calculation. Each shock alone left a positive monthly surplus. Together, they produced a loss. That joint pattern is the central finding to be examined, challenged, and bounded.\n\nThree distinctions organise the argument. First, an admissions effect is not the same object as a closure effect. A mall can reduce ticket sales without making closure unavoidable. Second, a rent step is not automatically an independent cause. A landlord may raise rent because the mall has changed expected land values, so rent can partly transmit the mall's influence. Third, threshold crossing is not the same as a statistical interaction in profit. Profit losses can add linearly while the decision to close changes only after their sum crosses zero. Keeping those distinctions visible prevents two opposite errors. One error exonerates the mall merely because the lease mattered. The other blames the mall for the whole closure merely because admissions fell. The audit instead assigns each mechanism a dated, quantified role. It also states what evidence would overturn its reading.\n\nA single screen also imposes a programming constraint that a multiplex does not face. One title must fill the room at each starting time. A family animation, a local drama, and an action sequel cannot run side by side. When the mall offers all three, some viewers switch for choice rather than for comfort. Others may stay because the street cinema is cheaper, nearer, or more personal. The resulting admissions fall is therefore a mixture of lost segments, not a uniform rejection. That mixture matters because a loyal remainder can still support a smaller cost base. It also matters because programming changes might recover part of the loss over time. Spatial demand research warns against treating theatres as identical boxes selling identical seats [1][2]. The audit follows that warning. It asks how many admissions were lost, what each admission contributed, and which fixed obligation changed next. Those three quantities, rather than the emotional force of the opening ceremony, decide whether trading can continue.\n\nAll cinema ledgers in this article are invented composite teaching constructions. They are not observations of a real cinema, mall, landlord, or town. Their purpose is to make the reasoning auditable without pretending to estimate a real market effect. Every input needed for the calculations is stated in the text or tables. Readers can therefore recompute each difference, threshold, and profit cell. The theoretical claim is narrower and stronger than a claim about one place. When closure follows a competitor's arrival, the lease calendar must be aligned with the competitor calendar before causation is pronounced. If that alignment is missing, the explanation remains incomplete, however plausible it sounds."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Two spatial forces act when a multiplex opens near an older cinema. The competition force pulls viewers toward more screens, more starting times, and newer facilities. The agglomeration force can pull additional leisure trips into the wider area. Chisholm and Norman found that competition dominated agglomeration in the metropolitan markets they studied [1]. Davis likewise modelled movie theatres as location-specific products whose demand depends on distance and rival characteristics [2]. Those findings justify expecting some admissions loss after a nearby multiplex opens. They do not justify treating every later closure as mechanically caused by that loss. Distance decay, film programming, ticket prices, transport, and local income can all alter the size of the shock. A street cinema showing local premieres or classic films may not compete for exactly the same sessions. A cinema dependent on the same blockbuster titles is more exposed. The audit therefore treats spatial competition as a hypothesis about admissions, not as a verdict about closure.\n\nThe mall setting strengthens the rival offer beyond the auditorium door. Ooi and Sim surveyed shoppers in nine suburban centres and found that centre size and a cineplex enhanced magnetism [3]. A family can combine shopping, food, and a film in one trip. Rain, heat, parking, and perceived safety can all favour the enclosed centre. The street cinema may offer lower prices, a familiar room, and a shorter walk for nearby residents. Those advantages can retain a loyal segment even while occasional viewers switch. This segmentation matters for interpretation. A ten percent admissions fall could mean the loss of marginal weekend viewers, not the disappearance of the core audience. Fixed costs are then spread over fewer tickets, but the venue may still cover them. Closure requires a further step in the argument. That step is usually financial: contribution no longer covers rent and other fixed obligations at the moment a commitment must be renewed.\n\nLease structure converts a gradual demand change into a discrete decision. Retail leases commonly combine fixed rent with terms linked to sales, location value, and competition among tenants [4]. For a cinema, film rental and many staffing costs vary with admissions, while rent does not fall automatically when attendance falls. The relevant short-run measure is contribution per admission after film rental and other variable costs. Monthly contribution must cover non-rent fixed costs plus rent. If it does, trading can continue even after a painful shock. If it does not, the owner may still trade briefly using reserves or hope for a stronger film slate. At lease expiry, however, signing again locks in the higher fixed cost for a new term. Exit becomes much more likely at that date. Event time measured only from the mall opening can therefore look smooth, while the actual decision follows the lease clock. Aligning both clocks is the theoretical core of this article.\n\nIndependent cinemas also carry value that a monthly ledger does not capture. They can act as shared cultural infrastructure, preserving local programming, memory, and affordable access. Research on independent movie theatres during crisis shows how much maintenance work and community collaboration sit behind apparently simple screenings [5]. That value explains why closure attracts public concern. It does not remove the need for accurate causal language. If a council wants to save a venue, it must know which lever can work. A rent bridge helps when the gap is a renewal step. Programming support helps when admissions have collapsed. Transport or street improvements help when access is the binding problem. Misdiagnosis wastes scarce cultural funds. A careful audit is thus not an attempt to minimise loss. It is a way to direct help toward the constraint that actually binds.\n\nCausal timing methods supply the second half of the framework. Placebo interventions are a classic warning against finding effects where none should exist, because serially correlated outcomes can produce spurious significance [6]. Modern difference-in-differences work stresses parallel trends, anticipation, and the choice of comparison units [7]. Sensitivity analysis asks how much trend violation would be needed to overturn a conclusion, rather than treating a pre-trend test as a certificate [8]. Multiple-period designs also distinguish calendar time from event time and allow effects to evolve after treatment begins [9]. Synthetic control methods offer another route when one treated unit needs a weighted comparison built from untreated units [10]. The present audit borrows the discipline of those approaches without claiming their full statistical machinery. It uses placebo dates, a benchmark trend, and explicit thresholds because the invented ledger is small. The modesty is intentional. A transparent teaching audit should not manufacture standard errors from numbers created for illustration.\n\nThe threshold view also explains why apparently similar closures can have different remedies. One cinema may need a lower rent because its audience remains adequate. Another may need a second screen, better sound, or a different film slate because admissions have fallen below any plausible rent. A third may need both, sequenced so that investment is not made under an impossible lease. Retail lease theory shows why fixed and sales-linked rent components distribute risk differently between landlord and tenant [4]. A percentage-rent clause would have softened the focal cinema's shock, because rent would fall with admissions. A purely fixed renewal rent placed the whole demand risk on the exhibitor. Independent theatres often survive through community partnerships and flexible programming, but those adaptations take time [5]. Lease expiry can arrive before adaptation has had a fair chance. Timing is therefore not a footnote to the causal story. It determines whether adjustment is possible before the fixed-cost decision becomes irreversible.\n\nThree hypotheses can now be stated with different observable predictions. Under the mall-only hypothesis, admissions fall enough that the cinema loses money even at the old rent. Closure should then follow soon after the opening, regardless of lease date. Under the lease-only hypothesis, the new rent makes the cinema unprofitable even at pre-mall admissions. Closure should cluster at expiry, while the mall timing adds little. Under the threshold-interaction hypothesis, each shock alone remains survivable, but their sum crosses break-even. Closure should cluster where a material admissions fall meets an early, large rent step. Cinemas with a similar admissions fall but later or smaller rent rises should mostly survive. Placebo opening dates should show small differences, while the real opening window should show a larger benchmark-adjusted fall. Those predictions are separable. They also give the invented data a chance to contradict the preferred interpretation, which is the minimum requirement for an audit rather than a story."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of invented composite data, designed so that every step can be repeated from the stated inputs. The focal unit is one street cinema with a single screen. Its mall opens at event month zero. Admissions are averaged over months minus twelve to minus one, then over months one to three. The lease expires at the end of month three, and closure occurs in month four. A benchmark group contains eight invented cinemas in towns without a new mall. Their admissions change by minus two percent over the same real window. A separate timing panel contains twelve invented mall-exposed street cinemas, including the focal case. Six leases expire within six months after the mall opening. Six expire nineteen to thirty months afterwards. This sample selection is purposive and illustrative, not a survey. Inclusion criteria are a single screen, a nearby new multiplex, and a recorded lease expiry. Exclusion criteria are ownership of the building, a pre-announced redevelopment, and closure for fire or safety reasons.\n\nThe procedure has five steps. Step one aligns the mall opening, lease expiry, rent offer, and closure on one event-time line. Step two estimates the benchmark-adjusted admissions change in the real opening window. Step three repeats the same comparison at placebo opening dates twelve and six months earlier. Step four builds the four profit cells formed by admissions level and rent level. Step five compares closure frequency between early-expiry and late-expiry cinemas with similar admissions falls. The protocol also records two falsification rules before interpreting the results. If placebo differences are as large as the real difference, the mall timing claim fails. If either single-shock profit cell is already negative, the threshold-interaction claim fails. Those criteria prevent the audit from selecting whichever story fits after seeing the outcome. They also mirror the caution urged in the causal literature about pre-trends and anticipation [7][8].\n\nThe financial inputs are fixed and simple. Contribution is eight currency units per admission after film rental, payment charges, and variable staffing. Non-rent fixed costs are 78,000 units per month, covering base staff, utilities, insurance, maintenance, and local taxes. Old rent is 40,000 units per month. Offered renewal rent is 55,200 units. Pre-mall admissions are 18,000 per month, giving contribution of 144,000 units. Post-mall admissions are 16,200, giving contribution of 129,600 units. Profit equals contribution minus non-rent fixed costs minus rent. Break-even admissions equal fixed costs plus rent, divided by contribution per admission. No tax, debt payment, owner salary, concession margin change, or capital expenditure is included. Those exclusions are declared because they could move the threshold in a real case. Sensitivity checks therefore vary contribution per admission and the rent step. The aim is not accounting completeness. The aim is to identify which variable must move, and by how much, to change the closure decision.\n\nPlacebo dates require care because the mall was announced before it opened. In the invented ledger, construction was visible for nine months, but the multiplex sold no tickets before month zero. Admissions could still react through expectations, staff departures, or reduced investment by the street cinema owner. The audit therefore treats the six-month placebo as a weaker test than the twelve-month placebo. A small difference at minus twelve months supports the opening timing. A somewhat larger difference at minus six months would not automatically refute it. It would instead suggest anticipation or a pre-existing decline needing investigation. This distinction follows the general warning that treatment timing must match the mechanism being claimed [9]. If the claim is about ticket competition, the opening date is appropriate. If the claim is about landlord expectations, the announcement date may matter more. The lease-expiry audit keeps those mechanisms separate instead of blending them into one vague mall effect.\n\nThe educational framing is hypothesis testing with evidence. The Brazilian national curriculum expects students to formulate hypotheses and evaluate them against data and arguments in the human sciences [11]. This article turns that expectation into a concrete local question. Students can be given the dates first and asked for an explanation. They can then receive admissions, benchmark, placebo, and rent information in stages. Each stage should revise the explanation in a stated direction. Official exhibition statistics also show why site openings, closures, screens, and admissions must be counted as different objects [12]. A town can gain screens while losing a particular venue. It can lose admissions at one cinema while total admissions rise. Those aggregate movements do not settle the fate of a single business. The audit's data discipline is therefore also a civic discipline. It teaches readers to ask for the missing calendar before accepting a causal headline.\n\nA worked audit sheet would record one row for each date and one row for each threshold. Date rows would list mall announcement, mall opening, lease expiry, rent offer, final session, and any roadworks or price change. Threshold rows would list contribution per admission, non-rent fixed costs, old rent, offered rent, break-even admissions, and maximum sustainable rent. Evidence rows would list admissions, benchmark change, placebo differences, film slate, and ticket prices. Keeping those rows separate prevents a common spreadsheet error. That error is to compare post-mall admissions with pre-mall profit while forgetting that rent also changed. The opposite error compares new rent with old admissions while forgetting the audience shock. The four-cell table exists to block both mistakes. In a classroom version, students should fill the sheet before writing any causal sentence. The curriculum goal is not to memorise a verdict about malls [11]. It is to practise moving from hypothesis to evidence without skipping the intermediate quantities. Official counts of screens and admissions can then be used as context, not as substitutes for the venue-level ledger [12].\n\nThree limitations are built into the design and must remain attached to any conclusion. First, invented numbers cannot estimate how often threshold interaction occurs in real towns. Second, twelve timing-panel cinemas are too few for statistical inference, and no significance test is reported. Third, lease expiry is not randomly assigned. Landlords who expect mall-driven land appreciation may demand larger rises precisely where the mall effect is strongest. Rent can then be a mediator of the mall's total effect, not merely a rival cause. The audit handles that problem by naming the estimand. It asks whether ticket competition alone made trading unprofitable at the old rent. It does not ask whether the mall, through every property-market channel, contributed to closure. That broader question would need land values, alternative tenants, and negotiation records. Declaring the narrower question is a strength, provided readers do not stretch the answer beyond it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns admissions timing. The focal cinema fell from 18,000 to 16,200 monthly admissions, a decline of ten percent. The eight no-mall benchmark cinemas fell by two percent over the same window. The benchmark-adjusted difference is therefore minus eight percentage points. That evidence indicates a real mall-associated audience shock within the invented ledger. It does not yet show that closure was unavoidable. Placebo comparisons sharpen the timing reading. With a false opening twelve months earlier, the focal cinema changed by minus 1.1 percent and the benchmark by minus 0.8 percent. The placebo difference was only minus 0.3 percentage points. With a false opening six months earlier, the changes were minus 2.4 and minus 1.9 percent. That difference was minus 0.5 percentage points. Both placebo differences are far smaller than the real minus eight point difference. This pattern is consistent with the placebo logic used to detect spurious timing effects [6]. The mall hypothesis passes the admissions-timing test.\n\nThe second result concerns money. Before the mall and at the old rent, monthly profit was 144,000 minus 78,000 minus 40,000, which equals 26,000 units. After the mall but still at the old rent, profit was 129,600 minus 78,000 minus 40,000, which equals 11,600 units. The audience shock removed 14,400 units of contribution, yet trading remained profitable. Without the mall but at the new rent, profit was 144,000 minus 78,000 minus 55,200, which equals 10,800 units. The rent step removed 15,200 units, yet the intact audience could still carry it. Only the joint cell was negative: 129,600 minus 78,000 minus 55,200 equals minus 3,600 units. The finding is exact within the stated inputs. Neither shock alone crossed the threshold. Their sum, 29,600 units, exceeded the original 26,000 unit surplus by 3,600. Closure at renewal is therefore explained by threshold interaction, not by either single cause.\n\nBreak-even arithmetic shows how close the decision was. At the old rent, break-even admissions were 118,000 divided by eight, or 14,750 per month. Post-mall admissions of 16,200 exceeded that level by 1,450. At the new rent, break-even admissions were 133,200 divided by eight, or 16,650 per month. Actual post-mall admissions fell short by 450, about 2.7 percent of the required level. The maximum rent compatible with post-mall admissions was 51,600 units, because 129,600 minus 78,000 equals 51,600. That ceiling is a twenty-nine percent rise over the old rent. The offered rise was thirty-eight percent, exceeding the ceiling by 3,600 units per month. Equally, at the new rent the cinema could tolerate an admissions fall of only 7.5 percent from 18,000. The observed fall was ten percent. These thresholds convert a blame argument into negotiable quantities. A rent of 48,000 units would have left a 3,600 unit monthly profit. A phased rent could therefore have kept the doors open while programming adjusted.\n\nThe lease-timing panel points in the same direction. Six cinemas had leases expiring within six months after a mall opening. Their average admissions fall was 10.2 percent, and their average rent rise was thirty-six percent. Five of the six closed, a closure rate of 83.3 percent. Six other cinemas had leases expiring nineteen to thirty months after opening. Their average admissions fall was 9.6 percent, almost the same audience shock. Their eventual average rent rise was fourteen percent, and only one of six closed within thirty months. That closure rate was 16.7 percent. The closure difference was 66.7 percentage points, while the admissions difference was only 0.6 percentage points. This evidence does not prove that lease timing caused the gap, because the panel is invented and tiny. It does show the pattern the threshold theory predicts. Similar demand shocks produced different closure outcomes when the rent decision arrived at different times and sizes. A mall-only account would struggle to explain that contrast without adding the lease variable it omitted.\n\nSensitivity checks identify where the conclusion could break. If contribution were nine units per admission instead of eight, post-mall contribution would be 145,800 units. Profit at the new rent would then be 12,600 units, and closure would need another explanation. If contribution were seven units, even pre-mall contribution would be 126,000 units. Profit at the new rent would be minus 7,200 units, so the lease-only story would become stronger. If the rent rise had been twenty percent, rent would be 48,000 units and the joint cell would remain positive. If admissions had fallen by twenty percent, to 14,400, contribution would be 115,200 units. Profit even at the old rent would be minus 2,800 units, supporting a mall-sufficiency story. The audit is therefore not rigged toward interaction. Different inputs move the verdict in stated directions. That reversibility is what makes the procedure useful for real disputes, where each side often presents only the number favouring its case.\n\nAlternative explanations still need room. A weak film slate could depress the three post-mall months, while a stronger slate might restore admissions. Roadworks could reduce access at the same time as the multiplex opens. A price rise at the street cinema could cause switching that looks like mall competition. Streaming releases could affect the benchmark towns differently if incomes or broadband access differ. The owner might also have wanted to retire, making closure a preference rather than a forced outcome. Each alternative implies a different additional check. Film-slate effects require title-by-title admissions and release dates. Access effects require transport and roadwork calendars. Price effects require ticket and concession prices at both venues. Owner preference requires evidence about sale offers, succession, and investment before the mall. The present ledger excludes those factors by construction. In a real audit, excluding them silently would be a defect. Naming them as rival mechanisms is part of the method, not an afterthought.\n\nThe landlord channel deserves separate treatment because it can reconnect the two causes. Suppose the landlord raised rent mainly because the mall increased the site's value for retail or housing. Then the mall contributed to closure through property expectations, even though ticket competition alone did not make trading unprofitable. The correct statement would be layered. The multiplex reduced admissions by a benchmark-adjusted eight percentage points. The lease renewal then imposed a rent above the post-mall ceiling. If that rent itself was mall-induced, the mall was part of both pressures. If the rent rise reflected a long-planned redevelopment unrelated to the mall, the causes were more independent. Negotiation letters, valuation reports, alternative tenant offers, and rents on nearby streets would help distinguish those cases. This is why the audit refuses the phrase 'the mall did not close the cinema' as a complete conclusion. The supported claim is narrower: admissions loss alone was not sufficient at the old rent. Total mall influence through land value remains an open empirical question.\n\nFor public decision-making, the practical implication is to intervene at the binding threshold. A temporary rent bridge of 3,600 units per month would have brought the focal cinema exactly to break-even. A bridge of 7,200 units would have matched the safety margin implied by a 48,000 unit rent. Support could be conditional on local programming, school sessions, or transparent admissions reporting. Such conditions recognise the cultural infrastructure role of independent theatres without writing an open-ended subsidy [5]. By contrast, a marketing grant aimed only at admissions would need to recover at least 450 monthly admissions at eight units of contribution. That is possible, but it is a different promise with different evidence. A council that cannot state which gap it is filling cannot evaluate whether help worked. The lease-expiry audit supplies that statement before money is committed. It also gives the landlord a clear ceiling, 51,600 units, around which a phased agreement could be negotiated.\n\nThe results should not be generalised beyond their design. No real cinema was observed, no standard error was estimated, and no claim is made about the frequency of this pattern. The twelve-cinema panel illustrates a mechanism; it does not measure a population. Even the benchmark adjustment is descriptive, because parallel trends cannot be proved from two placebo windows [8]. A stronger real study would need monthly admissions for many venues, lease dates, rent offers, film slates, prices, and local shocks. It would also need to model anticipation from the mall announcement and possible spillovers to benchmark towns. Synthetic control or multiple-period difference-in-differences methods could then be considered, with their assumptions stated [9][10]. The contribution here is prior to estimation. It defines the calendars, cells, thresholds, and falsification rules that such a study should report. Without that structure, sophisticated estimation can still answer the wrong question with impressive precision."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether a shopping mall opening, by itself, closed a street cinema. The method aligned mall opening, lease expiry, rent step, and monthly admissions in an invented composite ledger. Event-time placebo dates, a no-mall benchmark, a twelve-cinema lease-timing panel, and a four-cell break-even audit supplied the checks. The results support a layered conclusion. Admissions fell by ten percent after the mall opening, eight percentage points more than the benchmark. The two false opening dates differed from the benchmark by just 0.3 and 0.5 points. The audience shock was therefore timed to the mall in this constructed case. Yet the closure decision was not explained by that shock alone. Profit remained 11,600 units after the mall at the old rent. It remained 10,800 units without the mall at the new rent. Only the joint case lost 3,600 units per month.\n\nThe lease calendar explains when a weakened cinema had to decide. Break-even admissions rose from 14,750 at the old rent to 16,650 at the offered rent. Actual post-mall admissions were 16,200, short by 450. The maximum sustainable rent was 51,600 units, while the offer was 55,200. Early-expiry cinemas in the timing panel closed in five of six cases. Late-expiry cinemas closed in only one of six, despite a similar admissions fall. That contrast is illustrative rather than statistical proof. Still, it shows why closure dates can cluster at lease expiry even when the visible shock is a mall opening. The mall was a necessary pressure in the focal ledger. It was not a sufficient explanation for closure at the old rent. The rent step was likewise necessary and not sufficient at pre-mall admissions.\n\nThis new approach contributes a practical audit for journalists, students, councils, landlords, and cinema owners. Before assigning blame, align the competitor calendar with the lease calendar. Measure admissions against a benchmark and test placebo dates. Build the four profit cells and state the break-even threshold. Ask whether the rent rise was itself caused by mall-driven land value. Then choose help that fills the measured gap, whether that gap is rent, admissions, access, or programming. The conclusion therefore does not exonerate the mall. It replaces a single-cause headline with a quantified chain of pressures. A street cinema can be wounded by a multiplex and finished by a lease renewal. Recognising both dates is the first step toward saving the next one.\n\nThe same discipline should govern the next closure story in any town. Report the mall opening date, but also report the lease expiry date. Report the admissions fall, but also report the benchmark and the rent offer. State whether profit survived each shock alone. State how many admissions or how much rent relief would have changed the decision. Those facts do not make the story less human. They make the human loss intelligible and the possible remedy visible. A beloved room deserves more than a slogan about progress or nostalgia. It deserves an audit exact enough to show where help could have mattered, and honest enough to admit where the evidence ends."
+    }
+  ],
+  "slug": "street-cinema-lease-expiry-mall-opening-event-time-placebo-audit",
+  "tables": [
+    {
+      "caption": "Invented focal cinema monthly profit cells by admissions level and rent level, in currency units.",
+      "rows": [
+        [
+          "Scenario",
+          "Admissions",
+          "Contribution",
+          "Fixed plus rent",
+          "Monthly profit"
+        ],
+        [
+          "No mall, old rent",
+          "18000",
+          "144000",
+          "118000",
+          "26000"
+        ],
+        [
+          "Mall, old rent",
+          "16200",
+          "129600",
+          "118000",
+          "11600"
+        ],
+        [
+          "No mall, new rent",
+          "18000",
+          "144000",
+          "133200",
+          "10800"
+        ],
+        [
+          "Mall, new rent",
+          "16200",
+          "129600",
+          "133200",
+          "-3600"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented audit tests: placebo timing, real opening window, and lease-expiry timing panel.",
+      "rows": [
+        [
+          "Audit test",
+          "Focal or early group",
+          "Benchmark or late group",
+          "Difference",
+          "Reading"
+        ],
+        [
+          "Placebo opening minus 12 months",
+          "-1.1 percent",
+          "-0.8 percent",
+          "-0.3 points",
+          "No timed shock"
+        ],
+        [
+          "Placebo opening minus 6 months",
+          "-2.4 percent",
+          "-1.9 percent",
+          "-0.5 points",
+          "No timed shock"
+        ],
+        [
+          "Real mall opening window",
+          "-10.0 percent",
+          "-2.0 percent",
+          "-8.0 points",
+          "Admissions shock"
+        ],
+        [
+          "Closure by lease timing",
+          "5 of 6 closed",
+          "1 of 6 closed",
+          "66.7 points",
+          "Lease timing matters"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Mall Wounded It, the Lease Finished It: A Street Cinema Closure Audit"
+}
