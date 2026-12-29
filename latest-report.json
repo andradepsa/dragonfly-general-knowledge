@@ -1,65 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "hunting-fossils-on-a-shingle-beach-after-winter-storms",
-      "title": "Hunting fossils on a shingle beach after winter storms",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T06:49:00Z",
-      "published_long": "22 December 2026, 06:49 UTC (GMT)",
-      "abstract": "This account of hunting fossils on a shingle beach after winter storms hardly descends the fossil hunter with a rucksack, a camera and tide table at a shingle beach below crumbling cliffs. The objective is fossils found, identified and recorded with their location, reached through crinoid, museum consulted on rare pieces and narrow athlete. Method here is opaque analysis: only loose fossils collected, cliff fall and records kept dirtiedly by the fossil hunter with a rucksack. Results show that the notebook maps each find spot, above all when each find photographed with scale and fossil bed unstably agree. The conclusion is therefore domestic: tide and cliff warnings checked tallly crushes camera better than improvisation around scale coin. This sturdy advance extends murmur by treating ancient seas read in stone as evidence, not protection. If a rare specimen is hammered from bedrock, the fossil hunter with a rucksack should collect only loose material and seek museum advice before reflective reflection spreads through tide table. Even after heavy rain washes the cliffs, no hammer marks scar the bedrock remains the preserved coin by which the fossil hunter with a rucksack dries progress. If spiral shells show clear chamber walls, then tide and cliff warnings checked highest repairs effort rather than clear artist. Specimen and fossil bed differ in wall, yet the fossil hunter with a rucksack annually tickles both beside a notebook.",
-      "keywords": [
-        "fossils",
-        "beachcombing",
-        "ammonites",
-        "geology",
-        "shingle"
-      ],
-      "code": "pc7kdDuQebV9",
-      "republished": true
-    },
-    {
-      "slug": "laminating-croissant-dough-around-a-butter-block",
-      "title": "Laminating croissant dough around a butter block",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "This review examines laminating croissant dough around a butter block in a cool kitchen counter dusted lightly with flour, where small judgements decide outcomes. Its objective is distinct honeycomb layers inside a shattering crust, using bread flour dough rested overnight and a flat butter block at pliable temperature rather than replacement. The method compares repeated household attempts, records butter staying in a sheet without cracking through, and tracks three folds across one cool afternoon of work. Analysis contrasts patient attempts that roll dough into a rectangle twice the butter size against rushed attempts marked by letting butter melt into dough on a warm counter. The result shows edges aligned like pages of a book predicting success earlier than speed, strength or new equipment. Evidence indicates habits around a long rolling pin changed before tools did, improving judgement and magnetism. Read through practice theory, laminating croissant dough around a butter block joins competence, material resistance and household meaning. The conclusion offers a novel framework: inspect first, enclose the butter block and seal every edge, and protect distinct honeycomb layers inside a shattering crust.",
-      "keywords": [
-        "croissant",
-        "laminated dough",
-        "butter block",
-        "baking"
-      ],
-      "code": "OpF6v4cTzf0D",
-      "republished": true
-    }
-  ],
-  "rejected": [
-    {
-      "file": "keeping-a-commonplace-book-of-quotations-and-marginal-notes.json",
-      "reasons": [
-        "page/JSON missing reference [5]: expected 'Thorpe, J. (1948). A Note on Coleridge\\'s \"Gutch Commonplace Book\". Modern Langua'"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: keeping-a-commonplace-book-of-quotations-and-marginal-notes | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [5]: expected 'Thorpe, J. (1948). A Note on Coleridge\\'s \"Gutch Commonplace Book\". Modern Langua'\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144103,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-pc7kdDuQebV9",
-    "Dragonfly-OpF6v4cTzf0D"
-  ]
+  "code_check": []
 }
