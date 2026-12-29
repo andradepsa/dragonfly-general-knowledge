@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a definitive headline built from a twenty-eight-patient remedy trial. The headline announces seventy-five percent success after two weeks, using a surrogate marker rather than how patients feel or function. The method reconstructs an invented composite ledger with fourteen people per arm, three missing outcomes, and a six-month patient-important target. It then compares completer, intention-to-treat, worst-case, safety, follow-up, and sample-size calculations under explicit criteria. The results show marker response in 9 of 12 treated completers against 4 of 13 controls, a 44.2 percentage-point gap. Counting missing participants as non-responders reduces that gap to 35.7 points, and the patient-important gap is only 10.9 points. Fourteen days cover 7.8 percent of the required follow-up, while zero serious harms in fourteen people still allow a rate near 19.3 percent. The conclusion is that the marker signal may justify a larger trial, but it cannot support a definitive remedy claim. This contribution offers a new approach for readers: audit the denominator, endpoint, clock, and missing people before accepting any percentage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the remedy, twenty-eight participants, marker responses, patient-important outcomes, harms, durations and headline are invented composite teaching constructions declared as such in the text, and no real trial or product was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Completer marker difference = 9/12 - 4/13 = 0.750 - 0.308 = 0.442, or 44.2 percentage points",
+    "Completer marker relative risk = (9/12) / (4/13) = 0.750 / 0.308 = 2.44",
+    "Missing-as-non-response difference = 9/14 - 4/14 = 0.643 - 0.286 = 0.357, or 35.7 percentage points",
+    "Worst-case marker difference = 9/14 - 5/14 = 0.643 - 0.357 = 0.286, or 28.6 percentage points",
+    "Patient-important difference = 5/12 - 4/13 = 0.417 - 0.308 = 0.109, or 10.9 percentage points",
+    "Follow-up coverage = 14 / 180 = 0.078, or 7.8 percent of the durability horizon",
+    "Exact one-sided upper bound after zero serious harms in 14 people = 1 - 0.05^(1/14) = 0.193, or 19.3 percent",
+    "Illustrative confirmatory size per arm = (1.96 + 0.84)^2 x [0.45 x 0.55 + 0.30 x 0.70] / 0.15^2 = 159.4, rounded to 160"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "surrogate endpoint",
+    "small clinical trial",
+    "patient-important outcome",
+    "missing outcome data",
+    "health headline",
+    "definitive claim audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:52:45Z",
+  "references": [
+    {
+      "authors": "Fleming, T. R.; DeMets, D. L.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/0003-4819-125-7-199610010-00011",
+      "title": "Surrogate end points in clinical trials: are we being misled?",
+      "url": "https://doi.org/10.7326/0003-4819-125-7-199610010-00011",
+      "year": 1996
+    },
+    {
+      "authors": "Ciani, O.; Buyse, M.; Garside, R.; Pavey, T.; Stein, K.; Sterne, J. A. C.; Taylor, R. S.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.f457",
+      "title": "Comparison of treatment effect sizes associated with surrogate and final patient relevant outcomes in randomised controlled trials: meta-epidemiological study",
+      "url": "https://doi.org/10.1136/bmj.f457",
+      "year": 2013
+    },
+    {
+      "authors": "Button, K. S.; Ioannidis, J. P. A.; Mokrysz, C.; Nosek, B. A.; Flint, J.; Robinson, E. S. J.; Munafo, M. R.",
+      "database": "nature",
+      "source": "Nature Reviews Neuroscience",
+      "source_site": "https://doi.org/10.1038/nrn3475",
+      "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+      "url": "https://doi.org/10.1038/nrn3475",
+      "year": 2013
+    },
+    {
+      "authors": "Elliott, M. R.",
+      "database": "annual reviews",
+      "source": "Annual Review of Statistics and Its Application",
+      "source_site": "https://doi.org/10.1146/annurev-statistics-032921-035359",
+      "title": "Surrogate endpoints in clinical trials",
+      "url": "https://doi.org/10.1146/annurev-statistics-032921-035359",
+      "year": 2023
+    },
+    {
+      "authors": "Pannuti, C. M.; Sendyk, D. I.; Gracas, Y. T.; Takai, S. L.; Saboia, V. P. A.; Romito, G. A.; Mendes, F. M.",
+      "database": "scielo",
+      "source": "Brazilian Oral Research",
+      "source_site": "https://doi.org/10.1590/1807-3107bor-2020.vol34.0073",
+      "title": "Clinically relevant outcomes in dental clinical trials: challenges and proposals",
+      "url": "https://doi.org/10.1590/1807-3107bor-2020.vol34.0073",
+      "year": 2020
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "database": "plos medicine",
+      "source": "PLoS Medicine",
+      "source_site": "https://doi.org/10.1371/journal.pmed.0020124",
+      "title": "Why most published research findings are false",
+      "url": "https://doi.org/10.1371/journal.pmed.0020124",
+      "year": 2005
+    },
+    {
+      "authors": "Schulz, K. F.; Chalmers, I.; Hayes, R. J.; Altman, D. G.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.273.5.408",
+      "title": "Empirical evidence of bias: dimensions of methodological quality associated with estimates of treatment effects in controlled trials",
+      "url": "https://doi.org/10.1001/jama.273.5.408",
+      "year": 1995
+    },
+    {
+      "authors": "Chan, A. W.; Hrobjartsson, A.; Haahr, M. T.; Gotzsche, P. C.; Altman, D. G.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.291.20.2457",
+      "title": "Empirical evidence for selective reporting of outcomes in randomized trials: comparison of protocols to published articles",
+      "url": "https://doi.org/10.1001/jama.291.20.2457",
+      "year": 2004
+    },
+    {
+      "authors": "Dwan, K.; Altman, D. G.; Arnaiz, J. A.; Bloom, J.; Chan, A. W.; Cronin, E.; Decullier, E.; Easterbrook, P. J.; von Elm, E.; Gamble, C.; Ghersi, D.; Ioannidis, J. P. A.; Simes, J.; Williamson, P. R.",
+      "database": "plos one",
+      "source": "PLoS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0003081",
+      "title": "Systematic review of the empirical evidence of study publication bias and outcome reporting bias",
+      "url": "https://doi.org/10.1371/journal.pone.0003081",
+      "year": 2008
+    },
+    {
+      "authors": "Schulz, K. F.; Altman, D. G.; Moher, D.; CONSORT Group",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.c332",
+      "title": "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials",
+      "url": "https://doi.org/10.1136/bmj.c332",
+      "year": 2010
+    },
+    {
+      "authors": "Sterne, J. A. C.; Savovic, J.; Page, M. J.; Elbers, R. G.; Blencowe, N. S.; Boutron, I.; Cates, C. J.; Cheng, H. Y.; Corbett, M. S.; Eldridge, S. M.; Emberson, J. R.; Hernan, M. A.; Hopewell, S.; Hrobjartsson, A.; Junqueira, D. R.; Juni, P.; Kirkham, J. J.; Lasserson, T.; Li, T.; McAleenan, A.; Reeves, B. C.; Shepperd, S.; Shrier, I.; Stewart, L. A.; Tilling, K.; White, I. R.; Whiting, P. F.; Higgins, J. P. T.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.l4898",
+      "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials",
+      "url": "https://doi.org/10.1136/bmj.l4898",
+      "year": 2019
+    },
+    {
+      "authors": "Naci, H.; Smalley, K. R.; Kesselheim, A. S.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.2017.9415",
+      "title": "Characteristics of preapproval and postapproval studies for drugs granted accelerated approval by the US Food and Drug Administration",
+      "url": "https://doi.org/10.1001/jama.2017.9415",
+      "year": 2017
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A short health headline can travel farther than the study behind it. It may announce a definitive remedy in one confident sentence. Readers then meet a percentage before they meet a denominator. Seventy-five percent sounds large, stable, and almost final. Yet that figure might describe nine people among twelve completers. It might also describe a laboratory marker, not recovered health. The central problem is therefore not arithmetic alone. The problem is the distance between a narrow measurement and a broad promise. This article asks how much of that promise survives a careful audit. It also asks which missing details change the verdict most.\n\nImagine a new remedy tested in twenty-eight adults. Fourteen receive the remedy and fourteen receive a comparison treatment. The invented trial lasts fourteen days. Its main measure is a blood marker falling by at least thirty percent. A press note calls marker response treatment success. It reports seventy-five percent success in the remedy group. It does not foreground the twelve-person denominator behind that rate. Nor does it explain that three randomized participants lack final measurements. The story also omits symptom relief, daily functioning, relapse, and later harms. Those omissions turn a preliminary signal into an apparently settled answer.\n\nSurrogate endpoints are attractive because they arrive early and cheaply. A marker may change within days, while recovery can require months. Fleming and DeMets warned that treatment effects on a surrogate must reliably predict effects on the clinical outcome [1]. That requirement often fails when disease follows several causal pathways. A remedy may move one pathway and leave another untouched. It may also create harm through a route outside the marker. Early biological activity is therefore useful evidence, but it is not automatically patient benefit. The distinction matters most when public language removes every qualification.\n\nEmpirical comparisons reinforce that caution. Ciani and colleagues found larger treatment effects in trials using surrogate outcomes than in trials using final patient-relevant outcomes [2]. Their adjusted ratio of odds ratios was 1.46. That finding does not prove every surrogate result is inflated. It does show why a striking early percentage deserves extra scrutiny. Small samples add a second layer of uncertainty. Button and colleagues explained that low power both misses true effects and exaggerates significant ones [3]. A tiny trial can thus produce a memorable number precisely because random variation was favourable.\n\nThis audit uses invented composite data, declared openly from the start. No real remedy, patient, clinic, sponsor, or headline is being judged. The numbers are constructed so every calculation can be checked by hand. That design lets readers separate three questions often merged in publicity. First, did the marker move more in one group? Second, did people feel or function better? Third, was observation long and complete enough for a definitive claim? A favourable answer to the first question cannot substitute for the other two. The contribution of this article is a transparent sequence for keeping them apart.\n\nThe new approach proposed here is a four-lock audit. The denominator lock restores everyone randomized, including missing participants. The endpoint lock separates marker response from patient-important improvement. The clock lock compares observed follow-up with the period over which benefit must last. The safety lock asks what zero observed serious harms can actually exclude. Each lock uses simple counts, rates, differences, and bounds. Together they convert a headline into a graded claim. The result may still support further research. It will not support certainty that the design never earned.\n\nHealth news often compresses a chain of inference into one adjective. Words such as breakthrough, proven, and definitive do heavy persuasive work. They tell readers that debate has ended before evidence is inspected. That compression is especially risky for remedies aimed at chronic symptoms. Hope is understandable, and disappointment can make any signal feel decisive. Yet hope does not enlarge a sample or lengthen follow-up. A careful reader can welcome research while refusing premature certainty. The audit below models that balanced stance. It neither mocks the investigators nor treats a marker as meaningless. It asks what claim the design can carry without bending.\n\nThe catalogue theme behind this article is scientific dissemination. A study can be competently conducted and still be badly announced. Conversely, a weak study can acquire authority through confident repetition. Social sharing strips away denominators first, then caveats, then comparison groups. What remains is a portable percentage attached to a product name. Rebuilding the omitted context is therefore a public reasoning skill. It belongs in classrooms, newsrooms, clinics, and family conversations. The four-lock audit is designed for that everyday setting. It requires no specialist software and only modest arithmetic. Its discipline lies in asking the same questions every time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A surrogate endpoint is a substitute measurement for a clinical outcome. Examples include a blood value, scan feature, physiological reading, or intermediate event. Its appeal is practical rather than magical. It can shorten trials, reduce cost, and reveal biological activity sooner. Those advantages are real in early development. A phase-two signal can help decide whether a larger trial is worthwhile. Trouble begins when a screening measure inherits the language of final proof. The endpoint has then changed roles without changing evidence. Readers deserve to know which role it is playing [1].\n\nCorrelation alone cannot validate a surrogate. People with better marker values may indeed have better prognoses. That association does not guarantee that forcing the marker downward improves health. Treatment could alter the assay, a side pathway, or a compensatory response. Elliott's review places this issue inside causal inference, including the surrogate paradox [4]. In that paradox, the marker improves while the ultimate clinical effect is harmful. Such a reversal sounds counterintuitive until mechanisms are drawn explicitly. A diagram with several arrows is more honest than one arrow labelled success. It shows where benefit, neutrality, and harm could travel separately.\n\nPatient-important outcomes ask what changed in a person's life. They include survival, symptoms, mobility, cognition, work capacity, and quality of life. Pannuti and colleagues define clinically relevant outcomes through how patients feel, function, or survive [5]. Their dental examples also show why such outcomes can be slow and uncommon. Long follow-up and large samples become necessary when events are rare. That burden explains the temptation to use surrogates. It does not erase the inferential gap between a marker and lived benefit. Convenience can justify a preliminary design, not a definitive conclusion.\n\nSmall samples magnify both random error and selective attention. Ioannidis argued that claimed findings become less credible when studies are smaller and flexibility is greater [6]. Flexibility includes choices about endpoints, thresholds, subgroups, timing, and analysis populations. Each choice may look reasonable in isolation. Together they create many paths toward a publishable positive result. Button and colleagues likewise linked low power with overestimated effects and poor reproducibility [3]. The issue is not that small trials are useless. They can assess feasibility, dosing, adherence, and early safety signals. Their estimates simply carry wide uncertainty and need modest language.\n\nBias can enlarge an effect before statistics begins. Schulz and colleagues studied 250 controlled trials from 33 meta-analyses [7]. Inadequate allocation concealment was associated with odds ratios exaggerated by 41 percent. Unclear concealment was associated with exaggeration of 30 percent. Lack of double-blinding was associated with exaggeration of 17 percent. Those historical estimates should not be applied mechanically to every modern trial. They nevertheless identify design details that a headline never mentions. Randomization is a process, not a magic word. Concealment, blinding, exclusions, and follow-up determine how much protection it provides.\n\nOutcome reporting creates another filter between data and publicity. Chan and colleagues compared protocols with published articles in 102 randomized trials [8]. Sixty-two percent had at least one primary outcome changed, introduced, or omitted. Statistically significant efficacy outcomes had higher odds of full reporting. Dwan and colleagues later reviewed cohort evidence on publication and outcome reporting bias [9]. They found significant outcomes had odds of full reporting ranging from 2.2 to 4.7. A reader who sees only the winning endpoint cannot judge the contest. The protocol and registry record are therefore part of the evidence.\n\nMissing participants are not a clerical footnote. People may leave because of side effects, worsening symptoms, inconvenience, or recovery. Those reasons can differ between treatment arms. Removing them creates a completer population that randomization no longer guarantees to balance. The resulting comparison may favour the group whose struggling participants disappeared. Intention-to-treat analysis preserves the randomized groups as far as possible. It still requires assumptions when outcomes are missing. Sensitivity analyses should show whether conclusions survive plausible assumptions. A definitive claim should not depend on the friendliest treatment of absent people.\n\nSafety has a similar denominator problem. Zero serious harms sounds reassuring in a small group. Yet fourteen exposed people cannot exclude uncommon or delayed injury. The familiar rule of three gives an approximate upper bound of three divided by the sample size. With fourteen people, that bound is about 21.4 percent. An exact one-sided calculation gives about 19.3 percent. Neither number estimates that harm is likely. Both show how little a zero can prove. Duration matters as well, because late harms cannot appear before they have time to occur.\n\nThresholds deserve separate attention in surrogate research. A continuous marker can be converted into responder and non-responder categories. That conversion simplifies communication but discards information near the boundary. A fall of 29 percent becomes failure, while 31 percent becomes success. Measurement noise can move a participant across that line. Baseline severity also affects how easily a percentage threshold is reached. Dichotomisation may be clinically justified when the cut point predicts outcomes. Without validation, it can manufacture a cleaner story than the underlying measurements support. Readers should ask whether mean change, distribution, and threshold results agree. A single responder percentage hides all three comparisons.\n\nRegression to the mean is another quiet force in short studies. People often enrol when symptoms or marker values are unusually bad. Later measurements may drift toward their personal average without treatment. A control group helps separate that drift from remedy effects. In the invented ledger, four of thirteen controls crossed the marker threshold. That background response warns against attributing every treated improvement to the product. It also shows why before-and-after testimonials are weak evidence. Natural fluctuation, concurrent care, expectation, and measurement variation all operate together. Randomization does not eliminate those forces. It distributes them more fairly between compared groups.\n\nMultiplicity grows when many markers, time points, and subgroups are available. Each additional analysis creates another chance for a favourable pattern. The danger is not merely statistical; it is narrative. Investigators and journalists naturally notice the largest difference first. If that difference becomes the headline, selection has already occurred. Prespecification limits the garden of forking paths before results are known. Registration timestamps help readers verify that discipline. Corrections and full outcome tables help after publication. Without those safeguards, a small trial can look decisive through accumulated choices. Ioannidis linked such flexibility with lower credibility of claimed findings [6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite trial. Every participant count, response, harm, and duration is constructed for teaching. No source patient record was searched, sampled, or reviewed. The protocol for this audit was fixed before calculations were interpreted. Its first step defines the public claim exactly as a reader encounters it. The claim is that a remedy is definitively successful because seventy-five percent responded within two weeks. The second step reconstructs the smallest ledger that can produce that sentence. The third step tests alternative denominators, endpoints, durations, and safety interpretations. This procedure makes each hidden assumption visible and numerically consequential.\n\nThe invented trial randomizes twenty-eight adults with a chronic fluctuating condition. Fourteen are assigned to the remedy and fourteen to usual care plus placebo. Eligibility requires a raised blood marker and persistent symptoms. Exclusion criteria remove pregnancy, severe organ disease, and recent treatment changes. Those criteria create a narrower sample than the general public addressed by the headline. Baseline age, sex, symptom severity, and marker level are assumed balanced. Allocation is described only as randomized in the imaginary press note. Concealment and blinding details are absent, so they cannot be credited. That absence is itself an audit finding, not proof of misconduct.\n\nFollow-up lasts fourteen days for every participant. The primary marker outcome is a fall of at least thirty percent from baseline. A secondary patient-important outcome combines meaningful symptom relief with improved daily functioning. The imaginary protocol states that durable benefit should be judged at six months. Six months are represented here by 180 days for simple calculation. Adverse events are collected during the fourteen-day window. Serious harms are counted separately from mild nausea, headache, or fatigue. The headline nevertheless uses the word definitive. The audit therefore compares the claim with the protocol's own longer horizon.\n\nTwelve remedy participants and thirteen controls complete the final visit. Two treated participants and one control have missing marker outcomes. Among completers, nine treated participants meet the marker threshold. Four controls meet the same threshold. Patient-important improvement occurs in five treated completers and four control completers. Mild adverse events affect three treated participants and one control. No serious harm is observed in either arm during fourteen days. These counts form the complete invented data source for the audit. No additional hidden subgroup or rescue analysis is allowed to enter later.\n\nThe first analysis reproduces the headline from completers only. It divides nine marker responders by twelve treated completers. That calculation gives exactly seventy-five percent. It then compares 9 of 12 with 4 of 13 in controls. The control rate is 30.8 percent after rounding. The absolute difference is 44.2 percentage points. The relative risk is 2.44 after rounding. A Fisher exact calculation for that two-by-two table gives a two-sided value near 0.047. That borderline result is reported only to show sensitivity. It is not treated as a licence for definitive language.\n\nThe second analysis restores the randomized denominator. Its inclusion rule keeps all twenty-eight assigned participants in their original arms. Missing marker outcomes are first counted as non-response in both groups. The treated rate becomes 9 of 14, or 64.3 percent. The control rate becomes 4 of 14, or 28.6 percent. Their difference falls to 35.7 percentage points. A worst-case sensitivity analysis then favours the control arm. It counts both missing treated participants as non-responders and the missing control as a responder. The rates become 64.3 percent against 35.7 percent, leaving 28.6 points.\n\nThe third analysis changes the endpoint rather than the denominator. It compares patient-important improvement among completers. Five of twelve treated participants improve, giving 41.7 percent. Four of thirteen controls improve, giving 30.8 percent. The absolute difference is only 10.9 percentage points. An approximate ninety-five percent interval runs from minus 26.6 to plus 48.4 points. That interval is wide because the sample is tiny. It includes meaningful benefit, no benefit, and appreciable disadvantage. The marker result therefore cannot be translated into a precise claim about lived improvement. Endpoint selection changes both magnitude and certainty.\n\nThe fourth analysis audits time and safety together. Fourteen observed days are divided by the 180-day durability horizon. The quotient is 0.078, or 7.8 percent of the target period. The remaining 166 days are unobserved for relapse and late harm. Safety analysis starts with zero serious harms among fourteen treated participants. The rule-of-three upper bound is 3 divided by 14, or 21.4 percent. The exact one-sided ninety-five percent upper bound is 19.3 percent. Mild events are also compared as 3 of 14 against 1 of 14. That difference is 14.3 percentage points, again with substantial uncertainty.\n\nThe final analysis asks how large a more decisive trial might need to be. Suppose patient-important response is 30 percent under control care. Suppose a worthwhile remedy effect raises it to 45 percent. That is a fifteen-point absolute improvement. A standard two-group calculation with five percent two-sided error and eighty percent power needs about 160 people per arm. The total is about 320 participants before allowing for attrition. That total is 11.4 times the invented trial's twenty-eight participants. The calculation is illustrative, not a universal sample-size law. It shows the scale required when the endpoint is clinically meaningful and the effect is moderate.\n\nReporting standards guide how the audit judges completeness. CONSORT 2010 asks trial reports to describe design, participants, interventions, outcomes, sample size, randomization, blinding, flow, harms, and limitations [10]. RoB 2 separates bias arising from randomization, deviations, missing outcome data, measurement, and selective reporting [11]. Those frameworks prevent one favourable percentage from carrying the whole evaluation. Accelerated-approval research offers a related real-world warning. Naci and colleagues found confirmatory studies often retained surrogate outcomes and design limitations [12]. Early access or early publicity therefore needs a credible path to confirmation. The curricular anchor is scientific dissemination under EM13CNT303 in the national common curricular base [13].\n\nTwo additional sensitivity checks were prespecified for interpretation. The first moves one treated marker responder into the non-responder column. That check shows whether conventional significance depends on a single classification. The second examines attrition inflation for a confirmatory trial. It divides the required analysed sample by the expected retention proportion. Both checks are arithmetic stress tests, not new data collection. They prevent the audit from treating the observed ledger as exact truth. They also show how planning assumptions alter recruitment targets. A result that changes meaning after one reclassification needs cautious wording. A plan that ignores attrition risks repeating the same missing-data problem.\n\nThe audit grading rule was also fixed in advance. A claim could be called definitive only if all four locks passed. The denominator lock required randomized participants to remain visible. The endpoint lock required patient-important benefit with useful precision. The clock lock required follow-up covering the durability horizon. The safety lock required enough exposure to bound serious harm meaningfully. Failure of any lock downgraded the claim to preliminary. That rule is intentionally strict because definitive is a strong public word. A promising signal can pass a lower threshold for further research. Separating those thresholds avoids both hype and nihilism.\n\nComparisons were kept in absolute percentage points wherever possible. Relative measures were reported only beside their underlying counts. That choice follows the audit purpose: readers need to see how many people stand behind a ratio. A relative risk of 2.44 sounds dramatic with 9 of 12 against 4 of 13. The same ratio from 900 of 1200 against 400 of 1300 would carry far more precision. Counts reveal that difference instantly. Intervals were used sparingly and labelled approximate. Exact tests were treated as sensitivity indicators, not truth machines. The analysis therefore privileges magnitude, completeness, and uncertainty over threshold theatre."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline is arithmetically reproducible but inferentially overextended. Nine divided by twelve is indeed seventy-five percent. That narrow statement is true inside the invented ledger. The problem begins when seventy-five percent is called remedy success without qualification. Success then appears to mean that three quarters of patients benefited. In fact, three quarters of treated completers crossed a marker threshold. Two treated participants are absent from that denominator. The control response rate is also absent from the headline. A percentage without its comparison group invites readers to imagine a near-zero background rate. Here the background marker response was already 30.8 percent among controls.\n\nRestoring randomized participants changes the story without erasing the signal. The treated marker rate falls from 75.0 to 64.3 percent. The control rate falls slightly from 30.8 to 28.6 percent. The absolute gap narrows from 44.2 to 35.7 percentage points. That remains a potentially interesting early difference. It is not, however, the same evidence as the headline suggests. The Fisher exact value moves from about 0.047 among completers to about 0.128 under missing-as-non-response. Crossing a conventional threshold should not decide truth by itself. The movement nevertheless exposes how much the celebrated result depends on three absent outcomes.\n\nThe worst-case analysis is deliberately unfavourable, not a best estimate. It asks whether the claim survives when missing outcomes break against the remedy. Under that assumption, the marker gap becomes 28.6 percentage points. The direction remains positive in this invented example. That robustness is worth acknowledging. A fair audit does not pretend every sensitivity analysis destroys the finding. It distinguishes a persistent signal from a definitive conclusion. The signal survives several denominator choices. Its precision, clinical meaning, durability, and safety remain unresolved. Those unresolved dimensions are exactly what the word definitive conceals.\n\nChanging one completer outcome shows the fragility of the borderline significance claim. If eight rather than nine treated completers respond, the treated rate becomes 66.7 percent. The gap against 30.8 percent in controls becomes 35.9 points. The Fisher exact value rises to about 0.115. One person's marker classification therefore changes the conventional significance label. That sensitivity is expected with only twenty-five completers. It does not mean the observed data are worthless. It means a binary significant-or-not story is too brittle for public certainty. Estimates and intervals communicate the uncertainty more honestly than a threshold celebration [3].\n\nThe endpoint lock produces the largest change in interpretation. Marker response differs by 44.2 points among completers. Patient-important improvement differs by only 10.9 points. The first number can dominate a press release because it is larger and earlier. The second number is closer to what a patient would ask before taking a remedy. Its approximate interval extends from minus 26.6 to plus 48.4 points. That breadth reflects the tiny sample rather than proof of no benefit. A larger trial could reveal a worthwhile effect. The present invented data simply cannot locate that effect with useful precision.\n\nThis divergence is biologically plausible under several mechanisms. The remedy might suppress marker production without repairing tissue injury. It might improve a laboratory pathway while symptoms arise from another process. It might cause fatigue that offsets a genuine physiological gain. It might also need longer exposure before symptom relief appears. None of those explanations can be selected from the two-week ledger. Fleming and DeMets described precisely such alternative causal routes [1]. Elliott's surrogate-paradox framework adds the possibility of net harm despite marker improvement [4]. The correct response is targeted follow-up, not rhetorical certainty in either direction.\n\nThe clock lock is equally severe. Fourteen days represent only 7.8 percent of a 180-day durability horizon. A chronic condition can relapse, adapt, or generate delayed adverse effects after week two. Early marker suppression may fade when treatment stops. Adherence may collapse when novelty, supervision, or free supply ends. Conversely, benefit may grow as tissue repair catches up with biochemistry. The invented trial cannot distinguish those trajectories. Calling the remedy definitive at day fourteen therefore confuses an interim observation with a completed story. Time is not a formatting detail; it is part of the outcome definition.\n\nSafety language needs the same discipline. Zero serious harms among fourteen treated people is welcome news. It is not evidence that serious harm is rare. The exact upper bound near 19.3 percent shows the statistical room left by a small denominator. That bound should never be quoted as a predicted harm rate. It marks a rate still compatible with seeing zero events in fourteen people. Mild adverse events were also more frequent with the remedy, at 21.4 percent against 7.1 percent. The difference is 14.3 points, based on three events against one. A definitive benefit claim cannot responsibly ignore that unresolved harm side.\n\nSample-size arithmetic clarifies what confirmation would require. Detecting an increase in patient-important response from 30 to 45 percent needs roughly 160 participants per arm. Allowing ten percent attrition would raise recruitment to about 178 per arm. That planning figure comes from dividing 160 by 0.90 and rounding up. The total recruitment target would be about 356 people. Compared with twenty-eight randomized participants, that is nearly thirteen times as many. Such a trial would also need six-month follow-up and prespecified harm collection. Its cost explains why small surrogate studies are performed first. Cost does not convert their findings into final answers.\n\nDesign transparency could strengthen or weaken the signal. Readers need to know how the allocation sequence was generated and concealed. They need to know who was blinded and whether the marker laboratory was masked. They need the registry entry, protocol date, primary endpoint, and analysis population. CONSORT reporting items make those details explicit rather than decorative [10]. RoB 2 then helps judge whether missing data or selective reporting could bias the estimate [11]. In the imaginary press note, those safeguards are unspecified. Unspecified does not mean absent in reality. It means the public claim asks for trust without supplying the evidence needed to grant it.\n\nSelective reporting remains a live alternative explanation. Perhaps the marker threshold was prespecified and the patient outcome was secondary. Perhaps several thresholds were examined and thirty percent looked best. Perhaps symptom outcomes were measured but omitted because they were unimpressive. Chan and colleagues showed that primary outcomes often changed between protocol and publication [8]. Dwan and colleagues found significant outcomes were more likely to be fully reported [9]. Those findings do not accuse the imaginary investigators of misconduct. They show why a registry timestamp matters before a result is celebrated. Without it, readers cannot separate confirmation from post hoc selection.\n\nRegulatory experience shows that early surrogate success can create a long confirmation debt. Naci and colleagues examined drugs granted accelerated approval in the United States [12]. Preapproval studies had a median of 132 participants. Half of required confirmatory studies were completed after at least three years. Many confirmatory trials still relied on surrogate measures. That context is more rigorous than a press headline, yet uncertainty persisted. A twenty-eight-person, fourteen-day composite trial sits far below that evidentiary level. If regulated accelerated pathways require confirmation, an unqualified definitive headline requires even stronger restraint. Early promise should trigger a dated confirmatory plan.\n\nA responsible public sentence is easy to write. It would say that nine of twelve treated completers met a two-week marker threshold, compared with four of thirteen controls. It would add that three randomized participants had missing outcomes. It would state that patient-important improvement differed by 10.9 points with wide uncertainty. It would note that durability beyond fourteen days and uncommon harms remain unknown. That sentence is less exciting than a definitive remedy announcement. It is also more informative and still acknowledges a possible signal. Scientific dissemination should preserve the conditions under which a claim is true [13]. Removing those conditions is not simplification; it is distortion.\n\nThe control group deserves more respect in public interpretation. Four control participants crossed the marker threshold without the remedy. Their improvement might reflect natural fluctuation, usual care, expectation, or measurement variation. Whatever the mechanism, the headline's seventy-five percent is not a net benefit rate. Net marker response is the difference between groups, not the treated rate alone. Among completers that net difference is 44.2 percentage points. Under missing-as-non-response it is 35.7 points. Those figures remain substantial enough to investigate. They are nevertheless different from saying seventy-five percent of patients were successfully treated. Language that merges gross response with attributable benefit overstates causality.\n\nBaseline comparability is another unknown hidden by the small sample. Randomization with fourteen people per arm can still produce imbalance. One group might start with higher marker values or milder symptoms. Percentage change can then favour the group with more room to fall. Adjusted analysis could help if prespecified and measured well. With twenty-eight participants, however, adjustment models quickly become unstable. Adding many covariates would consume degrees of freedom and invite overfitting. The honest solution is transparent baseline tables and a larger confirmatory sample. A press note that omits baseline information leaves readers unable to judge fairness. Randomization is a promise that still needs visible implementation [7].\n\nAdherence and co-interventions could also shape the two-week result. Participants may receive extra attention, reminders, diet advice, or rescue medication. Those supports might not accompany ordinary use after publicity. If adherence was unusually high under trial supervision, real-world response could be lower. If controls sought outside treatments, the contrast could be diluted. The invented ledger does not specify those behaviours. That silence limits transportability beyond the trial setting. A definitive claim implicitly addresses future patients in ordinary conditions. Evidence from a tightly supported fortnight cannot automatically travel there. Implementation details are part of the intervention being claimed.\n\nEquity and eligibility further narrow the headline's reach. Exclusion criteria removed pregnancy, severe organ disease, and recent treatment changes. Older adults, people with multiple conditions, and those taking interacting medicines may be absent. Yet a definitive remedy announcement addresses everyone with the condition. Treatment effects and harms can differ across those groups. Small homogeneous samples are useful for early signal detection. They are poor foundations for universal advice. Reporting who was eligible, who enrolled, and who completed is therefore essential. CONSORT flow information makes that narrowing visible [10]. Without it, readers may assume the sample resembles them when it does not.\n\nCost and opportunity cost belong in the final judgement as well. A remedy adopted prematurely can displace effective care, consume savings, and delay diagnosis. Even a harmless product can cause harm through substitution. Clinicians may face pressure to prescribe before confirmatory evidence arrives. Payers may fund widespread use while trials become harder to recruit. Once everyone believes benefit is proven, randomization can seem unethical. Premature certainty can thus destroy the very evidence needed to test it. That feedback loop is a strong reason for disciplined early language. Promising is not a weak word; it is an accurate invitation to verify."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a definitive headline arising from a twenty-eight-patient remedy trial. The method restored missing participants, separated surrogate response from patient-important improvement, and compared fourteen days with a 180-day horizon. The results preserve an early marker signal but weaken every basis for certainty. Marker response was 9 of 12 against 4 of 13 among completers. Counting missing outcomes as non-response reduced the gap from 44.2 to 35.7 percentage points. Patient-important improvement differed by only 10.9 points, with an interval spanning harm and large benefit. Fourteen days covered 7.8 percent of the durability period.\n\nThe conclusion is therefore graded rather than dismissive. The invented remedy may deserve a larger, longer, prespecified trial. It has not earned the label definitive. Zero serious harms in fourteen treated people still leaves an exact upper bound near 19.3 percent. A moderate patient-important effect could require about 160 participants per arm before attrition. Those numbers show why denominator, endpoint, clock, and safety must be audited together. A favourable marker percentage answers only the first and easiest question. Patients need evidence about feeling, functioning, durability, and harm.\n\nThis contribution is a reader-facing audit that uses only transparent counts and checkable calculations. Its new approach is the four-lock sequence: denominator, endpoint, clock, and safety. The sequence can be applied before sharing a health headline or changing personal treatment. It asks who was randomized, who disappeared, what outcome mattered, how long observation lasted, and what zero harms excluded. It also asks whether the protocol and registry preceded the celebrated result. Those questions align with reporting and risk-of-bias standards rather than suspicion for its own sake [10][11]. They protect genuine early discoveries from being oversold and then distrusted.\n\nA better headline would announce a promising two-week marker signal needing confirmation. That wording keeps curiosity alive without manufacturing certainty. It invites the larger trial that patients and clinicians actually need. It also respects the twenty-eight invented participants by not making their incomplete data carry more meaning than possible. Definitive should be reserved for evidence with adequate size, relevant outcomes, complete follow-up, and characterized harms. Until those conditions are met, seventy-five percent of twelve is a starting point. It is not a verdict on a remedy.\n\nReaders can apply the same audit to the next remedy headline. Ask for the randomized denominator before admiring the percentage. Ask whether the endpoint was a marker or a change in daily life. Ask how long participants were followed and who disappeared. Ask what harms were sought, observed, and still possible. Ask whether the protocol was registered before results were known. Those questions take minutes and prevent a preliminary signal from becoming false certainty. They also give good research a fairer hearing. A study that survives the four locks deserves stronger language. A study that fails them may still deserve funding, replication, and careful hope.\n\nThe final verdict is narrow, checkable, and deliberately unspectacular. Nine of twelve treated completers crossed a surrogate threshold in fourteen days. That observation is interesting, but it is not definitive proof of patient benefit. Missing outcomes, a 10.9-point patient-important gap, short follow-up, and a wide safety bound all block certainty. The contribution of this audit is to make those blockers numerical rather than rhetorical. Its new approach turns scepticism into a repeatable sequence of questions. Used consistently, that sequence protects patients, journalists, clinicians, and honest investigators alike. It lets early evidence be promising without pretending to be final. That restraint is not hostility toward innovation, nor is it a demand that every early study answer every clinical question at once. It is simply the difference between noticing a signal and declaring the search finished before patients have been followed long enough."
+    }
+  ],
+  "slug": "twenty-eight-patient-remedy-surrogate-marker-two-week-headline-audit",
+  "tables": [
+    {
+      "caption": "Invented composite twenty-eight-patient trial ledger at fourteen days, with marker response, patient-important improvement, missing outcomes, and harms by randomized arm.",
+      "rows": [
+        [
+          "Arm",
+          "Randomized",
+          "Completers",
+          "Missing",
+          "Marker responders",
+          "Marker rate among completers",
+          "Patient-important improvement",
+          "Mild adverse events",
+          "Serious harms"
+        ],
+        [
+          "Remedy",
+          "14",
+          "12",
+          "2",
+          "9 of 12",
+          "75.0 percent",
+          "5 of 12 (41.7 percent)",
+          "3 of 14 (21.4 percent)",
+          "0 of 14"
+        ],
+        [
+          "Control",
+          "14",
+          "13",
+          "1",
+          "4 of 13",
+          "30.8 percent",
+          "4 of 13 (30.8 percent)",
+          "1 of 14 (7.1 percent)",
+          "0 of 14"
+        ],
+        [
+          "Difference",
+          "0",
+          "-1",
+          "+1",
+          "-",
+          "44.2 percentage points",
+          "10.9 percentage points",
+          "14.3 percentage points",
+          "0 observed"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Four-lock audit scenarios showing how denominator, endpoint, follow-up, safety bound, and confirmatory sample size change the definitive headline claim.",
+      "rows": [
+        [
+          "Audit scenario",
+          "Remedy",
+          "Control",
+          "Difference or bound",
+          "Interpretation"
+        ],
+        [
+          "Completer marker response",
+          "9/12 = 75.0 percent",
+          "4/13 = 30.8 percent",
+          "44.2 points",
+          "Headline reproduced, three people omitted"
+        ],
+        [
+          "Missing counted as non-response",
+          "9/14 = 64.3 percent",
+          "4/14 = 28.6 percent",
+          "35.7 points",
+          "Randomized denominator restored"
+        ],
+        [
+          "Worst case for remedy",
+          "9/14 = 64.3 percent",
+          "5/14 = 35.7 percent",
+          "28.6 points",
+          "Signal persists, certainty does not"
+        ],
+        [
+          "Patient-important improvement",
+          "5/12 = 41.7 percent",
+          "4/13 = 30.8 percent",
+          "10.9 points",
+          "Interval about -26.6 to 48.4 points"
+        ],
+        [
+          "Follow-up coverage",
+          "14 days observed",
+          "180-day horizon",
+          "7.8 percent covered",
+          "166 days unobserved"
+        ],
+        [
+          "Zero serious harms",
+          "0/14 treated",
+          "-",
+          "Exact upper bound 19.3 percent",
+          "Rare or delayed harm not excluded"
+        ],
+        [
+          "Confirmatory size illustration",
+          "160 per arm",
+          "160 per arm",
+          "320 total before attrition",
+          "11.4 times the invented trial"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Seventy-Five Percent of Twelve: A Twenty-Eight-Patient Remedy, a Surrogate Marker, and a Two-Week Definitive Headline"
+}
