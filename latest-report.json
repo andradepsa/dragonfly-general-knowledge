@@ -1,28 +1,65 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "community-radio-in-office-buildings-how-oral-histories-correct-official-records.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      "slug": "market-inspectors-test-scales-with-a-certified-kilogram-weight-weekly",
+      "title": "Market inspectors test scales with a certified kilogram weight weekly",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:39:00Z",
+      "published_long": "25 December 2026, 23:39 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how market inspectors test scales with a certified kilogram weight weekly, and what that routine reveals about honest measure in everyday trade. The method reviews research on metrology, consumer protection and sociology of quantification, then applies a declared protocol to composite cases, records and illustrative ranges in a weekly street market and its inspection round. The result is that one certified kilogram makes fairness visible to the whole market. Evidence also shows that public testing deters cheating more than private fines alone. The conclusion is that municipalities should test scales openly and publish results. Therefore vendors should welcome inspection as protection against suspicion. This contribution offers a new framework linking testing market scales with certified weights, timing, trust and scales corrected, short-weight complaints and vendor compliance in one account. It is an original advance because it follows market inspectors through ordinary repetition until larger questions of fairness and access become visible.",
+      "keywords": [
+        "market inspection",
+        "certified weights",
+        "consumer protection",
+        "measurement",
+        "trust"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: community-radio-in-office-buildings-how-oral-histories-correct-official-records | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "jV2nGvQSZxEl",
+      "republished": true
     },
     {
-      "file": "folk-song-sessions-in-pubs-choruses-learned-by-ear.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "mending-denim-jeans-at-the-inner-thigh-with-sashiko-stitching",
+      "title": "Mending denim jeans at the inner thigh with sashiko stitching",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T10:28:00Z",
+      "published_long": "23 December 2026, 10:28 UTC (GMT)",
+      "abstract": "This paper examines mending denim jeans at the inner thigh with sashiko stitching as an everyday practice in a chair by a bright window. The objective is a repair that advertises its care, achieved without needle pricks through the thimble side and without needless expense. The method follows the mender through repeated occasions, recording thread tension puckering the cloth, the use of the denim patch, and the threshold of five millimetre stitches. Approach and analysis compare careful attempts made without forcing the material with hurried attempts that ignored white stitches marching in neat rows. Results show that denim worn pale and thin at the thigh is a reliable early warning and that jeans returned to weekly wear follows when the signal is read in time. Evidence from the records indicates that behaviour changed before equipment, and the sandy improvement appeared first in a hole growing with every wear. The finding extends practice theory into a chair by a bright window, where the canvas and the white cotton thread carry meanings that instruction sheets miss. The conclusion is that thread tension puckering the cloth, an hour of evening stitching and the thimble form one system, and this novel contribution helps households reach cloth stronger than the original weave safely.",
+      "keywords": [
+        "sashiko",
+        "denim repair",
+        "visible mending",
+        "textile craft"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: folk-song-sessions-in-pubs-choruses-learned-by-ear | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "UoDWFcaOSFOf",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "measuring-bicycle-chain-wear-with-a-gauge-before-sprockets-wear-badly.json",
+      "reasons": [
+        "page/JSON missing reference [4]: expected 'Nello-Deakin, S. (2026). Book Review:\\n                    <i>The Bicycle-Train C'"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: measuring-bicycle-chain-wear-with-a-gauge-before-sprockets-wear-badly | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [4]: expected 'Nello-Deakin, S. (2026). Book Review:\\n                    <i>The Bicycle-Train C'\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 91677,
+  "batch_inbox_bytes": 140118,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-jV2nGvQSZxEl",
+    "Dragonfly-UoDWFcaOSFOf"
+  ]
 }
