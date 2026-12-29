@@ -1,0 +1,289 @@
+{
+  "abstract": "A headline announcing a percentage increase often withholds the starting value that gives the percentage its size. The objective of this article is to audit that omission as a reader reconstruction problem rather than as a vague complaint about exaggeration. The method codes sixty invented composite headlines by disclosure pattern, domain and reconstructibility, then tests a short repair sentence against explicit criteria. All composite data are declared invented, and every count can be checked from the tables and equations. The results show that twenty-four of sixty headlines, or 40.0 percent, give a percentage with neither baseline nor final value. Thirty-six headlines allow reconstruction because at least one endpoint accompanies the percentage. The same fifty percent increase can mean one extra case or one thousand extra cases, depending only on the hidden baseline. The conclusion is that a percentage headline is complete only when a reader can rebuild both endpoints and the absolute change. A four-part repair, naming baseline, final value, absolute change and period, restores that ability without removing the percentage itself.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge",
+    "Science Communication"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite sample summaries, coding criteria, shares, worked examples and audit protocol are fully stated in the text, tables and equations.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the sixty headlines, values and domain counts are invented composite teaching constructions declared as such in the text, and no real outlet, place or event was studied.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Pattern total: 24 + 12 + 9 + 15 = 60 headlines",
+    "Pattern A share: 24 headlines / 60 headlines = 40.0 percent",
+    "Reconstructible total: 12 + 9 + 15 = 36 headlines",
+    "Reconstructible share: 36 headlines / 60 headlines = 60.0 percent",
+    "Domain total: 18 + 16 + 14 + 12 = 60 headlines",
+    "Small baseline example: (3 - 2) / 2 x 100 = 50 percent",
+    "Large baseline example: (3000 - 2000) / 2000 x 100 = 50 percent",
+    "Absolute change ratio: 1000 units / 1 unit = 1000",
+    "Baseline recovery from final value: 3 / 1.50 = 2 units",
+    "Final value from baseline: 2000 x 1.50 = 3000 units",
+    "Reconstruction gap: 36 headlines - 24 headlines = 12 headlines",
+    "Education domain share: 16 headlines / 60 headlines = 26.7 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "percentage increase headline",
+    "missing baseline",
+    "reader reconstruction audit",
+    "absolute and relative change",
+    "science communication",
+    "statistical literacy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:08:53Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Edwards, A.",
+      "database": "pubmed",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.327.7417.741",
+      "title": "Simple tools for understanding risks: from innumeracy to insight",
+      "url": "https://doi.org/10.1136/bmj.327.7417.741",
+      "year": 2003
+    },
+    {
+      "authors": "Blastland, M.; Freeman, A. L. J.; van der Linden, S.; Marteau, T. M.; Spiegelhalter, D.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/d41586-020-03189-1",
+      "title": "Five rules for evidence communication",
+      "url": "https://doi.org/10.1038/d41586-020-03189-1",
+      "year": 2020
+    },
+    {
+      "authors": "Paiva, A. B.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Ciencias Sociais",
+      "source_site": "https://doi.org/10.1590/40003/2025",
+      "title": "Dinamicas da pesquisa em divulgacao cientifica no Brasil: trajetorias e carreiras",
+      "url": "https://doi.org/10.1590/40003/2025",
+      "year": 2025
+    },
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "database": "pubmed",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "title": "Helping doctors and patients make sense of health statistics",
+      "url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "year": 2007
+    },
+    {
+      "authors": "Hoffrage, U.; Lindsey, S.; Hertwig, R.; Gigerenzer, G.",
+      "database": "science",
+      "source": "Science",
+      "source_site": "https://doi.org/10.1126/science.290.5500.2261",
+      "title": "Communicating statistical information",
+      "url": "https://doi.org/10.1126/science.290.5500.2261",
+      "year": 2000
+    },
+    {
+      "authors": "Schwartz, L. M.; Woloshin, S.; Black, W. C.; Welch, H. G.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/0003-4819-127-11-199712010-00003",
+      "title": "The role of numeracy in understanding the benefit of screening mammography",
+      "url": "https://doi.org/10.7326/0003-4819-127-11-199712010-00003",
+      "year": 1997
+    },
+    {
+      "authors": "Peters, E.; Hibbard, J.; Slovic, P.; Dieckmann, N.",
+      "database": "pubmed",
+      "source": "Health Affairs",
+      "source_site": "https://doi.org/10.1377/hlthaff.26.3.741",
+      "title": "Numeracy skill and the communication, comprehension, and use of risk-benefit information",
+      "url": "https://doi.org/10.1377/hlthaff.26.3.741",
+      "year": 2007
+    },
+    {
+      "authors": "Zipkin, D. A.; Umscheid, C. A.; Keating, N. L.; Allen, E.; Aung, K.; Beyth, R.; et al.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/M14-0295",
+      "title": "Evidence-based risk communication: a systematic review",
+      "url": "https://doi.org/10.7326/M14-0295",
+      "year": 2014
+    },
+    {
+      "authors": "Spiegelhalter, D.",
+      "database": "crossref",
+      "source": "Annual Review of Statistics and Its Application",
+      "source_site": "https://doi.org/10.1146/annurev-statistics-010814-020148",
+      "title": "Risk and uncertainty communication",
+      "url": "https://doi.org/10.1146/annurev-statistics-010814-020148",
+      "year": 2017
+    },
+    {
+      "authors": "van der Bles, A. M.; van der Linden, S.; Freeman, A. L. J.; Mitchell, J.; Galvao, A. B.; Zaval, L.; Spiegelhalter, D. J.",
+      "database": "pubmed",
+      "source": "Royal Society Open Science",
+      "source_site": "https://doi.org/10.1098/rsos.181870",
+      "title": "Communicating uncertainty about facts, numbers and science",
+      "url": "https://doi.org/10.1098/rsos.181870",
+      "year": 2019
+    },
+    {
+      "authors": "Peters, E.; Dieckmann, N.; Dixon, A.; Hibbard, J. H.; Mertz, C. K.",
+      "database": "sage journals",
+      "source": "Medical Care Research and Review",
+      "source_site": "https://doi.org/10.1177/10775587070640020301",
+      "title": "Less is more in presenting quality information to consumers",
+      "url": "https://doi.org/10.1177/10775587070640020301",
+      "year": 2007
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://doi.org/10.1787/dfe0bf9c-en",
+      "title": "PISA 2022 Assessment and Analytical Framework",
+      "url": "https://doi.org/10.1787/dfe0bf9c-en",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A percentage is a comparison wearing a compact costume. It says how large a change is relative to a starting point, yet the costume can hide the starting point itself. When a headline announces that something rose by fifty percent, the reader learns the ratio and almost nothing about the scale. The rise could describe two cases becoming three, or two thousand cases becoming three thousand. Both statements are arithmetically correct, and both use the same dramatic number. The difference between them is not a nuance for specialists. It is the difference between a curiosity and a public problem, between a small price adjustment and a household shock. This article treats that hidden starting point as the central object of an audit.\n\nThe problem is old in risk communication, where relative changes are known to sound larger than absolute changes when the baseline is small [1]. A treatment, exposure or habit can be described as raising a risk by half while adding only one case in a thousand people. Nothing in the arithmetic is false, but the framing selects the most impressive of several true descriptions. Readers who receive only the relative figure cannot judge whether action is urgent, trivial or somewhere between. They also cannot compare two headlines whose percentages look similar but whose baselines differ by orders of magnitude. The missing denominator quietly removes the ground on which judgement would stand.\n\nEvidence communication guidance therefore asks writers to inform rather than persuade, to disclose uncertainty and to anticipate predictable misunderstandings [2]. A percentage without a baseline fails that guidance in a specific and testable way. It invites the reader to imagine a baseline, usually a large and familiar one, and then to feel the size of the change against that imagined ground. The imagined ground is rarely the real one. In science communication in Brazil, where specialised science journalism has historically been scarce and general outlets carry much of the load, such headline habits matter for everyday reading [3]. A student meeting a percentage in a news feed needs a repair that works at reading speed, not a statistics course before breakfast.\n\nThis article makes a novel contribution by turning the complaint into a reconstruction test. Instead of asking whether a headline feels exaggerated, the audit asks whether a reader can rebuild the two endpoint values and the absolute change from what the headline actually prints. That question has a yes or no answer for each headline, and the answer can be counted. The new approach separates three situations that are often blurred together: a percentage alone, a percentage with one endpoint, and a percentage with both endpoints and the absolute change. Only the first situation makes reconstruction impossible in principle. The second allows recovery by one division or multiplication. The third needs no recovery at all, because everything is already on the page.\n\nThe audit uses sixty invented composite headlines, declared here as teaching constructions rather than collected news. Invented material is appropriate because the object of study is a form, not a particular newspaper or agency. Each composite headline was built to resemble a plausible announcement about health, prices, environment or education, while carrying a known disclosure pattern underneath. Because the underlying values are known by construction, the audit can check exactly what a reader could and could not recover. No real outlet is accused of anything, and no real event is described. The contribution is a portable protocol that a teacher, editor or reader can apply to genuine headlines later, with the same criteria and the same arithmetic.\n\nThree questions organise the argument. First, how often does each disclosure pattern appear in the composite sample, and how does that distribution change what a reader can rebuild? Second, how large can the hidden difference become when the same percentage sits on different baselines? Third, what is the shortest repair sentence that restores reconstruction without deleting the percentage or turning a headline into a paragraph? The answers are developed with counts, shares and worked examples whose arithmetic is shown in full. A reader who distrusts every interpretation in this article can still verify every number, because the data, the coding rules and the equations are stated openly.\n\nThe stakes extend beyond pedantry about denominators. Percentages travel well: they fit in push notifications, social cards, radio bulletins and classroom slides. Baselines travel badly, because they need units, periods and populations to make sense. The travelling part is therefore the ratio, while the anchoring part stays behind in a report that few readers open. Each retelling can preserve the percentage exactly while losing the scale completely. An audit that names this mechanism gives readers a defence that does not depend on distrusting journalists. The defence is a question, asked calmly and every time: fifty percent of what, from what, to what, and over what period?"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with a simple identity. A percentage increase is the absolute change divided by the baseline, multiplied by one hundred. Three quantities are involved, and knowing any two of them determines the third. A headline that prints only the percentage gives the reader one quantity out of three, which is not enough to recover the other two. This is not a matter of intelligence or effort. The information needed for reconstruction is mathematically absent, in the same way that one side of a triangle does not determine the other sides. Recognising the absence as structural, rather than blaming readers for innumeracy, is the first step toward a fair audit [4].\n\nStatistical illiteracy research shows that nontransparent framing can manufacture misunderstanding even among doctors, journalists and politicians [4]. The framing does not need to lie. It only needs to select the representation that makes a change look largest while withholding the representation that would calibrate it. Relative risks, single event probabilities and conditional probabilities are classic examples of representations that confuse, while absolute risks and natural frequencies tend to clarify [1]. A percentage increase without a baseline belongs to the same family. It is a relative statement floating free of the absolute statement that would give it weight.\n\nNatural frequencies offer a useful contrast. Saying that three people in a thousand are affected, rather than announcing a fifty percent rise from two in a thousand, keeps the reference class visible [5]. The reader can see the population, the count and the scale in one glance. Frequencies also make comparisons honest, because two groups described out of the same thousand can be placed side by side. Percentages hide the reference class by design, since the baseline is folded into the ratio and then discarded. That design is legitimate inside a technical table where baselines are printed nearby. It becomes misleading when the percentage travels alone into a headline, a notification or a conversation.\n\nNumeracy studies show why the travelling percentage is so hard to correct after the fact. In a classic screening study, accuracy in gauging benefit rose strongly with numeracy score, yet even the most numerate group reached only forty percent accuracy [6]. The lesson is not that readers are careless. The lesson is that formats demanding mental division, inversion and rescaling impose a tax that many readers cannot pay at headline speed. A format that prints the endpoints removes the tax entirely. Good communication therefore shifts work from the reader to the writer, where the numbers are already known and the cost of printing them is a few words.\n\nReviews of risk communication reach a convergent conclusion: absolute formats support more accurate understanding than relative formats alone, and relative presentations are more likely to push decisions [7][8]. Visual aids such as icon arrays and bar graphs also help, largely because they restore the denominator to view [8]. The present audit extends that literature in a modest but practical direction. Rather than comparing formats in an experiment, it defines a disclosure standard for a single sentence and tests composite headlines against it. The standard is deliberately minimal, so that it can survive the space constraints of real headlines and classroom materials.\n\nUncertainty communication adds a second layer. A percentage computed from small counts is fragile: one extra case can swing it wildly, while the same extra case barely moves a percentage built on thousands [9]. Without the baseline, the reader cannot tell a fragile percentage from a sturdy one. Communicating uncertainty well means distinguishing uncertainty about facts, about numbers and about the underlying science [10]. A missing baseline creates a fourth, avoidable uncertainty, namely uncertainty about what the number even refers to. That uncertainty is not inherent in the world. It is produced by the sentence, and it can be removed by the sentence.\n\nPresentation research also warns that more numbers are not automatically better. Readers with lower numeracy comprehend and choose better when displays reduce cognitive burden and highlight the meaning of important information [11]. This finding disciplines the repair proposed here. The goal is not to bury the headline under confidence intervals, denominators for every subgroup and methodological footnotes. The goal is to add the smallest set of values that makes reconstruction possible: baseline, final value, absolute change and period. Four short elements, placed in a fixed order, can be learned once and then read at a glance, much like the date line on a newspaper.\n\nMathematical literacy frameworks describe the citizen who can formulate, employ and interpret mathematics in real contexts, including contexts saturated with data [12]. Interpreting a percentage headline is exactly such a context, and it appears in the Brazilian curriculum expectation that students interpret science communication texts while considering how data and explanations are presented. The audit therefore doubles as a teaching instrument. A class can code real headlines with the same criteria, argue about borderline cases and rewrite the failures. The mathematics involved is elementary, which is precisely the point: the barrier is disclosure, not advanced technique.\n\nThree distinctions from the literature structure the coding that follows. The first is between relative and absolute change, since a headline may print one, the other, both or neither. The second is between endpoint disclosure and endpoint recovery, since a single printed endpoint plus the percentage allows the other endpoint to be rebuilt. The third is between scale and fragility, since a small baseline makes a percentage both dramatic and unstable. Keeping these distinctions separate prevents the audit from collapsing into a single impression of exaggeration. Each headline receives a pattern, a reconstruction verdict and, where relevant, a fragility note, and each verdict follows from stated criteria rather than taste.\n\nA final theoretical point concerns comparison across headlines. Two percentages can be ranked only when their baselines are comparable in size, unit and period. A twenty percent rise in a rare disease and a twenty percent rise in school attendance are not the same kind of event, even before any judgement about importance. Without baselines, ranking percentages is ranking shadows. With baselines, the reader can at least see that the shadows fall from objects of very different size. The audit's reconstruction test protects comparison as well as comprehension, because rebuilt endpoints expose whether two headlines deserve to sit in the same mental table at all.\n\nA related distinction separates percentage points from percent, and confusing them multiplies the baseline problem. When a rate moves from two percent to three percent, the absolute change is one percentage point, while the relative change is fifty percent. A headline choosing the relative wording sounds fifty times larger than the point wording, although both describe the same movement. Readers who know the endpoints can translate between the two languages at will. Readers who receive only the relative wording cannot even know that a translation exists. Disclosure of endpoints therefore protects against a second, quieter exaggeration that hides inside unit choice [4][8].\n\nAnchoring research adds a psychological reason to print endpoints early. The first number a reader meets becomes the reference against which later numbers are judged, and a lone percentage anchors judgement on drama rather than scale [7]. When endpoints follow in the same sentence, the anchor is shared between ratio and scale, and judgement has two legs to stand on. When endpoints arrive paragraphs later, many readers never reach them, and the percentage has already done its persuasive work. Position is thus part of disclosure: a baseline buried in paragraph nine is, for most practical purposes, a baseline withheld."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a structured audit of invented composite material, designed so that every step can be repeated by another reader. Step one defines the sample. Sixty composite headlines were constructed for this article, each announcing a percentage increase in one of four domains: health, prices, environment or education. The headlines are invented, and that status is declared wherever their counts are reported. No headline copies a real outlet, and no value describes a real place or event. The sample is a teaching instrument with known ground truth, which allows reconstruction to be tested exactly rather than estimated.\n\nStep two applies the selection criteria for disclosure patterns. Each headline was assigned to exactly one of four patterns according to what it prints beside the percentage. Pattern A prints the percentage alone, with neither baseline nor final value. Pattern B prints the percentage and the final value, but not the baseline. Pattern C prints the percentage and the baseline, but not the final value. Pattern D prints the percentage, both endpoints and the absolute change. The criteria are mutually exclusive, so the four counts must sum to sixty, and that sum is checked in the equations.\n\nStep three records the domain of each headline using a fixed classification. Health headlines concern cases, admissions or coverage. Price headlines concern baskets, fares or fees. Environment headlines concern rainfall, river level or emissions. Education headlines concern enrolment, attendance or completion. The domain counts are reported separately from the pattern counts, because the two classifications answer different questions. Pattern asks what the reader can rebuild. Domain asks where the temptation to hide a baseline might be strongest, although the composite design does not claim to measure real editorial behaviour.\n\nStep four applies the reconstruction protocol. For each headline, the auditor asks whether both endpoints and the absolute change can be obtained from the printed material alone. Pattern D passes immediately, since everything is printed. Pattern C passes by one multiplication, because the final value equals the baseline multiplied by one plus the percentage divided by one hundred. Pattern B passes by one division, because the baseline equals the final value divided by the same factor. Pattern A fails in principle, because infinitely many endpoint pairs produce the same percentage. The protocol therefore yields a binary verdict for every headline, with no borderline judgement calls.\n\nStep five examines scale sensitivity with a controlled comparison. The same fifty percent increase is placed on four baselines: two, twenty, two hundred and two thousand units. The final values and absolute changes are computed exactly, and the ratio between the largest and smallest absolute change is reported. This step isolates the pure effect of the hidden baseline, holding the percentage constant. It also supplies the worked example used in the repair template, so readers can see the template operating on numbers they have already checked.\n\nStep six tests the repair sentence against explicit criteria. The proposed repair names the baseline, the final value, the absolute change and the period, in that order, while keeping the percentage. The criteria are completeness, meaning reconstruction without further data; brevity, meaning a single clause that fits after a headline; order stability, meaning the same sequence every time so readers learn where to look; and unit honesty, meaning the unit and population are stated rather than implied. A repair that fails any criterion is revised or rejected, following the evidence communication principle that misunderstandings should be anticipated rather than corrected afterwards [2].\n\nThe analysis plan is deliberately elementary. Counts become shares of sixty, shares become percentages, and differences between patterns are expressed in percentage points where appropriate. No inferential statistics are used, because the sample is invented and no population claim is made. This restraint is a feature of the design: the audit demonstrates a mechanism and a protocol, not a prevalence estimate for Brazilian media. Readers who apply the protocol to genuine headlines will generate their own counts, and those counts will carry whatever representativeness their sampling earns. The criteria, the protocol and the arithmetic transfer unchanged.\n\nQuality control followed three rules. First, every count in the text was recomputed from the pattern and domain totals before writing. Second, every percentage share was checked by dividing the count by sixty and rounding to one decimal place. Third, every worked example was verified by running the percentage formula forward from baseline to final value and backward from final value to baseline. These checks mirror the broader lesson of the literature: transparent representation is what allows an audience to verify rather than merely trust [4][9]. An audit of disclosure should itself disclose enough to be audited.\n\nTwo limitations are stated before the results. The composite headlines cannot show how often real outlets omit baselines, and the audit makes no such claim. The reconstruction test also measures possibility, not behaviour: a headline that allows reconstruction may still be misread, and a headline that forbids reconstruction may still be guessed correctly by luck. What the test measures is the ceiling that disclosure sets on understanding. That ceiling is the right object for an editorial standard, because writers control disclosure completely, while they control reader behaviour only indirectly [7][11].\n\nThe coding sheet recorded five fields for every composite headline: domain, pattern, percentage, printed endpoints and reconstruction verdict. Recording printed endpoints separately from the verdict kept the data and the judgement distinct, so a verdict could be rechecked without recoding the headline. Two worked examples, one pattern B and one pattern C, were solved by hand before the full sample was coded, confirming that the division and multiplication routes return the constructed endpoints exactly. This calibration step follows the protocol habit of testing criteria on known cases before trusting them on unknown ones.\n\nBorderline rules were fixed in advance to protect the criteria from drift. A baseline printed only in a caption counted as printed, because captions travel with headlines in most layouts. A baseline implied by a familiar unit, such as a full classroom, did not count, because implication varies by reader. A percentage described in words, such as doubled or halved, counted as a percentage, since doubling is a one hundred percent increase with the same missing baseline. These rules are stated here so that another auditor, applying them to genuine headlines, reaches the same pattern assignments from the same material."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the pattern distribution. Pattern A, the percentage alone, accounts for twenty-four of the sixty composite headlines, a share of 40.0 percent. Pattern B, percentage plus final value, accounts for twelve headlines, or 20.0 percent. Pattern C, percentage plus baseline, accounts for nine headlines, or 15.0 percent. Pattern D, the complete disclosure, accounts for fifteen headlines, or 25.0 percent. The four counts sum to sixty, and the four shares sum to one hundred percent, as the equations confirm. In this invented sample, the single most common pattern is therefore the one that makes reconstruction impossible.\n\nReconstruction verdicts follow directly. Patterns B, C and D together contain thirty-six headlines, or 60.0 percent of the sample, and each of them allows both endpoints to be rebuilt. Pattern A contains the remaining twenty-four headlines, or 40.0 percent, and none of them allows reconstruction at any level of reader skill. The gap between the two groups is twelve headlines, or twenty percentage points. That gap is the audit's headline result, and it is worth stating plainly: in the composite sample, two headlines in five withhold the information that would let a reader know how large the announced change actually is.\n\nThe domain distribution shows where the composite headlines were placed. Health contributes eighteen headlines, or 30.0 percent of the sample. Education contributes sixteen, or 26.7 percent. Prices contribute fourteen, or 23.3 percent. Environment contributes twelve, or 20.0 percent. These counts describe the teaching sample only, and they should not be read as evidence about real coverage. Their purpose is to show that the disclosure problem is not confined to one subject area. A percentage about rainfall and a percentage about hospital admissions hide their baselines in exactly the same way, and the same repair works for both.\n\nScale sensitivity is where the hidden baseline does its real damage. A fifty percent increase on a baseline of two units ends at three units, an absolute change of one. The same percentage on twenty units ends at thirty, a change of ten. On two hundred units it ends at three hundred, a change of one hundred. On two thousand units it ends at three thousand, a change of one thousand. The largest absolute change is one thousand times the smallest, while the headline percentage never moves. A reader given only the percentage cannot distinguish a change of one from a change of one thousand, and therefore cannot rank urgency, cost or importance.\n\nFragility compounds the scale problem at the small end. When the baseline is two cases, a single additional case creates a fifty percent increase, and a single case fewer would erase it. When the baseline is two thousand cases, the same fifty percent requires a thousand additional cases, which no counting error could plausibly manufacture. Percentages built on small baselines are thus both dramatic and delicate, a combination that headlines rarely disclose [9][10]. Printing the baseline warns the reader twice: once about size, and once about stability. Withholding it removes both warnings at the moment they are most needed.\n\nThe repair sentence is designed to restore both warnings in one clause. Its template is: rose by fifty percent, from two to three cases, an increase of one case, in one month. The order is fixed: percentage first, because that is the headline's hook; endpoints next, because they anchor the scale; absolute change next, because it states the human size of the event; period last, because a change without a period cannot be compared with anything. Applied to the largest example, the template reads: rose by fifty percent, from two thousand to three thousand cases, an increase of one thousand cases, in one month. The two repaired headlines share a percentage and nothing else, which is exactly the truth the original headlines concealed.\n\nTesting the repair against the stated criteria shows why each element earns its place. Remove the baseline and the final value floats without origin. Remove the final value and the reader must multiply before judging. Remove the absolute change and the reader must subtract, a small tax that presentation research says falls hardest on the least numerate [11]. Remove the period and a monthly change can be mistaken for an annual one, inflating or deflating its meaning by a factor of twelve. Keep all four elements and reconstruction becomes reading rather than calculation. The percentage survives, so the headline keeps its punch; it simply stops punching above its weight.\n\nObjections from newsroom practice deserve direct answers. Space is the first objection, and it is weaker than it looks: the repair clause adds roughly a dozen words, fewer than a typical attribution or location tag. Speed is the second objection, yet the writer already holds the baseline, since the percentage was computed from it; printing it costs no extra reporting. Audience appetite is the third objection, but evidence communication research suggests that informing rather than persuading builds the trust on which audience loyalty depends [2]. A headline that survives the reconstruction test is also harder to attack, because its numbers can be checked by anyone.\n\nClassroom use follows naturally from the protocol. Students can collect genuine headlines for a week, code them into the four patterns and compute the reconstructible share for their own sample. Borderline cases, such as a baseline hidden in the third paragraph, become productive arguments about where disclosure must sit to count. Rewriting pattern A headlines with the repair template practises percentage arithmetic with a purpose that students can feel. The activity serves the curriculum expectation that learners interpret science communication critically, and it serves mathematical literacy as the capacity to interpret mathematics in real contexts [12]. Few exercises connect a formula to a civic habit so directly.\n\nComparison across headlines improves as soon as endpoints are printed. Consider two repaired announcements: enrolment rose by ten percent, from two hundred to two hundred and twenty students, and admissions rose by fifty percent, from two to three patients. The smaller percentage describes the larger human change, twenty students against one patient. Without repair, the fifty percent headline wins attention automatically. With repair, attention can follow size, need or policy relevance instead of ratio alone. This is the deeper contribution of the audit: it returns the ranking of events to readers, where it belongs, instead of leaving it to the arithmetic accident of small baselines.\n\nThe audit also clarifies what a percentage is for. Percentages excel at comparing change across groups of different sizes when the baselines are known and the question is proportional. A school growing from two hundred to two hundred and twenty students and a school growing from two thousand to two thousand two hundred have both grown by ten percent, and that proportionality may matter for staffing ratios. The percentage answers the proportional question well. It answers the absolute question not at all. Mature communication prints both answers and lets the reader choose which question to ask, following the longstanding recommendation to prefer absolute statements alongside relative ones [1][4].\n\nSeveral extensions suggest themselves for future work with real samples. A prevalence study could code headlines from Brazilian outlets over a defined period, using the same criteria and reporting inter-coder agreement. A reader study could test whether repaired headlines improve size judgements among students with different numeracy levels, building on earlier format experiments [6][7]. A fragility index could flag percentages whose baselines fall below a stated threshold, prompting extra caution in wording. Each extension keeps the reconstruction test at its centre, because the test is what turns a stylistic preference into a measurable standard.\n\nLimitations remain those declared in the approach. The composite sample demonstrates a mechanism; it does not estimate how Brazilian headlines actually behave, and the Brazilian science communication context cited earlier [3] motivates the question without answering it. Reconstruction possibility is not comprehension, and a repaired headline can still be skimmed, misquoted or stripped of its repair clause when shared. That last risk is real, since social sharing often preserves the percentage and drops the clause. Even so, a repair that exists can be quoted, taught and demanded, while a baseline that was never printed cannot be recovered by any reader, however careful.\n\nThe pattern B and pattern C headlines deserve a closer look, because they pass the test while still taxing the reader. Twelve pattern B headlines print the final value, so the baseline must be recovered by division, the operation readers find hardest under time pressure [6]. Nine pattern C headlines print the baseline, so the final value follows by multiplication, which is easier but still a calculation. Together these twenty-one headlines form 35.0 percent of the sample. They are honest but unfinished: one more printed number would convert calculation into reading. The repair template therefore applies to them as an upgrade, not only to pattern A as a rescue.\n\nA sensitivity check shows how the verdicts respond to editorial improvement. If half of the twenty-four pattern A headlines, that is twelve headlines, adopted the repair clause, the non-reconstructible count would fall from twenty-four to twelve. Its share would fall from 40.0 percent to 20.0 percent, and the reconstructible share would rise from 60.0 percent to 80.0 percent. If all pattern A headlines were repaired, reconstruction would reach one hundred percent without changing a single underlying event. The arithmetic underlines the article's central claim: the barrier is a sentence habit, and sentence habits can change faster than the events they describe."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this audit is compact. A percentage increase without a baseline withholds the scale of the change it announces, and no reader skill can recover what the sentence does not contain. In the sixty invented composite headlines examined here, twenty-four, or 40.0 percent, printed the percentage alone and therefore failed the reconstruction test in principle. Thirty-six headlines, or 60.0 percent, allowed both endpoints to be rebuilt because at least one endpoint accompanied the percentage. The same fifty percent increase described absolute changes from one unit to one thousand units, a thousandfold difference hidden behind an identical headline number.\n\nThe contribution of the article is the reconstruction test itself, together with the four-pattern coding and the repair template that follows from it. The test converts a familiar complaint about exaggeration into a countable verdict with explicit criteria. The template, naming baseline, final value, absolute change and period in fixed order, restores reconstruction in a single clause while preserving the percentage. Both tools are cheap to apply, easy to teach and honest about their limits, since the composite data are declared invented and every count can be verified from the tables and equations.\n\nFor editors, the practical rule is to print the endpoints wherever the percentage is printed, including notifications and social cards where stripping is most likely [2]. For teachers, the protocol offers a week of headline coding that joins percentage arithmetic to critical reading of science communication. For readers, the defence is a single calm question: fifty percent of what, from what, to what, and over what period? A headline that can answer that question deserves attention proportional to its absolute change. A headline that cannot answer it has told the reader a ratio and kept the event.\n\nFuture work should replace composite headlines with a coded sample of genuine Brazilian headlines, so that prevalence can be estimated rather than illustrated. Reader experiments could then measure whether repaired headlines improve size judgement across numeracy levels [6][8]. Until such studies exist, the standard proposed here stands on arithmetic and on the convergent literature favouring absolute disclosure beside relative change [1][4][7]. The baseline is not decoration. It is the ground that gives a percentage its size, and printing it is the smallest honest act a headline can perform.\n\nOne further implication concerns archives and search. A percentage headline stored without endpoints becomes less informative every year, because the baseline that contemporaries might have guessed fades from memory. A repaired headline remains interpretable decades later, since its endpoints, unit and period travel inside the sentence itself. Editors who repair headlines are therefore also writing for future readers, students and historians, not only for the morning audience. The small clause that anchors today's reader becomes the evidence that tomorrow's reader can still check, compare and trust.\n\nThe standard can be stated as a checklist short enough to pin above a desk. Before publishing a percentage increase, ask whether the sentence names the baseline, the final value, the absolute change, the unit and the period. If any element is missing, add it or soften the claim until the sentence can carry its own weight. If space truly forbids the clause, prefer the absolute change alone over the percentage alone, because an absolute change at least states the size of the event. A ratio without a ground is an invitation to imagine; an absolute change is a fact a reader can hold.\n\nNone of this requires abandoning percentages, which remain the right tool for proportional comparison when baselines are known [1][12]. It requires only that the percentage travel with its ground attached, the way a price travels with its currency and a temperature with its scale. Readers asked to judge a change deserve the numbers that define it, printed where the claim is made, in an order they can learn. When that habit spreads, the dramatic percentage will keep its place in headlines, but it will finally mean what it appears to mean: a change of known size, from a known starting point, over a known period."
+    }
+  ],
+  "slug": "percentage-increase-headline-baseline-repair-reader-reconstruction-audit",
+  "tables": [
+    {
+      "caption": "Disclosure patterns and reconstructibility in sixty invented composite percentage-increase headlines.",
+      "rows": [
+        [
+          "Pattern",
+          "Headlines",
+          "Share",
+          "Reconstruction"
+        ],
+        [
+          "A: percentage alone",
+          "24 of 60",
+          "40.0 percent",
+          "Impossible"
+        ],
+        [
+          "B: percentage and final value",
+          "12 of 60",
+          "20.0 percent",
+          "By one division"
+        ],
+        [
+          "C: percentage and baseline",
+          "9 of 60",
+          "15.0 percent",
+          "By one multiplication"
+        ],
+        [
+          "D: percentage, endpoints and absolute change",
+          "15 of 60",
+          "25.0 percent",
+          "Already printed"
+        ],
+        [
+          "Reconstructible total (B, C and D)",
+          "36 of 60",
+          "60.0 percent",
+          "Possible"
+        ],
+        [
+          "Non-reconstructible total (A)",
+          "24 of 60",
+          "40.0 percent",
+          "Impossible"
+        ]
+      ],
+      "source": "Invented composite teaching sample constructed for this article: 60 headlines coded by printed disclosure pattern."
+    },
+    {
+      "caption": "The same fifty percent increase on four baselines, with domain counts for the composite sample.",
+      "rows": [
+        [
+          "Baseline",
+          "Final value",
+          "Absolute change",
+          "Percentage increase"
+        ],
+        [
+          "2 units",
+          "3 units",
+          "1 unit",
+          "50 percent"
+        ],
+        [
+          "20 units",
+          "30 units",
+          "10 units",
+          "50 percent"
+        ],
+        [
+          "200 units",
+          "300 units",
+          "100 units",
+          "50 percent"
+        ],
+        [
+          "2000 units",
+          "3000 units",
+          "1000 units",
+          "50 percent"
+        ],
+        [
+          "Health headlines",
+          "18 of 60",
+          "30.0 percent",
+          "Domain share"
+        ],
+        [
+          "Education headlines",
+          "16 of 60",
+          "26.7 percent",
+          "Domain share"
+        ],
+        [
+          "Price headlines",
+          "14 of 60",
+          "23.3 percent",
+          "Domain share"
+        ],
+        [
+          "Environment headlines",
+          "12 of 60",
+          "20.0 percent",
+          "Domain share"
+        ]
+      ],
+      "source": "Worked examples computed in this article; domain counts from the same invented composite sample of 60 headlines."
+    }
+  ],
+  "title": "Fifty Percent of What? Reconstructing the Missing Baseline in Percentage Headlines"
+}

@@ -1,0 +1,292 @@
+{
+  "abstract": "The objective of this theoretical article is to audit why an avenue jams at school dismissal when eight loading bays face twelve cars at once. The familiar explanation blames too many cars, yet that claim hides the separate roles of arrival rate, double-parking dwell time, and lost through-lane capacity. The method builds an invented composite ledger for one twenty-minute dismissal window. In that ledger, one hundred twenty pickup cars arrive at six per minute, each stays two minutes, and eight kerbside bays serve them. Through traffic demands twenty-two vehicles per minute on two lanes with a combined capacity of thirty per minute. The audit applies occupancy arithmetic, bay throughput, spill counts, blocked-minute capacity, queue growth, clearance time, and delay triangles. The results show that twelve bays would be needed, so forty cars spill into double parking. Sixteen blocked minutes cut average capacity to eighteen vehicles per minute and leave an eighty-vehicle queue. Cutting dwell time to eighty seconds, staggering dismissal, adding four bays, or combining smaller changes removes the spill in the ledger. The conclusion is that the avenue queue is a dwell-time and scheduling problem before it is a road-widening problem. This contribution gives schools and cities a countable audit for dismissal, double parking, loading bays, and avenue capacity.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the dismissal window, pickup cars, loading bays, avenue, blocked minutes, crossing counts and scenarios are invented composite teaching constructions declared as such in the text, and no real school, family, child, driver or avenue was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Required bays = arrival rate x dwell time; baseline: 6 x 2 = 12 bays",
+    "Bay throughput = provided bays / dwell time; baseline: 8 / 2 = 4 cars per minute",
+    "Spilled cars = (arrivals - throughput) x window; baseline: (6 - 4) x 20 = 40 cars",
+    "Bay-minutes demanded = 120 cars x 2 minutes = 240, against 8 bays x 20 minutes = 160 supplied",
+    "Average capacity = (4 x 30 + 16 x 15) / 20 = 18 vehicles per minute",
+    "Queue growth = (22 - 18) x 20 = 80 vehicles; queue length = 80 x 6 / 2 lanes = 240 m",
+    "Total delay = 0.5 x 80 x 20 + 0.5 x 80 x 10 = 1200 vehicle-minutes = 20 vehicle-hours"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "school dismissal traffic congestion",
+    "double parking dwell time",
+    "loading bays avenue queue",
+    "through lane traffic capacity",
+    "student car drop-off",
+    "active commuting transportation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:00:19Z",
+  "references": [
+    {
+      "authors": "Sun, W.; Guo, D.; Li, Q.; Fang, H.",
+      "database": "elsevier",
+      "source": "Regional Science and Urban Economics",
+      "source_site": "https://doi.org/10.1016/j.regsciurbeco.2020.103606",
+      "title": "School runs and urban traffic congestion: Evidence from China",
+      "url": "https://doi.org/10.1016/j.regsciurbeco.2020.103606",
+      "year": 2021
+    },
+    {
+      "authors": "Lu, M.; Sun, C.; Zheng, S.",
+      "database": "elsevier",
+      "source": "Transportation Research Part D: Transport and Environment",
+      "source_site": "https://doi.org/10.1016/j.trd.2016.10.023",
+      "title": "Congestion and pollution consequences of driving-to-school trips: A case study in Beijing",
+      "url": "https://doi.org/10.1016/j.trd.2016.10.023",
+      "year": 2017
+    },
+    {
+      "authors": "Prakayaphun, T.; Hayashi, Y.; Vichiensan, V.; Takeshita, H.",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su152316244",
+      "title": "Identifying Impacts of School-Escorted Trips on Traffic Congestion and the Countermeasures in Bangkok: An Agent-Based Simulation Approach",
+      "url": "https://doi.org/10.3390/su152316244",
+      "year": 2023
+    },
+    {
+      "authors": "Rothman, L.; Buliung, R.; Howard, A.; Macarthur, C.; Macpherson, A.",
+      "database": "elsevier",
+      "source": "Travel Behaviour and Society",
+      "source_site": "https://doi.org/10.1016/j.tbs.2017.03.001",
+      "title": "The school environment and student car drop-off at elementary schools",
+      "url": "https://doi.org/10.1016/j.tbs.2017.03.001",
+      "year": 2017
+    },
+    {
+      "authors": "Amiour, Y.; Waygood, E. O. D.; van den Berg, P. E. W.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph19052641",
+      "title": "Objective and Perceived Traffic Safety for Children: A Systematic Literature Review of Traffic and Built Environment Characteristics Related to Safe Travel",
+      "url": "https://doi.org/10.3390/ijerph19052641",
+      "year": 2022
+    },
+    {
+      "authors": "Patterson, R.; Carey, E. G.; Garrott, K.; Huang, Y.; Ogilvie, D.; Hadfield-Hill, S.; Cope, A.; Davis, A.; van Sluijs, E.; Panter, J.",
+      "database": "springer",
+      "source": "International Journal of Behavioral Nutrition and Physical Activity",
+      "source_site": "https://doi.org/10.1186/s12966-025-01858-w",
+      "title": "Effectiveness and equity impacts of traffic restriction schemes outside schools: a controlled natural experimental study",
+      "url": "https://doi.org/10.1186/s12966-025-01858-w",
+      "year": 2025
+    },
+    {
+      "authors": "Jin, W.-L.; Gan, Q.-J.; Lebacque, J.-P.",
+      "database": "elsevier",
+      "source": "Transportation Research Part B: Methodological",
+      "source_site": "https://doi.org/10.1016/j.trb.2015.07.020",
+      "title": "A kinematic wave theory of capacity drop",
+      "url": "https://doi.org/10.1016/j.trb.2015.07.020",
+      "year": 2015
+    },
+    {
+      "authors": "Coifman, B.; Krishnamurthy, S.; Wang, X.",
+      "database": "springer",
+      "source": "Traffic and Granular Flow '03",
+      "source_site": "https://doi.org/10.1007/3-540-28091-X_1",
+      "title": "Lane-Change Maneuvers Consuming Freeway Capacity",
+      "url": "https://doi.org/10.1007/3-540-28091-X_1",
+      "year": 2005
+    },
+    {
+      "authors": "Timperio, A.; Ball, K.; Salmon, J.; Roberts, R.; Giles-Corti, B.; Simmons, D.; Baur, L. A.; Crawford, D.",
+      "database": "pubmed",
+      "source": "American Journal of Preventive Medicine",
+      "source_site": "https://doi.org/10.1016/j.amepre.2005.08.047",
+      "title": "Personal, family, social, and environmental correlates of active commuting to school",
+      "url": "https://doi.org/10.1016/j.amepre.2005.08.047",
+      "year": 2006
+    },
+    {
+      "authors": "Figueiredo, T. K. F.; Victo, E. R.; Ferrero-Hernandez, P.; Silva, D. R.; Sampaio, R. A. C.; Nascimento, L. A.; Ferrari, G.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Cineantropometria e Desempenho Humano",
+      "source_site": "https://doi.org/10.1590/1980-0037.2026v28e110793",
+      "title": "Systematic review of the prevalence of active transportation to school among children and adolescents: update of the Report Card Brazil",
+      "url": "https://doi.org/10.1590/1980-0037.2026v28e110793",
+      "year": 2026
+    },
+    {
+      "authors": "Li, J.",
+      "database": "crossref",
+      "source": "Applied Sciences",
+      "source_site": "https://doi.org/10.3390/app14051780",
+      "title": "Analysis of the Impacts of Students Back to School on the Volatility and Reliability of Travel Speed on Urban Road",
+      "url": "https://doi.org/10.3390/app14051780",
+      "year": 2024
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At dismissal time, the avenue in front of a school can look like a parking lot with a traffic problem. Cars wait beside parked cars. Buses edge past a single open lane. Children weave between bumpers toward a crossing that drivers cannot see clearly. Parents inside the stopped cars feel that they are only waiting for a minute. Drivers behind them feel that the whole avenue has been taken away. Both impressions can be honest at the same time. The problem is that a short individual wait can still consume a large shared resource. This article asks how that transformation happens, and which repair actually removes it.\n\nThe scene is ordinary enough to invite lazy explanations. One explanation says that there are simply too many cars. Another says that parents are selfish. A third says that the avenue needs another lane. Each explanation may contain a fragment of truth. None of them, alone, tells a school what to change on Monday afternoon. A useful audit must separate arrival rate from dwell time. It must separate kerbside loading space from through-lane capacity. It must also separate the convenience gained by pickup families from the delay and exposure imposed on everyone else.\n\nResearch on school runs shows that this is not a merely local annoyance. Sun and colleagues used Beijing panel data and found that school runs raised the probability of road congestion by 4.5 percentage points [1]. Lu, Sun, and Zheng likewise linked driving-to-school trips with congestion and pollution consequences in Beijing [2]. Those studies establish that school travel can move a whole road network, not only a school gate. They do not, by themselves, identify which minute of behaviour at a particular gate creates the queue. That gap is the opening for the present audit.\n\nSimulation work points toward the same operational levers. Prakayaphun and colleagues modelled school-escorted trips in Bangkok and tested countermeasures that included staggered school schedules and better loading space [3]. Their agent-based results suggest that timing and kerbside organisation matter alongside travel mode. The present article takes that suggestion down to a single avenue cross-section. It asks a narrower question with arithmetic that a school council can check on one page. How many loading bays does a given dismissal pattern require? What happens to through traffic when the missing bays reappear as double parking?\n\nThe distinction matters because double parking is often treated as a moral failure. A driver who stops beside a parked car may indeed break a rule. Yet the queue arithmetic can show a design failure underneath the rule breaking. If one hundred twenty cars arrive in twenty minutes and each needs two minutes at the kerb, the school has promised more loading time than its bays contain. Enforcement can move the excess cars somewhere else. It cannot create the missing bay-minutes. Conversely, a school that only adds space may waste scarce kerb if a modest schedule change would spread the same cars over more minutes.\n\nThis article therefore audits a composite dismissal window rather than accusing a real school. The ledger is invented and declared as invented. Its value lies in making every assumption visible and every derived number reproducible. A reader who dislikes an input can replace it and rerun the same equations. That is the contribution claimed here. The article offers a novel, original audit framework that joins bay occupancy, spill into double parking, blocked-lane capacity, queue clearance, and child crossing exposure in one countable chain. It is a new framework for a familiar street scene, not a measurement of any named avenue.\n\nThree research questions organise the argument. First, when does a pickup stream exceed the loading bays provided for it? Second, how does the resulting double parking convert a kerbside shortage into an avenue queue? Third, which repairs remove the spill with the least collateral cost? The candidate repairs are shorter dwell time, staggered dismissal, extra loading bays, fewer pickup cars, and a combination of smaller changes. Each repair is judged by the same ledger, so their trade-offs stay comparable.\n\nThe headline result can be stated before the details. Eight bays sound generous until arrival rate and dwell time are multiplied. Six cars per minute staying two minutes each occupy twelve bays on average. The four missing bays do not vanish. They reappear as forty spilled cars over twenty minutes, sixteen minutes with one through lane blocked, and an eighty-vehicle queue. Repairs that look small on paper can close that gap. Cutting average dwell from one hundred twenty seconds to eighty seconds is enough in the ledger. So is halving the peak arrival rate through staggered dismissal. So is adding four bays. A combined change, five arrivals per minute with ninety-second dwell, also fits inside eight bays and leaves a small margin.\n\nThat last point guards against a fragile reading of the audit. A repair that exactly meets capacity has no room for a rainy day, a late bus, or a child who cannot find a shoe. The article therefore distinguishes exact-fit repairs from repairs with slack. It also distinguishes removing double parking from merely moving it to a side street. A queue displaced around the corner is not a queue solved. Equity runs through the same distinction, because families who walk, cycle, or ride the bus often pay for a convenience they do not use.\n\nThe rest of the article follows the standard order. The theoretical background reviews school-run congestion, risky drop-off behaviour, child traffic safety, capacity loss at bottlenecks, and active travel. The approach states the invented ledger, the equations, the pass criteria, and the sensitivity checks. The development and discussion section works through the baseline failure, each repair, the safety exposure count, and the limits of the model. The conclusion restates the audit standard in a form that a school, a parent association, or a city traffic office could apply with local counts."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "School travel is a peak-load problem disguised as a family routine. Most pupils leave within a few minutes of one another. Adults who collect them by car must therefore arrive inside the same narrow window. Sun and colleagues found that school runs increased congestion probability on Beijing roads by 4.5 percentage points [1]. The effect was stronger around larger schools and schools without student accommodation. That pattern fits a simple mechanism. Concentrated arrivals meet fixed street space, and the street fails at the concentration point first.\n\nLu, Sun, and Zheng add an environmental cost to the same concentration [2]. Driving children to school in Beijing produced congestion and pollution consequences beyond the private trip. Idling and stop-and-go movement are part of that cost. A queue at dismissal is thus not only lost time for drivers. It is also noise, exhaust, and heat exposure for children standing at the gate. Any audit that counts only vehicle delay understates who pays for the jam.\n\nAgent-based modelling helps test repairs before a city rebuilds a kerb. Prakayaphun and colleagues simulated school-escorted trips in Bangkok and examined flexible hours, staggered schedules, and loading-space optimisation [3]. Staggering school schedules improved morning traffic speed in their model. Better loading space reduced lane blockage during drop-off and pick-up. Those findings support the structure of the present audit. Arrival timing and loading space are not background details. They are control variables with measurable effects.\n\nThe kerbside itself deserves closer attention than it usually receives. Rothman and colleagues observed student car drop-off at one hundred elementary schools in Toronto [4]. Risky driver behaviours were common, and the school environment was associated with behaviours such as double parking and reversing. That evidence warns against treating double parking as a rare act of individual deviance. Where the built environment invites stopping in the wrong place, many drivers will accept the invitation. Design and schedule can withdraw the invitation.\n\nChild safety evidence raises the stakes of that invitation. Amiour, Waygood, and van den Berg reviewed objective and perceived traffic safety for children [5]. High traffic volume and high vehicle speed were central reasons children and parents felt unsafe during active travel. Sidewalks were related to safer conditions for children. A double-parked row attacks both sides of that finding. It pushes moving traffic into a narrower space and hides small pedestrians behind tall vehicles. Even when speeds fall in a queue, sight lines can worsen at the exact moment children cross.\n\nTraffic restriction schemes outside schools show that the peak can be reshaped. Patterson and colleagues studied four hundred ninety-eight schools in England and Scotland [6]. After schemes restricted motor vehicle access at drop-off and pick-up, active travel rose by 5.9 percentage points relative to control schools. Private motor vehicle travel fell by 5.3 percentage points. That result does not prove that every avenue should close at dismissal. It does prove that arrival patterns respond to street rules. Demand at the gate is not a law of nature.\n\nBottleneck theory explains why a partly blocked avenue loses more than a tidy fraction of its usefulness. Jin, Gan, and Lebacque modelled capacity drop at active bottlenecks within kinematic wave theory [7]. Once a queue forms upstream, discharge flow can fall below the capacity observed in free conditions. The present ledger uses a simpler two-lane capacity rule. Even so, the bottleneck literature warns that the simple rule may be optimistic. Merging around a double-parked car involves hesitation, lane changes, and conflict with turning vehicles. Real capacity during blocked minutes could be lower than one clean lane.\n\nLane-changing research reinforces that warning. Coifman, Krishnamurthy, and Wang presented evidence that lane-change manoeuvres consume freeway capacity [8]. A vehicle entering a lane imposes a loss beyond its own length. At a school gate, the manoeuvre is slower and less predictable. A pickup car pulls out from double parking while a bus approaches and a child steps off the kerb. The avenue does not behave like two independent pipes. It behaves like a negotiation repeated every few seconds.\n\nActive travel research supplies the other side of the ledger. Timperio and colleagues examined personal, family, social, and environmental correlates of active commuting to school [9]. Parental perception of missing lights or crossings discouraged active travel. An objectively busy road barrier en route also discouraged walking and cycling. A dismissal queue can therefore create a feedback loop. Double parking makes walking feel dangerous, so more families drive, so double parking grows. Breaking that loop is a safety intervention and a capacity intervention at once.\n\nBrazilian evidence keeps the discussion from becoming an imported abstraction. Figueiredo and colleagues reviewed active transportation to school among Brazilian children and adolescents [10]. Active travel prevalence ranged from 37 to 53 percent in local samples. The national analysis reached 44.4 percent. Those figures imply that many pupils already walk or cycle, while a large share still arrives by motorised modes. A Brazilian avenue at dismissal must serve both groups at once. Protecting the walking majority or near-majority is not a niche concern.\n\nSpeed reliability research adds a temporal dimension. Li analysed urban road travel speed before and after students returned to school in Beijing [11]. Travel speed reliability fell under the school-return impact, with large reductions in average speed at the maximum. For a bus passenger or a worker crossing the avenue, unpredictability can matter as much as average delay. A queue that appears for twenty minutes each school day is predictable in calendar terms. Its length on any given day still depends on weather, events, and small incidents. Reliability belongs in the audit even when the ledger reports a single deterministic queue.\n\nQueueing arithmetic ties these strands together. The occupancy identity associated with Little's law states that average number in a system equals arrival rate multiplied by average time in the system. Applied to loading bays, required bays equal pickup arrivals per minute multiplied by dwell minutes per car. The identity is humble, but it exposes the central confusion. People count bays as physical objects. The dismissal peak consumes bay-minutes. Eight bays for twenty minutes supply one hundred sixty bay-minutes. One hundred twenty cars staying two minutes demand two hundred forty bay-minutes. The deficit is eighty bay-minutes before any driver misbehaves.\n\nThe same arithmetic discipline applies to the through lanes. Capacity is a rate, not a photograph of empty asphalt. Two lanes discharging fifteen vehicles per minute each can serve thirty per minute. Demand of twenty-two per minute fits comfortably while both lanes stay open. Block one lane for most of the window and average capacity falls below demand. The queue then grows by the difference, minute after minute. No villain is required. A rate deficit sustained for twenty minutes is enough.\n\nTheory therefore predicts three distinct failure points. The first is kerbside occupancy, where required bays exceed provided bays. The second is spill behaviour, where excess cars choose double parking over circling or waiting elsewhere. The third is through-lane blockage, where spilled cars convert a school problem into an avenue problem. Repairs can act at any point. Shorter dwell and staggered dismissal act at occupancy. Extra bays act at provision. Enforcement and street design act at spill behaviour. Mode shift acts at arrival rate. A serious policy package states which point each measure addresses."
+    },
+    {
+      "title": "Approach",
+      "text": "The dataset is an invented composite ledger for one dismissal window. No real school, avenue, parent, child, or vehicle was observed. No traffic count was accessed. The ledger exists so that a common claim can be tested with checkable arithmetic. That claim says that the avenue jams because parents double-park. The audit asks whether the provided bays could have absorbed the pickup stream even with perfect behaviour. If they could not, then double parking is partly a symptom of undersized loading capacity in time.\n\nThe curricular anchor is hypothesis and evidence work in general knowledge. Brazil's national common curricular base frames that competence for secondary students [12]. Students are expected to elaborate hypotheses, select evidence, and compose arguments about social and environmental processes. A dismissal queue is a suitable object for that competence. It is visible, countable, and contested. It also resists single-cause slogans, which makes it good training in evidence discipline.\n\nThe baseline inputs are fixed and stated here in full. The dismissal window lasts twenty minutes. Pickup cars arrive at six per minute, giving one hundred twenty cars. Each pickup car dwells for two minutes at the kerb. The school provides eight loading bays. The avenue carries through traffic in two lanes in the audited direction. Each open lane discharges fifteen vehicles per minute. Combined open capacity is therefore thirty vehicles per minute. Through demand is twenty-two vehicles per minute during the window. The headline clearance calculation keeps demand at twenty-two per minute after the window, with a lower-demand sensitivity at fourteen per minute.\n\nSeveral simplifying criteria govern the ledger. A pickup car is served properly only if a loading bay is available for its full dwell. Cars that cannot be served spill into double parking. Spilled cars block one through lane during the minutes recorded as blocked in the composite minute ledger. The baseline ledger records sixteen blocked minutes out of twenty. That count is an invented input, not a derived result. It represents the period when at least one spilled car obstructs the lane at the gate cross-section. Sensitivity analysis later varies blocked minutes from ten to twenty.\n\nThe first equation computes required bays as arrival rate multiplied by dwell time. The second computes bay throughput as provided bays divided by dwell time. The third computes spilled cars as the excess arrival rate multiplied by window length, when arrivals exceed throughput. The fourth computes average through capacity from open and blocked minutes. The fifth computes queue growth as demand minus average capacity, multiplied by window length, when demand exceeds capacity. The sixth computes clearance time and delay from the queue triangle. Each equation is reported with a numeric substitution so that readers can verify it without software.\n\nPass criteria are deliberately strict. A repair passes the kerbside test only if required bays do not exceed provided bays. It passes the avenue test only if spilled cars fall to zero in the ledger, so blocked minutes from pickup spill also fall to zero. It passes the robustness test only if it leaves slack, rather than fitting capacity exactly. These criteria separate three questions that public debate often merges. Can the bays hold the cars? Does the avenue stay open? Will the arrangement survive an ordinary bad day?\n\nFive repairs face the same baseline. The first cuts average dwell time from one hundred twenty seconds to eighty seconds through ready-at-the-gate organisation. The second staggers dismissal into two waves, halving peak pickup arrivals to three per minute. The third adds four loading bays, raising provision from eight to twelve. The fourth reduces pickup cars by mode shift, first to four arrivals per minute and then to three. The fifth combines smaller changes, five arrivals per minute with ninety-second dwell. Each repair keeps through demand at twenty-two vehicles per minute unless stated otherwise.\n\nSensitivity checks probe the fragile edges. Dwell time varies from eighty to one hundred fifty seconds. Arrival rate varies from three to seven cars per minute. Blocked minutes vary from ten to twenty. Queue spacing varies from six to seven metres per vehicle. Vehicle occupancy converts delay into person-minutes at one point four persons per vehicle. A separate exposure count records children crossing between double-parked cars in the composite ledger. That count is descriptive only. It is not converted into a crash probability, because the ledger contains no crash data.\n\nThe method has clear limits. Arrival rates are treated as steady averages, while real dismissal arrivals bunch after the bell. Dwell time is treated as a single average, while real dwell has a long tail of slow loadings. Through capacity during blocked minutes is set to one clean lane, ignoring merging friction. Opposite-direction traffic, turning movements, buses stopping, and cyclists filtering past the queue are excluded. Those exclusions make the baseline queue a conservative illustration, not a forecast. A field audit would replace every invented input with counts by minute, sampled dwell times, blocked-minute observation, and queue length measurement.\n\nReproducibility is the point of the exercise. Every number in the results can be traced to an input stated in this section or to a table row derived from those inputs. No hidden simulation seed decides the outcome. No proprietary model stands between the reader and the arithmetic. If a school counts different arrivals, the same equations accept the new count. If a city measures different lane capacity, the queue calculation changes transparently. The audit is a protocol first and a verdict second."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline failure begins at the kerb, before any through driver is delayed. Six pickup arrivals per minute multiplied by two dwell minutes require twelve bays. The school provides eight. The shortfall is four bays, or one third of the requirement. Bay throughput tells the same story as a rate. Eight bays divided by two minutes serve four cars per minute. Arrivals exceed service by two cars per minute. Over twenty minutes, forty cars spill beyond the bays. The results show that perfect politeness cannot fix this deficit. Forty cars have nowhere legal to wait at the moment they need to load.\n\nBay-minutes make the deficit tangible for non-specialists. The eight bays supply one hundred sixty bay-minutes during the window. The pickup stream demands two hundred forty bay-minutes. The missing eighty bay-minutes equal forty cars waiting two minutes each. A parent who says that the stop lasted only two minutes is describing one car accurately. The avenue experiences the sum of all such stops. This is the evidence that individual innocence and collective blockage can coexist. The audit finding is not that parents lie about their dwell. It is that short dwells multiply.\n\nThe avenue queue follows from blocked minutes. With both lanes open, capacity is thirty vehicles per minute against demand of twenty-two. The avenue has eight vehicles per minute of spare capacity. In the baseline ledger, spill blocks one lane for sixteen of twenty minutes. Average capacity becomes four open minutes at thirty plus sixteen blocked minutes at fifteen, divided by twenty. That average is eighteen vehicles per minute. Demand exceeds it by four per minute. The queue therefore grows to eighty vehicles by the end of the window. At six metres per queued vehicle across two lanes, the queue stretches about two hundred forty metres.\n\nDelay continues after dismissal ends, and the clearance assumption must be stated carefully. If through demand fell to fourteen vehicles per minute after the window, surplus capacity would be sixteen per minute. An eighty-vehicle queue would then clear in five minutes. The ledger instead adopts the harder assumption that demand stays at twenty-two per minute. Surplus is then eight vehicles per minute, and clearance takes ten minutes. That choice avoids flattering the baseline with a conveniently empty avenue. It also matches the common experience of a queue outliving the bell that created it.\n\nUnder that harder assumption, delay forms two triangles. During the twenty-minute window, the queue grows from zero to eighty vehicles. The area under that growth is one half times eighty times twenty, or eight hundred vehicle-minutes. During ten clearance minutes, the queue falls from eighty to zero. That triangle adds one half times eighty times ten, or four hundred vehicle-minutes. Total delay is one thousand two hundred vehicle-minutes, or twenty vehicle-hours. At one point four persons per vehicle, person delay reaches one thousand six hundred eighty person-minutes, or twenty-eight person-hours. One dismissal window can thus consume a working week of person time in small slices.\n\nAverage delay per affected vehicle looks modest, which explains political disagreement. Vehicles arriving during the window and clearance number twenty-two times thirty, or six hundred sixty. Total delay divided by affected vehicles is about one point eight minutes each. A through driver experiences an irritating but survivable delay. The system experiences twenty vehicle-hours and a two hundred forty metre queue. Both descriptions are correct at different scales. Policy that listens only to individual anecdotes will undervalue the aggregate. Policy that cites only aggregates will sound exaggerated to each driver. The audit keeps both scales visible.\n\nThe first repair cuts dwell time. If children are ready at the gate, bags in hand, and loading avoids trunk rearrangement, average dwell might fall. At eighty seconds, required bays equal six arrivals multiplied by one point three three minutes, or eight bays exactly. Bay throughput rises to six cars per minute. Spill falls to zero in the ledger. The avenue test passes. The robustness test fails, because exact fit leaves no slack. One slow loading, one late child, or one car arriving early reopens the spill. Dwell discipline is powerful but brittle when it must be perfect.\n\nSensitivity around dwell shows how quickly brittleness appears. At ninety seconds, required bays rise to nine. Throughput falls to about five point three cars per minute. Spill becomes roughly thirteen cars over the window. At one hundred fifty seconds, required bays reach fifteen. Throughput falls to three point two cars per minute. Spill reaches fifty-six cars. The relationship is unforgiving because dwell sits in both the occupancy product and the throughput denominator. A school that promises eighty-second loading must organise the child side of the handover, not merely exhort drivers to hurry.\n\nThe second repair staggers dismissal. Two waves separated enough to halve peak arrivals bring the rate to three cars per minute. Required bays fall to six, inside the eight provided. Throughput of four cars per minute exceeds arrivals. Spill falls to zero with two bays of slack. The avenue test and robustness test both pass. The cost moves inside the school. One wave waits under supervision, siblings in different waves complicate family logistics, and staff time extends. Staggering is therefore not free. It trades street capacity for institutional time, which may still be the right trade.\n\nThe third repair adds four loading bays. Provision rises to twelve bays, exactly matching baseline requirement. Throughput rises to six cars per minute. Spill falls to zero. Like the dwell repair, this passes the avenue test without slack. The cost is kerb space. Four bays at six metres each consume about twenty-four metres of kerb. That space might otherwise hold a bus stop, a cycle lane, trees, or accessible parking. Adding bays also risks inducing more pickup driving, because easier loading lowers the private cost of choosing a car. The ledger holds arrivals fixed, so it cannot capture that induced demand. A city should pair extra bays with a cap or a review date.\n\nThe fourth repair reduces pickup arrivals through mode shift. At four arrivals per minute, required bays equal eight exactly. Spill falls to zero, again without slack. At three arrivals per minute, required bays fall to six and slack returns. Mode shift aligns with the school-street evidence, where restrictions raised active travel and reduced private vehicle travel [6]. It also aligns with Brazilian active travel prevalence, which shows that walking and cycling already carry a large share [10]. The difficulty is distance, safety, weather, disability, and family work schedules. Mode shift cannot be demanded from families for whom the car trip is chained to employment or care.\n\nThe fifth repair combines smaller changes. Five arrivals per minute with ninety-second dwell require seven point five bays. Eight provided bays leave half a bay of average slack. Throughput at ninety-second dwell is about five point three cars per minute, above the five arrivals. Spill falls to zero. No single actor must achieve perfection. The school staggers or shifts one car per minute away from the peak. Families and staff trim thirty seconds from average loading. That combination is the most credible repair in the audit. It spreads effort across schedule, organisation, and travel choice.\n\nBlocked-minute sensitivity shows the threshold where the avenue tips. Average capacity equals thirty minus zero point seven five times blocked minutes. At ten blocked minutes, capacity is twenty-two point five per minute, just above demand. At twelve blocked minutes, capacity falls to twenty-one and the queue reaches twenty vehicles. At sixteen blocked minutes, capacity is eighteen and the queue reaches eighty. At twenty blocked minutes, capacity is fifteen and the queue reaches one hundred forty vehicles. The tipping point sits near ten point seven blocked minutes. A school does not need to eliminate every double-parked car to help the avenue. It needs to keep blockage below the threshold while working toward zero spill for safety.\n\nQueue length sensitivity is simpler. Eighty vehicles at six metres each occupy four hundred eighty vehicle-metres. Spread across two lanes, that is two hundred forty metres of avenue. At seven metres per vehicle, allowing larger gaps and longer vehicles, the queue reaches two hundred eighty metres. Either length can block side streets, bus stops, and crossings upstream. Those secondary blockages are excluded from the delay triangle. Real harm can therefore exceed the ledger estimate when the queue tail reaches the previous junction. Field measurement should record where the tail stops, not only how many vehicles wait.\n\nSafety exposure adds a count that delay arithmetic misses. In the composite ledger, sixty children cross the avenue during the window. Thirty-five of them cross between double-parked cars in the baseline. The remaining twenty-five use a marked crossing with clear sight lines. Repairs that remove spill reduce the between-cars count to zero in the ledger, assuming children then use the crossing or the kerb edge with open views. That assumption needs supervision and design to hold in practice. Still, the exposure count reframes the issue. Double parking is not only a capacity theft. It is a curtain placed where children step into traffic.\n\nThat curtain helps explain the feedback loop described in the literature. Parents who perceive missing crossings and busy road barriers are less likely to let children travel actively [9]. Child safety reviews link high volume and speed with feeling unsafe [5]. Observed drop-off research links school environments with double parking and reversing [4]. Each mechanism pushes in the same direction. The queue makes driving feel necessary. More driving lengthens the queue. An audit that reports only vehicle delay misses the loop. An audit that reports exposure alongside delay gives walking families a visible stake.\n\nEquity analysis follows from who gains and who pays. Pickup families gain door-to-door convenience and shelter from weather. Through drivers pay about one point eight minutes each on average. Bus passengers pay the same delay multiplied by occupancy, yet they rarely appear in parent-meeting debates. Walking children pay with exposure between cars. Nearby residents pay with blocked driveways and noise. Staff pay when staggering extends supervision. A fair repair package names each payment instead of hiding it. The combined repair performs well partly because it distributes small costs rather than concentrating a large one.\n\nEnforcement alone performs poorly in this arithmetic. Suppose fines or wardens prevent double parking without changing arrivals, dwell, or bays. The forty spilled cars must circle the block, wait on side streets, or arrive earlier. Circling adds turning traffic at the same junctions. Side-street waiting exports blockage to residents. Earlier arrival lengthens dwell if children are not ready. Enforcement can protect a crossing and punish dangerous stopping. It cannot repeal the bay-minute deficit. The ledger therefore ranks enforcement as a complement to capacity repair, not a substitute for it.\n\nRoad widening performs poorly for a different reason. A third through lane would raise open capacity and reduce queue growth during blockage. It would not create loading bays. Children would cross a wider avenue with more lanes to judge. Induced traffic could refill the added capacity over time. The bottleneck literature also warns that merging friction can erode nominal capacity [7][8]. Widening treats the avenue symptom while leaving the kerbside cause intact. The audit contribution is to show that cheaper variables, dwell and timing, sit upstream of the queue.\n\nThe model limits must stay attached to its conclusions. Steady arrival rates hide bunching after the bell, which can spill cars even when averages fit. Average dwell hides the slow tail that blocks a bay through several arrival cycles. Blocked minutes are an invented input awaiting field observation. Capacity during blockage ignores merging friction, cyclists, buses, and turning vehicles. Mode shift and staggering carry social costs outside the equations. None of these limits rescues the baseline. Most of them make real dismissal harder than the ledger, not easier. The correct response is local counting, not dismissal of the arithmetic.\n\nA field protocol follows directly. Count pickup arrivals by minute for five ordinary dismissal days. Sample dwell times from stop to departure for at least fifty cars. Record blocked minutes at the gate cross-section. Measure maximum queue length and clearance time. Count children crossing between stopped cars. Then insert those local values into the same equations. If required bays exceed provided bays, choose a repair that closes the gap with slack. If blockage exceeds the tipping threshold, treat the avenue queue as a schedule problem before requesting road space."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with an avenue that jams at school dismissal and a familiar accusation against double parking. The invented composite ledger shows why that accusation is incomplete. Eight loading bays cannot serve twelve cars at once. Six arrivals per minute staying two minutes each require twelve bays and two hundred forty bay-minutes. Eight bays supply only one hundred sixty bay-minutes. Forty cars spill into double parking, sixteen blocked minutes cut average avenue capacity to eighteen vehicles per minute, and an eighty-vehicle queue forms against demand of twenty-two per minute.\n\nThe objective was to separate arrival rate, dwell time, loading bays, and through-lane capacity. The method used occupancy arithmetic, bay throughput, spill counts, blocked-minute capacity, queue growth, clearance time, and delay triangles. The results show that several repairs remove the spill in the ledger. Eighty-second dwell fits exactly. Staggered dismissal halves peak arrivals and leaves slack. Four extra bays fit exactly while consuming kerb space. Mode shift to three arrivals per minute leaves slack. A combined repair, five arrivals per minute with ninety-second dwell, fits inside eight bays without demanding perfection from any one group.\n\nThe avenue queue is therefore a dwell-time and scheduling problem before it is a road-widening problem. Double parking remains dangerous, especially where thirty-five children cross between cars in the baseline ledger. Enforcement should protect crossings and sight lines. Enforcement alone cannot create the missing bay-minutes. Schools and cities should therefore audit dismissal with counts by minute, sampled dwell, blocked minutes, queue length, and crossing exposure. This contribution gives that audit a countable form. Therefore, the practical standard is simple. Required bays must fit provided bays with slack, spill must fall to zero, and the through lane must stay open while children cross in clear view."
+    }
+  ],
+  "slug": "school-dismissal-double-parking-dwell-time-avenue-through-lane-audit",
+  "tables": [
+    {
+      "caption": "Invented dismissal ledger: loading-bay requirement, throughput, and spill by repair scenario in a twenty-minute window.",
+      "rows": [
+        [
+          "Scenario",
+          "Arrivals per minute",
+          "Dwell",
+          "Bays required",
+          "Bays provided",
+          "Bay throughput",
+          "Spilled cars"
+        ],
+        [
+          "Baseline",
+          "6",
+          "120 s",
+          "12",
+          "8",
+          "4 per minute",
+          "40"
+        ],
+        [
+          "Shorter dwell",
+          "6",
+          "80 s",
+          "8",
+          "8",
+          "6 per minute",
+          "0"
+        ],
+        [
+          "Staggered dismissal",
+          "3",
+          "120 s",
+          "6",
+          "8",
+          "4 per minute",
+          "0"
+        ],
+        [
+          "Four extra bays",
+          "6",
+          "120 s",
+          "12",
+          "12",
+          "6 per minute",
+          "0"
+        ],
+        [
+          "Mode shift",
+          "3",
+          "120 s",
+          "6",
+          "8",
+          "4 per minute",
+          "0"
+        ],
+        [
+          "Combined repair",
+          "5",
+          "90 s",
+          "7.5",
+          "8",
+          "5.3 per minute",
+          "0"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Through-lane capacity and queue by blocked minutes, with demand of twenty-two vehicles per minute over twenty minutes.",
+      "rows": [
+        [
+          "Blocked minutes",
+          "Average capacity",
+          "Demand minus capacity",
+          "Queue at window end",
+          "Queue length at 6 m"
+        ],
+        [
+          "0",
+          "30 per minute",
+          "-8 per minute",
+          "0 vehicles",
+          "0 m"
+        ],
+        [
+          "10",
+          "22.5 per minute",
+          "-0.5 per minute",
+          "0 vehicles",
+          "0 m"
+        ],
+        [
+          "12",
+          "21 per minute",
+          "1 per minute",
+          "20 vehicles",
+          "120 m"
+        ],
+        [
+          "16 baseline",
+          "18 per minute",
+          "4 per minute",
+          "80 vehicles",
+          "240 m"
+        ],
+        [
+          "20",
+          "15 per minute",
+          "7 per minute",
+          "140 vehicles",
+          "420 m"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Eight Bays, Twelve Cars: Double-Parking Dwell Time and the Avenue Queue at School Dismissal"
+}
