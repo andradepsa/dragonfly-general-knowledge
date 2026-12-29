@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a familiar street market claim about tomato price, harvest abundance, grade mix and the unsold crate. The claim says that a plentiful harvest made tomatoes cheaper, so the average price fall measures the harvest effect. The method builds an invented composite ledger for two market days, with large and small grades, quantities offered, quantities sold, unsold kilograms and prices per kilogram. It then decomposes the change in the average sold price into a within grade price effect, a grade mix effect and an interaction term. The results show an average fall from 6.80 to 4.91 reais per sold kilogram, or 27.8 percent, while offered quantity rises by 60 percent. Within grade price cuts contribute 1.52 reais of the 1.89 reais fall, the shift toward the cheaper grade contributes 0.40 reais, and interaction offsets 0.03 reais. Sold quantity rises by 42.1 percent and revenue rises by 2.5 percent, yet unsold produce rises from 5.0 to 15.6 percent of the quantity offered. The conclusion is that harvest abundance remains plausible, but the headline average overstates the pure price movement because composition and perishable leftovers move with supply.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, tables, equations and sensitivity scenarios are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the market days, tomato quantities, prices, grades, costs and scenarios are invented composite teaching constructions declared as such in the text, and no real farmer, seller, market or transaction was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Average sold price = revenue / sold kilograms; baseline: 6,460 / 950 = 6.80 R$/kg",
+    "Average sold price on abundant day = 6,624 / 1,350 = 4.9067 R$/kg",
+    "Within grade price effect = 0.60 x (6.40 - 8.00) + 0.40 x (3.60 - 5.00) = -1.52 R$/kg",
+    "Grade mix effect = (0.4667 - 0.60) x 8.00 + (0.5333 - 0.40) x 5.00 = -0.40 R$/kg",
+    "Interaction = (0.4667 - 0.60) x -1.60 + (0.5333 - 0.40) x -1.40 = +0.0267 R$/kg",
+    "Revenue per offered kilogram = 6,624 / 1,600 = 4.14 R$/kg on the abundant day",
+    "Unsold share = 250 / 1,600 = 0.15625, or 15.6 percent of offered kilograms",
+    "Extra revenue per extra offered kilogram = 164 / 600 = 0.27 R$/kg break even handling threshold"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "tomato price",
+    "street market",
+    "harvest abundance",
+    "grade mix",
+    "unsold produce",
+    "price decomposition"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:19:38Z",
+  "references": [
+    {
+      "authors": "Guleria, A.; Singh, P.; Priscilla, L.",
+      "database": "Agricultural Research Journal",
+      "source": "Agricultural Research Journal",
+      "source_site": "https://doi.org/10.5958/2395-146X.2023.00087.X",
+      "title": "Price dynamics and volatility in tomato market in India",
+      "url": "https://doi.org/10.5958/2395-146X.2023.00087.X",
+      "year": 2023
+    },
+    {
+      "authors": "Tabosa, F. J. S.; Ferreira, R. T.; Castelar, L. I.",
+      "database": "scielo",
+      "source": "Revista de Economia e Sociologia Rural",
+      "source_site": "https://doi.org/10.1590/S0103-20032014000100004",
+      "title": "Convergência de mercados intrarregionais: o caso do mercado atacadista brasileiro do tomate",
+      "url": "https://doi.org/10.1590/S0103-20032014000100004",
+      "year": 2014
+    },
+    {
+      "authors": "Oliveira, S. L. de; Ferreira, M. D.; Gutierrez, A. de S. D.",
+      "database": "scielo",
+      "source": "Horticultura Brasileira",
+      "source_site": "https://doi.org/10.1590/S0102-05362012000200006",
+      "title": "Valoração dos atributos de qualidade do tomate de mesa: um estudo com atacadistas da CEAGESP",
+      "url": "https://doi.org/10.1590/S0102-05362012000200006",
+      "year": 2012
+    },
+    {
+      "authors": "Rosen, S.",
+      "database": "Journal of Political Economy",
+      "source": "Journal of Political Economy",
+      "source_site": "https://doi.org/10.1086/260169",
+      "title": "Hedonic prices and implicit markets: product differentiation in pure competition",
+      "url": "https://doi.org/10.1086/260169",
+      "year": 1974
+    },
+    {
+      "authors": "Simpson, E. H.",
+      "database": "wiley",
+      "source": "Journal of the Royal Statistical Society: Series B",
+      "source_site": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+      "title": "The interpretation of interaction in contingency tables",
+      "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+      "year": 1951
+    },
+    {
+      "authors": "Jann, B.",
+      "database": "sage journals",
+      "source": "The Stata Journal",
+      "source_site": "https://doi.org/10.1177/1536867X0800800401",
+      "title": "The Blinder-Oaxaca decomposition for linear regression models",
+      "url": "https://doi.org/10.1177/1536867X0800800401",
+      "year": 2008
+    },
+    {
+      "authors": "Fackler, P. L.; Goodwin, B. K.",
+      "database": "elsevier",
+      "source": "Handbook of Agricultural Economics",
+      "source_site": "https://doi.org/10.1016/S1574-0072(01)10025-3",
+      "title": "Spatial price analysis",
+      "url": "https://doi.org/10.1016/S1574-0072(01)10025-3",
+      "year": 2001
+    },
+    {
+      "authors": "Barrett, C. B.; Li, J. R.",
+      "database": "wiley",
+      "source": "American Journal of Agricultural Economics",
+      "source_site": "https://doi.org/10.1111/1467-8276.00298",
+      "title": "Distinguishing between equilibrium and integration in spatial price analysis",
+      "url": "https://doi.org/10.1111/1467-8276.00298",
+      "year": 2002
+    },
+    {
+      "authors": "Kader, A. A.",
+      "database": "Acta Horticulturae",
+      "source": "Acta Horticulturae",
+      "source_site": "https://doi.org/10.17660/ActaHortic.2005.682.296",
+      "title": "Increasing food availability by reducing postharvest losses of fresh produce",
+      "url": "https://doi.org/10.17660/ActaHortic.2005.682.296",
+      "year": 2005
+    },
+    {
+      "authors": "Food and Agriculture Organization of the United Nations",
+      "database": "Food and Agriculture Organization of the United Nations",
+      "source": "Food and Agriculture Organization of the United Nations",
+      "source_site": "https://doi.org/10.4060/CA6030EN",
+      "title": "The State of Food and Agriculture 2019: moving forward on food loss and waste reduction",
+      "url": "https://doi.org/10.4060/CA6030EN",
+      "year": 2019
+    },
+    {
+      "authors": "Parfitt, J.; Barthel, M.; Macnaughton, S.",
+      "database": "pubmed central",
+      "source": "Philosophical Transactions of the Royal Society B",
+      "source_site": "https://doi.org/10.1098/rstb.2010.0126",
+      "title": "Food waste within food supply chains: quantification and potential for change to 2050",
+      "url": "https://doi.org/10.1098/rstb.2010.0126",
+      "year": 2010
+    },
+    {
+      "authors": "Owino, W.; Kahenya, P.; Wafula, E.; Otieno, G.",
+      "database": "europe pmc",
+      "source": "Foods",
+      "source_site": "https://doi.org/10.3390/foods14223938",
+      "title": "Food loss and waste reduction in specific fruit and vegetable value chains in Eastern Africa",
+      "url": "https://doi.org/10.3390/foods14223938",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Saturday shoppers notice tomato prices before they notice statistics. A handwritten board drops from one week to the next. Crates stand higher behind the stall. Ripe fruit appears in larger piles, and the seller calls out a lower price. The natural explanation arrives almost without effort. The harvest was plentiful, supply increased, and tomatoes became cheaper. That explanation may be broadly right. The audit problem begins when the size of the average price fall is treated as the size of the harvest effect.\n\nTomato markets are known for sharp price movement. Research on Indian tomato markets links instability and seasonality to perishability, weather, supply conditions and market integration [1]. Brazilian wholesale tomato prices also move across connected regional markets, with transaction costs preventing a simple one price story [2]. A street market board therefore reflects more than the field behind one seller. It can reflect arrivals from other regions, transport costs, the day of the week, competing produce and the condition of the fruit that reached the stall.\n\nThe word tomato hides an important composition problem. Large firm fruit, medium fruit, small fruit and very ripe fruit do not sell as identical units. Brazilian evidence from the CEAGESP wholesale market shows that size, colour, defects, durability, packaging and flavour help explain value differences among fresh tomatoes [3]. If a plentiful harvest brings proportionally more small or ripe fruit to the market, the average price can fall even before any grade becomes cheaper. The basket changes while the observer thinks only the price changed.\n\nPerishability adds a second hidden margin. A seller cannot store every unsold tomato until demand recovers. Fruit left at closing time may be discounted, donated, processed, fed to animals or discarded. The price recorded on sold kilograms is therefore not the return on every kilogram brought to market. A market day can show a lower average price, higher revenue and much larger leftovers at the same time. Each number answers a different question, and confusing them produces a confident but incomplete explanation.\n\nThis article asks a narrow question with practical consequences. How much of an observed fall in the average tomato price reflects a price fall within grades, and how much is a change in the grade mix of what actually sold? The question matters for farmers deciding whether to harvest, sellers deciding how many crates to bring, and readers interpreting a market report. It also matters for students learning hypotheses and evidence, because a visible correlation between abundance and cheapness is not yet a measured causal share.\n\nThe contribution is a transparent audit framework rather than a new estimate for any real market. It combines a grade ledger, an exact three part decomposition, counterfactual averages and an unsold produce account. The framework is novel in its street market application, even though its components are established. It extends the usual supply and demand discussion by forcing every claim to name its denominator. Price per sold kilogram, revenue per offered kilogram and unsold share are separated throughout the analysis.\n\nAll quantities in the central example are invented composite teaching data. No real stall, farmer, market, harvest or transaction was observed. The numbers were chosen so that every total can be checked with elementary arithmetic. That declaration is not a weakness to hide in a footnote. It defines the status of the exercise. The article tests reasoning and accounting, while the cited literature supplies the empirical context about tomato prices, quality attributes, market integration and food loss.\n\nThe baseline day offers 1,000 kilograms and sells 950 kilograms. The abundant harvest day offers 1,600 kilograms and sells 1,350 kilograms. Large tomatoes fall from 8.00 to 6.40 reais per kilogram. Small or ripe tomatoes fall from 5.00 to 3.60 reais per kilogram. The average sold price falls from 6.80 to about 4.91 reais. A casual report might call that a 27.8 percent harvest discount. The audit will show why that phrase needs qualification.\n\nThree distinctions organise the argument. First, offered supply is not sold supply. Second, an average price is a weighted mean, so its weights can move. Third, revenue is not profit, because bringing and handling more perishable crates costs money. These distinctions sound elementary, yet each one can reverse the practical lesson. A seller who earns slightly more revenue while discarding five times as much fruit has not necessarily had a better day.\n\nThe article proceeds from theory to a replicable approach and then to the worked ledger. The theoretical background explains hedonic quality, aggregation effects, decomposition, spatial price transmission and postharvest loss. The approach states the invented inputs, formulas, counterfactuals and sensitivity checks. The development section reports the decomposition, tests alternative readings and proposes a field protocol. The conclusion returns to the shopper, the seller and the student, because each needs a different version of the same honest number.\n\nA further reason for care is that public discussion often assigns one moral to abundance. Consumers may welcome cheaper food, while growers may fear a collapse in returns. Both reactions can be justified by different parts of the same ledger. The shopper sees the board price, the grower sees revenue per harvested kilogram, and the municipality sees discarded produce. An audit that reports only one of those views invites conflict between people who are each holding a true fragment. Naming the denominator turns an argument about impressions into a comparison of measurable flows. That is the educational promise of the exercise, beyond tomatoes themselves."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A tomato price is a price for a bundle of attributes. Buyers care about size, firmness, colour, ripeness, damage, flavour and expected shelf life. Hedonic price theory treats a differentiated good as a package of characteristics and interprets observed prices through those attributes [4]. The theory does not require shoppers to perform regressions beside the crate. It only requires the analyst to admit that two kilograms called tomato may not be the same economic good.\n\nQuality grading is therefore an economic measurement, not cosmetic sorting. Oliveira, Ferreira and Gutierrez found that wholesalers valued size, colour, absence of defects, durability, packaging and flavour in fresh tomatoes [3]. Their setting was a large Brazilian wholesale market, not a neighbourhood street market. Still, the attribute list travels well. A small ripe tomato may be excellent for sauce today and poor for a salad tomorrow. Its lower price can express timing and use, not simply inferiority.\n\nAggregation can mislead when group shares change. Simpson showed how relationships inside subgroups can differ from the relationship in a combined table [5]. The present case is less dramatic than a full reversal. Both grades become cheaper, and the combined average also becomes cheaper. The aggregation problem concerns magnitude rather than sign. Because the cheaper grade becomes a larger share of sales, the combined average falls faster than a fixed basket price index would fall.\n\nDecomposition methods make that distinction exact. The Blinder and Oaxaca tradition separates a mean difference into composition, coefficients and interaction in regression settings [6]. A two grade price average needs no regression, because the weights and grade prices are directly observed in the invented ledger. The algebra is nevertheless the same accounting idea. One part asks what changed inside each grade. Another asks what changed because the sold basket contained different proportions.\n\nThe interaction term deserves respect rather than embarrassment. It appears when shares and prices change together. In the ledger, the large grade loses sales share while its price falls, which creates a positive offset. The small grade gains share while its price falls, which creates a negative contribution. Their net interaction is small and positive. Reporting it prevents the analyst from forcing a tidy two part story onto a three part arithmetic identity.\n\nSupply abundance also operates through connected markets. Spatial price analysis studies how shocks move between places after transport and transaction costs [7]. Barrett and Li warn that price co movement alone does not prove competitive equilibrium or full integration [8]. Tabosa, Ferreira and Castelar found evidence consistent with integration among major Brazilian wholesale tomato markets, together with transaction costs [2]. A local glut can therefore be softened by shipments elsewhere, or intensified when neighbouring regions harvest together.\n\nSeasonality gives the harvest story real plausibility. Guleria, Singh and Priscilla report strong instability and seasonal patterns in Indian tomato markets over a long monthly series [1]. Their evidence does not measure the invented street market in this article. It does show why a tomato price fall after heavy arrivals should not surprise anyone. The audit does not deny supply pressure. It asks how much of one average movement should be assigned to price cuts within comparable grades.\n\nPerishability changes the seller's decision clock. Kader emphasised that reducing postharvest losses of fresh produce requires attention to handling, quality and marketing conditions [9]. A tomato that cannot wait converts time into a price variable. Morning fruit, afternoon fruit and closing time fruit may face different buyers and different urgency. A daily average can hide a late discount that cleared part of the stock while leaving the rest unsold.\n\nFood loss measurement has the same denominator problem at larger scale. The Food and Agriculture Organization distinguishes losses along the supply chain and stresses that estimates vary by stage, commodity and method [10]. Parfitt, Barthel and Macnaughton likewise warn that older and uneven postharvest data limit precise global quantification [11]. Those warnings support a modest local practice. Count what arrived, what sold, what remained and what happened to the remainder, using definitions stated before the market opens.\n\nRecent work on fruit and vegetable chains in Eastern Africa treats tomato as a highly perishable chain where losses arise across production, harvest, handling and marketing stages [12]. The context differs from Brazil, and no rate from that review is imported into the ledger. Its relevance is structural. When a chain moves a fragile product quickly, quantity offered, quantity sold and quantity lost must be tracked as separate flows. A price average alone cannot carry all three stories.\n\nDemand also deserves a more careful role. Lower prices can attract more buyers, larger purchases and substitution from other vegetables. Payday, weather, holidays and a competing promotion can raise foot traffic on the same day as heavy arrivals. If sold quantity rises, the increase cannot automatically be credited to the price cut. Nor can the price cut automatically be credited to the harvest. The ledger identifies accounting shares, while causal attribution needs comparison days and information about rival explanations.\n\nThe theoretical expectation is therefore mixed. Heavy arrivals should pressure within grade prices downward, especially for ripe fruit. They may also change the grade mix, because abundant picking can bring more small fruit and because sellers may accept lots they would reject in a scarce week. Unsold share should rise when arrivals grow faster than daily demand. Revenue may rise or fall depending on quantities, prices and costs. The worked example is designed to display all four possibilities without pretending to estimate their real frequencies.\n\nIndex number theory offers a useful analogy for the fixed basket calculation. A price index holds quantities or expenditure shares constant so that price movement is not confused with substitution toward cheaper items. The street market average does the opposite, because it lets the basket change freely. Neither measure is universally superior. The observed average describes what buyers actually paid per kilogram, while the fixed basket describes what the old basket would cost at new prices. Reporting both is stronger than choosing one and pretending that it answers every question. Their difference is precisely where behaviour, availability and quality composition enter the story.\n\nSubstitution is not a statistical nuisance to be wished away. When ripe tomatoes become cheap, households may buy them for sauce and postpone other purchases. Restaurants may change menus for a day. Sellers of competing vegetables may respond with their own discounts. Those reactions are part of how abundance benefits consumers, even though they complicate attribution. The fixed basket therefore should not be called the true price fall in isolation. It is the comparable basket component, while the observed average includes real substitution toward the cheaper grade."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is an invented composite ledger with two market days and two grades. Grade A means large firm tomatoes suitable for slicing. Grade B means small or ripe tomatoes sold mainly for cooking. The labels are teaching categories, not an official classification. Each day records kilograms offered, price per kilogram, kilograms sold and kilograms unsold for both grades. Prices are stated in reais, and no inflation adjustment is needed because the comparison is between nearby hypothetical days.\n\nThe baseline day offers 600 kilograms of grade A and 400 kilograms of grade B. It sells 570 kilograms of A at 8.00 reais and 380 kilograms of B at 5.00 reais. Unsold quantities are 30 kilograms of A and 20 kilograms of B. Total offered quantity is 1,000 kilograms, total sold quantity is 950 kilograms, and total unsold quantity is 50 kilograms. These inputs represent a normal day with a five percent leftover share.\n\nThe abundant harvest day offers 700 kilograms of grade A and 900 kilograms of grade B. It sells 630 kilograms of A at 6.40 reais and 720 kilograms of B at 3.60 reais. Unsold quantities are 70 kilograms of A and 180 kilograms of B. Total offered quantity rises to 1,600 kilograms, total sold quantity rises to 1,350 kilograms, and unsold quantity rises to 250 kilograms. The cheaper grade supplies most of the additional arrivals.\n\nThe first calculation is revenue by grade. Baseline revenue equals 570 times 8.00 plus 380 times 5.00, which gives 6,460 reais. Abundant day revenue equals 630 times 6.40 plus 720 times 3.60, which gives 6,624 reais. The average sold price divides revenue by sold kilograms. It falls from 6.80 reais to 4.9067 reais, reported as 4.91 reais after rounding. Percentages in the article use unrounded values where the difference matters.\n\nThe second calculation separates sold shares from offered shares. Baseline sold shares are 60 percent grade A and 40 percent grade B. Abundant day sold shares are 46.6667 percent grade A and 53.3333 percent grade B. Offered shares change even more strongly, from 60 and 40 percent to 43.75 and 56.25 percent. The decomposition uses sold shares because the headline average is calculated over sold kilograms. Offered shares enter the leftover and revenue per offered kilogram accounts.\n\nThe decomposition follows the three part identity summarised by Jann for mean differences [6]. The within grade price effect multiplies each baseline sold share by that grade's price change. The grade mix effect multiplies each share change by the baseline grade price. The interaction multiplies each share change by the corresponding price change. The three terms must sum exactly to the change in the average sold price, apart from rounding.\n\nTwo counterfactual averages translate the algebra into plain language. The fixed basket counterfactual applies abundant day grade prices to baseline sold shares. It asks what the average would have been if shoppers had bought the same grade proportions as before. The fixed price counterfactual applies baseline grade prices to abundant day sold shares. It asks what composition alone would have done if neither grade had changed price. Neither counterfactual is a forecast, because real shares would respond to real prices.\n\nThe unsold account uses three denominators. Unsold share divides unsold kilograms by offered kilograms. Revenue per offered kilogram divides revenue by all kilograms brought to market. Revenue per sold kilogram is the familiar average price. Comparing the three prevents a common reporting error. A seller can celebrate revenue, a shopper can celebrate the average price, and a waste auditor can still object to the leftover pile, with all three describing the same day accurately.\n\nA simple cost sensitivity adds handling and transport cost per offered kilogram. The illustrative cost is 1.20 reais for every kilogram brought to market, covering crates, loading, transport and stall handling in the invented example. It is not a measured Brazilian cost. Contribution equals revenue minus that variable handling cost. Fixed stall rent, family labour, production cost and the value of donated leftovers are excluded, so the result is not profit.\n\nTwo further sensitivities test whether the conclusion depends on one fragile input. The first raises the abundant day grade B price from 3.60 to 4.00 reais while holding sold quantities fixed. The second sells an extra 100 kilograms of grade B at 3.60 reais from the unsold pile. These are accounting scenarios, not demand estimates. They show how a higher price, a lower average and higher revenue can occur under different combinations of price and clearance.\n\nThe approach deliberately avoids a demand elasticity claim. A naive ratio of sold quantity growth to average price fall would mix price cuts, grade composition, arrivals and possible foot traffic changes. Simpson's aggregation warning applies with force here [5]. The article reports that naive ratio only to reject its causal interpretation. A credible elasticity would need repeated days, comparable grades, buyer counts and controls for weather, weekday and competing prices.\n\nQuality definitions follow the attribute logic documented for Brazilian fresh tomatoes [3]. A field version should record size, colour, visible defects and ripeness before prices are compared. Food loss definitions should state whether donated, discounted and animal feed quantities count as sold, recovered or lost [10]. The invented ledger treats only paid sales as sold. Everything else is unsold at closing, even if a later use might recover some value.\n\nThe protocol can be stated as a sequence of steps for replication. Step one defines grade criteria before any price is recorded. Step two records the sample of crates offered, including source and arrival time where the seller can provide them. Step three records posted and transacted prices by grade. Step four weighs sold and unsold quantities at closing. Step five classifies the destination of leftovers using inclusion and exclusion rules stated in advance. The analysis then compares days, decomposes the average, and reports sensitivity scenarios beside the main result. Each data source is named in the field notebook, and the procedure leaves an audit trail from crate to calculation.\n\nRounding rules are part of the protocol. Quantities are whole kilograms, prices are shown to two decimal places, and shares are carried to at least four decimal places during calculation. Percentages are reported to one decimal place unless a threshold needs more precision. The decomposition is checked by summing its three terms and comparing the result with the directly calculated average change. Any discrepancy larger than rounding error stops the analysis until the ledger is corrected. That simple reconciliation step catches transposed quantities, wrong denominators and misplaced decimal points before interpretation begins."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a fall of 1.8933 reais in the average sold price. That is a decline of 27.8 percent from the baseline average of 6.80 reais. Grade A falls by 1.60 reais, or 20.0 percent. Grade B falls by 1.40 reais, or 28.0 percent. The combined average falls by more reais than either grade price. That simple comparison already signals composition change, because a fixed weight average of the two price changes could not exceed the larger grade fall in absolute value.\n\nThe decomposition assigns 1.52 reais of the fall to within grade price cuts. The calculation is 0.60 times negative 1.60 plus 0.40 times negative 1.40. Grade mix contributes another 0.40 reais of decline. Its calculation is negative 0.1333 times 8.00 plus positive 0.1333 times 5.00. Interaction adds back 0.0267 reais. The sum is negative 1.52 minus 0.40 plus 0.0267, which equals negative 1.8933 reais.\n\nIn percentage shares of the total fall, within grade price cuts explain about 80.3 percent. Grade mix explains about 21.1 percent. Interaction offsets about 1.4 percent. The shares sum to 100 percent because the offset carries a negative sign in the attribution. This is the central audit result. The harvest story remains the largest part of the story, but roughly one fifth of the headline fall is a change in what sold, not a cheaper price for the same basket.\n\nThe fixed basket counterfactual makes the point for a shopper. Applying abundant day prices to baseline sold shares gives 0.60 times 6.40 plus 0.40 times 3.60, or 5.28 reais. Compared with 6.80 reais, that fixed basket fall is 22.4 percent. The observed average fall is 27.8 percent. The difference is about 5.5 percentage points. A household that kept buying the same grade proportions would not experience the full headline decline.\n\nThe fixed price counterfactual isolates composition from the other direction. Applying baseline prices to abundant day sold shares gives 6.40 reais. Composition alone would lower the average from 6.80 to 6.40 reais, a fall of 5.9 percent, even if grade prices had not moved. That counterfactual average coincidentally equals the abundant day grade A price. The equality is arithmetic coincidence in the invented numbers, not a market law, and the text flags it to avoid mystical reading.\n\nQuantities tell a more favourable story for market clearance than prices alone suggest. Offered quantity rises by 600 kilograms, or 60.0 percent. Sold quantity rises by 400 kilograms, or 42.1 percent. The market therefore absorbs two thirds of the additional kilograms as paid sales. That absorption is substantial. It also leaves one third of the additional quantity unsold, because unsold quantity rises by 200 kilograms, from 50 to 250 kilograms.\n\nRevenue rises despite the lower average price. Baseline revenue is 6,460 reais, and abundant day revenue is 6,624 reais. The increase is 164 reais, or 2.5 percent. A report saying only that prices collapsed would miss the revenue increase. A report saying only that revenue rose would miss the price pressure and the leftover problem. The ledger forces both facts into the same paragraph, where they can discipline each other.\n\nRevenue per offered kilogram moves in the opposite direction from total revenue. It falls from 6.46 reais on the baseline day to 4.14 reais on the abundant day. That decline is 35.9 percent. This denominator matters to whoever paid to grow, pick, pack and transport every crate. The market paid slightly more money in total, but it paid much less for each kilogram that had been brought to the stall. Abundance spread a similar revenue pool over a much larger physical flow.\n\nThe unsold pile is concentrated in grade B. Baseline leftovers are 30 kilograms of A and 20 kilograms of B. Abundant day leftovers are 70 kilograms of A and 180 kilograms of B. Grade B therefore accounts for 72 percent of unsold kilograms on the abundant day. Its unsold rate rises from 5.0 percent of offered B to 20.0 percent. Grade A unsold rate rises from 5.0 percent to 10.0 percent. Perishability and ripeness make that pattern plausible, but the invented data do not prove it for any real market.\n\nValuing leftovers at the day's grade prices shows the scale of unrealised sales. Baseline unsold fruit would have brought 340 reais at baseline prices. Abundant day unsold fruit would have brought 1,096 reais at abundant day prices. Those values are not losses in an accounting sense, because the fruit might not have sold at those prices. They are upper bound reminders. The larger pile represents picking, packing and transport effort that the paid market did not reward.\n\nThe handling cost sensitivity changes the seller's lesson again. At 1.20 reais per offered kilogram, baseline handling cost is 1,200 reais and contribution is 5,260 reais. Abundant day handling cost is 1,920 reais and contribution is 4,704 reais. Contribution falls by 556 reais, or 10.6 percent, even though revenue rises. The result depends on the invented unit cost, so it should not be quoted as a market finding. Its purpose is to show why revenue alone cannot settle whether abundance helped the seller.\n\nA break even check clarifies that sensitivity. Revenue rises by only 164 reais while offered quantity rises by 600 kilograms. The extra revenue covers extra handling only if marginal handling cost is below 164 divided by 600, or about 0.27 reais per extra kilogram. Above that threshold, contribution falls in this ledger. Below it, contribution rises. The threshold is more informative than a single assumed cost, because readers can compare it with their own crate, fuel and labour conditions.\n\nThe first sensitivity raises grade B price to 4.00 reais on the abundant day. Revenue becomes 6,912 reais, because 720 sold kilograms gain 0.40 reais each. The average sold price becomes 5.12 reais. The headline fall from baseline becomes 24.7 percent rather than 27.8 percent. Nothing about the harvest quantity changes in that scenario. A modest price difference in the cheaper grade moves the reported average because that grade now dominates sales.\n\nThe second sensitivity sells 100 extra kilograms of grade B at 3.60 reais. Revenue rises by 360 reais to 6,984 reais. Sold quantity rises to 1,450 kilograms, and unsold quantity falls to 150 kilograms. Yet the average sold price falls slightly, from 4.9067 to 4.8166 reais. Clearing more cheap fruit lowers the average while improving revenue and reducing leftovers. Anyone using the average as a welfare score would grade that improvement as deterioration.\n\nThat paradox is the practical face of aggregation. Simpson's warning concerned interpretation across subgroups [5], and the tomato ledger gives it a market form. A lower average can mean cheaper comparable fruit, a cheaper mix, better clearance of ripe fruit, or all three. Policy and business decisions need the components. A food recovery programme might welcome the extra clearance. A farmer comparing grade A prices might see a smaller fall. A shopper buying large tomatoes receives a different benefit from a sauce maker buying ripe small fruit.\n\nThe naive elasticity calculation should be reported only as a rejected shortcut. Sold quantity rises by 42.1 percent while the average price falls by 27.8 percent. Their simple ratio is about negative 1.51, and a logarithmic ratio is about negative 1.08. Neither number estimates demand elasticity. Arrivals changed, grade mix changed, unsold share changed and buyer traffic is unknown. Calling either ratio elasticity would convert an accounting ledger into a causal model without the required evidence.\n\nAlternative explanations remain open. Rain could have kept some shoppers away while also delaying harvest and then releasing it in a bunch. A payday could have raised demand and limited the price fall. A competing vegetable promotion could have drawn buyers from tomatoes. Wholesale arrivals from another region could have coincided with the local harvest. Market integration research makes that last possibility especially important in Brazil [2]. The decomposition does not choose among those causes. It prevents the average from choosing silently.\n\nA field protocol can turn the audit into evidence. Observers should record arrivals by grade before opening, posted prices at fixed times, sold quantities by grade, closing leftovers and the destination of leftovers. They should also record weekday, weather, stall count, competing produce prices and whether the day follows payday. Quality scoring should use visible attributes such as size, colour and defects, following the logic of the CEAGESP study [3]. Photographs of crates can help later classification, provided sellers consent.\n\nRepeated days would allow stronger comparisons. A researcher could compare abundant and normal days within the same weekday and season. Fixed basket price indexes could be reported beside observed averages. Grade specific prices could be tracked separately, so a ripe fruit clearance does not masquerade as a general tomato collapse. Unsold destinations could distinguish donation and processing from disposal, consistent with careful food loss definitions [10]. Recent chain reviews also show why stage specific measurement matters for perishable vegetables [12].\n\nThe audit has limits that should stay attached to its result. Two grades compress a continuous quality distribution. One price per grade per day hides bargaining and late discounts. The ledger has no buyer count, no production cost and no information about taste or nutrition. It cannot say whether consumers were better off overall, because some bought cheaper fruit while others may have found lower quality. It also cannot say whether the harvest caused the price cuts, only how the observed average fall is composed.\n\nThose limits do not make the exercise empty. They define the next measurement. If a real market report claims that abundance cut tomato prices by 28 percent, the audit asks for grade prices, sold shares and leftovers. If those data show a fixed basket fall of 22 percent, the claim should be revised rather than repeated. If leftovers triple while revenue barely moves, the story includes waste and handling cost. Precision here is not pedantry. It changes who is said to gain, who bears loss and what intervention might help."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a street market claim linking tomato price, harvest abundance, grade mix and the unsold crate. The method used an invented composite ledger and an exact decomposition. The results show a 27.8 percent fall in the average sold price, from 6.80 to 4.91 reais per kilogram. Within grade price cuts contribute 1.52 reais of that fall. Grade mix contributes 0.40 reais, while interaction offsets 0.03 reais.\n\nThe conclusion is not that the harvest explanation is false. Heavy arrivals plausibly pressured both grade prices, and tomato markets are known for seasonal instability [1]. The conclusion is that the headline average overstates the fixed basket price movement. A shopper buying baseline grade proportions would face a 22.4 percent fall in the counterfactual basket. A seller bringing 60 percent more kilograms would receive only 2.5 percent more revenue and face a much larger unsold pile.\n\nGrade mix is therefore evidence, not a footnote. Quality attributes help determine tomato value in Brazilian wholesale trade [3], and aggregation can change the meaning of a combined average [5]. Decomposition turns that warning into arithmetic that a student, seller or reporter can check [6]. The same ledger also shows why clearing extra ripe fruit can lower the average while raising revenue and reducing leftovers. A single average cannot rank those outcomes.\n\nFor practice, the minimum honest report has five numbers. It should state offered kilograms, sold kilograms, unsold kilograms, grade specific prices and revenue. It should also state whether leftovers were donated, processed, discounted or discarded. Those details align price reporting with food loss measurement rather than treating leftovers as invisible [10]. They also respect the perishable nature of tomato chains documented in recent reviews [12].\n\nThe invented ledger proves no fact about a real Brazilian market. Its value is methodological and educational. It shows how a plausible hypothesis becomes a testable account when denominators and composition are made explicit. The next step is field measurement across repeated market days, with quality grades recorded before prices are interpreted. Until then, the careful sentence is this: abundance coincided with cheaper grades, a cheaper sold mix and more unsold tomatoes, and only the first of those is a pure price fall.\n\nThe same discipline can travel to other market claims. A fall in the average price of mangoes, onions or fish may reflect grade, size, freshness or clearance rather than a uniform discount. A rise in average income may reflect who entered the sample rather than higher pay for the same workers. A fall in average waiting time may reflect a changed case mix rather than faster service. In each setting, the decomposition question protects the reader from a persuasive average. It also protects the original claim when the claim is sound, because the within group component can then be shown cleanly. Good measurement does not weaken a true harvest story. It gives that story a number that can survive questioning.\n\nFor the student, the lesson is a habit of questioning averages without rejecting them. Ask what entered the numerator, what entered the denominator, and whether the mixture changed between the two observations. Ask also what happened to the units that disappeared from the calculation, such as unsold crates or uncounted buyers. Those questions convert a headline into evidence. They also show respect for the seller and the shopper, whose experiences may both be real even when their numbers point in different directions."
+    }
+  ],
+  "slug": "tomato-street-market-price-fall-harvest-grade-mix-unsold-crate-audit",
+  "tables": [
+    {
+      "caption": "Invented composite tomato ledger for a baseline market day and an abundant harvest day, by grade.",
+      "rows": [
+        [
+          "Day and grade",
+          "Offered kg",
+          "Price R$/kg",
+          "Sold kg",
+          "Unsold kg",
+          "Revenue R$"
+        ],
+        [
+          "Baseline grade A",
+          "600",
+          "8.00",
+          "570",
+          "30",
+          "4,560"
+        ],
+        [
+          "Baseline grade B",
+          "400",
+          "5.00",
+          "380",
+          "20",
+          "1,900"
+        ],
+        [
+          "Baseline total",
+          "1,000",
+          "6.80 average sold",
+          "950",
+          "50",
+          "6,460"
+        ],
+        [
+          "Abundant grade A",
+          "700",
+          "6.40",
+          "630",
+          "70",
+          "4,032"
+        ],
+        [
+          "Abundant grade B",
+          "900",
+          "3.60",
+          "720",
+          "180",
+          "2,592"
+        ],
+        [
+          "Abundant total",
+          "1,600",
+          "4.91 average sold",
+          "1,350",
+          "250",
+          "6,624"
+        ]
+      ],
+      "source": "Invented composite data stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Decomposition and counterfactuals for the fall in average sold tomato price.",
+      "rows": [
+        [
+          "Component or counterfactual",
+          "Calculation",
+          "Result R$/kg",
+          "Reading"
+        ],
+        [
+          "Within grade price effect",
+          "0.60 x -1.60 + 0.40 x -1.40",
+          "-1.5200",
+          "Cheaper comparable grades"
+        ],
+        [
+          "Grade mix effect",
+          "-0.1333 x 8.00 + 0.1333 x 5.00",
+          "-0.4000",
+          "Cheaper sold basket"
+        ],
+        [
+          "Interaction",
+          "-0.1333 x -1.60 + 0.1333 x -1.40",
+          "+0.0267",
+          "Offset when shares and prices move together"
+        ],
+        [
+          "Total average change",
+          "-1.5200 - 0.4000 + 0.0267",
+          "-1.8933",
+          "6.80 to 4.9067, or -27.8 percent"
+        ],
+        [
+          "Fixed basket counterfactual",
+          "0.60 x 6.40 + 0.40 x 3.60",
+          "5.2800",
+          "Baseline shares at abundant day prices"
+        ],
+        [
+          "Fixed price counterfactual",
+          "0.4667 x 8.00 + 0.5333 x 5.00",
+          "6.4000",
+          "Abundant day shares at baseline prices"
+        ]
+      ],
+      "source": "Invented composite data stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Cheaper Tomatoes or a Cheaper Basket? Harvest Abundance, Grade Mix and the Unsold Crate at a Street Market"
+}
