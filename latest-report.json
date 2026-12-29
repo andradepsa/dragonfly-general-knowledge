@@ -1,104 +1,27 @@
 {
-  "approved": [
-    {
-      "slug": "assembly-robot-exception-minutes-operator-vigilance-rework-ledger-audit",
-      "title": "Half the Handling, Not Half the Shift: Exception Minutes, Vigilance and Rework After an Assembly Robot Arrives",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T15:05:18Z",
-      "published_long": "29 December 2026, 15:05 UTC (GMT)",
-      "abstract": "The objective of this theoretical article is to audit a claim that an assembly robot halved the work of the machine operator beside it. The claim rests on routine handling falling from 320 to 160 minutes in a 480-minute shift. The method builds an invented composite ledger of ninety fictional operator-shifts, with thirty shifts each at ten, twenty, and thirty robot exception events. Every shift keeps the same 400-unit output target and forty protected rest minutes. The audit separates routine handling, vigilance, inspection and rework, exception clearing, walking, data entry, and changeover. Results show that routine handling does fall by exactly one half in all ninety shifts. Assigned time, however, stays at 440 minutes in the twenty-event base case, because vigilance and exceptions replace much of the saved handling. Only sixty of ninety shifts keep assigned time at or below 440 minutes while protecting rest. Lifting falls from 800 to 320 kilograms, a real physical relief that the headline claim also hides. The conclusion is that the robot halves one visible task, not the shift. A fair report must publish exception minutes, vigilance, rework, rest, and lifting beside the routine-handling gain.",
-      "keywords": [
-        "assembly robot",
-        "operator work",
-        "exception minutes",
-        "vigilance",
-        "rework ledger",
-        "automation audit"
-      ],
-      "code": "Yuz8axtQ7xQ9"
-    },
-    {
-      "slug": "pension-digit-staggering-cash-withdrawal-peak-queue-utilization-audit",
-      "title": "No Queue at the Branch Is Not No Waiting: Pension Digit Staggering, Cash Withdrawal Peaks, and the Utilization Audit",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T15:16:08Z",
-      "published_long": "29 December 2026, 15:16 UTC (GMT)",
-      "abstract": "The objective of this theoretical article is to audit the claim that electronic pension payment ended the bank queue for retirees. The method builds an invented composite branch serving 6,000 beneficiaries in ten equal final-digit groups. Forty percent withdraw cash on the first eligible day, six machines serve one person every three minutes, and seventy percent of daily cash users arrive in a two-hour peak. Same-day, five-day, and ten-day payment calendars are compared through peak utilization, fluid backlog, person-hours of waiting, and calendar delay. The results show peak utilization of 7.00 for same-day release and 1.40 for five-day pairing, which leaves a ninety-six-person backlog. Ten-day staggering lowers utilization to 0.70 and passes an 0.85 reserve threshold, although mean calendar position rises to 5.5 days. One broken machine raises utilization to 0.84, slow four-minute service raises it to 0.933, and a helper lowers it to 0.583. Even when cash use falls to twenty-five percent, five-day pairing remains at 0.875. The conclusion is that digital credit can remove payment collection while cash conversion and calendar waiting persist, so no-queue claims should report peak utilization, tail waiting, assistance, failures, and digit delay.",
-      "keywords": [
-        "pension payment calendar",
-        "digit staggering",
-        "bank queue",
-        "cash withdrawal peak",
-        "queue utilization",
-        "older adults digital payments"
-      ],
-      "code": "M8MZeQfyyiMj"
-    },
-    {
-      "slug": "rounded-percent-increase-initial-value-interval-threshold-crossing-audit",
-      "title": "Fifty Percent of What? Rounded Increases, Missing Initial Values, and Threshold Decisions That Cannot Be Settled",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-29T15:08:21Z",
-      "published_long": "29 December 2026, 15:08 UTC (GMT)",
-      "abstract": "The objective of this theoretical article is to audit a headline that reports a rounded percentage increase without the initial value. The method treats the printed percent as a rounded interval, reconstructs every initial value compatible with a stated final value, and tests whether the absolute gain crosses a decision threshold. Eight invented composite cases and one fixed example with a final value of 300 supply the arithmetic. The results show three distinct failures. A percent alone fixes no scale, so a 50 percent rise can mean a gain of 1, 100, or 1000 units. Adding the final value narrows the gain to an interval, yet rounding can still leave that interval straddling the threshold. In the fixed example, a rounded 50 percent rise to 300 implies a gain between 99.33 and 100.66, so a rule requiring at least 100 cannot be settled from the headline. Coarser rounding widens the interval to 13.35 units, while one decimal place narrows it to 0.13 units without removing a boundary crossing. The conclusion is a repair rule for science reporting: publish the initial value, the final value, the absolute gain, the counting period, and the exact percent beside any rounded headline percent.",
-      "keywords": [
-        "percentage increase",
-        "risk communication",
-        "numeracy",
-        "relative and absolute risk",
-        "decision threshold",
-        "rounding interval"
-      ],
-      "code": "YScrQ7naBkRa"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "general-knowledge-heritage-sustainability-university-classrooms-language-and-representation-1182.json",
+      "file": "loneliness-befriending-schemes-in-retirement-communities-when-volunteers-sustain-services.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' title 'Sustainability and Media in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'representation', 'sustainability']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-heritage-sustainability-university-classrooms-language-and-representation-1182 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' title 'Sustainability and Media in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'representation', 'sustainability']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: loneliness-befriending-schemes-in-retirement-communities-when-volunteers-sustain-services | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "shade-sails-in-playgrounds-in-inland-market-cities-how-water-points-anchor-social-networks.json",
+      "file": "voting-queue-management-in-factory-canteens-why-seed-saving-protects-local-adaptation.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: shade-sails-in-playgrounds-in-inland-market-cities-how-water-points-anchor-social-networks | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "stargazing-clubs-in-capital-city-suburbs-how-seasonal-rhythms-reorganise-daily-work.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stargazing-clubs-in-capital-city-suburbs-how-seasonal-rhythms-reorganise-daily-work | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: voting-queue-management-in-factory-canteens-why-seed-saving-protects-local-adaptation | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 273109,
+  "batch_inbox_bytes": 89194,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Yuz8axtQ7xQ9",
-    "Dragonfly-M8MZeQfyyiMj",
-    "Dragonfly-YScrQ7naBkRa"
-  ]
+  "code_check": []
 }
