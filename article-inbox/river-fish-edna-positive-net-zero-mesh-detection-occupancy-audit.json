@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the claim that a small river fish vanished below a new factory because a coarse-mesh net caught none in six nights. The method builds an invented composite ledger of eighty paired sampling nights, split between an upstream control reach and a downstream reach, before and after the factory opened. Each after-period night combines a fine 30 millimetre net, a coarse 60 millimetre net, and three environmental DNA replicates, with twelve blank controls. The audit separates three questions that public argument often merges: whether the fish is still present, whether each gear can detect it, and whether abundance fell relative to the control. The results show environmental DNA in 17 of 20 downstream nights and 41 of 60 replicates, so disappearance is not supported. The coarse net nevertheless had a 40.7 percent chance of six empty nights at the observed downstream rate, which makes the original zero weak evidence. Fine-net catch fell from 9.9 to 3.05 fish per night downstream, while the control rose from 8.8 to 9.2, giving a before-after control-impact ratio of 0.295. The conclusion is a split verdict: the fish persists, the coarse-net zero proves little, and a severe relative decline still demands investigation of the factory reach.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the river, factory, fish, sampling nights, catches, eDNA counts and scenarios are invented composite teaching constructions declared in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Fine-net CPUE downstream after = 61 fish / 20 nights = 3.05 fish per night",
+    "BACI ratio = (3.05 / 9.9) / (9.2 / 8.8) = 0.308 / 1.045 = 0.295",
+    "Difference-in-differences = (3.05 - 9.9) - (9.2 - 8.8) = -7.25 fish per night",
+    "Poisson probability of six coarse-net zeros = exp(-0.15 x 6) = exp(-0.9) = 0.407",
+    "Nightly eDNA detection with three replicates = 1 - (1 - 41/60)^3 = 1 - 0.317^3 = 0.968",
+    "Mesh selectivity downstream = coarse CPUE / fine CPUE = 0.15 / 3.05 = 0.049",
+    "Nights for 95 percent coarse-net detection = ln(0.05) / ln(1 - 0.139) = 20.0, so 21 nights"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "environmental DNA",
+    "river fish decline",
+    "mesh selectivity",
+    "detection probability",
+    "before-after control-impact",
+    "disappearance claim audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T11:02:12Z",
+  "references": [
+    {
+      "authors": "Schulz, U. H.; Costa, P. F.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Biology",
+      "source_site": "https://doi.org/10.1590/1519-6984.0813",
+      "title": "The effects of press and pulse disturbance by long and short-term pollution on the fish community in the Sinos River, RS, Brazil",
+      "url": "https://doi.org/10.1590/1519-6984.0813",
+      "year": 2015
+    },
+    {
+      "authors": "Araujo, F. G.; Fichberg, I.; Pinto, B. C. T.; Peixoto, M. G.",
+      "database": "springer",
+      "source": "Environmental Management",
+      "source_site": "https://doi.org/10.1007/s00267-003-3003-9",
+      "title": "A preliminary index of biotic integrity for monitoring the condition of the Rio Paraiba do Sul, southeast Brazil",
+      "url": "https://doi.org/10.1007/s00267-003-3003-9",
+      "year": 2003
+    },
+    {
+      "authors": "Ficetola, G. F.; Miaud, C.; Pompanon, F.; Taberlet, P.",
+      "database": "pubmed",
+      "source": "Biology Letters",
+      "source_site": "https://doi.org/10.1098/rsbl.2008.0118",
+      "title": "Species detection using environmental DNA from water samples",
+      "url": "https://doi.org/10.1098/rsbl.2008.0118",
+      "year": 2008
+    },
+    {
+      "authors": "Schmelzle, M. C.; Kinziger, A. P.",
+      "database": "wiley",
+      "source": "Molecular Ecology Resources",
+      "source_site": "https://doi.org/10.1111/1755-0998.12501",
+      "title": "Using occupancy modelling to compare environmental DNA to traditional field methods for regional-scale monitoring of an endangered aquatic species",
+      "url": "https://doi.org/10.1111/1755-0998.12501",
+      "year": 2016
+    },
+    {
+      "authors": "Underwood, A. J.",
+      "database": "jstor",
+      "source": "Ecological Applications",
+      "source_site": "https://doi.org/10.2307/1942110",
+      "title": "On beyond BACI: sampling designs that might reliably detect environmental disturbances",
+      "url": "https://doi.org/10.2307/1942110",
+      "year": 1994
+    },
+    {
+      "authors": "Hurlbert, S. H.",
+      "database": "wiley",
+      "source": "Ecological Monographs",
+      "source_site": "https://doi.org/10.2307/1942661",
+      "title": "Pseudoreplication and the design of ecological field experiments",
+      "url": "https://doi.org/10.2307/1942661",
+      "year": 1984
+    },
+    {
+      "authors": "Maunder, M. N.; Punt, A. E.",
+      "database": "elsevier",
+      "source": "Fisheries Research",
+      "source_site": "https://doi.org/10.1016/j.fishres.2004.08.002",
+      "title": "Standardizing catch and effort data: a review of recent approaches",
+      "url": "https://doi.org/10.1016/j.fishres.2004.08.002",
+      "year": 2004
+    },
+    {
+      "authors": "Thomsen, P. F.; Kielgast, J.; Iversen, L. L.; Wiuf, C.; Rasmussen, M.; Gilbert, M. T. P.; Orlando, L.; Willerslev, E.",
+      "database": "pubmed",
+      "source": "Molecular Ecology",
+      "source_site": "https://doi.org/10.1111/j.1365-294X.2011.05418.x",
+      "title": "Monitoring endangered freshwater biodiversity using environmental DNA",
+      "url": "https://doi.org/10.1111/j.1365-294X.2011.05418.x",
+      "year": 2012
+    },
+    {
+      "authors": "Dejean, T.; Valentini, A.; Duparc, A.; et al.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0023398",
+      "title": "Persistence of environmental DNA in freshwater ecosystems",
+      "url": "https://doi.org/10.1371/journal.pone.0023398",
+      "year": 2011
+    },
+    {
+      "authors": "Freedman, J. A.; Curry, R. A.; Munkittrick, K. R.",
+      "database": "wiley",
+      "source": "River Research and Applications",
+      "source_site": "https://doi.org/10.1002/rra.1576",
+      "title": "Stable isotope analysis reveals anthropogenic effects on fish assemblages in a temperate reservoir",
+      "url": "https://doi.org/10.1002/rra.1576",
+      "year": 2012
+    },
+    {
+      "authors": "Westhoff, J. T.; Berkman, L. K.; Klymus, K. E.; Thompson, N.; Richter, C. A.",
+      "database": "crossref",
+      "source": "Fishes",
+      "source_site": "https://doi.org/10.3390/fishes7020070",
+      "title": "A comparison of eDNA and visual survey methods for detection of longnose darter Percina nasuta in Missouri",
+      "url": "https://doi.org/10.3390/fishes7020070",
+      "year": 2022
+    },
+    {
+      "authors": "Amoah, S.",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su16031307",
+      "title": "Enhancing chub mackerel catch per unit effort standardization through high-resolution analysis of Korean large purse seine catch and effort using AIS data",
+      "url": "https://doi.org/10.3390/su16031307",
+      "year": 2024
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A factory opens on the bank of a small river. Within a year, a familiar small fish seems scarce below the outfall. A survey crew sets a coarse-mesh net for six nights and catches none of that fish. The empty net soon becomes a headline, a meeting slogan, and a verdict. The fish, people say, has vanished from the river. That sentence sounds precise, yet it hides three different claims. One claim concerns presence. Another concerns the power of the gear to detect a present animal. A third concerns how much abundance changed, and why. This article audits those claims separately, because each one needs different evidence and each one can fail in a different way.\n\nIndustrial and urban pollution can genuinely damage river fish communities. Long-term work on the Sinos River in Brazil linked continuous industrial and municipal discharges with hypoxia, fish kills, and changes in richness and diversity [1]. A fish-based index for the Paraiba do Sul River likewise found the poorest condition near large effluent discharges, with partial improvement farther downstream [2]. Those studies warn against dismissing local alarm as mere anecdote. Rivers below factories deserve suspicion, sampling, and public explanation. Suspicion, however, is not the same as proof. A serious audit must protect residents from two opposite errors. It must not let a weak zero erase a real decline. It also must not let a real decline be overstated as total disappearance.\n\nThe problem addressed here is therefore a problem of evidence discipline. When does an empty net mean absence? When does a positive water sample mean survival, and when does it say almost nothing about abundance? How large must a downstream fall be, relative to an upstream control, before it counts as a severe change rather than ordinary variation? These questions matter beyond one invented river. They arise whenever a mine, farm, dam, road, or treatment plant is blamed for a missing species. They also arise in classrooms, where a striking before-and-after story can crowd out denominators, effort, selectivity, and detection probability. General knowledge includes knowing which observation answers which question.\n\nEnvironmental DNA, usually shortened to eDNA, changed what a water sample can reveal. Ficetola and colleagues showed that DNA shed into water could detect an aquatic species without capturing or seeing the animal [3]. Later occupancy work compared eDNA with seining for an endangered fish and estimated much higher detection probability for the molecular method [4]. That power is useful precisely when nets fail. Yet a positive eDNA result is not a census. It does not count adults, prove successful breeding, measure body condition, or show that the population can persist. Treating a positive sample as full recovery would repeat the original error in reverse. The empty net said too much. A glowing laboratory result can also say too much.\n\nThe contribution of this article is a three-gate audit for disappearance claims. The first gate asks about presence and uses replicated eDNA with blank controls. The second gate asks about catchability and computes how surprising a net zero really is under the observed catch rate and mesh size. The third gate asks about impact and compares fine-net catch per unit effort downstream with both its own past and an upstream control. A claim must pass the relevant gate, not merely borrow strength from another gate. Presence does not cancel decline. Decline does not prove absence. A zero from weak gear does not settle either question. This separation is the new approach developed and tested here.\n\nAll field numbers in the audit are an invented composite, declared as such from the start. The river, factory, fish, nights, catches, and laboratory counts are teaching constructions, not measurements from a real place. Their purpose is to make the logic checkable. Every total can be recomputed from the stated ledger. Every rate has a denominator. Every probability follows from a stated model whose limits are discussed. The invented case is deliberately uncomfortable for both sides of a public dispute. The fish is still detectable downstream, so the disappearance headline fails. The downstream catch has also fallen by about seventy percent relative to the control pattern, so a reassuring headline would fail too. A good audit should be able to disappoint two slogans at once.\n\nA small fish makes mesh size central rather than incidental. A coarse net is not a neutral window on the whole community. It selects by body depth, girth, behaviour, and encounter rate. Juveniles and slender adults may pass through or avoid entanglement. The same reach can therefore look empty through one mesh and occupied through another. This is not a trick invented to rescue the factory. It is a basic property of sampling gear. Any disappearance claim built on one gear must report that gear, its effort, and its expected catch if the animal remained present at some stated density. Without that expectation, zero is only a count in search of a denominator."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Before-after control-impact design, known as BACI, was developed for exactly the kind of disturbance considered here. Underwood argued that detecting environmental impact requires comparing change at a putatively affected place with change at control places through time [5]. A downstream fall alone may reflect drought, season, flood, fishing pressure, or a regional cycle. An upstream control helps remove shared temporal change. The logic is a difference of differences. What changed downstream, beyond what changed upstream over the same interval? That question is stricter than asking whether downstream catch is lower than it used to be. It is also stricter than asking whether downstream catch is lower than upstream catch today. Both simpler contrasts can mislead when reaches differed before the disturbance began.\n\nUnderwood also warned that a single control and a single impact location leave logical gaps [5]. Several control reaches are better because natural places differ in their trajectories. A single upstream reach may have a tributary, a pool, a landowner who excludes fishing, or a substrate that the downstream reach lacks. If that control happens to improve while the whole basin declines, the impact estimate grows. If the control deteriorates for its own reasons, the estimate shrinks. The present audit keeps one control for transparency, then treats that weakness as a limit on causal language. The design can flag a severe relative decline. By itself, it cannot assign every part of that decline to factory effluent.\n\nPseudoreplication is the companion warning. Hurlbert defined it as testing treatment effects with samples that are not independent replicates of the treatment [6]. Twenty nights in one downstream reach are twenty observations of catch, but they are not twenty factories. Likewise, sixty eDNA replicates from twenty nights do not create sixty independent rivers. Replicates improve measurement of the sampled reach and period. They do not multiply the number of impacted systems. This distinction is often lost when a table looks large. A large count can give a precise description of one place while leaving the causal question thin. The audit therefore reports nights and replicates carefully, yet refuses to convert them into proof of a general factory effect.\n\nCatch per unit effort, or CPUE, is the usual bridge from catch counts to relative abundance. Maunder and Punt reviewed catch-effort standardization and stressed that catch rates reflect abundance only after factors other than abundance are handled [7]. Gear, season, habitat, fisher skill, soak time, and placement can all move catch without any change in fish density. Standardization tries to remove or model those influences. In the invented ledger, effort is held constant by design: one standard net-night at each reach on each sampling night. That simplification is useful for teaching, but real audits rarely enjoy it. Real logbooks mix net lengths, hours, mesh sizes, and habitats. Dividing by a crude effort unit may then create false precision.\n\nThe proportionality behind CPUE also deserves scrutiny. If catch equals catchability multiplied by effort and density, then CPUE tracks density when catchability stays fixed. Mesh change breaks that condition directly. A 60 millimetre net does not merely fish half as hard as a 30 millimetre net for a small species. It samples a different slice of body sizes. Catchability can fall by an order of magnitude while density stays unchanged. Behaviour can produce similar breaks. Fish may avoid a bright bank, a noisy pump, or a newly cleared margin. The audit therefore never compares coarse-net catch with fine-net catch as if they were two readings of one instrument. Each gear gets its own detection calculation.\n\nEnvironmental DNA rests on shed cells, mucus, faeces, gametes, and decaying tissue entering the water. Ficetola and colleagues demonstrated species detection from water samples using short mitochondrial fragments [3]. Thomsen and colleagues later detected diverse rare freshwater animals, including fish, from small water samples across lakes, ponds, and streams [8]. Their mesocosm work also showed that DNA became undetectable within about two weeks after animals were removed. That limited persistence matters for interpretation. A positive sample usually indicates recent presence somewhere contributing water to the sampling point. It does not prove that the animal was at the exact bottle location, alive at the sampling minute, or part of a breeding population.\n\nPersistence and transport cut both ways. Dejean and colleagues studied how long eDNA persists in freshwater ecosystems and how detection fades after removal [9]. In a river, current carries DNA downstream from upstream habitat. A downstream positive could therefore come from fish living above the outfall, from a tributary entering between reaches, from dead material, or from a small number of downstream survivors. Flow direction makes river eDNA spatially generous. It integrates a contributing area rather than photographing a point. That generosity helps presence screening. It complicates local impact claims. The audit must ask where the DNA could have originated before treating downstream positives as proof of a healthy downstream population.\n\nOccupancy thinking supplies the missing probability language. A species can occupy a site yet escape detection on a given visit. Repeated visits or replicates estimate detection probability separately from occupancy. Schmelzle and Kinziger used that framework to compare eDNA with seining for tidewater goby [4]. Their eDNA detection estimate was nearly double the seining estimate in that setting. The lesson is not that eDNA always wins. The lesson is that method-specific detection must be estimated, not assumed to be perfect. A zero from a method with detection probability 0.14 per night means something very different from a zero from a method with detection probability 0.97 per night. Public claims rarely state that difference.\n\nEffluent effects on fish are biologically plausible through several pathways. Oxygen demand can depress dissolved oxygen, especially at night or during low flow. Ammonia and other toxicants can damage gills or alter behaviour. Suspended solids can fill spawning gravel and reduce invertebrate prey. Heat can shift metabolism and competitive balance. Freedman and colleagues found altered richness, diversity, trophic position, and carbon sources in fish assemblages exposed to pulp mill effluent and sewage in a temperate reservoir [10]. Such mechanisms make a downstream decline credible as a hypothesis. Plausibility still does not identify which pathway operated in a particular reach. Chemistry, flow, habitat, and timing evidence must join the fish counts before mechanism language hardens."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite ledger. No real river was sampled for this article. No factory was inspected. No fish were handled. The composite is declared so that readers can test the arithmetic without mistaking the case for field evidence. Eighty paired sampling nights form the core ledger. Twenty nights occur before opening at the upstream control reach. Twenty occur before opening at the downstream reach. Twenty occur after opening at each reach. Pairing means that upstream and downstream sampling share the same calendar nights within each period. Shared nights reduce, but do not eliminate, weather and flow differences between reaches.\n\nBefore opening, each night uses one fine-mesh net with 30 millimetre mesh, set for a standard night in comparable habitat. The focal fish catch is recorded as individuals per net-night. After opening, the fine net continues unchanged. A coarse net with 60 millimetre mesh is added beside it, also for one standard night. Three eDNA water replicates are collected at each reach on each after-period night. Twelve blank controls accompany the laboratory work and must remain negative for a presence verdict. The public disappearance claim uses only the first six coarse-net nights downstream. The audit uses the full ledger and asks whether that subset was capable of bearing the claim placed on it.\n\nThe invented before-period fine-net totals are 176 fish upstream and 198 fish downstream over twenty nights each. Those totals give 8.8 and 9.9 fish per night. The downstream reach therefore starts slightly richer in the focal species. After opening, fine-net totals are 184 upstream and 61 downstream. The corresponding rates are 9.2 and 3.05 fish per night. Coarse-net after-period totals are 22 upstream and 3 downstream, or 1.1 and 0.15 fish per night. The first six downstream coarse-net nights catch zero, with the three coarse-net fish appearing later in the twenty-night run. These are the only catch inputs. Every later percentage derives from them.\n\nThe eDNA ledger is equally explicit. Upstream, at least one replicate is positive on 19 of 20 after-period nights. Across all upstream replicates, 52 of 60 are positive. Downstream, at least one replicate is positive on 17 of 20 nights. Across downstream replicates, 41 of 60 are positive. All twelve blanks are negative. No eDNA sampling is invented for the before period, because the public dispute begins after opening and the audit wants to show what after-period molecular evidence can do. That absence is a limitation. Without before-period eDNA, the audit cannot estimate molecular change through time. It can only test after-period presence and detection strength.\n\nGate one, presence, passes downstream if eDNA positives are replicated across nights and blanks stay clean. A single positive bottle would not pass. It could reflect contamination, transport, or a transient animal. Repeated positives on most nights, with negative blanks, support recent presence in the contributing water. The gate deliberately says presence, not abundance, reproduction, or health. It also records the spatial caveat from river transport. DNA may have travelled from upstream. Gate one therefore answers the narrow disappearance claim while leaving local population status open. That narrowness is a feature. A gate that answers everything usually answers nothing reliably.\n\nGate two, catchability, asks how surprising six coarse-net zeros are. The audit models nightly coarse-net catch as Poisson with mean equal to the observed downstream rate of 0.15 fish per night. Under that model, the chance of zero on one night is the exponential of minus 0.15. The chance of zero on six independent nights is the exponential of minus 0.9. Independence is an approximation, since weather and fish movement can cluster catches. The approximation is still useful because it exposes the order of magnitude. If six zeros have a probability near forty percent even when fish remain at the observed rate, the zero cannot carry a disappearance verdict. A stronger absence claim would need many more nights or a better gear.\n\nGate two also computes mesh selectivity as the coarse-net rate divided by the fine-net rate within the same reach and period. Upstream, that ratio is 1.1 divided by 9.2. Downstream, it is 0.15 divided by 3.05. The comparison shows how strongly the coarse mesh filters the focal fish. It also checks whether downstream fish became even less available to coarse mesh, perhaps through smaller body size or changed behaviour. The audit does not overinterpret that secondary contrast. Three downstream coarse-net fish form a tiny total. Small totals produce unstable ratios. The ratio is reported with that fragility attached, rather than hidden behind a percentage with false confidence.\n\nGate three, impact, uses fine-net CPUE in a before-after control-impact contrast. The headline statistic is a ratio of ratios. Downstream after divided by downstream before is divided by upstream after divided by upstream before. A value near one means downstream change matched control change. A value well below one means downstream catch fell relative to the control trajectory. The audit also computes the difference-in-differences in fish per night. That absolute version prevents a large percentage from hiding a tiny base rate. Here the base rate is not tiny, so both versions matter. Relative decline shows proportional severity. Absolute decline shows how many fish per standard night disappeared from the catch.\n\nDecision rules are stated before interpretation. Disappearance is supported only if gate one fails under strong detection and gate two shows that zeros would be unlikely if the fish persisted. A severe relative decline is flagged if the BACI ratio falls below 0.5 and the absolute difference-in-differences exceeds two fish per night. Those thresholds are audit conventions for this teaching case, not universal ecological law. Their purpose is to prevent post hoc storytelling. Factory causation is not declared by any gate. With one downstream reach, the strongest permitted wording is that decline is consistent with an impact hypothesis and demands targeted investigation. Chemistry, effluent timing, habitat change, fishing, and flow records would be needed for stronger language.\n\nRecent method literature supports keeping detection and standardization explicit. Westhoff and colleagues compared eDNA and visual survey detection for longnose darter within an occupancy framework [11]. Amoah showed how finer effort measurement can change CPUE standardization and seasonal interpretation in a purse-seine fishery [12]. Neither study is copied into the invented ledger. They reinforce the audit habit: name the method, estimate its detection or effort, and avoid treating raw counts as direct nature. The curricular alignment is with the Brazilian national curriculum expectation that students formulate hypotheses and use evidence about social and environmental processes [13]. The case turns that expectation into arithmetic that a class can inspect.\n\nThree sensitivity checks accompany the main verdict. First, the audit asks how many coarse-net nights would be needed for ninety-five percent cumulative detection at the downstream rate. Second, it asks whether downstream eDNA positives could be explained by upstream transport alone, and what extra sampling would separate transport from local presence. Third, it asks how large a control-reach anomaly would need to be to erase the BACI signal. These checks stop the main numbers from becoming a new slogan. A result that survives only under one fragile reading should be labelled fragile. A result that survives broad alternative readings earns stronger, though still bounded, language."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The presence gate passes downstream, and it passes by a wide margin. eDNA is positive on 17 of 20 nights, which is eighty-five percent of sampled nights. Across replicates, 41 of 60 are positive, or about sixty-eight percent. Twelve blanks are negative, so the invented laboratory record contains no sign of systematic contamination. A disappearance claim would need those positives to be explained away. Transport from upstream is the only serious alternative within the ledger. Contamination is weakened by clean blanks. A single transient animal is weakened by repetition across seventeen nights. The narrow verdict is therefore clear. The fish, or at least its recent DNA, remained present in water reaching the downstream sampler.\n\nThat verdict must not be inflated. Positive eDNA does not show that downstream abundance is healthy. It does not show spawning, juvenile recruitment, growth, or survival through the effluent plume. It does not even prove that every positive came from a living downstream fish. River flow can carry DNA from the control reach past the outfall. A tributary below the factory could also contribute fish or DNA. The presence gate refutes total disappearance from the sampled water. It leaves open whether the downstream reach holds a self-sustaining population, a sink maintained by immigrants, or a remnant too small to recover. Those are different biological states with different management meanings.\n\nDetection strength makes the eDNA result harder to dismiss. Using the downstream replicate positive rate of 41 divided by 60 gives a per-replicate detection estimate near 0.683, conditional on the sampling design. With three replicates in a night, the chance of at least one positive is one minus 0.317 cubed. That equals about 0.968, or ninety-seven percent. The observed night-level rate is eighty-five percent, lower than the simple independence calculation. The gap suggests clustering by night, flow, or local availability. Even using the observed eighty-five percent directly, repeated positives across twenty nights are not a borderline signal. Presence evidence is strong. Abundance evidence from the same bottles is much weaker.\n\nThe catchability gate explains why the coarse net told a different story. Downstream coarse-net catch averages 0.15 fish per night. Under a Poisson model, one empty night has probability near 0.861. Six empty nights have probability near 0.407. In plain language, a crew could repeat the six-night coarse-net survey many times at that catch rate and still get all zeros about four times in ten. The original zero was therefore ordinary, not astonishing. It becomes evidence of absence only if one assumes, without stating it, that a present fish should usually enter a coarse net. The ledger rejects that assumption. For this small fish, the coarse mesh is a weak detector.\n\nMesh selectivity quantifies the weakness, in line with the standardization warning that gear effects must be separated from abundance [7]. Upstream after opening, coarse-net CPUE is 1.1 fish per night against fine-net CPUE of 9.2. The selectivity ratio is about 0.120. The coarse net catches roughly one focal fish for every eight caught by the fine net under paired effort. Downstream, coarse CPUE is 0.15 against fine CPUE of 3.05. The ratio is about 0.049, roughly one in twenty. The downstream ratio is lower, but it rests on only three coarse-net fish. A change of two fish would move it sharply. The safe conclusion is that coarse mesh filters out most of the focal catch in both reaches. The unsafe conclusion would be a precise claim about downstream body size from three individuals.\n\nRequired effort turns the same point into a design rule. At a nightly detection chance near 0.139 for at least one coarse-net fish downstream, reaching ninety-five percent cumulative detection needs about twenty-one nights. The calculation divides the logarithm of 0.05 by the logarithm of 0.861. Six nights provide only about fifty-nine percent cumulative detection. A survey designed to test disappearance should state its target detection probability before sampling. If the target is ninety-five percent, six coarse-net nights fail the design stage. The failure is not repaired by confident language at a public meeting. Better design would use the fine net, more nights, additional habitats, or eDNA replicates with blanks and upstream transport controls.\n\nThe impact gate gives the uncomfortable second half of the verdict. Downstream fine-net CPUE falls from 9.9 to 3.05 fish per night. That is a drop of 6.85 fish per night, or about sixty-nine percent from its own before-period rate. Upstream CPUE rises from 8.8 to 9.2, a gain of 0.4 fish per night. The difference-in-differences is therefore minus 7.25 fish per night. The BACI ratio is 0.308 divided by 1.045, which equals about 0.295. Relative to the control trajectory, downstream catch stands near thirty percent of its expected level. That is a seventy percent relative decline. Both audit thresholds for severe decline are passed by a large margin.\n\nControl contrast matters because the downstream reach did not start poorer. Before opening, downstream CPUE exceeded upstream CPUE by 1.1 fish per night. After opening, downstream CPUE trails upstream by 6.15 fish per night. A simple after-only comparison would already look bad. The BACI contrast shows that the reversal is not explained by a pre-existing downstream disadvantage. If anything, the starting advantage makes the fall more striking. Shared seasonal change is also an unlikely full explanation within the invented design, because paired nights and a stable control absorb common temporal shocks. The remaining explanations are local: effluent, habitat alteration near the outfall, changed fishing, a barrier, disease, or an unrecorded tributary event.\n\nFactory causation still exceeds what one impact reach can prove. Hurlbert's pseudoreplication warning applies with full force [6]. Twenty downstream nights measure one affected reach repeatedly. They do not replicate factories. Underwood's design warning also applies [5]. One upstream control cannot represent all natural trajectories. A sceptic can reasonably ask whether the downstream reach suffered a separate local change at the same time. A supporter of the factory can reasonably ask for effluent chemistry and flow-matched sampling. Neither question rescues the disappearance headline. Both questions properly narrow the impact claim to a severe relative decline consistent with disturbance and requiring investigation.\n\nSensitivity analysis shows how large an alternative explanation must be. To erase the BACI signal, the upstream control would need to have risen implausibly or the downstream before-period rate would need to be badly overstated. If upstream after-period CPUE had stayed at 8.8 instead of rising to 9.2, the BACI ratio would be about 0.308 rather than 0.295. The verdict barely moves. If downstream before-period CPUE were twenty percent lower, at 7.92, the ratio would rise only to about 0.369. Severe decline remains. If downstream after-period fine-net catch were doubled by a hidden effort error, CPUE would be 6.1 and the ratio about 0.590. That large error would soften the verdict, which is why effort logs matter. Ordinary rounding cannot explain the fall.\n\neDNA and fine-net results are consistent once each is kept in its lane. Downstream eDNA replicate positivity is sixty-eight percent against eighty-seven percent upstream. Night-level positivity is eighty-five percent against ninety-five percent. Those molecular rates fall modestly, while fine-net CPUE falls sharply. The mismatch is not a contradiction. eDNA detection saturates: once enough DNA is present, extra fish add little to a positive-or-negative replicate score. Transport from upstream can also top up downstream signal. Fine-net catch, by contrast, scales more directly with local encounterable abundance under fixed effort. A remnant or immigrant-supported presence can keep eDNA positive while local catch collapses. That pattern should worry managers more than it reassures them.\n\nTransport deserves a dedicated follow-up design, because eDNA persistence and movement shape what a positive bottle means [8][9]. Samplers should place eDNA stations above the outfall, immediately below it, farther downstream, and in any tributary entering between reaches. Flow should be measured on each night, because high flow can carry DNA farther and dilute local signal. Replicates should be preserved with field blanks, extraction blanks, and positive controls. If positives fade with distance below the outfall during low flow, local presence gains support. If positives track upstream signal and discharge volume, transport gains support. Caged-fish or marked-fish studies could test survival and movement, subject to ethics approval. The audit identifies the discriminating observations instead of pretending the first ledger already contains them.\n\nMechanism sampling should accompany any repeat fish survey. Dissolved oxygen should be logged through full day-night cycles, not only at midday. Ammonia, conductivity, temperature, turbidity, and effluent discharge timing should be matched to sampling nights. Habitat mapping should record pool depth, cover, substrate, bank clearing, and barriers. Fishing effort should be estimated through interviews or creel counts, with privacy protected. Those covariates would let investigators ask whether catch falls on high-discharge nights, low-oxygen nights, or after habitat work. Without them, the factory remains the most visible local change, which is a reason to investigate first and conclude later.\n\nThe public sentence can now be repaired. The unsupported sentence says the fish vanished below the factory. The supported sentence says the fish remained detectable by eDNA on most downstream nights, the six coarse-net zeros were weak evidence because that gear rarely catches the species, and fine-net catch fell about seventy percent relative to the control pattern. That sentence is longer. It is also actionable. It tells residents that alarm was not baseless. It tells the factory that a positive DNA result does not close the case. It tells the regulator which measurements come next. Precision here is not pedantry. It directs money, sampling, and legal pressure toward the right uncertainty.\n\nLimitations remain substantial. The ledger is invented, so its numbers prove logic rather than river condition. Poisson independence may understate clustering in net catches. eDNA replicate positivity is treated as detection, although concentration data could add graded information. One control reach and one impact reach limit causal reach. Before-period eDNA is absent. Body-size distributions, sex ratio, recruitment, and condition are not modelled. Effluent chemistry is absent. Those limits do not weaken the methodological contribution. They mark the border between an audit template and a field investigation. Crossing that border requires real sampling under permits, ethics review where applicable, and local knowledge from residents and fishers."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit returns a split verdict, and the split is the point. The small river fish did not vanish from the downstream water in the invented ledger. eDNA positives on 17 of 20 nights, with clean blanks, refute the disappearance headline. The six coarse-net zeros that launched the headline were weak evidence. At the observed downstream coarse-net rate, six empty nights had about a forty-one percent chance of occurring anyway. A weak detector produced an ordinary zero, and public language promoted that zero into absence. Naming the mesh, the effort, and the detection probability demotes the zero to its proper size.\n\nPresence, however, is not recovery. Fine-net catch downstream fell from 9.9 to 3.05 fish per night while the upstream control rose slightly. The BACI ratio of 0.295 indicates a relative decline near seventy percent. That signal survives modest sensitivity checks and passes the stated severity thresholds. It does not by itself prove factory causation, because one downstream reach cannot replicate an industrial treatment [5][6]. It does establish a severe local change that deserves effluent, oxygen, habitat, flow, and fishing investigation. A positive DNA bottle must not be used as a certificate of ecological health.\n\nThe contribution is the three-gate discipline. Gate one tests presence with replicated detection and blanks. Gate two tests whether a zero was surprising for the gear that produced it. Gate three tests relative decline against baseline and control. Each gate answers one question and refuses the others. That refusal protects both residents and industry from slogans. Residents keep a documented decline that cannot be waved away. Industry keeps protection from an absence claim that the gear never supported. Regulators gain a sampling list ordered by uncertainty rather than by volume of argument.\n\nFuture work should add several control reaches, before-period eDNA, distance stations below the outfall, flow measurement, and chemistry matched to sampling nights. It should report body sizes so mesh selectivity can be modelled rather than inferred from totals. It should also preserve raw night-level data, because totals alone hide clustering and zero inflation. Those additions would convert the teaching audit into a field design. Until then, the defensible conclusion stays narrow: detectable presence, weak coarse-net zero, severe relative decline, causation not yet proved. That narrow sentence is stronger than the headline it replaces because every clause can be checked.\n\nFor a reader meeting the next disappearance claim, the audit reduces to three portable questions. What detector produced the zero, and how often would it miss a present animal? What independent method tested presence, with what blanks and replicates? What baseline and control show whether abundance changed, beyond shared time and place differences? Those questions fit on an index card. They also expose most weak headlines within minutes. A claim that cannot answer them may still be true, but it has not yet earned public certainty. A claim that answers them can be debated on numbers rather than on loyalty to a factory, a river, or a first impression.\n\nThe invented fish therefore leaves a practical legacy. It teaches that zero needs a denominator, presence needs replication, and decline needs a control. It also teaches that opposing camps can each hold part of the truth. The empty coarse net was real. The positive water was real. The severe fine-net fall was real within the ledger. Error began only when one observation was asked to speak for all three questions. Keeping those questions apart is the whole method, and it is enough to turn a slogan back into evidence."
+    }
+  ],
+  "slug": "river-fish-edna-positive-net-zero-mesh-detection-occupancy-audit",
+  "tables": [
+    {
+      "caption": "Invented composite ledger: fine-net and coarse-net catch plus eDNA detection by reach and period, twenty nights per cell.",
+      "rows": [
+        [
+          "Reach and period",
+          "Fine-net total",
+          "Fine CPUE",
+          "Coarse-net total",
+          "Coarse CPUE",
+          "eDNA nights",
+          "eDNA replicates"
+        ],
+        [
+          "Upstream before",
+          "176",
+          "8.8 per night",
+          "Not set",
+          "Not set",
+          "Not sampled",
+          "Not sampled"
+        ],
+        [
+          "Downstream before",
+          "198",
+          "9.9 per night",
+          "Not set",
+          "Not set",
+          "Not sampled",
+          "Not sampled"
+        ],
+        [
+          "Upstream after",
+          "184",
+          "9.2 per night",
+          "22",
+          "1.1 per night",
+          "19 of 20",
+          "52 of 60"
+        ],
+        [
+          "Downstream after",
+          "61",
+          "3.05 per night",
+          "3",
+          "0.15 per night",
+          "17 of 20",
+          "41 of 60"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Three-gate audit verdict for the disappearance claim, with the statistic and permitted wording for each gate.",
+      "rows": [
+        [
+          "Gate",
+          "Question",
+          "Statistic",
+          "Verdict",
+          "Permitted wording"
+        ],
+        [
+          "Presence",
+          "Is the fish still detectable downstream?",
+          "17 of 20 eDNA nights; blanks 0 of 12",
+          "Pass",
+          "Present in contributing water"
+        ],
+        [
+          "Catchability",
+          "Was six coarse-net zeros surprising?",
+          "Zero probability 40.7 percent",
+          "Fail as absence proof",
+          "Weak detector, ordinary zero"
+        ],
+        [
+          "Impact",
+          "Did catch fall relative to control?",
+          "BACI ratio 0.295; minus 7.25 per night",
+          "Severe decline flagged",
+          "Investigate local causes"
+        ],
+        [
+          "Causation",
+          "Did the factory prove to be the cause?",
+          "One impact reach, one control reach",
+          "Not proved",
+          "Consistent with disturbance"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Positive Water, Empty Net: eDNA Presence, Mesh Detection, and a Seventy Percent River Fish Decline Below a Factory"
+}
