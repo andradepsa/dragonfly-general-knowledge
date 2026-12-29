@@ -1,0 +1,320 @@
+{
+  "abstract": "The objective of this theoretical article is to audit two opposite claims about the same corner of a main street. One claim says the street died because familiar shops vanished from an old photograph. The rival claim says nothing essential changed because the buildings still stand. The method compares that old main street photograph with its present-day repeat through a shopfront frontage audit. An invented composite segment of one hundred metres of ground floor is divided into twenty five-metre bays. Each bay receives one use class, an active or blank frontage judgment, and a door count. The results show retail bays falling from thirteen to five, while eating and service bays rise from five to nine. Active frontage falls from eighty-five metres to fifty-five metres, and doors fall from twenty-four to thirteen. Vacant frontage rises from zero to twenty metres, yet use diversity rises because the remaining mix spreads more evenly. The conclusion is that neither death nor sameness survives the count. Fewer doors and more blank frontage mark a real loss of street contact. A wider mix of eating, service, and other uses marks adaptation rather than simple disappearance. The contribution is a repeatable bay ledger that separates frontage contact from use diversity.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite segment, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the main street corner, photographs, bays, uses, doors, units and counts are invented composite teaching constructions declared as such in the text, and no real street, business or person was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Bay share = bays in class / 20; old retail share = 13 / 20 = 65 percent",
+    "Retail share change = 25 percent - 65 percent = -40 percentage points",
+    "Relative retail contraction = (5 - 13) / 13 = -61.5 percent, about -62 percent",
+    "Active frontage change = 55 m - 85 m = -30 m; relative change = -30 / 85 = -35.3 percent",
+    "Average unit frontage = 100 m / units; old = 100 / 18 = 5.6 m, present = 100 / 11 = 9.1 m",
+    "Shannon index H = -sum of p ln p over six classes; old H = 1.47, present H = 1.74",
+    "One misclassified bay moves a share by 1 / 20 = 5 percentage points; two bays move 10 percentage points"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "main street photograph",
+    "shopfront frontage",
+    "ground floor use",
+    "repeat photography",
+    "active frontage",
+    "urban change audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:15:18Z",
+  "references": [
+    {
+      "authors": "Doucet, B.",
+      "database": "taylor francis",
+      "doi": "10.1080/13604813.2019.1684039",
+      "source": "City",
+      "source_site": "https://doi.org/10.1080/13604813.2019.1684039",
+      "title": "Repeat photography and urban change",
+      "url": "https://doi.org/10.1080/13604813.2019.1684039",
+      "year": 2019
+    },
+    {
+      "authors": "Schaffland, A.; Heidemann, G.",
+      "database": "crossref",
+      "doi": "10.3390/heritage5040220",
+      "source": "Heritage",
+      "source_site": "https://doi.org/10.3390/heritage5040220",
+      "title": "Heritage and repeat photography: techniques, management, applications, and publications",
+      "url": "https://doi.org/10.3390/heritage5040220",
+      "year": 2022
+    },
+    {
+      "authors": "Talen, E.; Jeong, H.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cities.2019.03.023",
+      "source": "Cities",
+      "source_site": "https://doi.org/10.1016/j.cities.2019.03.023",
+      "title": "What is the value of main street? Framing and testing the arguments",
+      "url": "https://doi.org/10.1016/j.cities.2019.03.023",
+      "year": 2019
+    },
+    {
+      "authors": "Orr, A.; Stewart, J.; Jackson, C.; White, J. T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.cities.2022.104124",
+      "source": "Cities",
+      "source_site": "https://doi.org/10.1016/j.cities.2022.104124",
+      "title": "Not quite the death of the high street in UK city centres: rising vacancy rates and the shift in property use richness and diversity",
+      "url": "https://doi.org/10.1016/j.cities.2022.104124",
+      "year": 2023
+    },
+    {
+      "authors": "Rose, G.",
+      "database": "elsevier",
+      "doi": "10.1006/jhge.2000.0247",
+      "source": "Journal of Historical Geography",
+      "source_site": "https://doi.org/10.1006/jhge.2000.0247",
+      "title": "Practising photography: an archive, a study, some photographs and a researcher",
+      "url": "https://doi.org/10.1006/jhge.2000.0247",
+      "year": 2000
+    },
+    {
+      "authors": "Ewing, R.; Handy, S.",
+      "database": "taylor francis",
+      "doi": "10.1080/13574800802451155",
+      "source": "Journal of Urban Design",
+      "source_site": "https://doi.org/10.1080/13574800802451155",
+      "title": "Measuring the unmeasurable: urban design qualities related to walkability",
+      "url": "https://doi.org/10.1080/13574800802451155",
+      "year": 2009
+    },
+    {
+      "authors": "Heffernan, E.; Heffernan, T.; Pan, W.",
+      "database": "springer",
+      "doi": "10.1057/udi.2013.16",
+      "source": "Urban Design International",
+      "source_site": "https://doi.org/10.1057/udi.2013.16",
+      "title": "The relationship between the quality of active frontages and public perceptions of public spaces",
+      "url": "https://doi.org/10.1057/udi.2013.16",
+      "year": 2014
+    },
+    {
+      "authors": "Mehta, V.; Bosson, J. K.",
+      "database": "sage journals",
+      "doi": "10.1177/0013916509344677",
+      "source": "Environment and Behavior",
+      "source_site": "https://doi.org/10.1177/0013916509344677",
+      "title": "Third places and the social life of streets",
+      "url": "https://doi.org/10.1177/0013916509344677",
+      "year": 2010
+    },
+    {
+      "authors": "Mehta, V.",
+      "database": "jstor",
+      "source": "Journal of Architectural and Planning Research",
+      "source_site": "https://www.jstor.org/stable/43030948",
+      "title": "Small businesses and the vitality of main street",
+      "url": "https://www.jstor.org/stable/43030948",
+      "year": 2011
+    },
+    {
+      "authors": "Naik, N.; Kominers, S. D.; Raskar, R.; Glaeser, E. L.; Hidalgo, C. A.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.1619003114",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://doi.org/10.1073/pnas.1619003114",
+      "title": "Computer vision uncovers predictors of physical urban change",
+      "url": "https://doi.org/10.1073/pnas.1619003114",
+      "year": 2017
+    },
+    {
+      "authors": "Mooney, S. J.; Smith, C. M.; Spalt, E. W.; Piepmeier, L.; Gassett, A. J.; Gunning, G.; Carlson, J. A.; Evenson, K. R.; Chambers, E. C.; Daviglus, M.; Lovasi, G. S.; Gullon, P. T.; Hirsch, J. A.; Plascak, J. J.; Rundle, A. G.; Fry, D.; Bader, M. D. M.; Kaufman, J. D.; Kaplan, R.",
+      "database": "springer",
+      "doi": "10.1007/s11524-025-00980-1",
+      "source": "Journal of Urban Health",
+      "source_site": "https://doi.org/10.1007/s11524-025-00980-1",
+      "title": "Built environment change over time using Google Street View assessments of Hispanic Community Health Study/Study of Latinos cities",
+      "url": "https://doi.org/10.1007/s11524-025-00980-1",
+      "year": 2025
+    },
+    {
+      "authors": "Wrigley, N.; Dolega, L.",
+      "database": "sage journals",
+      "doi": "10.1068/a44270",
+      "source": "Environment and Planning A",
+      "source_site": "https://doi.org/10.1068/a44270",
+      "title": "Resilience, fragility, and adaptation: new evidence on the performance of UK high streets during global economic crisis and its policy implications",
+      "url": "https://doi.org/10.1068/a44270",
+      "year": 2011
+    },
+    {
+      "authors": "Yoshimura, Y.; Kumakoshi, Y.",
+      "database": "sage journals",
+      "doi": "10.1177/23998083211050935",
+      "source": "EPB: Urban Analytics and City Science",
+      "source_site": "https://doi.org/10.1177/23998083211050935",
+      "title": "Revisiting Jane Jacobs: quantifying urban diversity",
+      "url": "https://doi.org/10.1177/23998083211050935",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old photograph of a main street corner invites a quick verdict. Familiar shop names have gone, awnings look different, and parked vehicles occupy space once held by pedestrians. One viewer calls the scene proof that the street died. Another viewer points to standing buildings and calls the change superficial. Both verdicts move faster than the evidence inside the frame. A photograph shows surfaces at one moment, not turnover, rent, ownership, or daily footfall. Repeat photography slows the verdict down by forcing the two moments into one comparable view [1]. This article asks a narrower problem than whether the past felt warmer. The question is which ground-floor facts changed, by how much, and under which counting rules?\n\nThe corner matters because the ground floor mediates between private premises and public pavement. Doors invite entry, windows display goods, and counters create reasons to pause. A blank wall offers no such invitation, however sound the building behind it may be. Shopfront frontage therefore measures contact, not merely commerce. A street can lose shops while gaining cafes, clinics, repair services, or classrooms. It can also keep many premises while sealing their fronts behind shutters and frosted glass. Counting only business names would miss the second change. Counting only standing buildings would miss both changes. The audit developed here keeps use, contact, and vacancy in separate columns.\n\nThe catalogue theme behind this article is an old photograph of a main street compared with the same corner today. That theme belongs to general knowledge because every reader can inspect the contrast without specialist equipment. Yet ordinary looking still needs discipline about denominators and boundaries. A wider modern lens can include extra frontage and invent apparent growth. A tighter crop can hide vacant units and invent apparent health. Seasonal shutters, market stalls, scaffolding, and delivery vehicles can also distort one frame. Repeat photography research stresses matching camera position before interpreting difference [1][2]. The present audit therefore fixes one segment length before any use is counted.\n\nMain street value has often been framed through density, diversity, and stability [3]. Those qualities help explain why small premises attract loyalty beyond their sales. A baker, a cobbler, and a cafe create overlapping reasons for repeated short trips. Their loss can weaken daily routines even when a larger store sells similar goods. Still, nostalgia can mistake a remembered tenant mix for a permanent standard. British city-centre research finds rising vacancy beside growing use richness in several centres [4]. That pairing warns against a single-word verdict such as decline. A frontage ledger can show loss and adaptation in the same table.\n\nThe invented composite used here is deliberately plain. One hundred metres of ground floor appear in both the old photograph and the present-day repeat. The segment divides into twenty bays of five metres each. Six use classes cover food retail, non-food retail, services, eating places, vacancy, and other uses. Other uses include a small office, a community room, and a residential entrance. Each bay also receives an active or blank judgment based on doors and clear windows. Door counts and unit counts complete the ledger. Every number is invented for teaching, declared as composite, and open to hand checking.\n\nThis design separates three claims that public argument often merges. The first claim concerns retail quantity, measured by retail bays and retail frontage. The second concerns street contact, measured by active metres and doors per hundred metres. The third concerns mix, measured by the spread of bays across six use classes. A street could fail the first test and pass the third. It could pass the first test while failing the second through sealed fronts. Keeping the tests apart prevents one striking shutter from deciding the whole verdict. It also prevents one busy cafe terrace from hiding four vacant units.\n\nThe contribution of this article is a small, transferable audit rather than a new history of one corner. Its new approach treats each five-metre bay as a ledger line with use, contact, and door evidence. That unit is coarse enough for a school or neighbourhood group to apply. It is fine enough to reveal amalgamation, where several narrow shops become one wide unit. The method also states sensitivity checks for misclassified bays and hidden frontage. Readers can therefore see how much error would overturn each conclusion. A claim that survives stated error deserves more trust than a claim based on mood.\n\nThree findings preview the argument without replacing the detailed count. Retail frontage contracts sharply in the composite segment. Active frontage and door frequency also contract, though less sharply than retail. Use diversity rises because eating, service, and vacant bays spread the mix. That last rise needs care, since vacancy is not a civic benefit. Diversity arithmetic rewards evenness even when one class represents emptiness. The article therefore reports diversity beside vacancy, never as a substitute for it. The final verdict is mixed by design, because the underlying street changed in mixed ways.\n\nA corner segment also exposes the meeting of two pedestrian routes. People turning from the side street encounter the first shopfronts at an angle. A blank corner unit therefore damages two approaches at once. An active corner cafe can anchor both streets with doors on each side. The composite segment starts at that corner for a deliberate reason. Change near the corner carries more visual weight than change mid-block. The ledger still weights every bay equally, because equal weighting is transparent. Interpretation can then note position without smuggling extra weight into arithmetic. Equal bays plus positional commentary beat a hidden weighting scheme.\n\nReaders may ask why a theoretical article needs invented numbers at all. The answer is that the method, not the corner, is the object under examination. Invented numbers let every reader test the counting rules without archive access. They also prevent a real trader from becoming an unfair example. A real application would replace the composite with surveyed bays and dated photographs. The formulas, tables, and sensitivity checks would remain unchanged. That separation between method and instance is common in audit design. It also makes disagreement productive, because critics can alter one input and rerun the verdict."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Photographs are evidence with a viewpoint, not windows that remove interpretation. Historical geography has long warned that photographic meaning depends on production, circulation, and use [5]. A postcard view may favour tidy shopfronts and hide side streets. A family snapshot may centre relatives and crop the very units under study. A municipal survey photograph may record frontages systematically but ignore interiors. Source criticism asks who made the image, when, why, and from where. Those questions do not invalidate counting. They define what the count can honestly represent.\n\nRepeat photography adds a second act of framing to the first. The modern photographer chooses a standpoint, lens, season, and hour. Matching the old camera position reduces false change caused by parallax and crop [1][2]. Heritage guidance treats relocation, registration, and presentation as parts of one method [2]. Even a careful pair cannot show opening hours or customer origin. It can show doors, signs, windows, shutters, and visible vacancy. The audit therefore limits itself to visible ground-floor evidence. Claims about income, safety, or belonging would need other sources.\n\nUrban design research gives names to qualities that pedestrians sense quickly. Imageability, enclosure, human scale, transparency, and complexity can be measured through physical features [6]. Transparency is closest to the active frontage idea used here. A clear window lets pavement and interior acknowledge each other. Complexity grows when varied fronts offer frequent small differences. Human scale weakens when one sealed unit stretches without a door. These qualities do not prove that a street is prosperous. They describe whether the street edge invites attention and entry.\n\nActive frontage research links front quality with public perception of space [7]. Frequent doors and windows signal that premises expect passing people. Blank stretches signal storage, parking, privacy, or withdrawal from the pavement. The distinction is not a moral ranking of every use. A clinic may need privacy, and a workshop may need a wide shutter. A residential entrance can be quiet yet legitimate. The audit records contact without assuming that every metre should sell something. Interpretation then asks whether blank metres cluster, lengthen, or replace former doors.\n\nSmall businesses contribute social value beyond transactions on a main street [8][9]. Third places support informal meeting outside home and work [8]. A cafe table, a barber chair, or a repair counter can hold regulars in public view. Uniqueness, engagement, friendliness, and responsiveness strengthen that role [9]. Such qualities rarely appear in a single photograph. A visible queue or occupied terrace hints at them, but weather and hour confound the hint. The ledger therefore counts eating and service bays without claiming sociability. It marks where sociability could occur, not whether it did.\n\nRetail change research complicates any simple death narrative. Talen and Jeong frame main street value through density, diversity, and stability [3]. Orr and colleagues find property use richness rising while vacancy also rises [4]. Hospitality, leisure, and residential uses can replace comparison retail and financial services [4]. That replacement may sustain trips while changing who the street serves. A street of cafes and services may exclude basic food shopping. A street of discount shops may serve budgets while offering little lingering space. Use classes must stay visible so readers can judge the trade.\n\nDiversity indices summarise spread, but they hide the identity of classes. A Shannon index rises when bays distribute more evenly across categories. It cannot tell a bakery from a vacant unit. Two streets can share one index value with opposite civic meanings. The audit therefore pairs the index with the full class table. It also reports vacancy frontage as its own headline measure. That pairing follows the warning from city-centre research about richness beside vacancy [4]. Arithmetic should clarify judgment, not replace it.\n\nThe theoretical position is modest and testable. Visible frontage contact, use mix, and vacancy are distinct dimensions of street change. A photograph pair can measure those dimensions for a fixed segment with stated rules. It cannot measure turnover inside units, affordability, ownership, or pedestrian volume. Those limits are strengths when they prevent overclaiming. The same ledger can later join interviews, directories, rent data, or footfall counts. Until then, the honest verdict concerns the street edge that both photographs show. That edge is exactly where a passer-by meets the corner.\n\nFrontage grain connects architecture with economic entry costs. Narrow units divide total rent into smaller absolute payments. They also divide risk among more tenants and more opening hours. Wide units suit uses needing depth, storage, or seated capacity. Neither grain is virtuous in isolation. Problems arise when grain coarsens faster than local demand for large premises. Vacancy then concentrates in units that few traders can afford. Subdivision can reverse that mismatch without changing the building shell. The bay ledger detects grain change before rent data arrive.\n\nTime of day forms another layer of street contact. A bakery may animate the pavement at dawn and close by afternoon. A restaurant may reverse that pattern in the evening. One photograph freezes a single hour and can misjudge both uses. Repeat pairs should match hour as closely as standpoint. Where matching fails, the ledger should record the mismatch as a limitation. Opening-hour evidence from signs or directories can supplement the frame. Contact across the day matters more than contact in one exposure. The composite assumes matched late-morning conditions in both moments.\n\nOwnership and independence add a further distinction inside use classes. A chain cafe and an independent cafe occupy the same eating bay. Their local purchasing, pricing, and responsiveness may differ sharply. Main street arguments often value local ownership explicitly [3][9]. Photographs can hint at branding but cannot prove ownership structure. The ledger therefore avoids an independence column based on signage alone. A follow-up directory check could add that column honestly. Keeping the photographic claim narrow protects the wider argument from easy rebuttal."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach begins by fixing the segment before counting anything. The composite segment runs one hundred metres along one side of the main street. A corner building marks the start, and a side-street junction marks the end. Both photographs show the full segment, though the modern frame is wider. Extra modern frontage beyond the junction stays outside the ledger. Extra old frontage behind the corner building also stays outside. This boundary rule prevents lens width from manufacturing change. The sample is therefore one fixed frontage, not whichever shops look interesting.\n\nThe second step divides the segment into twenty equal bays. Each bay measures five metres, giving a denominator of one hundred metres. A bay receives the use occupying most of its ground-floor width. Mixed bays follow the use attached to the main door. A residential entrance above shops does not convert the shop bay into housing. A vacant bay requires an empty unit, a letting sign, or a sealed former shopfront. Temporary closure for lunch does not count as vacancy. These inclusion and exclusion criteria are stated before results are discussed.\n\nThe third step judges active or blank frontage within each bay. Active frontage needs a public door, a clear display window, or both. Frosted glass without a public door counts as blank for street contact. A shuttered vacant unit counts as blank even when its sign remains. A cafe window with visible tables counts as active. A service counter behind clear glass also counts as active. The judgment concerns invitation from the pavement, not interior quality. Metres, rather than impressions, carry the result.\n\nThe fourth step counts doors and premises separately from bays. A wide supermarket may occupy four bays with one public door. Four narrow shops may occupy four bays with four public doors. Bay counts alone would treat those arrangements as equal retail quantity. Door counts reveal the difference in entry frequency. Unit counts reveal amalgamation or subdivision across time. Average unit frontage equals one hundred metres divided by the number of units. That simple ratio exposes grain change without needing cadastral maps.\n\nStreet-level imagery research shows both promise and timing risk. Computer vision can measure physical change across many street images [10]. Historical imagery dates may not match the year a researcher cares about [11]. Most built-environment features changed little across a decade in one large assessment [11]. Those findings support careful pairing rather than casual before-and-after rhetoric. The present composite avoids date mismatch by declaring both moments as invented. A real application should record image dates, season, weekday, and hour. It should also photograph shutters and signs at readable resolution.\n\nThe analysis compares shares, percentage points, and relative change without mixing them. A fall from thirteen retail bays to five equals eight fewer bays. The retail share falls from sixty-five percent to twenty-five percent. That difference equals forty percentage points. The relative fall equals eight divided by thirteen, about sixty-two percent. Each statement answers a different question. Percentage points describe the segment composition. Relative change describes contraction against the old retail base. Reporting both prevents a large relative fall from hiding a small absolute base.\n\nSensitivity checks test how fragile each verdict is. One misclassified bay moves a share by five percentage points. Two misclassified bays move a share by ten percentage points. Hidden frontage changes the denominator and needs separate treatment. If ten metres hide behind a vehicle, the visible denominator becomes ninety metres. Rates then describe visible frontage only, not the full segment. The audit reports the full-segment rate and the visible-only rate side by side. A conclusion that flips under one bay error should be labelled fragile.\n\nThe protocol can be repeated by two independent counters. Each counter marks bay use, active metres, doors, and units from the same pair. Disagreements stay in a reconciliation column rather than disappearing. A third reader resolves only bays where the written criteria decide the case. Unresolvable bays remain uncertain and enter the sensitivity range. This procedure mirrors the discipline of repeat photography registration [2]. It also respects photographic source criticism [5]. The goal is not false precision, but a count whose weak points are visible.\n\nBay boundaries need a rule for party walls that fall mid-bay. The composite assumes boundaries align with the five-metre grid for teaching clarity. Real frontages rarely cooperate so neatly. A real counter should map actual unit widths first, then overlay the grid. Each bay still receives the majority use by width. Partial metres of active frontage should be recorded to the nearest metre. That refinement preserves comparability without pretending that buildings follow the grid. The denominator remains the surveyed segment length, stated in metres.\n\nSignage requires careful treatment in use classification. A retained sign above a shuttered unit does not prove trading. A new sign without a public door may indicate an office conversion. Lettering can also survive as heritage decoration above another use. Counters should classify by door, window display, and visible activity first. Signage serves as supporting evidence, never as the sole criterion. That order prevents a nostalgic fascia from counting as a living shop. It also prevents a discreet clinic from counting as vacancy.\n\nTwo counters should work blind to each other's first pass. Blind counting reveals which criteria remain ambiguous in practice. Agreement rates can be reported bay by bay. High agreement on use with low agreement on active frontage would signal a weak contact definition. Low agreement on vacancy would signal poor shutter and letting-sign rules. The protocol improves when disagreements revise the written criteria. Final counts should state whether they came from consensus or adjudication. Transparency about disagreement is part of the evidence, not an embarrassment."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite ledger gives the old segment a strongly retail character. Food retail occupies six bays, and non-food retail occupies seven bays. Together they hold thirteen of twenty bays, or sixty-five metres. Services hold three bays, eating places hold two bays, and other uses hold two bays. Vacancy holds no bay in the old photograph. The picture is therefore busy in composition before any judgment about quality. A resident could buy food, clothing, hardware, and household goods within one hundred metres. That breadth explains why later loss feels personal.\n\nThe present-day repeat shows a different composition. Food retail falls to two bays, and non-food retail falls to three bays. Retail together holds five bays, or twenty-five metres. Services rise to five bays, and eating places rise to four bays. Vacancy appears in four bays, while other uses remain at two bays. The segment still contains twenty bays because the denominator never changed. Change appears as reallocation among classes, not as a shrinking street. That fixed denominator is the audit's main protection against visual exaggeration.\n\nRetail contraction is the clearest result in the table. Eight retail bays disappear from the old composition. The retail share falls by forty percentage points, from sixty-five to twenty-five percent. The relative contraction reaches about sixty-two percent of the old retail base. Even if two present-day service bays were really retail, retail would hold seven bays. That corrected share would remain thirty-five percent, far below the old share. The direction of retail change therefore survives a two-bay classification error. Its exact size would soften, but its existence would not.\n\nEating and service growth partly offsets retail loss. Those classes rise from five bays to nine bays. Their combined share rises from twenty-five percent to forty-five percent. A cafe, a bakery counter, a pharmacy service desk, and repair premises can sustain trips. They do not replace every lost retail function, especially comparison shopping. City-centre evidence likewise shows hospitality and leisure replacing some retail [4]. The offset is real, but it changes the street's errand structure. Daily services may strengthen while occasional purchases move elsewhere.\n\nVacancy is the second clear result. Four vacant bays equal twenty metres of empty ground floor. The vacancy share rises from zero percent to twenty percent. One vacant bay could reflect a short letting gap between tenants. Four bays suggest a deeper mismatch among rent, unit size, demand, or condition. The photograph alone cannot choose among those causes. Wrigley and Dolega show that high-street performance varies with diversity and anchor entry [12]. A single segment should therefore avoid claiming a town-wide crisis. It can claim that one fifth of its frontage offers no use at all.\n\nActive frontage falls from eighty-five metres to fifty-five metres. The loss equals thirty metres, or thirty percentage points of the segment. Relative to the old active base, the fall is about thirty-five percent. Blank frontage rises from fifteen metres to forty-five metres. Vacant shutters explain twenty of those blank metres. Frosted service windows and a wide storage front explain the remaining increase. This distinction matters for remedies. Letting a vacant unit helps only when its front reopens to the pavement.\n\nDoor frequency tells a related but separate story. The old segment has twenty-four public doors per one hundred metres. The present segment has thirteen public doors per one hundred metres. Eleven doors disappear, a fall of about forty-six percent. Some doors vanish through vacancy, and others vanish through unit amalgamation. A wide service premises may employ many people behind one entrance. Employment behind glass does not create the same pavement rhythm as several doors. Urban design qualities such as transparency and complexity depend on that rhythm [6][7]. Fewer doors mean fewer thresholds where street life can begin.\n\nUnit grain coarsens across the two moments. Eighteen units occupy the old segment, averaging about five point six metres each. Eleven units occupy the present segment, averaging about nine point one metres each. Average unit frontage therefore rises by about three point five metres. Wider units can suit modern stock, seating, or clinical rooms. They can also raise total rent beyond small independent budgets. Talen and Jeong connect main street value with small, locally owned businesses [3]. Grain alone does not prove ownership, but it flags where ownership should be checked.\n\nDiversity arithmetic produces the most easily misread result. The Shannon index rises from about one point four seven to one point seven four. Normalised against six classes, it rises from zero point eight two to zero point nine seven. The present mix is more even because no class dominates as retail once did. Yet vacancy contributes to that evenness. Removing vacancy and renormalising occupied bays would still show a broader occupied mix. Food, non-food, service, eating, and other uses all remain present. Diversity rises, but part of the rise records emptiness rather than richness.\n\nCommercial diversity research supports counting types, not only totals [13]. Yoshimura and Kumakoshi quantify street-level store diversity with a Shannon-Weaver index [13]. Their approach helps compare neighbourhoods at scale. The bay ledger adds frontage metres and vacancy identity to that idea. A type count could rise while total active frontage falls. That is exactly what happens in the composite segment. Reporting the index alone would flatter the present street. Reporting active metres alone would hide adaptation. The paired report is the honest one.\n\nSensitivity analysis separates robust findings from fragile ones. Retail contraction survives two misclassified bays, as shown earlier. Vacancy remains present even if one vacant bay is really a temporary closure. Three vacant bays would still equal fifteen percent of the segment. Active frontage loss survives a ten-metre judging disagreement. Fifty-five plus ten equals sixty-five metres, still below eighty-five metres. Door loss survives two missed doors, since fifteen remains below twenty-four. The main directions are robust, while exact percentages deserve ranges.\n\nHidden frontage creates a different risk from misclassification. Suppose a delivery vehicle hides ten metres in the modern photograph. Suppose those hidden metres include one active cafe bay and one blank bay. Visible active frontage would be fifty metres over ninety visible metres. The visible active rate would be about fifty-six percent. The full-segment rate remains fifty-five percent when the hidden bay is known. The difference is small here because hidden frontage mirrors the segment mix. A hidden cluster of vacant units would bias the rate upward. Repeat photography must therefore record occlusions, not silently crop them away [1][2].\n\nThe evidence rejects the claim that nothing essential changed. Retail share, active metres, door frequency, unit grain, and vacancy all move materially. Several movements exceed plausible counting error. The evidence also rejects the claim that the street simply died. Sixteen of twenty bays remain occupied in the present segment. Eating and service uses expand, and other uses persist. A dead street would show far more vacancy and far less active frontage. The accurate phrase is thinner contact with a broader but emptier mix. That phrase is less dramatic, and it fits the ledger.\n\nRemedies follow from the column that fails. Vacant bays need letting, subdivision, temporary use, or conversion with an active front. Frosted service fronts could add clear waiting areas or public counters. Wide units could share entrances or host counters for smaller traders. New eating uses could protect morning and evening activity with varied hours. Food retail deserves special attention because only two bays remain. A street can survive fewer clothing shops more easily than no fresh food. Each remedy should be judged by doors and active metres after opening, not by announcement photographs.\n\nPosition within the segment sharpens the interpretation further. In the composite, two vacant bays sit near the corner. Their shutters greet pedestrians turning from the side street. The other two vacant bays sit mid-segment between active services. Equal bay weighting treats all four vacancies alike in the rate. Experienced street quality may suffer more from the corner pair. A remedy sequence could therefore prioritise corner letting or temporary use. Arithmetic ranks the size of the problem, while position ranks its urgency.\n\nThe remaining food retail deserves separate attention from retail in general. Two food bays may still serve daily needs if they open long hours. Their loss would force longer trips for residents without cars. Non-food retail loss affects choice and comparison more than survival. Policy that treats all retail metres alike can miss that hierarchy. Protecting a small food unit may matter more than recruiting a large showroom. The class table makes such prioritisation possible. A single retail total would hide it.\n\nComparison with a neighbouring segment would test whether the pattern is local. If the next hundred metres kept most retail bays, displacement may explain the corner. Traders may have moved toward a bus stop, a market hall, or cheaper rents. If both segments lost retail while gaining services, a wider transition is likely. The audit scales by repeating identical bays along the street. Segment maps would then show clusters rather than isolated anecdotes. That spatial view matters because vacancy contagion and anchor effects operate across frontages [12]. One corner can start the inquiry, but it cannot finish it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit death and sameness claims about the same main street corner. The method fixed one hundred metres, divided the ground floor into twenty bays, and counted use, active frontage, doors, and units. The results show retail bays falling from thirteen to five. Eating and service bays rise from five to nine, while vacant bays rise from zero to four. Active metres drop from eighty-five to fifty-five across the segment. Doors fall from twenty-four to thirteen, and average unit frontage widens. Diversity rises, partly because vacancy spreads the mix.\n\nThe conclusion is that the corner changed in opposite directions at once. Street contact thinned, retail breadth narrowed, and vacancy became a major presence. Adaptation also occurred through eating, service, and persistent other uses. Neither nostalgia nor denial describes that combination accurately. The contribution is the bay ledger itself, with denominators and sensitivity checks stated openly. Its new approach separates contact, mix, and emptiness before any verdict is pronounced. A reader who disputes a bay can recount that bay and see the effect.\n\nFuture work should join the ledger to directories, interviews, rent evidence, and footfall counts. Those sources could explain why units amalgamated and why vacancy clustered. They could also test whether service growth serves nearby residents or passing drivers. Repeat photographs at several hours would reduce shutter and terrace bias. A second segment on the opposite side would test whether the corner is typical. Until such evidence arrives, the claim stays bounded to visible ground floor. Bounded claims are not weak claims when their arithmetic is clear.\n\nAn old photograph deserves respect as a source, not obedience as a verdict [5]. Its present-day repeat deserves the same discipline [1][2]. Counting bays turns affection and alarm into inspectable statements. The street in this composite neither died nor stayed the same. It became a place with fewer doors, more blank metres, and a broader occupied mix. That sentence can guide action because each clause points to a measurable repair. More doors, fewer vacant metres, and protected daily uses would mark recovery in the next repeat photograph.\n\nThe ledger also gives residents a shared object for disagreement. Arguments can attach to a named bay, a door count, or a boundary rule. That precision lowers the temperature of debates about memory and change. Opponents can accept the count while disputing the remedy. Supporters of redevelopment must confront vacant metres rather than invoke vibrancy in general. Defenders of the old street must confront service adaptation rather than invoke loss in general. Shared arithmetic does not end politics, but it disciplines its claims.\n\nRecovery should be defined before the next photograph is taken. A credible target might halve vacant frontage from twenty metres to ten. Active frontage might rise from fifty-five metres toward seventy metres. Doors might return from thirteen toward eighteen per hundred metres. Food retail might hold at least two bays with long opening hours. Those targets are illustrative, not universal standards. Their value lies in being stated in advance and measured in the same bays. A future repeat photograph could then judge progress without moving the goalposts.\n\nA final caution concerns the temptation to rank streets by one composite score. Collapsing contact, mix, vacancy, and grain into one number would recreate the original problem. Weights hidden inside such a score would decide the verdict before debate began. The ledger keeps dimensions separate so communities can weight them openly. One neighbourhood may prize food access above evening activity. Another may prize evening activity above comparison retail. Both can use the same bay evidence while reaching different priorities. Measurement should inform values, not disguise them as arithmetic."
+    }
+  ],
+  "slug": "main-street-photo-shopfront-frontage-ground-floor-use-change-audit",
+  "tables": [
+    {
+      "caption": "Invented composite bay ledger for one hundred metres of main street ground floor, twenty five-metre bays in each photograph.",
+      "rows": [
+        [
+          "Use class",
+          "Old bays",
+          "Old share",
+          "Present bays",
+          "Present share",
+          "Change in bays"
+        ],
+        [
+          "Food retail",
+          "6",
+          "30 percent",
+          "2",
+          "10 percent",
+          "-4"
+        ],
+        [
+          "Non-food retail",
+          "7",
+          "35 percent",
+          "3",
+          "15 percent",
+          "-4"
+        ],
+        [
+          "Services",
+          "3",
+          "15 percent",
+          "5",
+          "25 percent",
+          "+2"
+        ],
+        [
+          "Eating places",
+          "2",
+          "10 percent",
+          "4",
+          "20 percent",
+          "+2"
+        ],
+        [
+          "Vacant",
+          "0",
+          "0 percent",
+          "4",
+          "20 percent",
+          "+4"
+        ],
+        [
+          "Other uses",
+          "2",
+          "10 percent",
+          "2",
+          "10 percent",
+          "0"
+        ],
+        [
+          "All bays",
+          "20",
+          "100 percent",
+          "20",
+          "100 percent",
+          "0"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Frontage contact, doors, unit grain, and diversity in the invented composite segment.",
+      "rows": [
+        [
+          "Measure",
+          "Old photograph",
+          "Present-day repeat",
+          "Change"
+        ],
+        [
+          "Active frontage",
+          "85 m",
+          "55 m",
+          "-30 m"
+        ],
+        [
+          "Blank frontage",
+          "15 m",
+          "45 m",
+          "+30 m"
+        ],
+        [
+          "Public doors per 100 m",
+          "24",
+          "13",
+          "-11"
+        ],
+        [
+          "Ground-floor units",
+          "18",
+          "11",
+          "-7"
+        ],
+        [
+          "Average unit frontage",
+          "5.6 m",
+          "9.1 m",
+          "+3.5 m"
+        ],
+        [
+          "Vacant frontage",
+          "0 m",
+          "20 m",
+          "+20 m"
+        ],
+        [
+          "Shannon diversity index",
+          "1.47",
+          "1.74",
+          "+0.27"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Same Corner, Fewer Doors: A Shopfront Frontage Audit of an Old Main Street Photograph and Its Present-Day Repeat"
+}

@@ -1,0 +1,289 @@
+{
+  "abstract": "The objective of this theoretical article is to audit two different accounts of the same invented battle day. One account is a composite soldier letter written three days after the fighting. The other is a composite textbook passage written sixty years later. The method extracts eighty distinct claim topics and classifies each topic as agreed, letter only, textbook only, or directly disputed. It also counts named people, grammatical subjects of action clauses, and the denominators hidden behind two casualty figures. The results show agreement on twenty-eight of the forty topics covered by both accounts, or seventy percent. The letter names fourteen ordinary soldiers among sixteen named people. The textbook names one general and two officers, but no ordinary soldier. Its casualty rate looks close to the letter rate, yet the two figures cover different populations. The conclusion is that disagreement between a letter and a textbook is not a simple truth score. Readers must separate coverage, voice, scope, rounding, and genuine contradiction before judging either source.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the soldier letter, textbook passage, battle day, company, army, claim topics, names, clauses, casualty figures and counts are invented composite teaching constructions declared as such in the text, and no real soldier, family, unit, textbook or battle was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Joint coverage = agreed topics + disputed topics = 28 + 12 = 40 topics",
+    "Agreement rate = agreed topics / joint coverage = 28 / 40 = 70 percent",
+    "Letter coverage = (28 + 22 + 12) / 80 = 62 / 80 = 77.5 percent",
+    "Textbook coverage = (28 + 18 + 12) / 80 = 58 / 80 = 72.5 percent",
+    "Ordinary naming share in the letter = 14 / 16 = 87.5 percent, against 0 / 3 = 0 percent in the textbook",
+    "Letter absence rate = 40 / 180 = 22.2 percent; textbook casualty rate = 4000 / 20000 = 20 percent",
+    "Scope-repaired compatibility = (28 + 6) / 40 = 34 / 40 = 85 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "soldier letter",
+    "history textbook",
+    "source comparison",
+    "historical thinking",
+    "casualty scope",
+    "named voices"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:21:11Z",
+  "references": [
+    {
+      "authors": "Wineburg, S. S.",
+      "database": "crossref",
+      "source": "Journal of Educational Psychology",
+      "source_site": "https://doi.org/10.1037/0022-0663.83.1.73",
+      "title": "Historical problem solving: A study of the cognitive processes used in the evaluation of documentary and pictorial evidence",
+      "url": "https://doi.org/10.1037/0022-0663.83.1.73",
+      "year": 1991
+    },
+    {
+      "authors": "Reisman, A.",
+      "database": "Taylor & Francis",
+      "source": "Cognition and Instruction",
+      "source_site": "https://doi.org/10.1080/07370008.2011.634081",
+      "title": "Reading like a historian: A document-based history curriculum intervention in urban high schools",
+      "url": "https://doi.org/10.1080/07370008.2011.634081",
+      "year": 2012
+    },
+    {
+      "authors": "van Drie, J.; van Boxtel, C.",
+      "database": "Springer",
+      "source": "Educational Psychology Review",
+      "source_site": "https://doi.org/10.1007/s10648-007-9056-1",
+      "title": "Historical reasoning: Towards a framework for analyzing students' reasoning about the past",
+      "url": "https://doi.org/10.1007/s10648-007-9056-1",
+      "year": 2008
+    },
+    {
+      "authors": "Penry Williams, C.; Rice-Whetton, J.",
+      "database": "Springer",
+      "source": "Expressions of War in Australia and the Pacific",
+      "source_site": "https://doi.org/10.1007/978-3-030-23890-2_2",
+      "title": "Losing people: A linguistic analysis of minimisation in First World War soldiers' accounts of violence",
+      "url": "https://doi.org/10.1007/978-3-030-23890-2_2",
+      "year": 2020
+    },
+    {
+      "authors": "Justino, R.; Gatti Júnior, D.",
+      "database": "SciELO",
+      "source": "História da Educação",
+      "source_site": "https://doi.org/10.1590/2236-3459/69005",
+      "title": "The First World War as depicted in history textbooks (Argentina, Brazil, Chile, Mexico, and the United Kingdom)",
+      "url": "https://doi.org/10.1590/2236-3459/69005",
+      "year": 2017
+    },
+    {
+      "authors": "Webb, P. D.",
+      "database": "crossref",
+      "source": "Historia y Memoria de la Educación",
+      "source_site": "https://doi.org/10.5944/hme.16.2022.30004",
+      "title": "The First World War in Spanish and British textbooks: A comparative study of skills, historiographical focus and the sequencing of activities",
+      "url": "https://doi.org/10.5944/hme.16.2022.30004",
+      "year": 2022
+    },
+    {
+      "authors": "Claravall, E. B.; Irey, R.",
+      "database": "Elsevier",
+      "source": "The Journal of Social Studies Research",
+      "source_site": "https://doi.org/10.1016/j.jssr.2021.08.001",
+      "title": "Fostering historical thinking: The use of document based instruction for students with learning differences",
+      "url": "https://doi.org/10.1016/j.jssr.2021.08.001",
+      "year": 2022
+    },
+    {
+      "authors": "Thorp, R.; Persson, A.",
+      "database": "Taylor & Francis",
+      "source": "Educational Philosophy and Theory",
+      "source_site": "https://doi.org/10.1080/00131857.2020.1712550",
+      "title": "On historical thinking and the history educational challenge",
+      "url": "https://doi.org/10.1080/00131857.2020.1712550",
+      "year": 2020
+    },
+    {
+      "authors": "Baron, C.",
+      "database": "crossref",
+      "source": "Journal of Educational Psychology",
+      "source_site": "https://doi.org/10.1037/a0027476",
+      "title": "Understanding historical thinking at historic sites",
+      "url": "https://doi.org/10.1037/a0027476",
+      "year": 2012
+    },
+    {
+      "authors": "Coates, O.",
+      "database": "Cairn",
+      "source": "Outre-Mers",
+      "source_site": "https://doi.org/10.3917/om.182.0275",
+      "title": "African voices and the historical memory of the First World War in Nigeria, 1918-1939",
+      "url": "https://doi.org/10.3917/om.182.0275",
+      "year": 2018
+    },
+    {
+      "authors": "Radford, B. J.",
+      "database": "PNAS",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://doi.org/10.1073/pnas.2307372120",
+      "title": "Estimating conflict losses and reporting biases",
+      "url": "https://doi.org/10.1073/pnas.2307372120",
+      "year": 2023
+    },
+    {
+      "authors": "Garfield, R.",
+      "database": "BMJ",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.a146",
+      "title": "Measuring deaths from conflict",
+      "url": "https://doi.org/10.1136/bmj.a146",
+      "year": 2008
+    },
+    {
+      "authors": "Spagat, M.; Mack, A.; Cooper, T.; Kreutz, J.",
+      "database": "SAGE",
+      "source": "Journal of Conflict Resolution",
+      "source_site": "https://doi.org/10.1177/0022002709346253",
+      "title": "Estimating war deaths",
+      "url": "https://doi.org/10.1177/0022002709346253",
+      "year": 2009
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A student opens a textbook and meets a battle in four tidy paragraphs. A general orders an advance at dawn. Two officers lead columns across a river. About four thousand casualties end the day. The next page prints a soldier letter about the same fighting. The letter mentions wet socks, a missing cook, and forty men who did not answer roll call. It never names the general. It names fourteen privates instead. The student asks a fair question. Which account is telling the truth?\n\nThat question sounds simple, but it hides at least five separate questions. Do the two accounts cover the same topics? When they cover one topic, do they agree? Whose names and actions does each account make visible? Do their numbers describe the same population? Finally, what could each writer know, fear, remember, or intend? This article separates those questions and gives each one a countable answer. The separation is the contribution. A single verdict of true or false would erase the most instructive differences.\n\nHistorians rarely read a document as a neutral container of facts. Wineburg showed that historians ask who produced a text, when, and for whom. They compare claims across documents and place each text in its setting [1]. Students in that study often treated the textbook as straight information. Historians treated it as an authored account with limits. That contrast frames the present audit. Neither the letter nor the textbook receives automatic trust. Each one earns trust claim by claim, within a stated scope.\n\nDocument-based teaching tries to make those habits visible in class. Reisman found gains when students interrogated and reconciled several historical accounts [2]. Reconciliation does not mean forcing every source into one smooth story. It means locating agreement, silence, and conflict with precision. A letter may be silent about strategy because its writer never saw the map. A textbook may be silent about hunger because its chapter must cover a whole war. Silence can reveal position and purpose. Silence alone does not prove error.\n\nThe problem addressed here is therefore a measurement problem. Teachers often ask whether a primary source confirms a textbook. That wording invites a yes or no answer. It also treats the textbook as the standard and the letter as a witness for or against it. The audit reverses that hierarchy. Both texts become objects of measurement. Both have coverage gaps. Both select voices. Both round numbers. Both can be accurate inside one scope and misleading outside it.\n\nThis article uses an invented composite battle day. No real soldier, unit, battle, or textbook is described. The letter and textbook passage are teaching constructions with stated counts. Their invented status matters because the arithmetic must be fully checkable. A reader should not need archive access to verify the method. Real research supplies the concepts of sourcing, corroboration, contextualization, and textbook selection [1][3]. The eighty claim topics supply only a transparent numerical example.\n\nThe objective is to test how far a small audit routine can take a classroom comparison. Four questions guide the analysis. First, how much do the accounts overlap, and how often do they agree there? Second, how differently do they distribute names and agency? Third, can their casualty figures corroborate each other once denominators and rounding are restored? Fourth, how sensitive are the answers to reasonable reclassification? Each answer is numeric, bounded, and tied to a stated rule.\n\nThe setting is deliberately narrow. One invented company has one hundred eighty men at morning roll call. One invented army has twenty thousand men engaged that day. The letter writer belongs to the company and writes to his family. The textbook writer works sixty years later for secondary students. The letter contains sixty action clauses. The textbook passage contains fifty action clauses. These values are composite teaching values, not measurements from an archive. Changing them changes the percentages through the same equations.\n\nGeneral knowledge education needs this kind of comparison. Citizens meet the past through textbooks, memorials, films, family stories, and short online quotations. Each form selects a scale and a cast of actors. The Brazilian national curriculum asks learners to compare sources and narratives critically. A soldier letter beside a textbook makes that expectation concrete. Students can see why two honest accounts may still produce different pictures. They can also see where honesty is not enough, because a claim can exceed what its writer could know.\n\nA short vocabulary prevents later confusion. A claim topic is one checkable subject, such as the hour of the river crossing. Coverage means an account says something about that topic. Agreement means both accounts make compatible statements. A dispute means their statements cannot both be right as written. Voice means who is named or made the subject of an action. Scope means the population, place, and time a statement covers. These distinctions turn a vague impression of difference into an audit ledger.\n\nThe article proceeds in four steps. The theoretical background reviews historical thinking, soldiers writing, and textbook research. The approach defines the eighty-topic ledger and its counting rules. The development section computes overlap, agreement, voice shares, casualty rates, and sensitivity checks. The conclusion proposes a reporting standard for classroom source comparison. Throughout, invented data remain labelled as invented. Real studies support the method and interpretation. They do not supply the battle, the letter, or the textbook passage."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Historical thinking begins before the first fact is extracted. Sourcing asks about authorship, date, audience, and purpose. Contextualization places language and choices inside their period. Corroboration checks one claim against independent accounts [1]. Van Drie and van Boxtel place source use inside a wider reasoning framework. Their framework also includes historical questions, argumentation, substantive concepts, and meta-concepts [3]. The present audit borrows that discipline. It counts only after it asks what kind of statement is being counted.\n\nClose reading adds attention to wording. Reisman describes document lessons in which students source, contextualize, corroborate, and read language closely [2]. A verb can assign agency without naming a decision maker. A passive sentence can hide who acted. A rounded number can sound exact because it is printed in a textbook. A family letter can sound exact because it names a friend. The audit therefore counts names and grammatical subjects, not only factual topics. Form carries part of the historical claim.\n\nSoldiers letters are intimate and constrained at the same time. Penry Williams and Rice-Whetton studied Australian letters and diaries from the First World War. They found frequent linguistic minimisation of violence in accounts of injury and death [4]. Euphemism, metaphor, passive voice, and nominalisation could soften violent action. Letters also served connection and reassurance for people at home. A quiet letter may therefore reflect care, censorship, exhaustion, or limited knowledge. It cannot be read as a complete battle report.\n\nThat finding warns against romanticising the letter. Proximity gives the writer access to mud, fear, food, and nearby deaths. Proximity does not give access to enemy intentions or army-wide losses. The writer may protect relatives by omitting horror. He may repeat rumour as fact. He may misjudge time under fire. He may write three days later, after sleep and conversation have reorganised memory. Eyewitness status strengthens some claims and weakens others. The audit must ask which claim is under discussion.\n\nTextbooks have opposite strengths and opposite risks. Justino and Gatti Júnior compared First World War treatment in five national textbooks. They found an antecedents, development, and consequences structure. They also found emphasis on great names and deeds, with Eurocentric and androcentric bias [5]. A textbook can place one day inside causes and consequences. That wider frame is valuable. Yet compression can turn thousands of actors into a general, an army, or a nation. Scale explains part of the voice gap measured later.\n\nWebb compared Spanish and British textbooks on the First World War. The comparison covered skills, historiographical focus, and activity sequencing [6]. National memory gave the same conflict different meanings in the two settings. That result matters for any letter-versus-textbook exercise. The textbook is not merely a shorter archive. It is a curricular narrative built for a particular school system. Its omissions may follow page limits, examination demands, or national framing. An audit should record omission before assigning motive.\n\nDocument-based instruction can help students notice these layers. Claravall and Irey reviewed document-based instruction for students with learning differences [7]. Their work supports structured access to sources rather than unsupported immersion. Graphic organisers, guiding questions, and modified texts can make comparison manageable. The ledger in this article plays a similar role. It gives every claim topic one row and one classification. Students can challenge a row without losing the whole comparison. Structure supports judgment instead of replacing it.\n\nHistorical thinking is not a bag of generic critical-thinking tricks. Thorp and Persson discuss tensions between disciplinary concepts and educational aims [8]. A classroom audit can become mechanical if counting replaces interpretation. Percentages do not decide why a writer omitted a name. They only show where interpretation must begin. The method therefore pairs each count with a scope note. It also treats reclassification as a normal sensitivity test. A robust conclusion should survive small coding changes, or else declare its fragility.\n\nPlace and material setting also shape historical reading. Baron studied how historians interpret historic buildings and sites [9]. Origination, stratification, supposition, and empathetic insight extended document heuristics. A letter has a material history too. Paper, censorship marks, handwriting, preservation, and family custody affect what survives. A textbook has editions, authors, publishers, and curriculum approval. The invented example cannot reproduce those traces. It can still teach students to ask where each text came from and why it survived.\n\nMemory after war adds another layer. Coates examined African voices and historical memory of the First World War in Nigeria [10]. Press and political writing preserved meanings that other archives missed. That study warns against treating one national textbook as the whole memory of a war. It also warns against treating one surviving letter as the voice of all soldiers. Survival is selective. Literacy, family resources, language, and state archives shape whose words remain available. Voice counts inside two texts cannot repair absence outside them.\n\nCasualty numbers require special care. Radford modelled conflict losses from many biased reports and showed why estimates can diverge sharply [11]. Garfield warned that deaths from conflict are often underestimated and politically contested [12]. Spagat and colleagues challenged simple multipliers for war deaths and stressed like-for-like comparison [13]. Those studies concern larger conflicts, not one invented company. Their shared lesson still applies. A casualty figure needs a population, a time window, a definition, and a reporting path. Without those four items, numerical closeness is weak evidence.\n\nThe theory therefore predicts three patterns. First, overlap should be partial because the writers occupy different positions. Second, voice should differ because a letter names nearby people while a textbook names commanders. Third, casualty figures may look compatible while describing different scopes. None of these patterns proves that one account is false. Each pattern identifies a different kind of difference. The approach section turns those predictions into explicit counting rules."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a clear procedure with explicit criteria for selection, inclusion, and exclusion. Each step of the analysis compares one data source against the other under a stated protocol. A short review of coding choices closes the method before results are reported. The approach builds one invented composite ledger with eighty distinct claim topics. Each topic concerns the same fictional battle day. Examples include the crossing hour, rain, food delivery, bridge damage, and roll call. A topic enters the ledger only when at least one account addresses it. This rule prevents infinite counting of everything neither writer mentioned. It also creates a clear denominator for coverage. The denominator is eighty topics, not eighty facts about the real past.\n\nEach topic receives exactly one of four classifications. Agreed topics are covered by both accounts with compatible statements. Letter-only topics appear only in the letter. Textbook-only topics appear only in the textbook passage. Disputed topics are covered by both accounts with incompatible statements. The invented counts are twenty-eight agreed, twenty-two letter only, eighteen textbook only, and twelve disputed. Those four counts sum to eighty. Every later percentage can be traced back to this ledger.\n\nCoverage is computed separately for each account. Letter coverage adds agreed, letter-only, and disputed topics. Textbook coverage adds agreed, textbook-only, and disputed topics. Joint coverage adds agreed and disputed topics. Agreement rate divides agreed topics by joint coverage. This denominator is crucial. Dividing agreement by all eighty topics would punish an account for topics it never attempted. Dividing by joint coverage asks a narrower question. When both writers speak about one topic, how often can both be right?\n\nVoice is measured in two ways. The first count records distinct named people. The letter names fourteen ordinary soldiers and two officers. The textbook names one general and two officers. No name overlaps between the two lists in this composite example. The second count records grammatical subjects in action clauses. The letter has sixty such clauses. The textbook passage has fifty. Subject categories separate ordinary soldiers, officers, command or army, enemy forces, and weather or terrain.\n\nAgency shares use each text as its own denominator. That choice avoids pretending that a longer text is automatically more democratic. A share asks how attention is distributed inside one account. Raw counts remain visible beside shares. This pairing matters because the textbook names only three people. One additional named private would change its ordinary share from zero to twenty-five percent. Small denominators produce fragile percentages. The audit reports that fragility instead of hiding it behind a dramatic contrast.\n\nThe casualty audit restores denominators and rounding intervals. The letter says about forty of one hundred eighty company members missed roll call. The textbook says about four thousand casualties among twenty thousand engaged. The first figure concerns absence at one roll call. The second concerns casualties across an army and a full day. Those definitions differ before any arithmetic begins. Rates are still computed, because students will naturally compare them. The computation shows why similar rates cannot by themselves corroborate each other.\n\nRounding is treated as an interval, not as decoration. About forty is read as rounded to the nearest ten. Its interval runs from thirty-five to just below forty-five. About four thousand is read as rounded to the nearest thousand. Its interval runs from three thousand five hundred to just below four thousand five hundred. These are stated teaching assumptions. A real archive study would need evidence about each writer's rounding habit. The interval method at least prevents false precision.\n\nSensitivity checks test three reasonable reclassifications. First, six disputed topics may be scope differences rather than true contradictions. Second, ten letter-only topics may describe feelings rather than checkable events. Third, one textbook officer may actually be an ordinary soldier with a nickname. Each check changes one assumption at a time. The audit then recomputes the affected rate. A conclusion that survives these checks is stronger. A conclusion that collapses must be stated more narrowly.\n\nA five-part reporting score summarises classroom readiness. Sourcing, contextualization, corroboration, scope, and voice each receive zero, one, or two points. The maximum is ten points. A bare side-by-side printing receives three points in this composite scenario. An annotated edition with provenance, denominators, and a claim ledger receives nine points. The score is a teaching rubric, not a measure of historical truth. Its purpose is to show which supports a comparison needs before students judge it.\n\nSeveral limits are explicit. The composite texts were invented to make arithmetic visible. They cannot estimate how real letters and textbooks usually differ. Coding claim topics involves judgment, especially for feelings and rumours. Named-person counts ignore unnamed groups who may still act in the story. Action-clause subjects do not capture every form of agency. Casualty definitions are simplified. These limits do not invalidate the routine. They define what the routine can claim.\n\nReproducibility is simple by design. A teacher can replace the invented counts with counts from a real letter and textbook. The same four classifications and equations still apply. Students should publish their coding rules before counting. They should keep disputed rows visible rather than deleting them. They should record scope beside every number. That discipline follows the sourcing and corroboration habits described by Wineburg [1]. It also follows the document reconciliation aim described by Reisman [2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is partial overlap, not wholesale contradiction. Both accounts cover forty of the eighty topics. That joint coverage is fifty percent of the ledger. The letter alone covers twenty-two topics. The textbook alone covers eighteen topics. Together, single-source topics make forty of eighty, also fifty percent. Half of the comparison therefore concerns selection before it concerns truth. A student who asks only who is right misses half of the evidence. The prior question is why each writer selected different material.\n\nAgreement inside the overlap is twenty-eight of forty topics. The agreement rate is seventy percent. Disagreement is twelve of forty, or thirty percent. Those figures are more informative than twenty-eight of eighty. The latter would give thirty-five percent and would confuse silence with conflict. Denominator choice changes the story without changing any source. This is a central audit lesson. Percentages must name their denominator in plain language. Otherwise, a correct calculation can still mislead a class.\n\nCoverage differs only modestly between the accounts. The letter covers sixty-two of eighty topics, or seventy-seven point five percent. The textbook covers fifty-eight of eighty, or seventy-two point five percent. The gap is four topics, or five percentage points. That small gap hides a large difference in kind. Letter-only topics concern food, fear, names, weather on skin, and nearby absence. Textbook-only topics concern strategy, alliances, front movement, and consequences. Similar coverage totals can contain unlike knowledge. Counting topics does not make topics interchangeable.\n\nThe disputed twelve topics deserve row-by-row reading. In the composite ledger, four disputes concern timing. Three concern who ordered a movement. Two concern whether a bridge was usable. Two concern enemy strength. One concerns whether rain stopped before noon. These categories suggest different causes. Timing disputes may reflect memory or clock access. Order disputes may reflect rumour and command distance. Bridge disputes may reflect changing conditions during the day. One label, disputed, should not imply one explanation.\n\nSensitivity analysis softens the dispute rate under a plausible repair. Suppose six of the twelve disputes are scope differences. For example, the letter may describe one company crossing while the textbook describes the army crossing. Those statements can both be right at different scales. Compatible joint topics then rise from twenty-eight to thirty-four. The compatible rate becomes eighty-five percent. Genuine disputes fall to six of forty, or fifteen percent. The repair does not erase conflict. It shows how much apparent conflict depends on scope coding.\n\nA second sensitivity check removes feelings from the factual ledger. Ten letter-only topics describe fear, relief, shame, or hope. Those statements matter historically, but they are not checkable in the same way. Removing them reduces distinct factual topics from eighty to seventy. Letter factual coverage falls from sixty-two to fifty-two topics. Its coverage rate becomes about seventy-four point three percent. Textbook coverage becomes fifty-eight of seventy, or about eighty-two point nine percent. The ranking reverses. Coding rules therefore shape even simple coverage claims.\n\nThat reversal is not a trick. It reveals a real classification problem in source comparison. A letter's emotional statements are evidence about experience. They are weaker evidence about external events. A textbook rarely reports one private's fear, so emotional topics inflate letter-only counts. Teachers should decide whether the lesson concerns events, experience, or both. Separate ledgers may be better than one mixed ledger. Event claims can be corroborated. Experience claims can be contextualised and compared across many letters.\n\nVoice counts show the sharpest contrast. The letter names sixteen people. Fourteen are ordinary soldiers, giving an ordinary share of eighty-seven point five percent. Two are officers, giving twelve point five percent. The textbook names three people. One general and two officers give an ordinary share of zero percent. This pattern matches textbook research on great names and deeds [5]. It also matches the letter's family audience. The writer names people his relatives may know or pray for by name.\n\nSmall denominators require caution here. If one textbook officer were reclassified as an ordinary soldier, the ordinary share would become one of three. That is about thirty-three point three percent. The contrast with eighty-seven point five percent would remain large. Yet the exact textbook percentage would move by thirty-three points from one coding change. Raw counts protect readers from overreading that movement. Sixteen named people and three named people are the stable facts. Shares summarise those facts, but they should never replace them.\n\nAction clauses confirm the voice pattern with larger denominators. In the letter, ordinary soldiers are subjects in thirty-six of sixty clauses. That share is sixty percent. Officers lead twelve clauses, or twenty percent. Enemy forces and weather or terrain each lead six clauses, or ten percent. In the textbook, command or army subjects lead thirty of fifty clauses. That share is also sixty percent. The symmetry is instructive. Each account gives sixty percent of action to a different centre of agency.\n\nTextbook officers lead ten of fifty clauses, or twenty percent. Ordinary soldiers lead five clauses, or ten percent. Enemy forces lead the remaining five clauses. The textbook therefore does mention ordinary action, even though it names no ordinary person. Naming and agency are related but distinct. A group can act without becoming individually visible. Conversely, a named person can appear only as a casualty or recipient. Students should count both dimensions before describing representation. One count alone can flatten the narrative.\n\nThe letter also gives weather and terrain ten percent of action clauses. Mud delays, rain soaks, and a river rises in its sentences. The textbook gives weather and terrain no action clauses in this composite passage. That absence fits a strategic summary. It may still mislead students about why movement failed. Material conditions can be causes, not background decoration. Baron's attention to setting and stratification supports that wider reading [9]. A source audit should ask what nonhuman forces each account allows to act.\n\nCasualty arithmetic begins with two similar-looking rates. The letter rate is forty divided by one hundred eighty. That equals about twenty-two point two percent absent at roll call. The textbook rate is four thousand divided by twenty thousand. That equals twenty percent casualties among those engaged. The difference is about two point two percentage points. A quick reader may call that corroboration. The audit rejects that shortcut. Absence at roll call is not the same event as becoming a casualty.\n\nScope differences explain why the rates cannot validate each other. Some absent men may be carrying messages, guarding baggage, or separated in mud. Some casualties may already have returned to the company area. The letter covers one company at one hour. The textbook covers an army across a full day. The letter denominator is men present that morning. The textbook denominator is men engaged, a category that needs definition. Radford, Garfield, and Spagat all warn against comparing loss figures without aligned definitions [11][12][13].\n\nRounding intervals widen the uncertainty further. The letter interval of thirty-five to just below forty-five gives rates from about nineteen point four to twenty-five percent. The textbook interval of three thousand five hundred to just below four thousand five hundred gives rates from seventeen point five to twenty-two point five percent. The intervals overlap between nineteen point four and twenty-two point five percent. Overlap means compatibility under the stated assumptions. It does not prove that either figure is accurate. Two uncertain numbers can overlap while both remain wrong.\n\nA denominator repair shows the danger of silent scope change. If the textbook denominator were twenty-five thousand instead of twenty thousand, its rate would fall to sixteen percent. If the letter company had only one hundred sixty men that morning, its rate would rise to twenty-five percent. Neither repair changes the reported numerator. Both change the interpretation. Textbooks should therefore print denominator and definition beside casualty totals. Letters used in class should carry a note about unit size and roll-call timing when known.\n\nThe five-part reporting score makes the practical implication visible. A bare pairing of letter and textbook earns one point for sourcing and one for voice. It earns one point for corroboration because students can compare topics. It earns zero for contextualization and zero for scope. The total is three of ten. An annotated edition adds provenance, period context, denominators, and a claim ledger. It earns two points in four categories and one in corroboration. The total becomes nine of ten.\n\nThat score should not be mistaken for a truth grade. Annotation cannot make an invented or false claim true. It can prevent students from judging claims outside their scope. It can also show where further sources are needed. A disputed bridge claim needs engineer reports, maps, or another unit account. A casualty claim needs medical, burial, or personnel records. A voice gap needs more letters, including voices less likely to survive in archives. Coates reminds readers that missing voices are part of the historical record problem [10].\n\nThe audit also changes how textbook authority should be discussed. The textbook is stronger on strategy, sequence, and consequences. The letter is stronger on nearby experience, names, and material conditions. Neither strength transfers automatically to every topic. Wineburg's historians distrusted a textbook excerpt when it hid authorship and evidence [1]. That distrust was not contempt for textbooks. It was a demand to read them as authored syntheses. A good textbook can meet that demand by showing sources and uncertainty.\n\nLikewise, letter authenticity should not become a halo. Penry Williams and Rice-Whetton show how soldiers could minimise violence in language [4]. A tender tone may protect family readers. A brave tone may protect the writer's self-image. A detailed name list may still omit men from another platoon. The letter's eighty-seven point five percent ordinary naming share is impressive. It still represents one writer's circle. Representation inside a text is not representation of the whole army.\n\nFor classroom use, the ledger should be built before debate. Students first source each text and state its audience. They then classify topics without deciding a winner. Next, they inspect disputed rows for scope and timing. Only after that work should they write a judgment. Reisman and Claravall support structured document work of this kind [2][7]. The sequence slows down the rush to declare one source biased and the other honest. Bias becomes a specific pattern in selection, voice, or scope.\n\nThe main limitation remains the invented dataset. Real coding would face ambiguous sentences, missing pages, translation choices, and uneven survival. Real textbooks vary by country and curriculum, as Webb and Justino show [5][6]. Real casualty records vary by definition and reporting path [11][12]. The composite numbers therefore prove only that the routine is coherent. They do not estimate real frequencies. That boundary is a strength when stated plainly. It prevents a teaching model from masquerading as archival research."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The letter and the textbook disagree less simply than a first reading suggests. They jointly cover forty of eighty invented claim topics. They agree on twenty-eight of those forty, or seventy percent. Half of all topics appear in only one account. Selection is therefore as important as contradiction. A fair comparison must report overlap, agreement, and silence with separate denominators [1][2].\n\nVoice differs more sharply than coverage. The letter names fourteen ordinary soldiers among sixteen people. The textbook names a general and two officers, with no ordinary soldier named. Action clauses give sixty percent of letter agency to ordinary soldiers. They give sixty percent of textbook agency to command or army. Those counts make representation visible without reducing either text to propaganda or pure truth [4][5].\n\nCasualty figures require the strictest scope discipline. Forty absent from one hundred eighty gives about twenty-two point two percent. Four thousand casualties from twenty thousand gives twenty percent. The rates are close, and their rounding intervals overlap. They still describe different populations, times, and events. Numerical closeness cannot corroborate a claim when definitions differ [11][12][13].\n\nThe conclusion is a reporting standard for source comparison. Name the author, date, audience, and survival path of each account. Publish the claim ledger and coding rules. Separate event claims from experience claims. Report named people and action subjects with raw counts. Print denominators, definitions, and rounding intervals beside numbers. Mark scope differences before calling a statement false.\n\nSuch a standard serves general knowledge beyond one battle day. It helps readers compare a memoir with an official report. It helps them compare a family story with a museum label. It helps them compare a textbook with a newly found letter. The Brazilian curriculum expectation to compare sources and narratives becomes a practical routine [14]. Students learn that difference has kinds, and each kind needs different evidence.\n\nA teacher can apply the standard in one lesson without special software. Students need two printed accounts, a blank ledger, and four coloured pencils. One colour marks agreement. One marks letter-only material. One marks textbook-only material. One marks disputes that need another source. The colours make selection visible before argument begins. They also prevent a confident speaker from declaring a winner too early. Evidence must be placed on the table first.\n\nThe same routine protects students from two opposite errors. The first error treats print as proof because a textbook looks official. The second treats handwriting as proof because a letter feels personal. Both errors confuse the carrier with the claim. A printed synthesis can be careful, sourced, and honest about uncertainty. A personal letter can be mistaken, protective, or based on rumour. The audit judges statements, not textures. That habit transfers to speeches, photographs, memorial plaques, and online quotations.\n\nFuture classroom work could replace the invented ledger with a real pair of sources. The coding rules should then be tested by two independent student groups. Their disagreements about classification would become part of the lesson. A topic coded as disputed by one group and scope-different by another is not a failure. It is a precise location for discussion. The class can ask what extra evidence would settle the coding. That question is historical thinking in action [3][8].\n\nThe invented audit cannot tell how real soldiers or textbook authors usually write. It can teach a reader to ask better questions before judging them. That is the article's contribution. Truth remains the goal, but truth is approached claim by claim. Coverage, voice, scope, rounding, and contradiction must be separated first. Only then can a letter and a textbook be compared without forcing either one to do the other's work."
+    }
+  ],
+  "slug": "soldier-letter-textbook-battle-account-named-voices-casualty-scope-audit",
+  "tables": [
+    {
+      "caption": "Invented eighty-topic claim ledger for one composite soldier letter and one composite textbook passage about the same fictional battle day.",
+      "rows": [
+        [
+          "Classification",
+          "Topics",
+          "Share of eighty",
+          "Meaning"
+        ],
+        [
+          "Agreed by both",
+          "28",
+          "35 percent",
+          "Both cover and are compatible"
+        ],
+        [
+          "Letter only",
+          "22",
+          "27.5 percent",
+          "Only the letter covers"
+        ],
+        [
+          "Textbook only",
+          "18",
+          "22.5 percent",
+          "Only the textbook covers"
+        ],
+        [
+          "Disputed",
+          "12",
+          "15 percent",
+          "Both cover and conflict"
+        ],
+        [
+          "Joint coverage",
+          "40",
+          "50 percent",
+          "Agreed plus disputed"
+        ],
+        [
+          "Agreement within joint coverage",
+          "28 of 40",
+          "70 percent",
+          "Agreed divided by joint coverage"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented voice, agency, and casualty-scope counts; raw counts are shown beside shares because the textbook names only three people.",
+      "rows": [
+        [
+          "Measure",
+          "Letter",
+          "Textbook",
+          "Audit note"
+        ],
+        [
+          "Named ordinary soldiers",
+          "14 of 16 named people",
+          "0 of 3 named people",
+          "Naming visibility"
+        ],
+        [
+          "Ordinary share of named people",
+          "87.5 percent",
+          "0 percent",
+          "Small textbook denominator"
+        ],
+        [
+          "Ordinary subjects in action clauses",
+          "36 of 60 clauses",
+          "5 of 50 clauses",
+          "Agency without naming is possible"
+        ],
+        [
+          "Command or army subjects",
+          "0 of 60 clauses",
+          "30 of 50 clauses",
+          "Different centre of agency"
+        ],
+        [
+          "Casualty or absence figure",
+          "About 40 of 180 absent",
+          "About 4,000 of 20,000 casualties",
+          "Different scope and definition"
+        ],
+        [
+          "Rate",
+          "22.2 percent absent",
+          "20 percent casualties",
+          "Close rates do not corroborate"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Letter Names Fourteen Privates, the Textbook Names One General: A Claim, Voice, and Casualty-Scope Audit of Two Accounts of the Same Battle Day"
+}
