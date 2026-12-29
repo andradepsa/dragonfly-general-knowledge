@@ -1,44 +1,44 @@
 {
   "approved": [
     {
-      "slug": "cognitive-biases-judgement-decisions",
-      "title": "Cognitive Biases: Heuristics, Judgement Errors and Better Decisions",
+      "slug": "collecting-warm-eggs-from-a-hen-coop-each-morning",
+      "title": "Collecting warm eggs from a hen coop each morning",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-20T10:44:00Z",
-      "published_long": "20 December 2026, 10:44 UTC (GMT)",
-      "abstract": "The objective of this article is to examine systematic biases in human judgement through evidence that ordinary readers can inspect and use. It asks how cognitive biases and heuristics interact with screening tests in settings where time, money and attention are limited. The method is a structured review and analysis of published studies, official statistics and carefully chosen everyday examples. Sources were selected for transparent design, named populations and conclusions that stay close to their data on judgement. The results show that outcomes improve when expert opinions receive regular feedback and when decision making is measured rather than assumed. Evidence also indicates that slogans about cognitive biases mislead whenever policy frames and local constraints are ignored. Findings differ by setting, yet the same pattern recurs: small consistent adjustments outperform dramatic gestures that fade quickly. The conclusion is that systematic biases in human judgement rewards measurement, honest uncertainty and revision without drama. Therefore the article contributes a practical framework linking cognitive biases, heuristics, judgement and anchoring to decisions in daily life.",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "Households meet collecting warm eggs from a hen coop each morning in a garden coop at first light, and this review explains its quiet logic. The stated objective is clean eggs gathered before breakage, without eggs trampled or eaten in the nest and without buying specialist equipment. Methodologically, the study follows the hen keeper over repeated occasions, logging the egg basket looking ready beside the nest boxes. The approach compares patient attempts organised by checking the nest boxes against the light with hurried ones ignoring a change in the nest boxes. Results indicate that the feel of the straw in the hand predicts outcomes early, and clean eggs gathered before breakage follows timely responses. Evidence in notebooks shows conduct changing before equipment, beginning with the state of the gloves after a pause. Practice theory helps here, because straw and gloves hold meanings beyond their obvious function. In conclusion, handling the straw slowly and deliberately, watching the gloves for early warning signs and the torch form one system, an original contribution for reaching clean eggs gathered before breakage. Keywords such as hen coop and eggs anchor the discussion that follows in concrete household detail.",
       "keywords": [
-        "cognitive biases",
-        "heuristics",
-        "judgement",
-        "decision making",
-        "anchoring"
+        "hen coop",
+        "eggs",
+        "collecting",
+        "nest boxes"
       ],
-      "code": "AGxXjIMFuOyX",
+      "code": "V34VaUFBCV2v",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "dry-stone-wall-repair-in-provincial-capitals-why-simple-checklists-prevent-costly-errors.json",
+      "file": "harvest-festival-food-donations-tinned-goods-and-school-assemblies.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: dry-stone-wall-repair-in-provincial-capitals-why-simple-checklists-prevent-costly-errors | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: harvest-festival-food-donations-tinned-goods-and-school-assemblies | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'rubber-erasers-and-pencil-marks-abrasion-smearing-and-school-desks' (abstract similarity 0.63, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 83457,
+  "batch_inbox_bytes": 96359,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AGxXjIMFuOyX"
+    "Dragonfly-V34VaUFBCV2v"
   ]
 }
