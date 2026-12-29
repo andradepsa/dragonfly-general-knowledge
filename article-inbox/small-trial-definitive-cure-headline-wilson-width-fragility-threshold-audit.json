@@ -1,0 +1,274 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a definitive cure headline built from a remedy tested in only forty people. The method uses a fully declared invented composite trial with twenty treated participants and twenty controls. Fifteen treated participants recover, compared with seven controls, while three treated participants are lost before the final count. The audit applies four explicit gates: a lower confidence bound above ten percentage points, a fragility index larger than the losses, a difference interval no wider than thirty points, and an upper harm bound below five percent. The results show a forty-point observed difference, yet its interval runs from 9.2 to 61.8 percentage points. One changed recovery removes conventional statistical significance, so the fragility index is one, below the three losses. Zero serious harms among twenty treated people still leaves an upper bound of 16.1 percent. Scaling the same proportions to one hundred people per group passes all four numerical gates. The contribution is a reader facing audit that makes those thresholds explicit. The conclusion is narrow: the small trial may justify a larger study, but its headline should report a promising signal with counts and uncertainty, not a definitive solution.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, gates, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the forty-person remedy trial, headline, counts, losses, harms and scaling scenarios are invented composite teaching constructions declared as such in the text, and no real remedy, patient, clinic, journalist or trial was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Absolute difference = 15/20 - 7/20 = 0.75 - 0.35 = 0.40, or 40 percentage points",
+    "Relative risk = 0.75 / 0.35 = 2.14; number needed to treat = 1 / 0.40 = 2.5",
+    "Wilson interval for 15/20 = 53.1 percent to 88.8 percent; width = 88.8 - 53.1 = 35.7 percentage points",
+    "Newcombe difference interval = 9.2 to 61.8 percentage points; width = 61.8 - 9.2 = 52.6 percentage points",
+    "Fragility quotient = fragility index / analysed participants = 1 / 40 = 0.025, or 2.5 percent",
+    "Worst-case restored remedy rate = 15 / (20 + 3) = 65.2 percent; difference = 65.2 - 35.0 = 30.2 percentage points",
+    "Zero-harm Wilson upper bound for 0/20 = 16.1 percent; for 0/100 = 3.7 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "small trial",
+    "definitive cure headline",
+    "Wilson interval width",
+    "fragility index",
+    "remedy claim",
+    "science news audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:10:30Z",
+  "references": [
+    {
+      "authors": "Sumner, P.; Vivian-Griffiths, S.; Boivin, J.; Williams, A.; Venetis, C. A.; Davies, A.; Ogden, J.; Whelan, L.; Hughes, B.; Dalton, B.; Boy, F.; Chambers, C. D.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.g7015",
+      "title": "The association between exaggeration in health related science news and academic press releases: retrospective observational study",
+      "url": "https://doi.org/10.1136/bmj.g7015",
+      "year": 2014
+    },
+    {
+      "authors": "Yavchitz, A.; Boutron, I.; Bafeta, A.; Marroun, I.; Charles, P.; Mantz, J.; Ravaud, P.",
+      "database": "plos medicine",
+      "source": "PLOS Medicine",
+      "source_site": "https://doi.org/10.1371/journal.pmed.1001308",
+      "title": "Misrepresentation of randomized controlled trials in press releases and news coverage: a cohort study",
+      "url": "https://doi.org/10.1371/journal.pmed.1001308",
+      "year": 2012
+    },
+    {
+      "authors": "Boutron, I.; Dutton, S.; Ravaud, P.; Altman, D. G.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.2010.651",
+      "title": "Reporting and interpretation of randomized controlled trials with statistically nonsignificant results for primary outcomes",
+      "url": "https://doi.org/10.1001/jama.2010.651",
+      "year": 2010
+    },
+    {
+      "authors": "Nascimento, D. P.; Costa, L. O. P.",
+      "database": "scielo",
+      "source": "Brazilian Journal of Physical Therapy",
+      "source_site": "https://doi.org/10.1016/j.bjpt.2019.07.007",
+      "title": "Spin of results in scientific articles might kill you",
+      "url": "https://doi.org/10.1016/j.bjpt.2019.07.007",
+      "year": 2019
+    },
+    {
+      "authors": "Khan, M. S.; Lateef, N.; Siddiqi, T. J.; Rehman, K. A.; Alnaimat, S.; Khan, S. U.; Riaz, H.; Murad, M. H.; Mandrola, J.; Doukky, R.; Krasuski, R. A.",
+      "database": "jama network",
+      "source": "JAMA Network Open",
+      "source_site": "https://doi.org/10.1001/jamanetworkopen.2019.2622",
+      "title": "Level and prevalence of spin in published cardiovascular randomized clinical trial reports with statistically nonsignificant primary outcomes: a systematic review",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2019.2622",
+      "year": 2019
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "database": "plos medicine",
+      "source": "PLOS Medicine",
+      "source_site": "https://doi.org/10.1371/journal.pmed.0020124",
+      "title": "Why most published research findings are false",
+      "url": "https://doi.org/10.1371/journal.pmed.0020124",
+      "year": 2005
+    },
+    {
+      "authors": "Button, K. S.; Ioannidis, J. P. A.; Mokrysz, C.; Nosek, B. A.; Flint, J.; Robinson, E. S. J.; Munafò, M. R.",
+      "database": "nature",
+      "source": "Nature Reviews Neuroscience",
+      "source_site": "https://doi.org/10.1038/nrn3475",
+      "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+      "url": "https://doi.org/10.1038/nrn3475",
+      "year": 2013
+    },
+    {
+      "authors": "Walsh, M.; Srinathan, S. K.; McAuley, D. F.; Mrkobrada, M.; Levine, O.; Ribic, C.; Molnar, A. O.; Dattani, N. D.; Burke, A.; Guyatt, G.; Thabane, L.; Walter, S. D.; Pogue, J.; Devereaux, P. J.",
+      "database": "elsevier",
+      "source": "Journal of Clinical Epidemiology",
+      "source_site": "https://doi.org/10.1016/j.jclinepi.2013.10.019",
+      "title": "The statistical significance of randomized controlled trial results is frequently fragile: a case for a Fragility Index",
+      "url": "https://doi.org/10.1016/j.jclinepi.2013.10.019",
+      "year": 2014
+    },
+    {
+      "authors": "Wilson, E. B.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://doi.org/10.1080/01621459.1927.10502953",
+      "title": "Probable inference, the law of succession, and statistical inference",
+      "url": "https://doi.org/10.1080/01621459.1927.10502953",
+      "year": 1927
+    },
+    {
+      "authors": "Newcombe, R. G.",
+      "database": "wiley",
+      "source": "Statistics in Medicine",
+      "source_site": "https://doi.org/10.1002/(SICI)1097-0258(19980430)17:8%3C873::AID-SIM779%3E3.0.CO;2-I",
+      "title": "Interval estimation for the difference between independent proportions: comparison of eleven methods",
+      "url": "https://doi.org/10.1002/(SICI)1097-0258(19980430)17:8%3C873::AID-SIM779%3E3.0.CO;2-I",
+      "year": 1998
+    },
+    {
+      "authors": "Chan, A.-W.; Hróbjartsson, A.; Haahr, M. T.; Gøtzsche, P. C.; Altman, D. G.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.291.20.2457",
+      "title": "Empirical evidence for selective reporting of outcomes in randomized trials: comparison of protocols to published articles",
+      "url": "https://doi.org/10.1001/jama.291.20.2457",
+      "year": 2004
+    },
+    {
+      "authors": "Schulz, K. F.; Altman, D. G.; Moher, D.; CONSORT Group",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.c332",
+      "title": "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials",
+      "url": "https://doi.org/10.1136/bmj.c332",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A morning headline announces a definitive solution. The remedy, readers are told, cured three quarters of the people who took it. Only lower in the story does a denominator appear. The trial enrolled forty people in total. Twenty received the remedy and twenty received the comparison treatment. Fifteen of the treated group recovered. Seven of the control group recovered. Those two fractions, 15 of 20 and 7 of 20, carry the entire public claim. This article asks what work the word definitive is doing, and whether the counts can bear that weight.\n\nThe scene is invented, and that status matters from the first paragraph. No real remedy, patient, clinic, journalist, or press office is being described. The numbers form a composite teaching case, built so that every calculation can be checked by hand or with a short script. A composite case cannot estimate how often real headlines exaggerate. It can do something else with precision. It can show exactly where a strong adjective separates from the evidence offered beneath it.\n\nThat separation is not a rare invention of headline writers. In a large comparison of university press releases, peer reviewed papers, and news stories, exaggeration in news was strongly associated with exaggeration already present in press releases [1]. The same study found exaggerated advice in 40 percent of press releases and exaggerated causal claims in 33 percent [1]. A separate cohort study of randomized trials found spin in 47 percent of press releases, and benefits were overestimated from the press release in 27 percent of reports [2]. The composite headline therefore sits inside a documented communication problem, even though its own counts are fictional.\n\nSpin is the name usually given to reporting strategies that highlight benefit beyond what the primary result supports. In trials whose primary outcomes were not statistically significant, spin appeared in the conclusions of 58.3 percent of abstracts in one representative sample [3]. An editorial warning about spin stresses that it can appear in a title, an abstract, or the full text, and that press releases and news coverage can carry the message further [4]. A later systematic review of cardiovascular trials again found spin in 57 percent of abstracts and 67 percent of main texts [5]. The present case differs in one respect: its headline is stronger than its interval, although its simple significance test does cross a conventional line.\n\nThat difference is the reason for an audit rather than a dismissal. A small trial is not automatically worthless. It may test feasibility, reveal a large signal, study a rare condition, or justify a definitive trial that has not yet been funded. Fifteen recoveries against seven is not nothing. The observed difference is 40 percentage points, and the observed recovery rate more than doubles. A reader who ignored the result entirely would also make an error. The question is calibration: which sentence matches forty people, three losses, zero observed serious harms, and one fragile significance claim?\n\nCalibration needs thresholds stated before the verdict. Otherwise an auditor can move the goalposts after seeing an inconvenient interval. This article therefore sets four gates for the invented word definitive. First, the lower bound of the interval for the difference must exceed a worthwhile benefit of ten percentage points. Second, the fragility index must exceed the number lost to follow-up. Third, the interval for the difference must be no wider than thirty percentage points. Fourth, the upper bound for serious harm must fall below five percent. These gates are an explicit audit rule for this composite case, not a universal law of medicine.\n\nEach gate attacks a different hiding place. The lower bound asks whether a worthwhile effect remains plausible at the pessimistic end. The fragility gate asks whether missing people could plausibly overturn the celebrated threshold. Interval width asks whether the estimate is precise enough for a final adjective. The harm gate asks whether silence about adverse events is being sold as proof of safety. A headline can pass a significance test and fail every one of these more reader centred questions. That possibility is the centre of the argument.\n\nThe audit proceeds in a fixed order. The theoretical background explains why small samples, spin, selective reporting, and incomplete trial reports make strong language risky. The approach states the invented counts, the four gates, and the formulas. The development applies the gates, changes one outcome at a time, restores the three missing people under a harsh assumption, and scales the same proportions to larger groups. The conclusion offers a repaired headline that keeps the signal and removes the false finality.\n\nThe contribution of this article is a new approach for readers who meet a cure claim before they meet the trial report. Instead of asking only whether a p value crossed 0.05, the reader asks four plainer questions. How large could the benefit still be at the pessimistic end of the interval? How many changed outcomes would erase the celebrated significance? How wide is the range of effects compatible with the counts? What harm rate could hide behind zero observed events? Those questions turn a vague feeling of caution into an audit with stated criteria and checkable arithmetic.\n\nA school reader can apply the same habit outside medicine. A percentage in a science headline always has a denominator, a comparison group, a time window, and a set of missing cases. The remedy case is useful because the arithmetic is small enough to see whole. Twenty people per group make each participant worth five percentage points in a raw rate. One recovery more or less moves the treated rate from 75 to 70 or 80 percent. That granularity is the opposite of the smooth certainty suggested by a definitive headline. Naming it is the first repair."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Small studies create a particular kind of uncertainty. They do not merely know less; they can also produce more dramatic estimates when only striking results travel. A well known model of false research findings argues that a claim is less likely to be true when studies are smaller, effects are smaller, tested relationships are numerous, and design or analysis choices are flexible [6]. The model does not prove that any one small trial is wrong. It warns that the path from a small sample to a public certainty passes through several filters, each favouring drama.\n\nStatistical power sharpens the warning. Low power reduces the chance of detecting a true effect, but it also reduces the chance that a statistically significant result reflects a true effect, and it tends to inflate the effects that do cross the line [7]. In the composite trial, the observed difference is huge: 75 percent against 35 percent. A huge observed difference in a tiny sample should trigger two thoughts at once. The remedy might truly help many people. Or chance, selection, and reporting may have enlarged a smaller benefit into a headline sized one. Forty people cannot separate those stories cleanly.\n\nThe fragility index translates one part of that problem into a count of people. It asks how many outcome statuses must change before a significant result stops being significant under the chosen test [8]. In a review of 399 randomized trials, the median fragility index was eight, a quarter of trials had an index of three or less, and in 53 percent of trials the index was smaller than the number lost to follow-up [8]. Those findings give the composite case a concrete comparison. If one changed recovery erases significance while three people are missing, the missing people matter more than the adjective definitive.\n\nIntervals answer a different question from a significance test. A proportion based on twenty people should not be read as a point carved in stone. The Wilson score interval is a long standing method for expressing uncertainty around a binomial proportion, especially when counts are small or near a boundary [9]. Its centre is pulled away from the raw fraction, and its width refuses to collapse just because the observed percentage looks clean. Fifteen of twenty is 75 percent, but the Wilson interval runs from about 53.1 to 88.8 percent. The width, 35.7 percentage points, is itself information that a headline usually deletes.\n\nComparing two proportions needs an interval for the difference, not two separate percentages placed side by side. Methods that combine Wilson score intervals for independent proportions perform well and remain usable at small sample sizes [10]. For the composite counts, the difference is 40 percentage points, with an interval from 9.2 to 61.8 points. That interval excludes zero, which explains the excitement. It also includes benefits near nine points and benefits above sixty points. Those two worlds would lead to different decisions, different costs, and different promises to patients. One adjective cannot honestly cover both.\n\nSelective reporting adds a second layer of risk. A comparison of trial protocols with published articles found that 62 percent of trials had at least one primary outcome changed, introduced, or omitted [11]. Statistically significant efficacy outcomes also had higher odds of being fully reported than nonsignificant outcomes [11]. A reader of the composite headline cannot see whether recovery was the original primary outcome, whether the time point moved, or whether a less flattering outcome stayed in a drawer. The audit therefore treats the visible count as the best case, not as a complete record.\n\nReporting guidelines exist because those omissions are consequential. The CONSORT 2010 statement provides a twenty five item checklist and a flow diagram for reporting randomized trials [12]. Its items force authors to state eligibility, interventions, outcomes, sample size, randomization, blinding, participant flow, losses, harms, and limitations. A headline cannot carry the whole checklist. It can, however, avoid contradicting the checklist by naming the sample size and using provisional language. When a press release hides the flow of participants, the three missing people in the composite case become invisible exactly where they matter.\n\nHarm deserves the same discipline as benefit. Zero serious harms among twenty treated people is reassuring only within narrow limits. The Wilson upper bound for 0 of 20 is about 16.1 percent. That does not mean the true harm rate is 16.1 percent. It means rates up to roughly that level remain compatible with seeing no event in such a small group, under the interval method used here. A definitive solution claim quietly implies an acceptable safety profile. Twenty exposed people cannot supply that implication for uncommon but serious harms.\n\nThe worthwhile benefit threshold also needs defence. Ten percentage points is not a biological constant. In a fatal disease with no alternative, a five point benefit might matter greatly. In a mild, self limiting condition with an expensive remedy, fifteen points might still be too little. The threshold in this audit is a declared teaching value, chosen so the lower bound can be judged rather than admired. Its role is transparency. A real editorial decision should set the threshold from the condition, the alternatives, the burden, and the price, before the headline is written.\n\nThese strands converge on a modest principle. Strong public language should be earned by precision, robustness, completeness, and safety information, not by a single threshold crossing. Spin research shows how easily language outruns results [3][4][5]. Small sample theory shows why dramatic estimates deserve discounting [6][7]. Fragility and interval methods convert that discount into counts and widths [8][9][10]. Protocol comparison and reporting guidance show why missing outcomes and missing people belong in the judgement [11][12]. The approach now turns that principle into arithmetic.\n\nBase rates and prior plausibility form another quiet part of the background. A remedy for a condition that often improves on its own starts with a different expectation from a remedy for a condition that never remits without treatment. In the composite case, seven of twenty controls recovered, so spontaneous or comparison group recovery was common. The treated excess must be judged against that moving background, not against an imagined zero. Small samples estimate both the background rate and the excess imprecisely, which is why the difference interval is wider than either percentage suggests at first glance.\n\nReplication is the social form of the same discipline. A second trial in another clinic tests whether the effect survives new staff, new adherence patterns, and a slightly different mix of patients. Meta analysis can later combine such trials, but it cannot invent precision that the first forty people never contained. The honest sequence is signal, replication, synthesis, and only then settled language. Reversing that sequence in a headline borrows authority from studies that do not yet exist."
+    },
+    {
+      "title": "Approach",
+      "text": "The composite trial is specified completely so that no hidden input can rescue the headline. Forty fictional participants are analysed in the public claim: twenty in the remedy group and twenty in the control group. Recovery is a binary outcome at a single stated time point. Fifteen remedy participants recover and five do not. Seven control participants recover and thirteen do not. Three additional remedy participants were enrolled but lost before the final count, so the enrolled remedy group contained twenty three people. No serious harm is observed among the twenty analysed remedy participants.\n\nThose details are invented composite data, declared as such in the abstract, tables, and declarations. They are not measurements from a clinic and must not be quoted as evidence about any real treatment. Their function is to make the audit reproducible. Every percentage below follows from the counts in this section. A reader who disputes a gate can keep the counts and apply a different threshold. A reader who disputes the arithmetic can recompute it from the same table.\n\nThe first calculation is the observed difference. The remedy recovery rate is 15 divided by 20, or 75 percent. The control rate is 7 divided by 20, or 35 percent. The absolute difference is 40 percentage points. The relative risk is 0.75 divided by 0.35, about 2.14. The odds ratio is larger, about 5.57, because odds stretch differences when outcomes are common. The number needed to treat from the point estimate is 1 divided by 0.40, or 2.5 people. Each of those summaries is arithmetically correct, and each can mislead if printed without the denominator.\n\nUncertainty is calculated with Wilson score intervals for single proportions, following the method associated with Wilson [9]. The interval for the difference uses the Newcombe approach that combines the two Wilson intervals for independent proportions [10]. A two sided Fisher exact test supplies the conventional significance check and the fragility count, in the spirit of the fragility index literature [8]. The audit does not treat 0.05 as a cliff between truth and falsehood. It uses the threshold only because the headline implicitly celebrates crossing it.\n\nThe four gates are applied exactly as announced in the introduction. Gate one requires the lower bound for the difference to exceed ten percentage points. Gate two requires the fragility index to be greater than the three losses. Gate three requires the width of the difference interval to be at most thirty percentage points. Gate four requires the Wilson upper bound for serious harm to be below five percent. Passing all four gates would still not prove a universal cure. It would only mean that the numerical part of the headline had earned stronger language within this audit rule.\n\nTwo sensitivity checks follow the main calculation. In the first, treated recoveries are changed to non recoveries one at a time, and the Fisher test is repeated after each change. The first number of changes that pushes the p value to at least 0.05 is the fragility index. In the second, the three lost remedy participants are restored as non recoveries, giving 15 recoveries among 23 enrolled remedy participants. That harsh assumption is not a prediction about the missing people. It is a stress test showing whether the claim survives an unfavourable completion of the record.\n\nA scaling exercise then asks how large the same result would need to be. The recovery proportions stay fixed at 75 percent and 35 percent while each group grows to 40, 100, and 200 people. Counts therefore become 30 against 14, 75 against 35, and 150 against 70. Zero serious harms are retained in the remedy group for the harm gate. Losses are held at three people, so the fragility comparison becomes easier as the sample grows. This exercise isolates sample size; it does not simulate new biology, new adherence, or a new population.\n\nThe scaling exercise has a deliberate limitation. Real larger trials rarely reproduce the exact proportions of a small pilot. Effects often shrink when eligibility widens, sites multiply, and outcome assessment becomes stricter. Keeping 75 against 35 percent is therefore generous to the headline. If even that generous path needs about one hundred people per group to pass the gates, the original forty person claim cannot borrow certainty from a future trial that has not happened.\n\nFinally, the audit repairs the headline instead of merely rejecting it. A repaired version must keep the encouraging signal, name both denominators, mention the losses, and replace finality with a next step. It should also avoid the odds ratio, which sounds larger than the risk difference that patients actually experience. The standard is not dullness. The standard is that a hurried reader who sees only the headline should still receive the size and fragility of the evidence.\n\nThe procedure can be repeated as a sequence of explicit steps. Step one records the source claim and extracts every number attached to it. Step two lists the sample in each group, the inclusion rule for the analysed set, and any exclusion or loss after enrolment. Step three recomputes the raw rates from counts rather than copying percentages. Step four calculates Wilson intervals, the difference interval, the Fisher test, and the fragility count. Step five compares each result with the four criteria. Step six writes the repaired headline from the counts that survived the comparison.\n\nSelection of the composite counts was deliberate rather than random. The counts had to look exciting enough to tempt a strong headline, yet remain small enough for fragility to matter. Fifteen against seven meets that design: the relative risk exceeds two, the p value crosses 0.05, and one flip crosses back. The three losses were chosen to exceed the fragility index without making the trial absurd. Zero harms were chosen because absence of events is the hardest safety claim for readers to price. Each choice is declared so that another auditor can vary it.\n\nAnalysis choices were also fixed in advance within the article. The worthwhile threshold is ten percentage points, the width limit is thirty points, and the harm limit is five percent. A different clinical setting could justify different criteria, and the audit invites that substitution. What it forbids is silent substitution after the interval is known. Review of the claim therefore compares language with thresholds, not language with enthusiasm. That compare and review discipline is the method in one sentence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline begins with a genuine signal. Fifteen recoveries among twenty treated people against seven among twenty controls is a 40 percentage point difference. The relative risk of about 2.14 means the observed recovery rate was a little more than double. The point estimate for the number needed to treat is 2.5, which would be an impressive effect if it were precise and durable. Nothing in this audit requires pretending that the result is uninteresting. The dispute concerns the distance between interesting and definitive.\n\nTable 1 shows why that distance is large. The remedy rate of 75 percent carries a Wilson interval from 53.1 to 88.8 percent. The control rate of 35 percent carries an interval from 18.1 to 56.7 percent. Those intervals overlap slightly, although overlap of separate intervals is not the correct test for a difference. The proper difference interval runs from 9.2 to 61.8 percentage points. Its lower end sits just below the ten point worthwhile threshold, so gate one fails by a narrow margin. A benefit of nine points might still matter in some settings, but the audit rule asked for more than ten, and the data do not clear it.\n\nThe width of that interval is 52.6 percentage points, far above the thirty point limit in gate three. Width is not a technical decoration. It separates a remedy that helps roughly one extra person in eleven from a remedy that helps roughly three extra people in five. Those possibilities imply different staffing, different budgets, and different advice to a patient deciding whether to wait, pay, or seek another treatment. The headline selects the emotional centre of the interval and discards its ends. Wilson width makes the discarded part visible [9][10].\n\nFragility is even less forgiving. The Fisher exact p value for 15 of 20 against 7 of 20 is about 0.025. Change one treated recovery into a non recovery, giving 14 of 20 against 7 of 20, and the p value rises to about 0.056. The fragility index is therefore one. Its quotient is 1 divided by 40 analysed participants, or 2.5 percent. Walsh and colleagues warned that many significant trial results hinge on small numbers of events, with a quarter of reviewed trials having a fragility index of three or less [8]. The composite headline hinges on one person.\n\nGate two compares that one person with three missing people, and it fails clearly. Losses are not automatically non recoveries, and they may have moved, withdrawn, or recovered elsewhere. The point is narrower and harder to escape. A result that one outcome change can push across the significance line should not be announced as settled while three outcomes are unknown. In the Walsh review, the fragility index was smaller than the number lost to follow-up in 53 percent of trials [8]. The composite case reproduces that warning pattern in miniature.\n\nRestoring the missing people under the harsh assumption shows the same weakness from another direction. If all three lost remedy participants failed to recover, the remedy rate becomes 15 of 23, or 65.2 percent. The difference against 35 percent falls to 30.2 percentage points. The interval for that difference runs from about 0.5 to 53.5 points, and the Fisher p value is about 0.069. The signal does not vanish, but the conventional significance claim does. A definitive headline should not depend on excluding the very people whose outcomes could change the verdict.\n\nHarm reporting fails gate four by a wide margin. Zero serious harms among twenty treated participants gives a Wilson interval from 0 to about 16.1 percent. The familiar rule of three gives a similar upper value near 15 percent. Neither number accuses the remedy of harming one person in six. Both numbers say that twenty exposures cannot rule out a serious harm rate that would matter to patients. Spin can include safety claims built on nonsignificant or absent harm data [4]. Here the headline implies safety by calling the remedy a solution, while the sample is too small to see uncommon harm.\n\nAt this point the audit verdict is already clear. The composite trial passes none of the four gates. Its lower bound is 9.2 rather than above ten points. Its fragility index is one rather than above three losses. Its difference interval is 52.6 rather than at most thirty points wide. Its harm upper bound is 16.1 rather than below five percent. The failure is not caused by a hostile threshold hidden after the fact. Each gate was stated in the introduction, and three of the four failures are wide.\n\nScaling the same proportions shows what stronger evidence would look like. With 40 people per group, counts of 30 against 14 give a difference interval from 18.3 to 56.8 points. Gate one passes, because the lower bound exceeds ten. The fragility index rises to seven, so gate two passes against three losses. Yet the interval width is still 38.5 points, and zero harms among forty treated people leaves an upper bound of 8.8 percent. Gates three and four still fail. Doubling the trial improves the claim without making it definitive.\n\nWith 100 people per group, counts of 75 against 35 give a difference interval from 26.5 to 51.4 points. The width falls to 24.9 points, inside gate three. The fragility index rises to twenty six, comfortably above three losses. Zero serious harms among one hundred treated people leaves an upper bound of 3.7 percent, inside gate four. All four numerical gates pass at that size, under the generous assumption that the proportions do not shrink. Table 2 records this crossing so that the required scale is explicit rather than rhetorical.\n\nWith 200 people per group, the interval narrows further to 30.6 through 48.3 points, a width of 17.7 points. The fragility index reaches sixty, and the zero harm upper bound falls to 1.9 percent. Those numbers would support much firmer language about the studied outcome in the studied population. They still would not settle durability, rare harm, interactions, pregnancy, childhood use, or performance outside the trial clinics. Numerical gates are necessary for the headline in this audit, but they are not sufficient for a universal promise.\n\nThe scaling path also exposes a common press release trick. A small trial is described as if its percentages already had the precision of the larger trial it hopes to inspire. Seventy five percent sounds identical whether it comes from 15 of 20 or 150 of 200. The Wilson widths are not identical: 35.7 points in the first case and about 11.9 points for the treated rate in the second. Printing the denominator is therefore not a courtesy. It is the difference between a pilot signal and a measured effect.\n\nCounterarguments deserve a fair hearing. In a rare disease, forty participants may be a major achievement, and waiting for two hundred per group may be impossible. In an emergency, a fragile but large signal may justify provisional use with monitoring. In a condition with no treatment, even the lower bound near nine points could be valuable. None of those arguments rescues the word definitive. They justify urgency, access with consent, registries, and rapid follow up. Honest urgency says that action may be needed before certainty arrives; it does not pretend that certainty has already arrived.\n\nAnother counterargument is that the gates are too strict for science news. A thirty point width limit and a five percent harm bound are editorial choices, not laws of nature. That objection is correct, and it strengthens the method rather than weakening it. Editors should state their thresholds for strong language instead of improvising them after a press release arrives. A journal or newsroom could choose different gates for a fatal disease, a vaccine, or a low risk behavioural remedy. What it should not do is use final language with no stated standard at all.\n\nSelective reporting remains outside the numerical gates. If recovery at two weeks was chosen after several outcomes were inspected, the interval and fragility calculations would be too optimistic. Protocol comparisons show that primary outcomes are changed, introduced, or omitted often enough to matter [11]. CONSORT reporting would expose the participant flow, the prespecified outcome, and the harms collection method [12]. A headline audit should therefore ask for the registry record and protocol date before repeating any strong claim. Counts alone cannot repair a moving target.\n\nThe repaired headline can still be vivid. It could read: Remedy shows promising recovery signal in forty person trial, with larger study needed. A subheading could add the counts: Fifteen of twenty treated participants recovered, against seven of twenty controls, while three treated participants were lost to follow-up. That version preserves hope without stealing certainty. It also tells a patient why a clinician might be excited and cautious in the same breath.\n\nA short reader checklist follows from the audit. Ask for both denominators before accepting a percentage. Ask whether the interval lower bound clears a benefit worth having. Ask how many outcome changes would erase significance, and compare that number with the losses. Ask how wide the difference interval is, in plain percentage points. Ask what harm rate remains compatible with zero observed events. Ask whether the outcome and time point were prespecified. Those six questions fit on an index card, and they would have stopped the composite headline at the desk."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The composite remedy may work, and the observed signal is large enough to deserve a better trial. Fifteen recoveries among twenty treated people against seven among twenty controls should attract attention, funding, and careful replication. What it should not attract is the word definitive. The difference interval runs from 9.2 to 61.8 percentage points, so its Wilson based width is 52.6 points and its lower bound misses the ten point gate. One changed recovery removes conventional significance, giving a fragility index of one against three losses. Zero serious harms among twenty people still leaves an upper bound of 16.1 percent.\n\nThose numbers give editors a practical rule. Print the denominators, the losses, and the interval whenever a small trial is called a solution. Require stronger language to pass stated gates for worthwhile benefit, fragility, precision, and harm. Remember that exaggeration often enters before the newsroom, through press releases and spun abstracts [1][2][3]. Use reporting checklists and protocol records to check what the headline omitted [11][12]. A promising signal reported honestly can still move science and help patients. A definitive cure headline built from forty people moves only the adjective, and the counts refuse to follow.\n\nFor teachers, the case offers a compact lesson in reading science news. Students can recompute 15 of 20 and 7 of 20 in a minute, then watch the certainty dissolve as intervals, losses, and harms enter the room. The lesson is not that scientists lie or that journalists always exaggerate. The lesson is that a percentage without a denominator is an unfinished sentence. Finishing the sentence is a habit that transfers to elections, sports, climate graphs, and school surveys, wherever a dramatic fraction hides a small count.\n\nFor editors, the case suggests a desk rule that costs little. Any headline using definitive, cure, breakthrough, or solution should carry the group sizes in the same display text. If the fragility index is smaller than the losses, the word promising should replace the word proven. If the harm upper bound exceeds the stated limit, safety language should wait for more exposed participants. These rules do not slow real breakthroughs for long, because real breakthroughs usually arrive with larger samples and narrower intervals. They slow only the adjective, which is exactly the part that needs slowing.\n\nThe final judgement therefore stays balanced. Forty people produced a signal worth following, not a solution worth announcing. The contribution of the audit is to show the exact points where language outran arithmetic: a lower bound of 9.2 points, a width of 52.6 points, a fragility index of one, three losses, and a harm bound of 16.1 percent. Keep those five numbers beside the headline, and the headline repairs itself.\n\nA last word belongs to the patients hidden inside the fractions. Fifteen recoveries are fifteen people who may have felt better sooner, and seven control recoveries are seven people who improved without the remedy. Three missing participants are not a rounding error; they are people whose outcomes the record failed to keep. Respect for those people points in the same direction as the arithmetic. Report what happened to each group, admit what remains unknown, and let the next trial earn the stronger sentence. Hope does not need exaggeration to survive, and science does not need a definitive headline to deserve attention. It needs counts that stay visible long enough for readers to judge for themselves."
+    }
+  ],
+  "slug": "small-trial-definitive-cure-headline-wilson-width-fragility-threshold-audit",
+  "tables": [
+    {
+      "caption": "Invented composite forty-person remedy trial: counts, Wilson intervals, difference interval, fragility, losses, and harm bound.",
+      "rows": [
+        [
+          "Quantity",
+          "Count or estimate",
+          "Interval or check",
+          "Audit gate",
+          "Verdict"
+        ],
+        [
+          "Remedy recovery",
+          "15 of 20 = 75 percent",
+          "Wilson 53.1 to 88.8 percent",
+          "Report denominator",
+          "Width 35.7 points"
+        ],
+        [
+          "Control recovery",
+          "7 of 20 = 35 percent",
+          "Wilson 18.1 to 56.7 percent",
+          "Report denominator",
+          "Width 38.6 points"
+        ],
+        [
+          "Difference",
+          "40 percentage points",
+          "9.2 to 61.8 points",
+          "Lower bound above 10; width at most 30",
+          "Fail both"
+        ],
+        [
+          "Fragility",
+          "Index 1; Fisher p 0.025 to 0.056 after one flip",
+          "3 losses",
+          "Index above losses",
+          "Fail"
+        ],
+        [
+          "Serious harm",
+          "0 of 20",
+          "Wilson upper bound 16.1 percent",
+          "Upper bound below 5 percent",
+          "Fail"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Scaling the same invented 75 percent against 35 percent recovery proportions to larger groups, with zero serious harms and three losses held fixed.",
+      "rows": [
+        [
+          "People per group",
+          "Counts remedy vs control",
+          "Difference interval",
+          "Width",
+          "Fragility index",
+          "Harm upper bound",
+          "Gates passed"
+        ],
+        [
+          "20",
+          "15 vs 7",
+          "9.2 to 61.8 points",
+          "52.6 points",
+          "1",
+          "16.1 percent",
+          "0 of 4"
+        ],
+        [
+          "40",
+          "30 vs 14",
+          "18.3 to 56.8 points",
+          "38.5 points",
+          "7",
+          "8.8 percent",
+          "2 of 4"
+        ],
+        [
+          "100",
+          "75 vs 35",
+          "26.5 to 51.4 points",
+          "24.9 points",
+          "26",
+          "3.7 percent",
+          "4 of 4"
+        ],
+        [
+          "200",
+          "150 vs 70",
+          "30.6 to 48.3 points",
+          "17.7 points",
+          "60",
+          "1.9 percent",
+          "4 of 4"
+        ]
+      ],
+      "source": "Invented composite scenarios stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Definitive From Forty People: Wilson Width, One-Patient Fragility, and a Remedy Headline Audit"
+}
