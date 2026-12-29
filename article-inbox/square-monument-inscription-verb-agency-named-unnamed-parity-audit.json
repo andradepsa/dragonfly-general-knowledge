@@ -1,0 +1,302 @@
+{
+  "abstract": "The objective of this theoretical article is to audit whether a square monument inscription honours only one side of a past conflict. The method codes an invented composite inscription of 80 clauses by grammatical subject, personal naming, verb agency, dating, quotation and word share. Five parity gates are fixed before the counts are judged, so a repair cannot pass merely by looking generous. The results show a steep asymmetry: the honoured side holds 48 clauses, 720 words, 24 named people and an 83.3 percent active-verb rate. The other side holds 16 clauses, 180 words, 2 named people and a 25.0 percent active-verb rate. A small counter-plaque lifts the weaker side yet still passes none of the five gates. Rewriting passive verbs alone passes only the agency gate, because names, dates and space remain unequal. An equal counter-inscription passes all five gates when it adds 32 clauses, 540 words, 22 names and 16 dated clauses. The conclusion is that memorial parity must be measured across naming, agency, chronology and textual space together. This contribution offers a new approach for reading square monument inscriptions as evidence, rather than treating added stone as automatic fairness in collective memory and public history.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inscription, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the square monument, inscription, clauses, counts and repair scenarios are invented composite teaching constructions declared as such in the text, and no real town, monument, person or community was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Clause ratio = other-side clauses / honoured clauses = 16 / 48 = 0.333",
+    "Name ratio = other-side named people / honoured named people = 2 / 24 = 0.083",
+    "Agency gap = 40 / 48 - 4 / 16 = 83.3 percent - 25.0 percent = 58.3 percentage points",
+    "Agency odds ratio = (40 / 8) / (4 / 12) = 5.0 / 0.333 = 15.0",
+    "Small counter-plaque active rate = (4 + 9) / (16 + 12) = 13 / 28 = 46.4 percent",
+    "Equal counter-inscription word ratio = (180 + 540) / 720 = 720 / 720 = 1.000"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "square monument inscription",
+    "verb agency",
+    "named and unnamed",
+    "collective memory",
+    "memorial parity",
+    "public history"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:05:32Z",
+  "references": [
+    {
+      "authors": "Legg, S.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jhg.2024.09.005",
+      "source": "Journal of Historical Geography",
+      "source_site": "https://doi.org/10.1016/j.jhg.2024.09.005",
+      "title": "Contesting monuments: Heritage and historical geographies of inequality, an introduction",
+      "url": "https://doi.org/10.1016/j.jhg.2024.09.005",
+      "year": 2025
+    },
+    {
+      "authors": "Johnson, N.",
+      "database": "sage journals",
+      "doi": "10.1068/d130051",
+      "source": "Environment and Planning D: Society and Space",
+      "source_site": "https://doi.org/10.1068/d130051",
+      "title": "Cast in stone: monuments, geography, and nationalism",
+      "url": "https://doi.org/10.1068/d130051",
+      "year": 1995
+    },
+    {
+      "authors": "Nora, P.",
+      "database": "jstor",
+      "doi": "10.2307/2928520",
+      "source": "Representations",
+      "source_site": "https://doi.org/10.2307/2928520",
+      "title": "Between Memory and History: Les Lieux de Memoire",
+      "url": "https://doi.org/10.2307/2928520",
+      "year": 1989
+    },
+    {
+      "authors": "Assmann, J.",
+      "database": "de Gruyter",
+      "doi": "10.1515/9783110207262.2.109",
+      "source": "Cultural Memory Studies: An International and Interdisciplinary Handbook",
+      "source_site": "https://doi.org/10.1515/9783110207262.2.109",
+      "title": "Communicative and Cultural Memory",
+      "url": "https://doi.org/10.1515/9783110207262.2.109",
+      "year": 2008
+    },
+    {
+      "authors": "Hoelscher, S.; Alderman, D. H.",
+      "database": "taylor francis",
+      "doi": "10.1080/1464936042000252769",
+      "source": "Social & Cultural Geography",
+      "source_site": "https://doi.org/10.1080/1464936042000252769",
+      "title": "Memory and place: geographies of a critical relationship",
+      "url": "https://doi.org/10.1080/1464936042000252769",
+      "year": 2004
+    },
+    {
+      "authors": "Rose-Redwood, R.; Alderman, D.; Azaryahu, M.",
+      "database": "springer",
+      "doi": "10.1007/s10708-008-9200-6",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-008-9200-6",
+      "title": "Collective memory and the politics of urban space: an introduction",
+      "url": "https://doi.org/10.1007/s10708-008-9200-6",
+      "year": 2008
+    },
+    {
+      "authors": "Dwyer, O. J.; Alderman, D. H.",
+      "database": "springer",
+      "doi": "10.1007/s10708-008-9201-5",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-008-9201-5",
+      "title": "Memorial landscapes: analytic questions and metaphors",
+      "url": "https://doi.org/10.1007/s10708-008-9201-5",
+      "year": 2008
+    },
+    {
+      "authors": "Azaryahu, M.; Foote, K. E.",
+      "database": "springer",
+      "doi": "10.1007/s10708-008-9202-4",
+      "source": "GeoJournal",
+      "source_site": "https://doi.org/10.1007/s10708-008-9202-4",
+      "title": "Historical space as narrative medium: on the configuration of spatial narratives of time at historical sites",
+      "url": "https://doi.org/10.1007/s10708-008-9202-4",
+      "year": 2008
+    },
+    {
+      "authors": "Forest, B.; Johnson, J.",
+      "database": "wiley",
+      "doi": "10.1111/1467-8306.00303",
+      "source": "Annals of the Association of American Geographers",
+      "source_site": "https://doi.org/10.1111/1467-8306.00303",
+      "title": "Unraveling the threads of history: Soviet-era monuments and post-Soviet national identity in Moscow",
+      "url": "https://doi.org/10.1111/1467-8306.00303",
+      "year": 2002
+    },
+    {
+      "authors": "Young, J. E.",
+      "database": "jstor",
+      "doi": "10.1086/448632",
+      "source": "Critical Inquiry",
+      "source_site": "https://doi.org/10.1086/448632",
+      "title": "The Counter-Monument: Memory Against Itself in Germany Today",
+      "url": "https://doi.org/10.1086/448632",
+      "year": 1992
+    },
+    {
+      "authors": "Adams, D.; Larkham, P. J.",
+      "database": "taylor francis",
+      "doi": "10.1080/13527258.2022.2092764",
+      "source": "International Journal of Heritage Studies",
+      "source_site": "https://doi.org/10.1080/13527258.2022.2092764",
+      "title": "Contesting urban monuments: future directions for the controversial monumental landscapes of civic grandeur",
+      "url": "https://doi.org/10.1080/13527258.2022.2092764",
+      "year": 2022
+    },
+    {
+      "authors": "Alderman, D. H.; Brasher, J. P.; Dwyer, O. J.",
+      "database": "elsevier",
+      "doi": "10.1016/B978-0-08-102295-5.10201-X",
+      "source": "International Encyclopedia of Human Geography",
+      "source_site": "https://doi.org/10.1016/B978-0-08-102295-5.10201-X",
+      "title": "Memorials and Monuments",
+      "url": "https://doi.org/10.1016/B978-0-08-102295-5.10201-X",
+      "year": 2020
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A town square often teaches history before any visitor opens a book. The lesson stands in bronze, granite and carefully cut letters. People cross the square on ordinary errands, yet the monument keeps addressing them. It names some actors, dates some decisions and praises some deeds. Other participants may appear only as a crowd, a disturbance or a problem that was solved. The problem examined here is therefore precise. When does an inscription honour one side so unevenly that later additions still fail to repair the imbalance?\n\nRecent scholarship treats contested monuments as heritage objects whose meanings change through protest, retention, removal and reinterpretation [1]. That wider debate can hide a smaller textual question. A statue may stay, move or fall, while its inscription continues to distribute agency through grammar. Verbs decide who founded, defended, signed, built or resisted. Passive constructions can let order return, streets clear and families disappear without any named hand doing the work. Public monuments have long served as foci for collective participation and national identity [2]. Their lettering is one mechanism through which that identity becomes readable at street level.\n\nSites of memory arise where memory and history meet in a durable public form [3]. A square monument is such a site, but durability does not guarantee balance. Stone can preserve a selective sentence for a century. It can also make that selection look natural, because the text appears finished and official. Readers rarely ask how many clauses each side received. They may notice a heroic figure and a list of honoured names. They may miss the grammatical demotion of everyone else. The audit proposed here slows that reading down and counts what the eye usually absorbs as tone.\n\nThe invented composite case is deliberately plain. A central monument celebrates founders and officers after a local conflict. Its inscription contains 80 clauses in the transcription used for this exercise. Forty-eight clauses take the honoured side as subject. Sixteen clauses take workers, residents and opponents as subject. Sixteen further clauses are shared or neutral, covering weather, geography and ceremony. These numbers are invented teaching data, declared as such, and no real town is described. Their value lies in making every calculation checkable.\n\nThe central question is not whether the honoured side deserved praise. A community may legitimately commemorate courage, founding work or public service. The question is whether the other side is allowed comparable personhood inside the same text. Personhood here has observable parts. A person can be named rather than grouped. A person can act through an active verb rather than undergo an event. A person can be placed in dated time rather than in a vague aftermath. A person can speak in quoted words rather than be spoken about. Space also matters, because clause and word shares limit how much narrative any side can carry.\n\nThree repair claims are tested against that standard. The first claim says that a small counter-plaque is enough because something has been added. The second claim says that rewriting passive verbs is enough because agency has been restored. The third claim says that an equal counter-inscription can repair the text without removing the original monument. Each claim sounds plausible in a council debate. Each claim also hides a denominator. Added clauses must be compared with the clauses already present. Restored verbs must be compared with missing names and dates. Equality must be defined before anyone declares success.\n\nThis article therefore states its contribution plainly. It offers a new approach that joins close reading of inscription grammar with five predeclared parity gates. The approach is original in its combination, not in claiming that monuments, memory or passive voice are new topics. It extends memorial debate from the fate of statues toward the measurable distribution of narrative rights inside public text. A reader who accepts the gates can reproduce the verdict from the ledger. A reader who rejects a threshold can see exactly which judgment would change.\n\nThe argument proceeds in four moves. First, the theoretical background separates collective memory, cultural memory, memorial landscapes and counter-monuments. Second, the approach defines clause coding, inclusion rules, exclusion rules and the five gates. Third, the development reports the ledger, tests three repairs and checks disputed clauses. Finally, the conclusion returns to the square and asks what a fair inscription would need to show. Throughout, citations ground the concepts, while the invented counts carry the arithmetic. That division keeps evidence honest: literature supplies interpretation, and the composite ledger supplies numbers that anyone can recount.\n\nReading the inscription aloud exposes the imbalance to the ear. A teacher can ask students to underline every personal name in a transcription. The honoured names form a dense column of founders, officers and benefactors. The other side produces only two names, surrounded by collective nouns. Students can then circle verbs and ask who performs each action. Heroic subjects found, defend, sign and rebuild. Weaker subjects are moved, dispersed, counted or forgiven. The exercise needs no specialist vocabulary, yet it reveals how grammar allocates dignity [2]. It also turns a familiar square into a primary source that can be questioned line by line.\n\nA further reason to count is that memory disputes often talk past one another. One speaker praises the founders and hears criticism as ingratitude. Another speaker mourns unnamed residents and hears praise as erasure. Both may be describing real parts of the past. The ledger does not choose between gratitude and mourning. It asks whether the public text gives both experiences comparable narrative tools. That narrower question can be answered in public, with the transcription projected on a wall. Agreement on counts will not end disagreement about values. It can, however, stop each side from inventing the size of the other side's presence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Collective memory is not a warehouse where a town stores finished facts. It is a continuing practice through which groups select, repeat and contest accounts of the past. Cultural memory gives some selections a more durable form through texts, rituals, images and monuments [4]. An inscription belongs to that durable layer. It can outlive witnesses and still instruct strangers. Yet durability also freezes editorial choices. Once letters are cut, the ratio between named founders and unnamed residents acquires the authority of architecture.\n\nMemory and place shape one another in public space [5]. A monument gains force from its square, its sightlines and its ceremonial use. The square gains a story from the monument placed at its centre. This reciprocal relation explains why textual imbalance matters beyond literary taste. If the central object repeatedly presents one side as actor and the other as atmosphere, daily movement rehearses that hierarchy. School groups gather at the steps. Officials lay wreaths beneath the names. Photographs frame the honoured figures against the town hall. The other side may be physically present in descendants, yet textually absent from the civic stage.\n\nUrban space is also a political arena where remembering and forgetting are organised together [6]. Forgetting need not mean total silence. A group can be mentioned often and still be forgotten as a set of persons. Collective labels perform that partial erasure. Words such as crowd, mob, labourers or inhabitants gather many lives into one grammatical mass. The mass can surge, threaten or disperse, but it seldom signs, negotiates, invents or forgives. By contrast, a named officer can decide, order, pardon and build within a single paragraph. The contrast is not only quantitative. It teaches readers whose actions require explanation and whose presence requires control.\n\nMemorial landscapes can be read as texts, arenas and performances [7]. The textual reading is the focus here, although the other readings remain relevant. As text, an inscription has subjects, verbs, dates, quotations and omissions. As arena, it becomes a surface for protest, flowers, paint and counter-speech. As performance, it anchors anniversaries and speeches. A parity audit belongs mainly to the textual reading, but its results can inform the arena. Protesters often sense imbalance before they can prove it. Counting clauses gives that intuition a public form that officials can answer without dismissing it as mood.\n\nHistorical space can organise narrative through markers, routes, sequences and single declamatory points [8]. A square monument usually declaims from one point. It does not invite the visitor to walk through rival chronologies. Its inscription often moves from founding danger to heroic decision to grateful peace. That arc can compress years of conflict into a moral slope. The honoured side climbs the slope through active verbs. The other side appears at the bottom as obstacle, casualty or audience. Sequence therefore reinforces grammar. Even a reader who skips details absorbs the direction of the story.\n\nStruggles over Soviet-era monuments in Moscow show how elites and publics renegotiate identity through retained, moved and reframed objects [9]. The composite square is smaller, but the mechanism is comparable. Changing an object changes the story a place can tell about itself. Adding a plaque is also a change, although its scale may be modest. The key issue is whether the addition alters the narrative structure or merely decorates its edge. A footnote in stone can acknowledge suffering while leaving every heroic verb untouched. Acknowledgement matters, yet it should not be confused with parity.\n\nCounter-monuments challenge the assumption that memory must be permanent, vertical and heroic [10]. Some counter-monuments invite participation, disappearance or critical reflection. The equal counter-inscription tested here is less radical. It keeps the original monument and adds a matching text for the other side. That modesty is useful for towns unwilling to remove a landmark. It also creates a strict test. If a community chooses addition over removal, how much addition is enough? The answer cannot rest on ceremony photographs. It must rest on comparable clauses, names, agency, dates and words.\n\nContemporary heritage debates increasingly ask how controversial monuments can produce more inclusive monumental landscapes [11]. Inclusion is sometimes measured by presence alone: a new figure, a new plaque, a new name on a wall. Presence is a beginning, not a measurement. A single added name beside twenty-four honoured names may widen the cast while preserving the hierarchy. Likewise, a poetic sentence about all who suffered may sound generous while naming nobody. The audit therefore distinguishes recognition from parity. Recognition says that the other side existed. Parity says that the other side receives comparable narrative equipment.\n\nMemorials and monuments also carry racialised and unequal geographies of remembrance [12]. Who is placed at the centre, who is placed at the margin and who is omitted altogether are spatial decisions. Inscription parity adds a grammatical geography to that spatial one. Names occupy lines. Active verbs occupy the position of cause. Dates occupy chronology. Quotations occupy voice. A side can be spatially present on a plaque yet grammatically confined to passive suffering. Conversely, a side can gain agency through rewriting while remaining almost nameless. Both failures deserve separate detection.\n\nThree concepts organise the analysis. First, naming converts a category into a person who can be remembered, researched and mourned. Second, agency converts presence into causation through verbs that assign action. Third, chronology converts legend into history by attaching acts to dates. Quotation and word share support these three conversions. Quoted speech lets a side interpret events in its own idiom. Word share gives enough room for motives, disagreements and consequences. No single concept is sufficient. A named person can still be passive, and an active crowd can still be anonymous. The gates must therefore operate together, like locks on the same door.\n\nGender, labour and age often hide inside collective labels. A phrase such as the families returned may contain women who carried water, children who missed school and elders who negotiated shelter. None of those acts becomes visible while the family remains one passive unit. Named officers, by contrast, receive individual motives and decisions. The contrast can make public action look masculine, adult and official by default. An inscription audit should therefore ask whose work counts as action. Carrying, feeding, hiding, nursing and rebuilding are historical acts, not background conditions. If those verbs enter a counter-inscription with names attached, the civic story widens without denying military or founding deeds [12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite inscription, not fieldwork on a real monument. The sample consists of 80 clause-units transcribed in a fixed ledger. A clause-unit contains one main verb and one principal subject. Coordinated verbs with the same subject count as one unit when they describe a single act. A new unit begins when the subject changes or when a separate dated act is introduced. This rule prevents a long heroic sentence from hiding several decisions inside one count. It also prevents a list of casualties from becoming many clauses without verbs.\n\nSelection follows the catalogue theme of sources and narratives, aligned with skill EM13CHS101 in the national curriculum framework [13]. That alignment matters because the exercise teaches source criticism through a public object. Students can compare an official narrative with the grammatical evidence inside it. The inclusion criteria are explicit. Every clause on the main inscription enters the ledger. Shared clauses about weather, river, square and ceremony enter a neutral group. Later graffiti, wreath cards and guided-tour scripts are excluded. The exclusion keeps the object stable: the audit judges the authorised inscription, not every response it provokes.\n\nEach clause receives five codes. The first code identifies the subject side: honoured, other or shared. The second code records whether at least one personal name appears. The third code classifies the main verb as active, passive or agentless. The fourth code records whether a specific date or year is attached. The fifth code records direct quotation or reported speech with quotation marks. Word share is counted separately for each side. A clause can therefore be active but unnamed, named but passive, or dated but voiceless. The protocol separates those possibilities instead of collapsing them into a general impression of respect.\n\nActive agency requires a subject who performs the verb. Founded, defended, signed, negotiated, repaired and resisted count as active when the side is the actor. Passive agency places the side as receiver, as in families were removed or workers were dispersed. Agentless constructions hide the actor entirely, as in order was restored or peace returned. Copular praise, such as the founders were brave, is coded as non-active for this audit. That choice is strict, because praise describes character without narrating action. A sensitivity check later asks whether disputed coding could overturn the verdict.\n\nThe five parity gates are declared before repair scenarios are judged. Gate one requires the other-to-honoured clause ratio to reach at least 0.80. Gate two requires the name ratio to reach at least 0.80. Gate three requires the active-verb rate gap to fall to 10 percentage points or less. Gate four requires the word-share ratio to reach at least 0.80. Gate five requires the dated-clause ratio to reach at least 0.80. Quotation is reported as supporting evidence rather than a sixth gate. These thresholds allow modest asymmetry while rejecting token additions. They are normative choices, stated openly so another town could debate them.\n\nThree repair scenarios use the same ledger. The small counter-plaque adds 12 clauses, 120 words, 6 names, 9 active clauses, 3 dated clauses and no quotations for the other side. The verb-rewrite scenario converts 8 existing passive or agentless clauses about the other side into active clauses, without adding names, dates or words. The equal counter-inscription adds 32 clauses, 540 words, 22 names, 32 active clauses, 16 dated clauses and 12 quoted clauses. Each scenario is compared with the original honoured-side totals. No scenario removes honoured clauses, because the question concerns repair by addition or rewriting.\n\nThe analysis uses ratios, percentage-point gaps and an odds ratio for agency. Ratios keep the denominator visible. Percentage points prevent a large relative improvement from sounding like equality. The odds ratio summarises how strongly active grammar favours one side. Data are invented, so no statistical significance test is appropriate. Counts are exact within the composite, and uncertainty enters only through coding disputes. Six clauses are marked disputed because their subject could be read as shared. The sensitivity test reassigns all six in the direction most favourable to the original inscription. If the verdict survives that generous move, it does not depend on borderline coding.\n\nQuality control follows a simple review procedure. Totals must sum across sides. Every ratio must be reproducible from the table. Every scenario must state what it adds and what it leaves untouched. Criteria are applied in the same order to each scenario. The search for concepts drew on memory studies and memorial geography rather than on a single discipline. That breadth suits general knowledge, where a square monument is at once text, place, ceremony and civic lesson. The method compares claims, but it does not decide legal ownership, artistic value or removal. Those decisions need public deliberation beyond arithmetic.\n\nA worked miniature shows the coding in practice. Suppose a line says that a named captain signed the order on a stated date. That clause is honoured, named, active, dated and unquoted. Suppose the next line says that residents were removed before winter. That clause belongs to the other side, carries no personal name, uses passive voice, gives a season rather than a date and quotes nobody. Suppose a third line says that rain delayed the ceremony. That clause is shared, unnamed and active in form, but it assigns no civic agency to either side. The example shows why side coding comes before verb coding. Weather can act grammatically without entering the historical contest.\n\nThreshold choice also deserves a sensitivity note. A ratio gate of 0.80 permits the other side to remain one fifth smaller than the honoured side. A stricter town could choose 0.90, while a cautious town could choose 0.70 for a first repair. The original inscription fails even the cautious level on every ratio. The small plaque reaches 0.583 on clauses and remains below 0.70. The equal counter-inscription reaches 1.000 and passes even the stricter level. The verdict is therefore not an artefact of choosing 0.80. Publishing the threshold in advance still matters, because residents should know which promise officials intend to keep [13]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The original ledger shows imbalance in every dimension. The honoured side holds 48 of 80 clauses, while the other side holds 16 and shared material holds 16. The clause ratio is therefore 16 divided by 48, or 0.333. Word share repeats the pattern: 720 words describe the honoured side, 180 describe the other side and 180 are shared. The word ratio is 180 divided by 720, or 0.250. A visitor reading the whole inscription spends four times as many words inside one side's story. That reading time is itself a form of honour, because attention is the currency a monument collects.\n\nNaming sharpens the contrast. Twenty-four honoured people appear by personal name, often with rank, office or family role. Only 2 people from the other side are named. The name ratio is 2 divided by 24, or 0.083. Everyone else arrives as workers, residents, opponents, families or crowd. Such labels may be historically convenient, but they block remembrance. A descendant can search for a named founder in archives and newspapers. A descendant of an unnamed resident receives a category instead of a person. The inscription thus distributes researchability as unevenly as praise [12].\n\nVerb agency produces the clearest grammatical divide. Forty of 48 honoured clauses are active, giving an active rate of 83.3 percent. Four of 16 other-side clauses are active, giving 25.0 percent. The gap is 58.3 percentage points. In odds terms, honoured clauses have active odds of 40 to 8, or 5.0. Other-side clauses have active odds of 4 to 12, or 0.333. The odds ratio is 15.0, meaning active grammar is fifteen times as likely, in odds form, for the honoured side. The result indicates a narrative in which one side causes history and the other side undergoes it [7].\n\nChronology and voice follow the same slope. Eighteen honoured clauses carry a date or year, compared with 2 dated clauses for the other side. The dated ratio is 2 divided by 18, or 0.111. Twelve honoured clauses quote speech, orders, letters or a founding oath. No other-side clause is quoted. The honoured side therefore acts in dated time and explains itself aloud. The other side appears in an undated aftermath and remains silent. This pattern matches warnings that memorial landscapes can legitimise one version of the past while marginalising others [6]. The evidence is textual, but its civic effect is spatial and ceremonial.\n\nThe original inscription passes none of the five gates. Its clause ratio is 0.333, below 0.80. Its name ratio is 0.083, below 0.80. Its agency gap is 58.3 points, above the limit of 10. Its word ratio is 0.250, and its dated ratio is 0.111. Failure is not marginal or dependent on one strict threshold. Even if the ratio threshold were lowered to 0.50, four gates would still fail. Even if the agency limit were doubled to 20 points, the gap would remain almost three times larger. The finding is robust within the composite ledger.\n\nThe small counter-plaque improves every count yet passes no gate. Adding 12 clauses raises the other side from 16 to 28 clauses. The clause ratio becomes 28 divided by 48, or 0.583. Adding 6 names raises the named total from 2 to 8, for a ratio of 0.333. Adding 9 active clauses raises active other-side clauses from 4 to 13 out of 28, or 46.4 percent. The agency gap narrows from 58.3 to 36.9 points, still far above 10. Words rise from 180 to 300, giving a ratio of 0.417. Dated clauses rise from 2 to 5, giving 0.278. The plaque is real recognition, but recognition is not parity [11].\n\nThis distinction matters because ceremonies can make a small plaque look larger than it is. A mayor may unveil it, a choir may sing and newspapers may photograph descendants beside the stone. Those acts have value, and the audit does not mock them. Yet the morning after the ceremony, a reader still meets 48 honoured clauses against 28 other-side clauses. The reader still finds 24 honoured names against 8. The reader still hears no quoted voice from the other side in this scenario. Public memory is shaped by repeated ordinary reading, not only by unveiling day [5]. A repair claim should therefore survive the quiet Tuesday after the celebration.\n\nRewriting verbs alone performs better on agency and worse elsewhere. Converting 8 passive or agentless clauses raises other-side active clauses from 4 to 12 out of 16. The active rate becomes 75.0 percent, only 8.3 points below the honoured rate. Gate three passes. No other gate moves. Clauses remain 16 against 48, names remain 2 against 24, words remain 180 against 720 and dated clauses remain 2 against 18. The scenario passes one gate of five. Grammar can restore causation, but it cannot invent names, dates or narrative room. A crowd that actively resisted is more dignified than a crowd that was dispersed, yet its members remain anonymous.\n\nThe equal counter-inscription passes all five gates. Adding 32 clauses brings the other side to 48 clauses, matching the honoured side. Adding 540 words brings its word total to 720, also matching. Adding 22 names brings named people to 24 on each side. Adding 32 active clauses brings other-side active clauses to 36 out of 48, or 75.0 percent. The agency gap is 8.3 points, inside the limit, because the original 12 passive or agentless clauses remain in the denominator. Adding 16 dated clauses brings dated totals to 18 each. Twelve added quotations also match the honoured voice count. Equality here means comparable equipment, not identical stories.\n\nA subtle result follows from the agency arithmetic. Addition alone cannot reach the honoured active rate of 83.3 percent if every old passive clause remains and only 32 clauses are added. The maximum reachable rate is 36 divided by 48, or 75.0 percent. The gate was set as a gap of at most 10 points, so 75.0 percent passes against 83.3 percent. If a town demanded exact rate equality, it would need rewriting as well as addition. Converting 4 of the old passive clauses after the equal addition would raise active clauses to 40 of 48. That combined repair would match the rate exactly. The audit makes such trade-offs visible before stone is ordered.\n\nSensitivity analysis protects the verdict from coding disputes. Six clauses are disputed because their subjects might be shared rather than honoured. Reassigning all six from the honoured side to the other side gives 42 honoured clauses and 22 other-side clauses. The clause ratio becomes 22 divided by 42, or 0.524, still below 0.80. If those six clauses were active, honoured active clauses fall to 34 of 42, or 81.0 percent. Other-side active clauses rise to 10 of 22, or 45.5 percent. The agency gap remains 35.5 points. Names, words and dates would need separate evidence to move. Generous recoding therefore softens the imbalance without reversing it.\n\nCounter-monument thinking helps interpret why equal addition can be more than duplication [10]. A matching inscription need not mirror heroic language or invent a rival pantheon. It can name residents, date meetings, quote letters and narrate work, fear, disagreement and repair. Its verbs can include organised, sheltered, negotiated, buried, rebuilt and remembered. Those verbs widen the idea of civic action beyond command. The honoured side keeps its founders and officers, but it no longer monopolises causation. The square then holds an argument in stone rather than a verdict. Visitors must read across the argument, which is a healthier civic exercise.\n\nThere are limits that arithmetic cannot cross. Parity of clauses does not prove that every added claim is true. Names must be verified, dates checked and quotations sourced. A false counter-inscription would replace imbalance with error. Nor does parity settle whether the original statue should remain. Removal, relocation, contextualisation and retention involve law, art, safety and democratic mandate [1]. The audit answers a narrower question with unusual clarity. If a town claims that an addition has repaired a one-sided inscription, the ledger can test that claim. Without such a test, generosity is measured by intention rather than by text.\n\nPhysical space follows the same arithmetic when letter size is held constant. The equal counter-inscription adds 540 words, which is 75.0 percent of the honoured side's 720 words. It therefore needs roughly three quarters as much text area as the honoured narrative, before margins and line spacing are considered. The small plaque adds 120 words, only 16.7 percent of the honoured word total. Its modest area is not a design accident; it is the spatial form of token recognition. Councils sometimes approve the smaller object because it fits an existing plinth. Fit is a practical concern, but it should not be renamed as parity after installation [11]. If space truly cannot hold an equal text, the honest options are a larger panel, a second monument or a redesigned inscription."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit set out to test a one-sided square monument inscription against explicit parity gates. Its invented composite text contained 80 clauses coded for subject, names, agency, dates, quotation and words. Five parity gates were fixed before the repair scenarios were judged. That order matters, because a threshold chosen after seeing the counts could bless any preferred outcome. The ledger therefore separates measurement from celebration.\n\nThe results show a steep asymmetry in collective memory and public history. Honoured clauses number 48 with 720 words, 24 names and 83.3 percent active verbs, against 16 clauses, 180 words, 2 names and 25.0 percent for the other side. Its clause ratio is 0.333, its name ratio is 0.083 and its dated ratio is 0.111. No quoted clause lets that side speak. The original inscription passes none of the five gates, and generous recoding of disputed clauses does not reverse the finding.\n\nRepair claims must be judged by the same ledger. A small counter-plaque adds recognition, yet it passes none of the five gates. Rewriting passive verbs passes only the agency gate, because names, dates, clauses and words remain unequal. An equal counter-inscription passes all five gates when it adds 32 clauses, 540 words, 22 names, 16 dated clauses and 12 quotations. Its active rate reaches 75.0 percent, within 8.3 points of the honoured side. Exact agency equality would also require converting 4 older passive clauses.\n\nMemorial parity, in short, needs joint measurement of naming, agency, chronology and textual space. Added stone is not automatic fairness, and active grammar alone is not full personhood. The contribution is a new approach to inscription evidence within collective memory and public history. It gives residents, teachers and councils a shared arithmetic for a debate often conducted through slogans. A town may still choose removal, retention or redesign after wider deliberation [1][11]. Whatever it chooses, the inscription should no longer hide its imbalance behind bronze, granite and ceremony.\n\nFor teaching, the ledger turns a walk across the square into source criticism. Learners can transcribe clauses, defend coding choices and argue about thresholds with evidence in hand. They can also see why a moving speech at an unveiling is not the same as a balanced text. The monument remains a source, but it stops being an unquestionable narrator. That shift fits the wider aim of comparing narratives rather than memorising one authorised version. A class that recounts the clauses has already practised historical thinking.\n\nFor councils, the practical checklist is short. Publish the transcription before approving any repair. State the gates and the denominator for every ratio. Verify each proposed name, date and quotation against sources. Price the panel area that equal text actually requires. After installation, recount the finished inscription rather than trusting the design drawing. Those steps protect both sides from exaggeration. They also protect officials, because a passed gate is easier to defend than a vague promise of inclusion. The square can then honour courage without making everyone else grammatically disappear."
+    }
+  ],
+  "slug": "square-monument-inscription-verb-agency-named-unnamed-parity-audit",
+  "tables": [
+    {
+      "caption": "Invented composite inscription ledger: 80 clauses coded by subject side, words, named people, verb agency, dating and quotation.",
+      "rows": [
+        [
+          "Side",
+          "Clauses",
+          "Words",
+          "Named people",
+          "Active clauses",
+          "Passive or agentless",
+          "Dated clauses",
+          "Quoted clauses"
+        ],
+        [
+          "Honoured side",
+          "48",
+          "720",
+          "24",
+          "40",
+          "8",
+          "18",
+          "12"
+        ],
+        [
+          "Other side",
+          "16",
+          "180",
+          "2",
+          "4",
+          "12",
+          "2",
+          "0"
+        ],
+        [
+          "Shared or neutral",
+          "16",
+          "180",
+          "0",
+          "8",
+          "8",
+          "4",
+          "0"
+        ],
+        [
+          "Total",
+          "80",
+          "1080",
+          "26",
+          "52",
+          "28",
+          "24",
+          "12"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Repair scenarios judged by five predeclared parity gates; ratios compare the other side with the honoured side.",
+      "rows": [
+        [
+          "Scenario",
+          "Clause ratio",
+          "Name ratio",
+          "Agency gap points",
+          "Word ratio",
+          "Dated ratio",
+          "Gates passed"
+        ],
+        [
+          "Original inscription",
+          "0.333",
+          "0.083",
+          "58.3",
+          "0.250",
+          "0.111",
+          "0 of 5"
+        ],
+        [
+          "Small counter-plaque",
+          "0.583",
+          "0.333",
+          "36.9",
+          "0.417",
+          "0.278",
+          "0 of 5"
+        ],
+        [
+          "Rewrite verbs only",
+          "0.333",
+          "0.083",
+          "8.3",
+          "0.250",
+          "0.111",
+          "1 of 5"
+        ],
+        [
+          "Equal counter-inscription",
+          "1.000",
+          "1.000",
+          "8.3",
+          "1.000",
+          "1.000",
+          "5 of 5"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts by the author."
+    }
+  ],
+  "title": "Named Actors, Unnamed Crowds: Verb Agency and Memorial Parity in a Square Monument Inscription"
+}
