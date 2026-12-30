@@ -1,20 +1,78 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "grooming-a-horse-hoof-with-a-pick-before-riding",
+      "title": "Grooming a horse hoof with a pick before riding",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "Centred on a stable yard with the horse tied, this review asks how grooming a horse hoof with a pick before riding actually succeeds at home. Its objective is plain: hooves clear of stones and packed mud, while avoiding a bruised sole from a trapped stone week after week. The method tracks the rider across repeated attempts, noting the hoof pick looking ready and every use of the brush. Analysis contrasts attempts built around checking the brush against the light against rushed attempts that dismissed a change in the brush as detail. Findings show the feel of the horse in the hand warning earliest, with hooves clear of stones and packed mud following whenever that signal guided decisions. Recorded evidence indicates habits shifted before tools did, visible first in the state of the lead rope after a pause. Read through practice theory, the horse and lead rope in a stable yard with the horse tied carry meanings leaflets rarely name. The conclusion treats handling the horse slowly and deliberately, watching the lead rope for early warning signs and the bucket as one system, a novel contribution toward hooves clear of stones and packed mud.",
+      "keywords": [
+        "horse hoof",
+        "hoof pick",
+        "grooming",
+        "shoe"
+      ],
+      "code": "Xbt6ZgwtDRnC",
+      "republished": true
+    },
+    {
+      "slug": "harvesting-courgettes-young-before-seeds-harden-inside",
+      "title": "Harvesting courgettes young before seeds harden inside",
+      "discipline": "General Knowledge",
+      "bncc": "EM13CNT105",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T10:00:00Z",
+      "published_long": "24 December 2026, 10:00 UTC (GMT)",
+      "abstract": "Centred on a courgette patch in high summer, this review asks how harvesting courgettes young before seeds harden inside actually succeeds at home. Its objective is plain: tender courgettes picked at finger length, while avoiding woody marrows hiding under large leaves week after week. The method tracks the gardener across repeated attempts, noting the appearance of the courgette plants at the start and every use of the sharp knife. Analysis contrasts attempts built around inspecting the sharp knife before any pressure is applied against rushed attempts that dismissed early movement in the sharp knife as detail. Findings show resistance from the basket under the fingers warning earliest, with tender courgettes picked at finger length following whenever that signal guided decisions. Recorded evidence indicates habits shifted before tools did, visible first in how the gloves looks after resting. Read through practice theory, the basket and gloves in a courgette patch in high summer carry meanings leaflets rarely name. The conclusion treats guiding the basket with a steady hand, reading the gloves as conditions change and the watering can as one system, a novel contribution toward tender courgettes picked at finger length.",
+      "keywords": [
+        "courgettes",
+        "harvesting",
+        "young fruit",
+        "vegetables"
+      ],
+      "code": "DTYfhxQnOeNs",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "seed-envelopes-emergency-plans-in-woodland-care-gardens-when-safety-checks-exposes-volunteer.json",
+      "file": "crossing-patrols-lending-rules-in-moorland-reserve-hides-how-small-rotas-steadies-emergency.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: seed-envelopes-emergency-plans-in-woodland-care-gardens-when-safety-checks-exposes-volunteer | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: crossing-patrols-lending-rules-in-moorland-reserve-hides-how-small-rotas-steadies-emergency | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "fabric-baskets-emergency-plans-in-terraced-allotment-sheds-how-modest-fees-invites-careful.json",
+      "reasons": [
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: fabric-baskets-emergency-plans-in-terraced-allotment-sheds-how-modest-fees-invites-careful | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "glazing-bisque-mugs-by-dipping-and-wiping-the-foot.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 132.\n\n[7]\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 136.\n\n[8]\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 143.\n\n\nLaTeX Warning: Ci; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: glazing-bisque-mugs-by-dipping-and-wiping-the-foot | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref4' on page 7 undefined on input line 132.\n\n\nLaTeX Warning: Citation `ref8' on page 7 undefined on input line 132.\n\n[7]\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 134.\n\n\nLaTeX Warning: Citation `ref10' on page 8 undefined on input line 136.\n\n\nLaTeX Warning: Citation `ref6' on page 8 undefined on input line 136.\n\n[8]\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 143.\n\n\nLaTeX Warning: Ci; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43419,
+  "batch_inbox_bytes": 230613,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-Xbt6ZgwtDRnC",
+    "Dragonfly-DTYfhxQnOeNs"
+  ]
 }
