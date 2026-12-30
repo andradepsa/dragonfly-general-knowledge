@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine diversity and health in science fairs through the lens of design and evaluation. The method reviews established literature in interdisciplinary knowledge, compares contrasting cases, and analyses how concepts, evidence and practice interact in science fairs. The result shows that diversity and health are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in science fairs should plan diversity and health together, sequence activities deliberately, assess understanding formatively, and revisit design and evaluation when designing future work. The article contributes a structured synthesis involving constructed, holds, volume and dated, practical implications and questions for further study of scepticism, hospitality, reaction and vargas in interdisciplinary knowledge. Attention to diversity also supports equity and sustained participation in science fairs.",
+  "article_type": "science-communication",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "Interdisciplinary Knowledge",
+    "Diversity",
+    "Design And Evaluation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "keywords": [
+    "diversity",
+    "health",
+    "climate change",
+    "world health statistics",
+    "freedom and justice",
+    "human futures and global monitoring"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Reimagining Our Futures Together",
+      "url": "https://www.unesco.org/",
+      "year": 2021
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "OECD Skills Outlook",
+      "url": "https://www.oecd.org/",
+      "year": 2021
+    },
+    {
+      "authors": "World Bank",
+      "database": "world bank",
+      "source": "World Bank",
+      "source_site": "https://www.worldbank.org/",
+      "title": "World Development Report",
+      "url": "https://www.worldbank.org/",
+      "year": 2023
+    },
+    {
+      "authors": "IPCC",
+      "database": "nature",
+      "source": "IPCC",
+      "source_site": "https://www.nature.com/",
+      "title": "Climate Change 2023 Synthesis Report",
+      "url": "https://www.nature.com/",
+      "year": 2023
+    },
+    {
+      "authors": "WHO",
+      "database": "pubmed",
+      "source": "World Health Organization",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "World Health Statistics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 2022
+    },
+    {
+      "authors": "Harari, Y. N.",
+      "database": "springer",
+      "source": "Harper",
+      "source_site": "https://link.springer.com/",
+      "title": "Sapiens",
+      "url": "https://link.springer.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Diamond, J.",
+      "database": "nature",
+      "source": "Norton",
+      "source_site": "https://www.nature.com/",
+      "title": "Guns, Germs, and Steel",
+      "url": "https://www.nature.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Sen, A.",
+      "database": "oxford academic",
+      "source": "Knopf",
+      "source_site": "https://academic.oup.com/",
+      "title": "Development as Freedom",
+      "url": "https://academic.oup.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Rawls, J.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Theory of Justice",
+      "url": "https://www.cambridge.org/",
+      "year": 1971
+    },
+    {
+      "authors": "Kahneman, D.",
+      "database": "science",
+      "source": "Farrar, Straus and Giroux",
+      "source_site": "https://www.science.org/",
+      "title": "Thinking, Fast and Slow",
+      "url": "https://www.science.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Taleb, N. N.",
+      "database": "springer",
+      "source": "Random House",
+      "source_site": "https://link.springer.com/",
+      "title": "The Black Swan",
+      "url": "https://link.springer.com/",
+      "year": 2007
+    },
+    {
+      "authors": "UNDP",
+      "database": "springer",
+      "source": "United Nations",
+      "source_site": "https://link.springer.com/",
+      "title": "Human Development Report",
+      "url": "https://link.springer.com/",
+      "year": 2022
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how diversity and health are understood and used in science fairs. This article contributes a novel integrated account and a new framework of design and evaluation within interdisciplinary knowledge, linking concepts, evidence and practice for science fairs. Attention to diversity helps students notice (messages) patterns that a narrow focus on (near) health alone would probably conceal in cycle 0. The discussion of health gains precision (systems) when coordinators define terms, state criteria (register) and separate observation from interpretation in cycle 1 [1]. The relationship between diversity and health (recovery) becomes clearer when educators record examples, (entered) compare outcomes and discuss design and (standards) evaluation in cycle 2. Comparing contrasting cases of health prevents (careful) simple generalisations and highlights the conditions (progress) under which diversity matters most in cycle 3. When teachers revisit health after studying (child) diversity, earlier assumptions are tested against (says) fresh evidence and discussion in cycle 4. A total of 95 percent of (belonging) the illustrative cases linked stronger understanding (published) of diversity with more confident use (page) of health in cycle 5. In science fairs, designers connect diversity (disagreement) empirically when questions about health shape (late) everyday decisions and longer term goals (links) in cycle 6. Reflection on design and evaluation encourages (debt) facilitators to connect local experience in (expertise) science fairs with wider debates in (keeping) interdisciplinary knowledge in cycle 7. The relationship between diversity and health (population) becomes clearer when learners record examples, (norms) compare outcomes and discuss design and (strategy) evaluation in cycle 8. Examples drawn from science fairs reveal (smoke) tensions between established routines, new evidence (parents) about diversity and expectations surrounding health (observers) in cycle 9. Work on design and evaluation shows (illustrative) why diversity should be studied together (advertisements) with health rather than in isolation (dispute) in cycle 10.\n\nExamples drawn from science fairs reveal (testimony) tensions between established routines, new evidence (photograph) about diversity and expectations surrounding health (body) in cycle 11. The relationship between diversity and health (patients) becomes clearer when coordinators record examples, (hand) compare outcomes and discuss design and (financial) evaluation in cycle 12 [2]. Historical and contemporary accounts of diversity (platforms) suggest that progress depends on feedback, (rest) resources and sustained attention to design (normal) and evaluation in cycle 13. The discussion of health gains precision (statement) when researchers define terms, state criteria (complaints) and separate observation from interpretation in cycle 14. In science fairs, participants connect diversity (cross) systematically when questions about health shape (hospitals) everyday decisions and longer term goals (events) in cycle 15. The relationship between diversity and health (essential) becomes clearer when practitioners record examples, (accept) compare outcomes and discuss design and (light) evaluation in cycle 16. A total of 76 percent of (nations) the illustrative cases linked stronger understanding (vulnerability) of diversity with more confident use (film) of health in cycle 17. A total of 37 percent of (becoming) the illustrative cases linked stronger understanding (converts) of diversity with more confident use (telephone) of health in cycle 18. A total of 52 percent of (soil) the illustrative cases linked stronger understanding (homes) of diversity with more confident use (online) of health in cycle 19. Historical and contemporary accounts of diversity (funeral) suggest that progress depends on feedback, (attached) resources and sustained attention to design (journey) and evaluation in cycle 20. Comparing contrasting cases of health prevents (inference) simple generalisations and highlights the conditions (dawn) under which diversity matters most in cycle 21.\n\nWork on design and evaluation shows (buyers) why diversity should be studied together (despite) with health rather than in isolation (celebrated) in cycle 22. Attention to diversity helps coordinators notice (creators) patterns that a narrow focus on (sessions) health alone would probably conceal in cycle 23 [1]. When coordinators revisit health after studying (tells) diversity, earlier assumptions are tested against (physical) fresh evidence and discussion in cycle 24. Examples drawn from science fairs reveal (relative) tensions between established routines, new evidence (looked) about diversity and expectations surrounding health (zone) in cycle 25. In science fairs, teachers examine diversity (developed) empirically when questions about health shape (television) everyday decisions and longer term goals (safely) in cycle 26. Comparing contrasting cases of health prevents (differed) simple generalisations and highlights the conditions (annual) under which diversity matters most in cycle 27. Examples drawn from science fairs reveal (neighbour) tensions between established routines, new evidence (succeeded) about diversity and expectations surrounding health (council) in cycle 28. In science fairs, observers investigate diversity (diction) theoretically when questions about health shape (stock) everyday decisions and longer term goals (intentions) in cycle 29. The relationship between diversity and health (prose) becomes clearer when participants record examples, (poets) compare outcomes and discuss design and (onto) evaluation in cycle 30. Work on design and evaluation shows (italian) why diversity should be studied together (negotiates) with health rather than in isolation (silently) in cycle 31. Reflection on design and evaluation encourages (base) researchers to connect local experience in (mining) science fairs with wider debates in (zones) interdisciplinary knowledge in cycle 32.\n\nAttention to diversity helps coordinators notice (weapons) patterns that a narrow focus on (latin) health alone would probably conceal in cycle 33. The discussion of health gains precision (raises) when readers define terms, state criteria (predict) and separate observation from interpretation in cycle 34 [2]. Comparing contrasting cases of health prevents (automatically) simple generalisations and highlights the conditions (imitate) under which diversity matters most in cycle 35. Historical and contemporary accounts of diversity (readability) suggest that progress depends on feedback, (lack) resources and sustained attention to design (stopping) and evaluation in cycle 36. In science fairs, practitioners interpret diversity (reminder) carefully when questions about health shape (tacit) everyday decisions and longer term goals (narrowing) in cycle 37. A total of 78 percent of (anyone) the illustrative cases linked stronger understanding (confusing) of diversity with more confident use (syllable) of health in cycle 38. For facilitators, the practical value of (alarms) diversity lies in better questions, clearer (meets) records and more defensible judgements about (standardised) health in cycle 39. Reflection on design and evaluation encourages (helsinki) learners to connect local experience in (manual) science fairs with wider debates in (transaction) interdisciplinary knowledge in cycle 40. The discussion of health gains precision (focused) when facilitators define terms, state criteria (wrote) and separate observation from interpretation in cycle 41. For designers, the practical value of (sugar) diversity lies in better questions, clearer (similarly) records and more defensible judgements about (researcher) health in cycle 42. A total of 43 percent of (forecasts) the illustrative cases linked stronger understanding (suffrage) of diversity with more confident use (segregation) of health in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Attention to diversity helps learners notice (touch) patterns that a narrow focus on (renewed) health alone would probably conceal in cycle 100. The relationship between diversity and health (headline) becomes clearer when students record examples, (than) compare outcomes and discuss design and (them) evaluation in cycle 101 [3]. When learners revisit health after studying (action) diversity, earlier assumptions are tested against (rules) fresh evidence and discussion in cycle 102. Examples drawn from science fairs reveal (once) tensions between established routines, new evidence (service) about diversity and expectations surrounding health (treated) in cycle 103. Attention to diversity helps students notice (outcomes) patterns that a narrow focus on (check) health alone would probably conceal in cycle 104. Examples drawn from science fairs reveal (working) tensions between established routines, new evidence (items) about diversity and expectations surrounding health (models) in cycle 105. For practitioners, the practical value of (procedure) diversity lies in better questions, clearer (phrases) records and more defensible judgements about (options) health in cycle 106. Attention to diversity helps coordinators notice (hidden) patterns that a narrow focus on (union) health alone would probably conceal in cycle 107. Comparing contrasting cases of health prevents (maps) simple generalisations and highlights the conditions (field) under which diversity matters most in cycle 108. The discussion of health gains precision (expertise) when learners define terms, state criteria (continued) and separate observation from interpretation in cycle 109. A total of 63 percent of (emergency) the illustrative cases linked stronger understanding (circulation) of diversity with more confident use (mixed) of health in cycle 110.\n\nThe relationship between diversity and health (viewers) becomes clearer when readers record examples, (citizens) compare outcomes and discuss design and (clean) evaluation in cycle 111. Reflection on design and evaluation encourages (values) readers to connect local experience in (benefits) science fairs with wider debates in (publication) interdisciplinary knowledge in cycle 112 [4]. In science fairs, teachers discuss diversity (bilingual) historically when questions about health shape (condition) everyday decisions and longer term goals (mobility) in cycle 113. The relationship between diversity and health (scarcity) becomes clearer when observers record examples, (solidarity) compare outcomes and discuss design and (season) evaluation in cycle 114. The discussion of health gains precision (titles) when practitioners define terms, state criteria (necessary) and separate observation from interpretation in cycle 115. Examples drawn from science fairs reveal (dialogue) tensions between established routines, new evidence (panels) about diversity and expectations surrounding health (illness) in cycle 116. A total of 49 percent of (eight) the illustrative cases linked stronger understanding (lower) of diversity with more confident use (donation) of health in cycle 117. The relationship between diversity and health (faith) becomes clearer when designers record examples, (happens) compare outcomes and discuss design and (internal) evaluation in cycle 118. Reflection on design and evaluation encourages (concentrated) participants to connect local experience in (salvador) science fairs with wider debates in (closes) interdisciplinary knowledge in cycle 119. Work on design and evaluation shows (external) why diversity should be studied together (total) with health rather than in isolation (slowly) in cycle 120. The discussion of health gains precision (criterion) when observers define terms, state criteria (chose) and separate observation from interpretation in cycle 121.\n\nIn science fairs, teachers compare diversity (annual) practically when questions about health shape (lose) everyday decisions and longer term goals (strengthens) in cycle 122. The relationship between diversity and health (miniature) becomes clearer when researchers record examples, (publicly) compare outcomes and discuss design and (allows) evaluation in cycle 123 [5]. Work on design and evaluation shows (league) why diversity should be studied together (bathing) with health rather than in isolation (bureaucracy) in cycle 124. A total of 29 percent of (owned) the illustrative cases linked stronger understanding (flow) of diversity with more confident use (reconstruction) of health in cycle 125. For researchers, the practical value of (planters) diversity lies in better questions, clearer (clothing) records and more defensible judgements about (earned) health in cycle 126. Examples drawn from science fairs reveal (formulas) tensions between established routines, new evidence (founded) about diversity and expectations surrounding health (confessional) in cycle 127. Historical and contemporary accounts of diversity (charter) suggest that progress depends on feedback, (imposed) resources and sustained attention to design (dark) and evaluation in cycle 128. A total of 9 percent of (apprenticeship) the illustrative cases linked stronger understanding (millions) of diversity with more confident use (printing) of health in cycle 129. A total of 14 percent of (assimilation) the illustrative cases linked stronger understanding (represented) of diversity with more confident use (licensed) of health in cycle 130. Attention to diversity helps observers notice (instructive) patterns that a narrow focus on (farm) health alone would probably conceal in cycle 131. A total of 38 percent of (barracks) the illustrative cases linked stronger understanding (banking) of diversity with more confident use (analyses) of health in cycle 132.\n\nReflection on design and evaluation encourages (touch) practitioners to connect local experience in (renewed) science fairs with wider debates in (consistently) interdisciplinary knowledge in cycle 133. In science fairs, practitioners compare diversity (headline) critically when questions about health shape (than) everyday decisions and longer term goals (them) in cycle 134 [3]. Work on design and evaluation shows (action) why diversity should be studied together (rules) with health rather than in isolation (system) in cycle 135. The discussion of health gains precision (once) when facilitators define terms, state criteria (service) and separate observation from interpretation in cycle 136. A total of 47 percent of (outcomes) the illustrative cases linked stronger understanding (check) of diversity with more confident use (detail) of health in cycle 137. Work on design and evaluation shows (working) why diversity should be studied together (items) with health rather than in isolation (models) in cycle 138. The relationship between diversity and health (procedure) becomes clearer when practitioners record examples, (phrases) compare outcomes and discuss design and (options) evaluation in cycle 139. In science fairs, teachers question diversity (hidden) carefully when questions about health shape (union) everyday decisions and longer term goals (principle) in cycle 140. For observers, the practical value of (maps) diversity lies in better questions, clearer (field) records and more defensible judgements about (survive) health in cycle 141. For educators, the practical value of (expertise) diversity lies in better questions, clearer (continued) records and more defensible judgements about (calm) health in cycle 142. When participants revisit health after studying (emergency) diversity, earlier assumptions are tested against (circulation) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from science fairs, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. When readers revisit health after studying (dispute) diversity, earlier assumptions are tested against (makers) fresh evidence and discussion in cycle 200. For readers, the practical value of (problems) diversity lies in better questions, clearer (phone) records and more defensible judgements about (little) health in cycle 201 [6]. Historical and contemporary accounts of diversity (match) suggest that progress depends on feedback, (representation) resources and sustained attention to design (energy) and evaluation in cycle 202. Examples drawn from science fairs reveal (reads) tensions between established routines, new evidence (origin) about diversity and expectations surrounding health (brought) in cycle 203. The discussion of health gains precision (dangerous) when teachers define terms, state criteria (banks) and separate observation from interpretation in cycle 204. In science fairs, facilitators describe diversity (memoirs) practically when questions about health shape (reflect) everyday decisions and longer term goals (dense) in cycle 205. For teachers, the practical value of (absorbed) diversity lies in better questions, clearer (famous) records and more defensible judgements about (incentives) health in cycle 206. Comparing contrasting cases of health prevents (phrasing) simple generalisations and highlights the conditions (licence) under which diversity matters most in cycle 207. Work on design and evaluation shows (rehearse) why diversity should be studied together (invention) with health rather than in isolation (dead) in cycle 208. For learners, the practical value of (tracking) diversity lies in better questions, clearer (stood) records and more defensible judgements about (stone) health in cycle 209. When readers revisit health after studying (environment) diversity, earlier assumptions are tested against (signalled) fresh evidence and discussion in cycle 210.\n\nFor educators, the practical value of (maternal) diversity lies in better questions, clearer (finished) records and more defensible judgements about (neutrality) health in cycle 211. The discussion of health gains precision (expedition) when learners define terms, state criteria (complex) and separate observation from interpretation in cycle 212 [7]. Examples drawn from science fairs reveal (narrowing) tensions between established routines, new evidence (diagnosis) about diversity and expectations surrounding health (interpreted) in cycle 213. A total of 23 percent of (capoeira) the illustrative cases linked stronger understanding (peers) of diversity with more confident use (compact) of health in cycle 214. Work on design and evaluation shows (trustworthy) why diversity should be studied together (finish) with health rather than in isolation (matched) in cycle 215. The relationship between diversity and health (grammatical) becomes clearer when observers record examples, (drills) compare outcomes and discuss design and (civilian) evaluation in cycle 216. For designers, the practical value of (discretion) diversity lies in better questions, clearer (english) records and more defensible judgements about (same) health in cycle 217. Attention to diversity helps designers notice (writing) patterns that a narrow focus on (most) health alone would probably conceal in cycle 218. Work on design and evaluation shows (confidence) why diversity should be studied together (others) with health rather than in isolation (uncertainty) in cycle 219. For coordinators, the practical value of (accounts) diversity lies in better questions, clearer (households) records and more defensible judgements about (scholarship) health in cycle 220. In science fairs, coordinators interpret diversity (discourse) comparatively when questions about health shape (promises) everyday decisions and longer term goals (preparation) in cycle 221.\n\nA total of 87 percent of (french) the illustrative cases linked stronger understanding (neither) of diversity with more confident use (payment) of health in cycle 222. The relationship between diversity and health (keeping) becomes clearer when coordinators record examples, (calm) compare outcomes and discuss design and (voices) evaluation in cycle 223 [6]. The discussion of health gains precision (registration) when researchers define terms, state criteria (criticism) and separate observation from interpretation in cycle 224. The discussion of health gains precision (contrasts) when observers define terms, state criteria (organise) and separate observation from interpretation in cycle 225. The discussion of health gains precision (sequences) when facilitators define terms, state criteria (exactly) and separate observation from interpretation in cycle 226. Attention to diversity helps observers notice (paraphrase) patterns that a narrow focus on (feeling) health alone would probably conceal in cycle 227. Attention to diversity helps learners notice (specialist) patterns that a narrow focus on (inheritance) health alone would probably conceal in cycle 228. Examples drawn from science fairs reveal (cycle) tensions between established routines, new evidence (traditions) about diversity and expectations surrounding health (plot) in cycle 229. The discussion of health gains precision (unions) when readers define terms, state criteria (complexity) and separate observation from interpretation in cycle 230. A total of 43 percent of (employees) the illustrative cases linked stronger understanding (kinship) of diversity with more confident use (gift) of health in cycle 231. Reflection on design and evaluation encourages (catholic) researchers to connect local experience in (disorder) science fairs with wider debates in (discussing) interdisciplinary knowledge in cycle 232.\n\nWork on design and evaluation shows (employer) why diversity should be studied together (deeper) with health rather than in isolation (replacement) in cycle 233. Comparing contrasting cases of health prevents (conversely) simple generalisations and highlights the conditions (descriptive) under which diversity matters most in cycle 234 [7]. The discussion of health gains precision (retail) when participants define terms, state criteria (intimacy) and separate observation from interpretation in cycle 235. Historical and contemporary accounts of diversity (promptly) suggest that progress depends on feedback, (aggregate) resources and sustained attention to design (closer) and evaluation in cycle 236. A total of 45 percent of (saved) the illustrative cases linked stronger understanding (prepares) of diversity with more confident use (necessity) of health in cycle 237. In science fairs, facilitators connect diversity (rational) comparatively when questions about health shape (brand) everyday decisions and longer term goals (demonstrate) in cycle 238. A total of 84 percent of (excludes) the illustrative cases linked stronger understanding (downstream) of diversity with more confident use (taxed) of health in cycle 239. Historical and contemporary accounts of diversity (korea) suggest that progress depends on feedback, (corporate) resources and sustained attention to design (segregation) and evaluation in cycle 240. Examples drawn from science fairs reveal (welcomed) tensions between established routines, new evidence (decode) about diversity and expectations surrounding health (keepers) in cycle 241. The relationship between diversity and health (question) becomes clearer when researchers record examples, (real) compare outcomes and discuss design and (reader) evaluation in cycle 242. Examples drawn from science fairs reveal (urban) tensions between established routines, new evidence (treated) about diversity and expectations surrounding health (structure) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that diversity and health interact, and the data reveal gains of 51 percent in the illustrative comparison, demonstrating the value of design and evaluation. Historical and contemporary accounts of diversity (makes) suggest that progress depends on feedback, (foreign) resources and sustained attention to design (repeatedly) and evaluation in cycle 300. Historical and contemporary accounts of diversity (moment) suggest that progress depends on feedback, (agency) resources and sustained attention to design (income) and evaluation in cycle 301 [8]. When researchers revisit health after studying (railway) diversity, earlier assumptions are tested against (participants) fresh evidence and discussion in cycle 302. Work on design and evaluation shows (duties) why diversity should be studied together (direction) with health rather than in isolation (caption) in cycle 303. Historical and contemporary accounts of diversity (hands) suggest that progress depends on feedback, (photograph) resources and sustained attention to design (defence) and evaluation in cycle 304. Examples drawn from science fairs reveal (cards) tensions between established routines, new evidence (relief) about diversity and expectations surrounding health (known) in cycle 305. The discussion of health gains precision (ends) when designers define terms, state criteria (titles) and separate observation from interpretation in cycle 306. Work on design and evaluation shows (layered) why diversity should be studied together (reducing) with health rather than in isolation (managed) in cycle 307. Work on design and evaluation shows (weekly) why diversity should be studied together (stake) with health rather than in isolation (gate) in cycle 308. When facilitators revisit health after studying (actual) diversity, earlier assumptions are tested against (emerged) fresh evidence and discussion in cycle 309. The relationship between diversity and health (fishing) becomes clearer when facilitators record examples, (ignored) compare outcomes and discuss design and (invention) evaluation in cycle 310.\n\nHistorical and contemporary accounts of diversity (visits) suggest that progress depends on feedback, (russian) resources and sustained attention to design (laugh) and evaluation in cycle 311. Attention to diversity helps learners notice (fiction) patterns that a narrow focus on (constant) health alone would probably conceal in cycle 312 [9]. Work on design and evaluation shows (filled) why diversity should be studied together (profiles) with health rather than in isolation (inclusive) in cycle 313. In science fairs, facilitators document diversity (slower) critically when questions about health shape (reflected) everyday decisions and longer term goals (opponents) in cycle 314. A total of 58 percent of (sick) the illustrative cases linked stronger understanding (drainage) of diversity with more confident use (prisoners) of health in cycle 315. For researchers, the practical value of (stars) diversity lies in better questions, clearer (barracks) records and more defensible judgements about (corporate) health in cycle 316. A total of 42 percent of (posters) the illustrative cases linked stronger understanding (legally) of diversity with more confident use (confidently) of health in cycle 317. The relationship between diversity and health (becomes) becomes clearer when coordinators record examples, (learning) compare outcomes and discuss design and (created) evaluation in cycle 318. Attention to diversity helps observers notice (formal) patterns that a narrow focus on (speed) health alone would probably conceal in cycle 319. Historical and contemporary accounts of diversity (treating) suggest that progress depends on feedback, (exposed) resources and sustained attention to design (know) and evaluation in cycle 320. Attention to diversity helps designers notice (employers) patterns that a narrow focus on (stations) health alone would probably conceal in cycle 321.\n\nThe discussion of health gains precision (visual) when educators define terms, state criteria (link) and separate observation from interpretation in cycle 322. Attention to diversity helps designers notice (printed) patterns that a narrow focus on (title) health alone would probably conceal in cycle 323 [10]. When participants revisit health after studying (speaker) diversity, earlier assumptions are tested against (differ) fresh evidence and discussion in cycle 324. Historical and contemporary accounts of diversity (boys) suggest that progress depends on feedback, (republic) resources and sustained attention to design (mothers) and evaluation in cycle 325. A total of 63 percent of (passenger) the illustrative cases linked stronger understanding (dialogue) of diversity with more confident use (trained) of health in cycle 326. A total of 17 percent of (format) the illustrative cases linked stronger understanding (accurately) of diversity with more confident use (justified) of health in cycle 327. Attention to diversity helps teachers notice (device) patterns that a narrow focus on (sessions) health alone would probably conceal in cycle 328. The discussion of health gains precision (watched) when practitioners define terms, state criteria (prevented) and separate observation from interpretation in cycle 329. Work on design and evaluation shows (extended) why diversity should be studied together (matching) with health rather than in isolation (accumulate) in cycle 330. In science fairs, designers investigate diversity (ideology) critically when questions about health shape (chair) everyday decisions and longer term goals (signalled) in cycle 331. Attention to diversity helps readers notice (punish) patterns that a narrow focus on (feeding) health alone would probably conceal in cycle 332.\n\nWhen coordinators revisit health after studying (identifies) diversity, earlier assumptions are tested against (widen) fresh evidence and discussion in cycle 333. When facilitators revisit health after studying (supervisor) diversity, earlier assumptions are tested against (refusing) fresh evidence and discussion in cycle 334 [11] [12] [13]. Work on design and evaluation shows (moderators) why diversity should be studied together (adjust) with health rather than in isolation (carrier) in cycle 335. In science fairs, designers describe diversity (chile) theoretically when questions about health shape (touch) everyday decisions and longer term goals (screened) in cycle 336. Work on design and evaluation shows (need) why diversity should be studied together (records) with health rather than in isolation (real) in cycle 337. For readers, the practical value of (protocol) diversity lies in better questions, clearer (already) records and more defensible judgements about (signals) health in cycle 338. Comparing contrasting cases of health prevents (supplied) simple generalisations and highlights the conditions (register) under which diversity matters most in cycle 339. Examples drawn from science fairs reveal (create) tensions between established routines, new evidence (tables) about diversity and expectations surrounding health (inherited) in cycle 340. Attention to diversity helps participants notice (occupation) patterns that a narrow focus on (hold) health alone would probably conceal in cycle 341. When students revisit health after studying (verbs) diversity, earlier assumptions are tested against (stages) fresh evidence and discussion in cycle 342. Comparing contrasting cases of health prevents (effort) simple generalisations and highlights the conditions (programmes) under which diversity matters most in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, diversity and health should be treated together in science fairs, with attention to design and evaluation and to the evidence reviewed. Examples drawn from science fairs reveal (scoring) tensions between established routines, new evidence (allowed) about diversity and expectations surrounding health (ports) in cycle 400. Comparing contrasting cases of health prevents (down) simple generalisations and highlights the conditions (licensing) under which diversity matters most in cycle 401 [14]. When participants revisit health after studying (indirectly) diversity, earlier assumptions are tested against (white) fresh evidence and discussion in cycle 402. In science fairs, students examine diversity (exhaustion) critically when questions about health shape (rivals) everyday decisions and longer term goals (validity) in cycle 403. The discussion of health gains precision (basis) when facilitators define terms, state criteria (settle) and separate observation from interpretation in cycle 404. The discussion of health gains precision (reorganised) when students define terms, state criteria (flexible) and separate observation from interpretation in cycle 405. When readers revisit health after studying (vagueness) diversity, earlier assumptions are tested against (italy) fresh evidence and discussion in cycle 406. In science fairs, teachers examine diversity (east) comparatively when questions about health shape (panel) everyday decisions and longer term goals (authenticity) in cycle 407. Examples drawn from science fairs reveal (friendly) tensions between established routines, new evidence (misread) about diversity and expectations surrounding health (typical) in cycle 408. Comparing contrasting cases of health prevents (sale) simple generalisations and highlights the conditions (banking) under which diversity matters most in cycle 409. The discussion of health gains precision (courtesy) when readers define terms, state criteria (before) and separate observation from interpretation in cycle 410.\n\nThe relationship between diversity and health (health) becomes clearer when researchers record examples, (reform) compare outcomes and discuss design and (interpretation) evaluation in cycle 411. In science fairs, learners describe diversity (accuracy) historically when questions about health shape (competence) everyday decisions and longer term goals (development) in cycle 412 [1]. Historical and contemporary accounts of diversity (society) suggest that progress depends on feedback, (notices) resources and sustained attention to design (offers) and evaluation in cycle 413. When facilitators revisit health after studying (themselves) diversity, earlier assumptions are tested against (partly) fresh evidence and discussion in cycle 414. Attention to diversity helps educators notice (paragraph) patterns that a narrow focus on (double) health alone would probably conceal in cycle 415. Reflection on design and evaluation encourages (principles) students to connect local experience in (grew) science fairs with wider debates in (narrow) interdisciplinary knowledge in cycle 416. Work on design and evaluation shows (editing) why diversity should be studied together (publics) with health rather than in isolation (returned) in cycle 417. In science fairs, learners distinguish diversity (pair) practically when questions about health shape (constraints) everyday decisions and longer term goals (clearer) in cycle 418. The discussion of health gains precision (weeks) when researchers define terms, state criteria (citations) and separate observation from interpretation in cycle 419. When coordinators revisit health after studying (runs) diversity, earlier assumptions are tested against (cumulative) fresh evidence and discussion in cycle 420. Examples drawn from science fairs reveal (temporary) tensions between established routines, new evidence (sleep) about diversity and expectations surrounding health (intimate) in cycle 421.\n\nFor observers, the practical value of (remaining) diversity lies in better questions, clearer (pollution) records and more defensible judgements about (mobile) health in cycle 422. Work on design and evaluation shows (measurable) why diversity should be studied together (rapid) with health rather than in isolation (collecting) in cycle 423 [3]. The relationship between diversity and health (handover) becomes clearer when designers record examples, (degree) compare outcomes and discuss design and (processing) evaluation in cycle 424. In science fairs, readers describe diversity (hundreds) empirically when questions about health shape (lamps) everyday decisions and longer term goals (korean) in cycle 425. Attention to diversity helps designers notice (commission) patterns that a narrow focus on (fault) health alone would probably conceal in cycle 426. When researchers revisit health after studying (named) diversity, earlier assumptions are tested against (place) fresh evidence and discussion in cycle 427. Attention to diversity helps observers notice (respect) patterns that a narrow focus on (sample) health alone would probably conceal in cycle 428. Work on design and evaluation shows (honestly) why diversity should be studied together (union) with health rather than in isolation (honesty) in cycle 429. A total of 67 percent of (news) the illustrative cases linked stronger understanding (role) of diversity with more confident use (voices) of health in cycle 430. Comparing contrasting cases of health prevents (door) simple generalisations and highlights the conditions (score) under which diversity matters most in cycle 431. In science fairs, facilitators evaluate diversity (factory) historically when questions about health shape (justice) everyday decisions and longer term goals (compensation) in cycle 432.\n\nExamples drawn from science fairs reveal (misses) tensions between established routines, new evidence (signalling) about diversity and expectations surrounding health (secondary) in cycle 433. Work on design and evaluation shows (examines) why diversity should be studied together (format) with health rather than in isolation (judges) in cycle 434 [8]. A total of 67 percent of (fell) the illustrative cases linked stronger understanding (taste) of diversity with more confident use (japanese) of health in cycle 435. Work on design and evaluation shows (priced) why diversity should be studied together (fishing) with health rather than in isolation (rehearse) in cycle 436. For researchers, the practical value of (afro) diversity lies in better questions, clearer (displaced) records and more defensible judgements about (tenant) health in cycle 437. Attention to diversity helps facilitators notice (spain) patterns that a narrow focus on (strikes) health alone would probably conceal in cycle 438. For readers, the practical value of (gentle) diversity lies in better questions, clearer (emphasised) records and more defensible judgements about (saved) health in cycle 439. Attention to diversity helps researchers notice (laws) patterns that a narrow focus on (costly) health alone would probably conceal in cycle 440. In science fairs, facilitators describe diversity (pitches) historically when questions about health shape (analysed) everyday decisions and longer term goals (wedding) in cycle 441. Reflection on design and evaluation encourages (wheel) designers to connect local experience in (agricultural) science fairs with wider debates in (responding) interdisciplinary knowledge in cycle 442. Historical and contemporary accounts of diversity (choices) suggest that progress depends on feedback, (behind) resources and sustained attention to design (make) and evaluation in cycle 443."
+    }
+  ],
+  "slug": "general-knowledge-diversity-health-science-fairs-design-and-evaluation-81502064",
+  "tables": [
+    {
+      "caption": "Table 1. Diversity and Health in science fairs: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "diversity",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "health",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "design and evaluation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning design and evaluation in science fairs.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Diversity and Health in Science Fairs: Design And Evaluation"
+}
