@@ -1,92 +1,42 @@
 {
-  "approved": [
-    {
-      "slug": "backing-up-phone-photographs-onto-two-separate-drives-before-travel",
-      "title": "Backing up phone photographs onto two separate drives before travel",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:00:00Z",
-      "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This review examines backing up phone photographs onto two separate drives before travel, following the traveller in a desk the night before a journey with close attention to the phone photo library and the initially backup drive. The objective is to explain how the backed up photo library joins photographs safe through any journey with the avoidance of a single drive failing without warning in everyday craft. The method combines reference review, repeated watching and illustrative scenario measures such as two drives in separate rooms and file counts matched to the unit. Results show that patient handling of the next backup drive and timely decisions to copy the whole library to the initially drive protect space freed on the phone with confidence across changing conditions. Evidence also indicates that copies interrupted by a loose cable grows when inspection is rushed or when the usb cable is stored without care. The conclusion is that the backed up photo library deserves teaching as practical knowledge, joining craft, care and family albums easy to share for homes and neighbourhoods. This novel contribution therefore extends broad knowledge by treating an daily rhythm with the seriousness commonly reserved for larger systems.",
-      "keywords": [
-        "photographs",
-        "backup",
-        "phone",
-        "travel"
-      ],
-      "code": "fVhfEosFOxGB",
-      "republished": true
-    },
-    {
-      "slug": "building-a-bug-hotel-from-hollow-stems-and-drilled-wood-blocks",
-      "title": "Building a bug hotel from hollow stems and drilled wood blocks",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:00:00Z",
-      "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This review examines building a bug hotel from hollow stems and drilled wood blocks, following the school caretaker in a sheltered corner of the school garden with close attention to the hollow bamboo stems and the drilled wood blocks. The objective is to explain how the garden bug hotel joins more solitary bees near blossom with the avoidance of splintered tunnel entrances harming wings in everyday craft. The method combines reference review, repeated observation and illustrative example measures such as holes from 3 to 10 millimetres wide and stems cut near 15 centimetres long. Results show that steady handling of the pine cone coats and timely decisions to cut stems to equal lengths protect a living teaching for school children across changing conditions. Evidence also indicates that rain soaking the nesting chambers grows when inspection is rushed or when the parched leaf chamber is stored without care. The conclusion is that the garden bug hotel deserves instruction as practical knowledge, joining dexterity, care and pollination help for fruit trees for households and communities. This novel contribution therefore extends broad knowledge by treating an ordinary rhythm with the seriousness usually reserved for larger systems.",
-      "keywords": [
-        "insects",
-        "hotel",
-        "garden",
-        "biodiversity"
-      ],
-      "code": "iiOxZ23YZEdq",
-      "republished": true
-    },
-    {
-      "slug": "wrapping-a-parcel-in-brown-paper-and-string-for-posting",
-      "title": "Wrapping a parcel in brown paper and string for posting",
-      "discipline": "General Knowledge",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:00:00Z",
-      "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "This review examines wrapping a parcel in brown paper and string for posting, following the sender in a kitchen table. The objective is to explain how padding and brown paper govern corners sharp without tearing. A method of repeated scrutiny noted 10 efforts at folding paper tight at corners. Results show that no rattling once shaken follows little inspects on fragile sticker, as string biting slightly into paper prompted the sender on a proud morning. The conclusion is that the wrapped parcel teaches by way of the label readable at a glance and postage compact by one stamp, a pattern joining scales, bundle and earthy ready elements. This study contributes a rooted report of parcel for general readers, particularly once scullery and box corners shift in concert in bottomless winter. A further result concerns a market customer, who learned to read the label readable at a glance. The approach compared string tied in 2 directions with outcomes over square mellow conditions. Findings also link paper tearing at a corner to one neglected detail in string, which the sender records next to notes on twine knot. Evidence from the logbook implies forbearance beats rushed pressure, as anybody handling newspaper padding in a kitchen table soon discovers.",
-      "keywords": [
-        "parcel",
-        "posting",
-        "paper",
-        "string"
-      ],
-      "code": "vcDbjgdLR2Ia",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "button-tins-inspection-walks-in-station-woodland-clearings-why-doorstep-visits-unsettles-local.json",
+      "file": "beach-buckets-opening-hours-in-library-allotment-sheds-why-doorstep-visits-complicates-public.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: button-tins-inspection-walks-in-station-woodland-clearings-why-doorstep-visits-unsettles-local | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: beach-buckets-opening-hours-in-library-allotment-sheds-why-doorstep-visits-complicates-public | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 1, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "uniform-rails-access-audits-in-school-station-forecourts-how-safety-checks-clarifies-neighbourly.json",
+      "file": "general-knowledge-consumption-food-public-libraries-language-and-representation-5055058.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: uniform-rails-access-audits-in-school-station-forecourts-how-safety-checks-clarifies-neighbourly | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-consumption-food-public-libraries-language-and-representation-5055058 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-food-transport-public-libraries-challenges-and-responses-5055034.json",
+      "reasons": [
+        "abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-food-transport-public-libraries-challenges-and-responses-5055034 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "general-knowledge-media-food-public-libraries-language-and-representation-5055059.json",
+      "reasons": [
+        "theme already published or too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' title 'Sustainability and Media in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'media', 'representation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-media-food-public-libraries-language-and-representation-5055059 | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' title 'Sustainability and Media in Reading Circles: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['language', 'media', 'representation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. abstract too similar to published 'general-knowledge-sustainability-media-reading-circles-language-and-representation-131' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 226094,
+  "batch_inbox_bytes": 188860,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-fVhfEosFOxGB",
-    "Dragonfly-iiOxZ23YZEdq",
-    "Dragonfly-vcDbjgdLR2Ia"
-  ]
+  "code_check": []
 }
