@@ -1,20 +1,44 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "care-symbols-sewn-inside-a-shirt-collar-and-the-laundry-mistakes-they-prevent",
+      "title": "Care symbols sewn inside a shirt collar and the laundry mistakes they prevent",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T17:24:00Z",
+      "published_long": "21 December 2026, 17:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine care symbols sewn inside a shirt collar and the laundry mistakes they prevent through clothing labels, care symbols, laundry. The approach combines structured review, comparative analysis and close reading of evidence from the laundry room sorting basket. The method follows the person sorting washing and the sewn care label across ordinary routines, failures and repairs. The findings show that symbols ignored until a jumper shrinks grows when notebook and sample stay invisible. Evidence indicates that symbols taught in home economics lessons improves garments damaged by wrong washing under cheerful conditions. The result reframes a pictogram language sewn into every collar as a practical question of lamp, oven and trust. A novel contribution is a new framework linking clothing labels, care symbols, laundry with maintenance, accountability and lived experience. The analysis compares the garment technologist with the dry cleaner at the counter and weighs benefits against burdens. The conclusion therefore favours visible safeguards, measured outcomes and design that answers to users first. The article contributes guidance for practitioners, researchers and citizens concerned with clothing labels.",
+      "keywords": [
+        "clothing labels",
+        "care symbols",
+        "laundry",
+        "consumer information",
+        "textile standards"
+      ],
+      "code": "MZTAO3m6qbz9",
+      "republished": true
+    }
+  ],
   "rejected": [
     {
-      "file": "sports-lockers-safety-checks-in-port-housing-courtyards-when-shared-storage-obscures-household.json",
+      "file": "sharpening-bypass-secateurs-on-a-diamond-file-before-winter-pruning.json",
       "reasons": [
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "theme already published or too similar to published 'sharpening-garden-secateurs-and-oiling-the-pivot' title 'Sharpening garden secateurs and oiling the pivot' (title word overlap 40%/18%, must be under 40%; shared words: ['secateurs', 'sharpening']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sports-lockers-safety-checks-in-port-housing-courtyards-when-shared-storage-obscures-household | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sharpening-bypass-secateurs-on-a-diamond-file-before-winter-pruning | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'sharpening-garden-secateurs-and-oiling-the-pivot' title 'Sharpening garden secateurs and oiling the pivot' (title word overlap 40%/18%, must be under 40%; shared words: ['secateurs', 'sharpening']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43106,
+  "batch_inbox_bytes": 94089,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MZTAO3m6qbz9"
+  ]
 }
