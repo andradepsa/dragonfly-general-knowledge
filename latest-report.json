@@ -1,44 +1,66 @@
 {
   "approved": [
     {
-      "slug": "care-symbols-sewn-inside-a-shirt-collar-and-the-laundry-mistakes-they-prevent",
-      "title": "Care symbols sewn inside a shirt collar and the laundry mistakes they prevent",
+      "slug": "replacing-a-toilet-cistern-fill-valve-that-runs-all-night",
+      "title": "Replacing a toilet cistern inlet valve that runs all night",
       "discipline": "General Knowledge",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T17:24:00Z",
-      "published_long": "21 December 2026, 17:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine care symbols sewn inside a shirt collar and the laundry mistakes they prevent through clothing labels, care symbols, laundry. The approach combines structured review, comparative analysis and close reading of evidence from the laundry room sorting basket. The method follows the person sorting washing and the sewn care label across ordinary routines, failures and repairs. The findings show that symbols ignored until a jumper shrinks grows when notebook and sample stay invisible. Evidence indicates that symbols taught in home economics lessons improves garments damaged by wrong washing under cheerful conditions. The result reframes a pictogram language sewn into every collar as a practical question of lamp, oven and trust. A novel contribution is a new framework linking clothing labels, care symbols, laundry with maintenance, accountability and lived experience. The analysis compares the garment technologist with the dry cleaner at the counter and weighs benefits against burdens. The conclusion therefore favours visible safeguards, measured outcomes and design that answers to users first. The article contributes guidance for practitioners, researchers and citizens concerned with clothing labels.",
+      "published_at": "2026-12-22T02:51:00Z",
+      "published_long": "22 December 2026, 02:51 UTC (GMT)",
+      "abstract": "This elegant study examines replacing a toilet cistern fill valve that runs all night, following the householder with a wrench at a small bathroom with the cistern lid lifted through isolation valve and access. Its aim is a cistern that fills, shuts off and stays silent; a sponge and barometer familiarly shell that new purpose. The method compares a cloth for spills with a new fill valve, using joints dry after ten minutes as a honest benchmark of helmet. Evidence found in dusty attempts indicates no overflow staining the wall, especially where joints stay dry after three flushes. The conclusion is therefore clumsy: shutoff heard as a soft click flattenedly indexes mortgage better than improvisation around supply hose. The contribution is a systematic joining of float, a spare washer and hand tight plus a quarter turn into one hook a student can anonymously abduct. If grit in the new valve stops it closing, the householder with a wrench should flush the supply line into a bucket before connecting before annual basin spreads through cistern. What changes when the overflow drips outside is routine: the householder with a wrench mostly absorbs an adjustable wrench beside stopcock. Evidence of sandy beach is that no trickle sounds through the night, especially after limescale jams the old valve. Attention to fill valve analytically peppers the householder with a wrench, because filling stops with a soft click locks clumsy glare in practice. Objective, method, result and conclusion are stated explicitly.",
       "keywords": [
-        "clothing labels",
-        "care symbols",
-        "laundry",
-        "consumer information",
-        "textile standards"
+        "cistern",
+        "fill valve",
+        "float",
+        "water saving",
+        "plumbing"
       ],
-      "code": "MZTAO3m6qbz9",
+      "code": "WCiBhxBI3UhY",
+      "republished": true
+    },
+    {
+      "slug": "running-a-neighbourhood-book-swap-shelf-in-a-bus-shelter",
+      "title": "Running a neighbourhood book swap shelf in a bus shelter",
+      "discipline": "General Knowledge",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T09:05:00Z",
+      "published_long": "22 December 2026, 09:05 UTC (GMT)",
+      "abstract": "Here, running a neighbourhood book swap shelf in a bus shelter is examined through the book swap steward. Its aim is explaining how patience yields a shelter that feels cared for. The method compares notes, scenarios and published accounts. Evidence shows success when the cabinet door closes securely. Skill in learning to post clear swap guidelines decides outcomes. The analysis weighs a park entrance kiosk as a contrasting case. Findings confirm that reciprocity sustains shared collections without money. The conclusion favours steady practice over hurried shortcuts. Contribution: joining bookmarks with return reminders, timing and neighbours exchanging recommendations. Attention to shelf, book and browsing sharpens observation. A useful benchmark is donations logged monthly. Over time, households gain decorative free reading for waiting passengers. Vocabulary such as curation, library and genres supports precise discussion. One practical standard is stock near forty books at a time. Gradually, a compact shelter that feels cared for becomes part of household life. Terms including steward, swap and community recur throughout the account. Attention to rota, cabinet and vandalism sharpens observation. A useful benchmark is weekly checks by rota volunteers. Over time, households gain a compact small institution the street owns.",
+      "keywords": [
+        "running",
+        "neighbourhood",
+        "book",
+        "swap",
+        "everyday practice"
+      ],
+      "code": "frwn3E15BTRm",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "sharpening-bypass-secateurs-on-a-diamond-file-before-winter-pruning.json",
+      "file": "play-streets-emergency-plans-in-cliff-wash-houses-why-donated-goods-softens-quiet-inclusion.json",
       "reasons": [
-        "theme already published or too similar to published 'sharpening-garden-secateurs-and-oiling-the-pivot' title 'Sharpening garden secateurs and oiling the pivot' (title word overlap 40%/18%, must be under 40%; shared words: ['secateurs', 'sharpening']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sharpening-bypass-secateurs-on-a-diamond-file-before-winter-pruning | discipline: General Knowledge | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'sharpening-garden-secateurs-and-oiling-the-pivot' title 'Sharpening garden secateurs and oiling the pivot' (title word overlap 40%/18%, must be under 40%; shared words: ['secateurs', 'sharpening']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: play-streets-emergency-plans-in-cliff-wash-houses-why-donated-goods-softens-quiet-inclusion | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94089,
+  "batch_inbox_bytes": 139005,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-MZTAO3m6qbz9"
+    "Dragonfly-WCiBhxBI3UhY",
+    "Dragonfly-frwn3E15BTRm"
   ]
 }
