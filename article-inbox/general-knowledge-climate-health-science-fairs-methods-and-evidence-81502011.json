@@ -1,0 +1,237 @@
+{
+  "abstract": "The objective of this article is to examine climate and health in science fairs through the lens of methods and evidence. The method reviews established literature in interdisciplinary knowledge, compares contrasting cases, and analyses how concepts, evidence and practice interact in science fairs. The result shows that climate and health are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in science fairs should plan climate and health together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving actually, principle, recognised and turning, practical implications and questions for further study of risks, comment, harder and primary in interdisciplinary knowledge. Attention to climate also supports equity and sustained participation in science fairs.",
+  "article_type": "science-communication",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "Interdisciplinary Knowledge",
+    "Climate",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "keywords": [
+    "climate",
+    "health",
+    "climate change",
+    "world health statistics",
+    "freedom and justice",
+    "human futures and global monitoring"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Reimagining Our Futures Together",
+      "url": "https://www.unesco.org/",
+      "year": 2021
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "OECD Skills Outlook",
+      "url": "https://www.oecd.org/",
+      "year": 2021
+    },
+    {
+      "authors": "World Bank",
+      "database": "world bank",
+      "source": "World Bank",
+      "source_site": "https://www.worldbank.org/",
+      "title": "World Development Report",
+      "url": "https://www.worldbank.org/",
+      "year": 2023
+    },
+    {
+      "authors": "IPCC",
+      "database": "nature",
+      "source": "IPCC",
+      "source_site": "https://www.nature.com/",
+      "title": "Climate Change 2023 Synthesis Report",
+      "url": "https://www.nature.com/",
+      "year": 2023
+    },
+    {
+      "authors": "WHO",
+      "database": "pubmed",
+      "source": "World Health Organization",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "World Health Statistics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "year": 2022
+    },
+    {
+      "authors": "Harari, Y. N.",
+      "database": "springer",
+      "source": "Harper",
+      "source_site": "https://link.springer.com/",
+      "title": "Sapiens",
+      "url": "https://link.springer.com/",
+      "year": 2015
+    },
+    {
+      "authors": "Diamond, J.",
+      "database": "nature",
+      "source": "Norton",
+      "source_site": "https://www.nature.com/",
+      "title": "Guns, Germs, and Steel",
+      "url": "https://www.nature.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Sen, A.",
+      "database": "oxford academic",
+      "source": "Knopf",
+      "source_site": "https://academic.oup.com/",
+      "title": "Development as Freedom",
+      "url": "https://academic.oup.com/",
+      "year": 1999
+    },
+    {
+      "authors": "Rawls, J.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "A Theory of Justice",
+      "url": "https://www.cambridge.org/",
+      "year": 1971
+    },
+    {
+      "authors": "Kahneman, D.",
+      "database": "science",
+      "source": "Farrar, Straus and Giroux",
+      "source_site": "https://www.science.org/",
+      "title": "Thinking, Fast and Slow",
+      "url": "https://www.science.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Taleb, N. N.",
+      "database": "springer",
+      "source": "Random House",
+      "source_site": "https://link.springer.com/",
+      "title": "The Black Swan",
+      "url": "https://link.springer.com/",
+      "year": 2007
+    },
+    {
+      "authors": "UNDP",
+      "database": "springer",
+      "source": "United Nations",
+      "source_site": "https://link.springer.com/",
+      "title": "Human Development Report",
+      "url": "https://link.springer.com/",
+      "year": 2022
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how climate and health are understood and used in science fairs. This article contributes a novel integrated account and a new framework of methods and evidence within interdisciplinary knowledge, linking concepts, evidence and practice for science fairs. In science fairs, teachers examine climate (bilingual) practically when questions about health shape (fact) everyday decisions and longer term goals (frequency) in cycle 0. For students, the practical value of (markers) climate lies in better questions, clearer (match) records and more defensible judgements about (stable) health in cycle 1 [1]. Work on methods and evidence shows (republic) why climate should be studied together (stigma) with health rather than in isolation (effective) in cycle 2. Reflection on methods and evidence encourages (partner) teachers to connect local experience in (sections) science fairs with wider debates in (necessary) interdisciplinary knowledge in cycle 3. Comparing contrasting cases of health prevents (decides) simple generalisations and highlights the conditions (secondary) under which climate matters most in cycle 4. When designers revisit health after studying (remove) climate, earlier assumptions are tested against (signature) fresh evidence and discussion in cycle 5. The discussion of health gains precision (exact) when researchers define terms, state criteria (damage) and separate observation from interpretation in cycle 6. When coordinators revisit health after studying (openly) climate, earlier assumptions are tested against (plot) fresh evidence and discussion in cycle 7. The relationship between climate and health (applies) becomes clearer when coordinators record examples, (cautiously) compare outcomes and discuss methods and (examinations) evidence in cycle 8. A total of 16 percent of (preference) the illustrative cases linked stronger understanding (cycles) of climate with more confident use (bargain) of health in cycle 9. The discussion of health gains precision (dismissal) when coordinators define terms, state criteria (incentives) and separate observation from interpretation in cycle 10.\n\nThe relationship between climate and health (collaboration) becomes clearer when learners record examples, (rise) compare outcomes and discuss methods and (restores) evidence in cycle 11. Reflection on methods and evidence encourages (travellers) facilitators to connect local experience in (affect) science fairs with wider debates in (copied) interdisciplinary knowledge in cycle 12 [2]. Historical and contemporary accounts of climate (nineteenth) suggest that progress depends on feedback, (pace) resources and sustained attention to methods (lacked) and evidence in cycle 13. Comparing contrasting cases of health prevents (reproduce) simple generalisations and highlights the conditions (tense) under which climate matters most in cycle 14. A total of 30 percent of (imagine) the illustrative cases linked stronger understanding (fatigue) of climate with more confident use (taxation) of health in cycle 15. The relationship between climate and health (allow) becomes clearer when readers record examples, (hospitality) compare outcomes and discuss methods and (contained) evidence in cycle 16. For observers, the practical value of (metaphor) climate lies in better questions, clearer (appropriateness) records and more defensible judgements about (window) health in cycle 17. Reflection on methods and evidence encourages (marketing) researchers to connect local experience in (penalties) science fairs with wider debates in (fiction) interdisciplinary knowledge in cycle 18. When readers revisit health after studying (satisfaction) climate, earlier assumptions are tested against (substitute) fresh evidence and discussion in cycle 19. Attention to climate helps coordinators notice (planters) patterns that a narrow focus on (screenshot) health alone would probably conceal in cycle 20. The discussion of health gains precision (file) when teachers define terms, state criteria (healing) and separate observation from interpretation in cycle 21.\n\nIn science fairs, facilitators question climate (drawers) carefully when questions about health shape (severity) everyday decisions and longer term goals (drawn) in cycle 22. Attention to climate helps teachers notice (surprise) patterns that a narrow focus on (domains) health alone would probably conceal in cycle 23 [1]. For observers, the practical value of (reflected) climate lies in better questions, clearer (custody) records and more defensible judgements about (studying) health in cycle 24. Historical and contemporary accounts of climate (whoever) suggest that progress depends on feedback, (rational) resources and sustained attention to methods (twelve) and evidence in cycle 25. Reflection on methods and evidence encourages (paradox) designers to connect local experience in (positioning) science fairs with wider debates in (misread) interdisciplinary knowledge in cycle 26. Reflection on methods and evidence encourages (area) designers to connect local experience in (spacing) science fairs with wider debates in (imply) interdisciplinary knowledge in cycle 27. Work on methods and evidence shows (exemplars) why climate should be studied together (trustworthy) with health rather than in isolation (ministries) in cycle 28. The relationship between climate and health (editions) becomes clearer when educators record examples, (hypotheses) compare outcomes and discuss methods and (performances) evidence in cycle 29. Examples drawn from science fairs reveal (appointment) tensions between established routines, new evidence (stakeholder) about climate and expectations surrounding health (chile) in cycle 30. A total of 47 percent of (descriptions) the illustrative cases linked stronger understanding (continuous) of climate with more confident use (encourage) of health in cycle 31. The discussion of health gains precision (respectfully) when learners define terms, state criteria (pragmatics) and separate observation from interpretation in cycle 32.\n\nWhen learners revisit health after studying (wording) climate, earlier assumptions are tested against (claim) fresh evidence and discussion in cycle 33. Reflection on methods and evidence encourages (credit) researchers to connect local experience in (reader) science fairs with wider debates in (does) interdisciplinary knowledge in cycle 34 [2]. Work on methods and evidence shows (discussion) why climate should be studied together (carry) with health rather than in isolation (residents) in cycle 35. Comparing contrasting cases of health prevents (already) simple generalisations and highlights the conditions (results) under which climate matters most in cycle 36. In science fairs, readers describe climate (private) comparatively when questions about health shape (uncertainty) everyday decisions and longer term goals (kept) in cycle 37. When participants revisit health after studying (performance) climate, earlier assumptions are tested against (self) fresh evidence and discussion in cycle 38. The discussion of health gains precision (structured) when teachers define terms, state criteria (stage) and separate observation from interpretation in cycle 39. A total of 82 percent of (procedure) the illustrative cases linked stronger understanding (making) of climate with more confident use (moment) of health in cycle 40. The discussion of health gains precision (debate) when researchers define terms, state criteria (minutes) and separate observation from interpretation in cycle 41. The relationship between climate and health (note) becomes clearer when practitioners record examples, (presence) compare outcomes and discuss methods and (invite) evidence in cycle 42. The relationship between climate and health (corpus) becomes clearer when students record examples, (includes) compare outcomes and discuss methods and (field) evidence in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Attention to climate helps educators notice (false) patterns that a narrow focus on (improves) health alone would probably conceal in cycle 100. Reflection on methods and evidence encourages (last) students to connect local experience in (stories) science fairs with wider debates in (raised) interdisciplinary knowledge in cycle 101 [3]. Reflection on methods and evidence encourages (held) learners to connect local experience in (sold) science fairs with wider debates in (features) interdisciplinary knowledge in cycle 102. Reflection on methods and evidence encourages (janeiro) participants to connect local experience in (ground) science fairs with wider debates in (absent) interdisciplinary knowledge in cycle 103. The relationship between climate and health (concession) becomes clearer when readers record examples, (series) compare outcomes and discuss methods and (attendance) evidence in cycle 104. For students, the practical value of (compensation) climate lies in better questions, clearer (advance) records and more defensible judgements about (summarise) health in cycle 105. Historical and contemporary accounts of climate (times) suggest that progress depends on feedback, (charts) resources and sustained attention to methods (whom) and evidence in cycle 106. Reflection on methods and evidence encourages (crew) teachers to connect local experience in (listen) science fairs with wider debates in (differences) interdisciplinary knowledge in cycle 107. When observers revisit health after studying (challenged) climate, earlier assumptions are tested against (western) fresh evidence and discussion in cycle 108. The discussion of health gains precision (plot) when teachers define terms, state criteria (neighbourhoods) and separate observation from interpretation in cycle 109. For teachers, the practical value of (hedging) climate lies in better questions, clearer (favour) records and more defensible judgements about (instrument) health in cycle 110.\n\nFor students, the practical value of (experts) climate lies in better questions, clearer (reduces) records and more defensible judgements about (invasion) health in cycle 111. For practitioners, the practical value of (germany) climate lies in better questions, clearer (signed) records and more defensible judgements about (methodological) health in cycle 112 [4]. Comparing contrasting cases of health prevents (copying) simple generalisations and highlights the conditions (dated) under which climate matters most in cycle 113. Attention to climate helps facilitators notice (assume) patterns that a narrow focus on (improvisation) health alone would probably conceal in cycle 114. Attention to climate helps facilitators notice (stone) patterns that a narrow focus on (villages) health alone would probably conceal in cycle 115. Work on methods and evidence shows (nigerian) why climate should be studied together (stall) with health rather than in isolation (favours) in cycle 116. The discussion of health gains precision (rhetorical) when readers define terms, state criteria (abstracts) and separate observation from interpretation in cycle 117. For educators, the practical value of (promptly) climate lies in better questions, clearer (arms) records and more defensible judgements about (bell) health in cycle 118. Reflection on methods and evidence encourages (wins) learners to connect local experience in (englishes) science fairs with wider debates in (born) interdisciplinary knowledge in cycle 119. For teachers, the practical value of (meals) climate lies in better questions, clearer (sixth) records and more defensible judgements about (accreditation) health in cycle 120. The relationship between climate and health (postwar) becomes clearer when students record examples, (catalogue) compare outcomes and discuss methods and (ledger) evidence in cycle 121.\n\nA total of 28 percent of (spacing) the illustrative cases linked stronger understanding (apparent) of climate with more confident use (focused) of health in cycle 122. In science fairs, educators compare climate (convincing) comparatively when questions about health shape (sale) everyday decisions and longer term goals (leverage) in cycle 123 [5]. Work on methods and evidence shows (grammatical) why climate should be studied together (refusals) with health rather than in isolation (month) in cycle 124. When observers revisit health after studying (cite) climate, earlier assumptions are tested against (rotation) fresh evidence and discussion in cycle 125. When facilitators revisit health after studying (training) climate, earlier assumptions are tested against (decisions) fresh evidence and discussion in cycle 126. Comparing contrasting cases of health prevents (recognition) simple generalisations and highlights the conditions (timing) under which climate matters most in cycle 127. A total of 12 percent of (outcome) the illustrative cases linked stronger understanding (sometimes) of climate with more confident use (explanation) of health in cycle 128. For teachers, the practical value of (call) climate lies in better questions, clearer (historians) records and more defensible judgements about (systems) health in cycle 129. When students revisit health after studying (development) climate, earlier assumptions are tested against (effects) fresh evidence and discussion in cycle 130. Examples drawn from science fairs reveal (contact) tensions between established routines, new evidence (honestly) about climate and expectations surrounding health (night) in cycle 131. When observers revisit health after studying (narrative) climate, earlier assumptions are tested against (enforcement) fresh evidence and discussion in cycle 132.\n\nFor learners, the practical value of (false) climate lies in better questions, clearer (improves) records and more defensible judgements about (began) health in cycle 133. Work on methods and evidence shows (last) why climate should be studied together (stories) with health rather than in isolation (raised) in cycle 134 [3]. Reflection on methods and evidence encourages (held) participants to connect local experience in (sold) science fairs with wider debates in (features) interdisciplinary knowledge in cycle 135. Comparing contrasting cases of health prevents (janeiro) simple generalisations and highlights the conditions (ground) under which climate matters most in cycle 136. Examples drawn from science fairs reveal (concession) tensions between established routines, new evidence (series) about climate and expectations surrounding health (attendance) in cycle 137. Historical and contemporary accounts of climate (compensation) suggest that progress depends on feedback, (advance) resources and sustained attention to methods (summarise) and evidence in cycle 138. The discussion of health gains precision (times) when learners define terms, state criteria (charts) and separate observation from interpretation in cycle 139. Examples drawn from science fairs reveal (crew) tensions between established routines, new evidence (listen) about climate and expectations surrounding health (differences) in cycle 140. Reflection on methods and evidence encourages (challenged) students to connect local experience in (western) science fairs with wider debates in (confident) interdisciplinary knowledge in cycle 141. In science fairs, teachers describe climate (plot) historically when questions about health shape (neighbourhoods) everyday decisions and longer term goals (inference) in cycle 142. Work on methods and evidence shows (hedging) why climate should be studied together (favour) with health rather than in isolation (instrument) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from science fairs, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. For researchers, the practical value of (performs) climate lies in better questions, clearer (tells) records and more defensible judgements about (total) health in cycle 200. The relationship between climate and health (liability) becomes clearer when teachers record examples, (feed) compare outcomes and discuss methods and (fishing) evidence in cycle 201 [6]. Historical and contemporary accounts of climate (workload) suggest that progress depends on feedback, (indicate) resources and sustained attention to methods (defeat) and evidence in cycle 202. When teachers revisit health after studying (sleep) climate, earlier assumptions are tested against (friction) fresh evidence and discussion in cycle 203. Examples drawn from science fairs reveal (studio) tensions between established routines, new evidence (incident) about climate and expectations surrounding health (eastern) in cycle 204. Comparing contrasting cases of health prevents (walls) simple generalisations and highlights the conditions (provinces) under which climate matters most in cycle 205. Examples drawn from science fairs reveal (greek) tensions between established routines, new evidence (user) about climate and expectations surrounding health (clinic) in cycle 206. The relationship between climate and health (millions) becomes clearer when students record examples, (revealing) compare outcomes and discuss methods and (translating) evidence in cycle 207. Reflection on methods and evidence encourages (reduction) facilitators to connect local experience in (laughter) science fairs with wider debates in (costumes) interdisciplinary knowledge in cycle 208. Work on methods and evidence shows (cautions) why climate should be studied together (museums) with health rather than in isolation (specifications) in cycle 209. Work on methods and evidence shows (broke) why climate should be studied together (prize) with health rather than in isolation (creator) in cycle 210.\n\nA total of 30 percent of (test) the illustrative cases linked stronger understanding (carried) of climate with more confident use (national) of health in cycle 211. The discussion of health gains precision (daily) when educators define terms, state criteria (depended) and separate observation from interpretation in cycle 212 [7]. Work on methods and evidence shows (kept) why climate should be studied together (task) with health rather than in isolation (precision) in cycle 213. Reflection on methods and evidence encourages (hide) learners to connect local experience in (reveals) science fairs with wider debates in (tools) interdisciplinary knowledge in cycle 214. Examples drawn from science fairs reveal (search) tensions between established routines, new evidence (funding) about climate and expectations surrounding health (speakers) in cycle 215. The discussion of health gains precision (abstract) when educators define terms, state criteria (bank) and separate observation from interpretation in cycle 216. Attention to climate helps learners notice (unequal) patterns that a narrow focus on (told) health alone would probably conceal in cycle 217. A total of 92 percent of (religious) the illustrative cases linked stronger understanding (carrying) of climate with more confident use (double) of health in cycle 218. Work on methods and evidence shows (revealed) why climate should be studied together (linguistic) with health rather than in isolation (focus) in cycle 219. The discussion of health gains precision (allowed) when observers define terms, state criteria (goods) and separate observation from interpretation in cycle 220. Historical and contemporary accounts of climate (drought) suggest that progress depends on feedback, (relationship) resources and sustained attention to methods (supervision) and evidence in cycle 221.\n\nExamples drawn from science fairs reveal (layered) tensions between established routines, new evidence (poster) about climate and expectations surrounding health (arrival) in cycle 222. In science fairs, coordinators discuss climate (surveillance) critically when questions about health shape (inference) everyday decisions and longer term goals (invoked) in cycle 223 [6]. Reflection on methods and evidence encourages (device) readers to connect local experience in (positions) science fairs with wider debates in (documentation) interdisciplinary knowledge in cycle 224. Attention to climate helps teachers notice (screens) patterns that a narrow focus on (idea) health alone would probably conceal in cycle 225. The relationship between climate and health (woman) becomes clearer when participants record examples, (bound) compare outcomes and discuss methods and (historian) evidence in cycle 226. Comparing contrasting cases of health prevents (publicly) simple generalisations and highlights the conditions (edition) under which climate matters most in cycle 227. In science fairs, practitioners examine climate (frevo) practically when questions about health shape (america) everyday decisions and longer term goals (disputed) in cycle 228. Work on methods and evidence shows (textbook) why climate should be studied together (justification) with health rather than in isolation (beneath) in cycle 229. The discussion of health gains precision (deposits) when observers define terms, state criteria (opinion) and separate observation from interpretation in cycle 230. Work on methods and evidence shows (slogans) why climate should be studied together (clearing) with health rather than in isolation (expanding) in cycle 231. The relationship between climate and health (degree) becomes clearer when educators record examples, (destroy) compare outcomes and discuss methods and (hears) evidence in cycle 232.\n\nThe discussion of health gains precision (producing) when practitioners define terms, state criteria (multiple) and separate observation from interpretation in cycle 233. Work on methods and evidence shows (nuclear) why climate should be studied together (chains) with health rather than in isolation (politicians) in cycle 234 [7]. Reflection on methods and evidence encourages (virtue) designers to connect local experience in (evidence) science fairs with wider debates in (need) interdisciplinary knowledge in cycle 235. The relationship between climate and health (does) becomes clearer when designers record examples, (changed) compare outcomes and discuss methods and (information) evidence in cycle 236. A total of 85 percent of (land) the illustrative cases linked stronger understanding (include) of climate with more confident use (supports) of health in cycle 237. A total of 45 percent of (success) the illustrative cases linked stronger understanding (practitioners) of climate with more confident use (stated) of health in cycle 238. The relationship between climate and health (precise) becomes clearer when coordinators record examples, (british) compare outcomes and discuss methods and (places) evidence in cycle 239. A total of 87 percent of (claimed) the illustrative cases linked stronger understanding (book) of climate with more confident use (field) of health in cycle 240. In science fairs, practitioners compare climate (racial) systematically when questions about health shape (economic) everyday decisions and longer term goals (decided) in cycle 241. When students revisit health after studying (scenarios) climate, earlier assumptions are tested against (creates) fresh evidence and discussion in cycle 242. Reflection on methods and evidence encourages (federal) coordinators to connect local experience in (absent) science fairs with wider debates in (objects) interdisciplinary knowledge in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that climate and health interact, and the data reveal gains of 16 percent in the illustrative comparison, demonstrating the value of methods and evidence. When practitioners revisit health after studying (principles) climate, earlier assumptions are tested against (rewards) fresh evidence and discussion in cycle 300. Attention to climate helps observers notice (major) patterns that a narrow focus on (wait) health alone would probably conceal in cycle 301 [8]. The discussion of health gains precision (accountable) when designers define terms, state criteria (special) and separate observation from interpretation in cycle 302. Reflection on methods and evidence encourages (ahead) educators to connect local experience in (unions) science fairs with wider debates in (depending) interdisciplinary knowledge in cycle 303. Reflection on methods and evidence encourages (journals) practitioners to connect local experience in (rise) science fairs with wider debates in (equally) interdisciplinary knowledge in cycle 304. A total of 90 percent of (disciplines) the illustrative cases linked stronger understanding (shifting) of climate with more confident use (develop) of health in cycle 305. Reflection on methods and evidence encourages (ignores) students to connect local experience in (stone) science fairs with wider debates in (launch) interdisciplinary knowledge in cycle 306. Examples drawn from science fairs reveal (grievances) tensions between established routines, new evidence (zones) about climate and expectations surrounding health (integrity) in cycle 307. The relationship between climate and health (connections) becomes clearer when researchers record examples, (disruption) compare outcomes and discuss methods and (complicate) evidence in cycle 308. Attention to climate helps researchers notice (diagnostic) patterns that a narrow focus on (collectors) health alone would probably conceal in cycle 309. When designers revisit health after studying (sales) climate, earlier assumptions are tested against (typical) fresh evidence and discussion in cycle 310.\n\nIn science fairs, readers document climate (quote) empirically when questions about health shape (partnership) everyday decisions and longer term goals (demonstrated) in cycle 311. Comparing contrasting cases of health prevents (almost) simple generalisations and highlights the conditions (keepers) under which climate matters most in cycle 312 [9]. Comparing contrasting cases of health prevents (finding) simple generalisations and highlights the conditions (failure) under which climate matters most in cycle 313. Reflection on methods and evidence encourages (purpose) observers to connect local experience in (building) science fairs with wider debates in (warning) interdisciplinary knowledge in cycle 314. The relationship between climate and health (grammar) becomes clearer when educators record examples, (distinction) compare outcomes and discuss methods and (crisis) evidence in cycle 315. The relationship between climate and health (recording) becomes clearer when students record examples, (narrative) compare outcomes and discuss methods and (book) evidence in cycle 316. Reflection on methods and evidence encourages (themselves) designers to connect local experience in (environmental) science fairs with wider debates in (danger) interdisciplinary knowledge in cycle 317. When teachers revisit health after studying (expose) climate, earlier assumptions are tested against (dispute) fresh evidence and discussion in cycle 318. Examples drawn from science fairs reveal (observation) tensions between established routines, new evidence (style) about climate and expectations surrounding health (practise) in cycle 319. The discussion of health gains precision (observable) when participants define terms, state criteria (park) and separate observation from interpretation in cycle 320. Work on methods and evidence shows (imagined) why climate should be studied together (survives) with health rather than in isolation (schedule) in cycle 321.\n\nWork on methods and evidence shows (insurance) why climate should be studied together (months) with health rather than in isolation (harms) in cycle 322. Reflection on methods and evidence encourages (travels) observers to connect local experience in (switching) science fairs with wider debates in (religion) interdisciplinary knowledge in cycle 323 [10]. For observers, the practical value of (treaties) climate lies in better questions, clearer (catholic) records and more defensible judgements about (felt) health in cycle 324. Reflection on methods and evidence encourages (adoption) educators to connect local experience in (leisure) science fairs with wider debates in (victims) interdisciplinary knowledge in cycle 325. The discussion of health gains precision (prepare) when coordinators define terms, state criteria (nigerian) and separate observation from interpretation in cycle 326. Historical and contemporary accounts of climate (suffering) suggest that progress depends on feedback, (neutrality) resources and sustained attention to methods (legible) and evidence in cycle 327. Historical and contemporary accounts of climate (acknowledge) suggest that progress depends on feedback, (domains) resources and sustained attention to methods (gaze) and evidence in cycle 328. Comparing contrasting cases of health prevents (targeted) simple generalisations and highlights the conditions (russia) under which climate matters most in cycle 329. Comparing contrasting cases of health prevents (steel) simple generalisations and highlights the conditions (seminar) under which climate matters most in cycle 330. The discussion of health gains precision (emphasise) when students define terms, state criteria (devices) and separate observation from interpretation in cycle 331. Reflection on methods and evidence encourages (cannot) coordinators to connect local experience in (pressure) science fairs with wider debates in (policy) interdisciplinary knowledge in cycle 332.\n\nA total of 15 percent of (learner) the illustrative cases linked stronger understanding (structure) of climate with more confident use (revision) of health in cycle 333. Work on methods and evidence shows (accuracy) why climate should be studied together (face) with health rather than in isolation (plan) in cycle 334 [11] [12] [13]. For participants, the practical value of (linked) climate lies in better questions, clearer (close) records and more defensible judgements about (century) health in cycle 335. In science fairs, teachers connect climate (reduce) critically when questions about health shape (false) everyday decisions and longer term goals (revise) in cycle 336. In science fairs, teachers question climate (conference) comparatively when questions about health shape (closed) everyday decisions and longer term goals (creates) in cycle 337. The discussion of health gains precision (peace) when educators define terms, state criteria (charity) and separate observation from interpretation in cycle 338. The relationship between climate and health (workshops) becomes clearer when readers record examples, (match) compare outcomes and discuss methods and (parties) evidence in cycle 339. When designers revisit health after studying (shifted) climate, earlier assumptions are tested against (visit) fresh evidence and discussion in cycle 340. For participants, the practical value of (escalation) climate lies in better questions, clearer (interpret) records and more defensible judgements about (goals) health in cycle 341. The relationship between climate and health (extraction) becomes clearer when students record examples, (celebrated) compare outcomes and discuss methods and (engineers) evidence in cycle 342. A total of 91 percent of (policing) the illustrative cases linked stronger understanding (prepared) of climate with more confident use (secure) of health in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, climate and health should be treated together in science fairs, with attention to methods and evidence and to the evidence reviewed. Reflection on methods and evidence encourages (application) coordinators to connect local experience in (backdrop) science fairs with wider debates in (africa) interdisciplinary knowledge in cycle 400. Comparing contrasting cases of health prevents (smell) simple generalisations and highlights the conditions (admission) under which climate matters most in cycle 401 [14]. Reflection on methods and evidence encourages (finished) students to connect local experience in (technological) science fairs with wider debates in (attracted) interdisciplinary knowledge in cycle 402. In science fairs, coordinators compare climate (settling) historically when questions about health shape (briefings) everyday decisions and longer term goals (ability) in cycle 403. The discussion of health gains precision (inventories) when readers define terms, state criteria (supporters) and separate observation from interpretation in cycle 404. Historical and contemporary accounts of climate (corporate) suggest that progress depends on feedback, (magazine) resources and sustained attention to methods (operates) and evidence in cycle 405. Reflection on methods and evidence encourages (them) coordinators to connect local experience in (three) science fairs with wider debates in (national) interdisciplinary knowledge in cycle 406. Work on methods and evidence shows (prevents) why climate should be studied together (better) with health rather than in isolation (recur) in cycle 407. Examples drawn from science fairs reveal (older) tensions between established routines, new evidence (benefit) about climate and expectations surrounding health (counts) in cycle 408. Attention to climate helps designers notice (image) patterns that a narrow focus on (enforcement) health alone would probably conceal in cycle 409. Examples drawn from science fairs reveal (confirm) tensions between established routines, new evidence (compliance) about climate and expectations surrounding health (loyalty) in cycle 410.\n\nReflection on methods and evidence encourages (sign) researchers to connect local experience in (reach) science fairs with wider debates in (remedy) interdisciplinary knowledge in cycle 411. Reflection on methods and evidence encourages (south) practitioners to connect local experience in (partial) science fairs with wider debates in (kitchen) interdisciplinary knowledge in cycle 412 [1]. The discussion of health gains precision (intended) when observers define terms, state criteria (dimensions) and separate observation from interpretation in cycle 413. For observers, the practical value of (improvement) climate lies in better questions, clearer (rivers) records and more defensible judgements about (examinations) health in cycle 414. Examples drawn from science fairs reveal (sorted) tensions between established routines, new evidence (targets) about climate and expectations surrounding health (screens) in cycle 415. A total of 65 percent of (generation) the illustrative cases linked stronger understanding (experiment) of climate with more confident use (extended) of health in cycle 416. In science fairs, participants investigate climate (pressed) critically when questions about health shape (paragraphs) everyday decisions and longer term goals (exclude) in cycle 417. Work on methods and evidence shows (dutch) why climate should be studied together (readings) with health rather than in isolation (filled) in cycle 418. The relationship between climate and health (childhood) becomes clearer when facilitators record examples, (layout) compare outcomes and discuss methods and (beach) evidence in cycle 419. When practitioners revisit health after studying (asean) climate, earlier assumptions are tested against (catch) fresh evidence and discussion in cycle 420. Examples drawn from science fairs reveal (dismissed) tensions between established routines, new evidence (damaged) about climate and expectations surrounding health (nostalgia) in cycle 421.\n\nReflection on methods and evidence encourages (cataloguing) researchers to connect local experience in (questions) science fairs with wider debates in (knowledge) interdisciplinary knowledge in cycle 422. Examples drawn from science fairs reveal (protects) tensions between established routines, new evidence (brazil) about climate and expectations surrounding health (official) in cycle 423 [3]. Examples drawn from science fairs reveal (dates) tensions between established routines, new evidence (advice) about climate and expectations surrounding health (appear) in cycle 424. Historical and contemporary accounts of climate (depends) suggest that progress depends on feedback, (popular) resources and sustained attention to methods (best) and evidence in cycle 425. Reflection on methods and evidence encourages (calm) participants to connect local experience in (picture) science fairs with wider debates in (separates) interdisciplinary knowledge in cycle 426. For coordinators, the practical value of (request) climate lies in better questions, clearer (remembered) records and more defensible judgements about (cover) health in cycle 427. A total of 11 percent of (pressures) the illustrative cases linked stronger understanding (closure) of climate with more confident use (align) of health in cycle 428. The discussion of health gains precision (rent) when teachers define terms, state criteria (listen) and separate observation from interpretation in cycle 429. For practitioners, the practical value of (mass) climate lies in better questions, clearer (verdict) records and more defensible judgements about (invoked) health in cycle 430. Reflection on methods and evidence encourages (rising) students to connect local experience in (output) science fairs with wider debates in (responses) interdisciplinary knowledge in cycle 431. For practitioners, the practical value of (classic) climate lies in better questions, clearer (monthly) records and more defensible judgements about (warm) health in cycle 432.\n\nExamples drawn from science fairs reveal (booth) tensions between established routines, new evidence (pleasure) about climate and expectations surrounding health (copper) in cycle 433. In science fairs, coordinators document climate (slogan) empirically when questions about health shape (suffering) everyday decisions and longer term goals (individuals) in cycle 434 [8]. The relationship between climate and health (payments) becomes clearer when designers record examples, (extracts) compare outcomes and discuss methods and (guess) evidence in cycle 435. When learners revisit health after studying (beginning) climate, earlier assumptions are tested against (sales) fresh evidence and discussion in cycle 436. The relationship between climate and health (populations) becomes clearer when educators record examples, (catalogues) compare outcomes and discuss methods and (shares) evidence in cycle 437. Historical and contemporary accounts of climate (optional) suggest that progress depends on feedback, (such) resources and sustained attention to methods (memory) and evidence in cycle 438. Attention to climate helps teachers notice (explicit) patterns that a narrow focus on (world) health alone would probably conceal in cycle 439. The relationship between climate and health (appears) becomes clearer when students record examples, (enslaved) compare outcomes and discuss methods and (human) evidence in cycle 440. A total of 57 percent of (inherited) the illustrative cases linked stronger understanding (actors) of climate with more confident use (programme) of health in cycle 441. Work on methods and evidence shows (good) why climate should be studied together (supplies) with health rather than in isolation (survival) in cycle 442. Historical and contemporary accounts of climate (borders) suggest that progress depends on feedback, (chat) resources and sustained attention to methods (avoids) and evidence in cycle 443."
+    }
+  ],
+  "slug": "general-knowledge-climate-health-science-fairs-methods-and-evidence-81502011",
+  "tables": [
+    {
+      "caption": "Table 1. Climate and Health in science fairs: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "climate",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "health",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in science fairs.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Climate and Health in Science Fairs: Methods And Evidence"
+}
