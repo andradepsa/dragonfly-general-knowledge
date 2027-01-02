@@ -1,0 +1,289 @@
+{
+  "abstract": "The objective of this theoretical article is to audit why screen colour and dye-lot variation can turn a successful export sale into a costly return for an artisan selling embroidery abroad through her own virtual shop. The method is a counterfactual audit of an invented composite ledger with 240 orders, split into two listing regimes of 120 orders each, with stated prices, return costs, contact counts and dye-lot codes. The first regime uses one warm indoor photograph and a poetic colour name. The second regime adds two-light photographs, a neutral reference card, a stated variation range, a dye-lot code and a pre-dispatch confirmation image. The result is that colour contacts fall from 21 to 7 and returns fall from 14 to 4 in the invented ledger. The avoided return cost is 290 monetary units, against 144 monetary units of extra listing and confirmation cost. The conclusion is that a small seller should name, show, bound, code and confirm colour before dispatch, because five avoided returns per 120 orders already cover the extra work in this scenario.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework steps and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the artisan, virtual shop, buyers, orders, dye lots, prices, costs and all scenario rows are an invented composite stated in the text, and no real person, shop, carrier or country is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Contribution before return cost = 68 - 41 = 27 monetary units per kept order",
+    "Return cost per parcel = 19 + 4 + 6 = 29 monetary units",
+    "Baseline return cost = 14 x 29 = 406 monetary units per 120 orders",
+    "Framework return cost = 4 x 29 = 116 monetary units per 120 orders",
+    "Avoided return cost = 406 - 116 = 290 monetary units per 120 orders",
+    "Extra framework cost = 120 x 1.20 = 144 monetary units",
+    "Net saving = 290 - 144 = 146 monetary units per 120 orders",
+    "Break-even avoided returns = 144 / 29 = 4.97, so 5 whole returns per 120 orders",
+    "Return-rate difference = 14/120 - 4/120 = 8.3 percentage points"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "artisan embroidery",
+    "screen colour",
+    "dye lot",
+    "product returns",
+    "cross-border e-commerce",
+    "online shop"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:41:37Z",
+  "references": [
+    {
+      "authors": "Li, P.; Guo, X.; Wu, C.; Spence, C.",
+      "database": "europepmc",
+      "doi": "10.3389/fpsyg.2022.1039875",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2022.1039875",
+      "title": "How multisensory perception promotes purchase intent in the context of clothing e-customisation",
+      "url": "https://doi.org/10.3389/fpsyg.2022.1039875",
+      "year": 2022
+    },
+    {
+      "authors": "Lee, E.; Chae, Y.",
+      "database": "europepmc",
+      "doi": "10.1371/journal.pone.0352028",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0352028",
+      "title": "Quantifying and modeling fabric surface roughness discrepancy: Consistency between physical and digital textures in online shopping",
+      "url": "https://doi.org/10.1371/journal.pone.0352028",
+      "year": 2026
+    },
+    {
+      "authors": "Kedia, S.; Madan, M.; Borar, S.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/1906.12128",
+      "title": "Early Bird Catches the Worm: Predicting Returns Even Before Purchase in Fashion E-commerce",
+      "url": "https://arxiv.org/abs/1906.12128",
+      "year": 2019
+    },
+    {
+      "authors": "Liao, R.; Chai, Y.",
+      "database": "europepmc",
+      "doi": "10.1038/s41598-025-17435-x",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-025-17435-x",
+      "title": "Research on the business performance evaluation method for small and medium-sized enterprises in cross-border e-commerce based on artificial bee colony optimized LSTM model",
+      "url": "https://doi.org/10.1038/s41598-025-17435-x",
+      "year": 2025
+    },
+    {
+      "authors": "Hui, G.; Al Mamun, A.; Reza, M. N. H.; Hussain, W. M. H. W.",
+      "database": "europepmc",
+      "doi": "10.1016/j.heliyon.2024.e41156",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/10.1016/j.heliyon.2024.e41156",
+      "title": "An empirical study on logistic service quality, customer satisfaction, and cross-border repurchase intention",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e41156",
+      "year": 2025
+    },
+    {
+      "authors": "Wang, J. H.; Min, Y.; Xiong, J. Q.; Fang, M.; Mohd Rahim, M. S.; Chen, D. L.",
+      "database": "europepmc",
+      "doi": "10.1038/s41598-026-58724-3",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-026-58724-3",
+      "title": "Novel online fabric color difference detection system based on machine vision",
+      "url": "https://doi.org/10.1038/s41598-026-58724-3",
+      "year": 2026
+    },
+    {
+      "authors": "Guo, J.; Zhao, Y.; Zhang, W.; Lu, K.; Feng, X.; Xia, T.",
+      "database": "europepmc",
+      "doi": "10.3390/bs15050673",
+      "source": "Behavioral Sciences",
+      "source_site": "https://doi.org/10.3390/bs15050673",
+      "title": "The Influence of the Information Richness of Interfaces on Consumers' Purchase Intention: The Sequential Mediating Effects of Cognitive Load, Mental Imagery, and Flow Experience",
+      "url": "https://doi.org/10.3390/bs15050673",
+      "year": 2025
+    },
+    {
+      "authors": "Shan, S.; Yang, Y.; Li, C.",
+      "database": "europepmc",
+      "doi": "10.3390/bs14090823",
+      "source": "Behavioral Sciences",
+      "source_site": "https://doi.org/10.3390/bs14090823",
+      "title": "Which Receives More Attention, Online Review Sentiment or Online Review Rating? Spillover Effect Analysis from JD.com",
+      "url": "https://doi.org/10.3390/bs14090823",
+      "year": 2024
+    },
+    {
+      "authors": "Lin, R.; He, X.; Feng, J.; Nasser Zalmout, N.; Liang, Y.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2106.04630",
+      "title": "PAM: Understanding Product Images in Cross Product Category Attribute Extraction",
+      "url": "https://arxiv.org/abs/2106.04630",
+      "year": 2021
+    },
+    {
+      "authors": "Wang, R.; Chen, Z.; Zhang, M. R.; Li, Z.; Liu, X.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2102.00576",
+      "title": "Revamp: Enhancing Accessible Information Seeking Experience of Online Shopping for Blind or Low Vision Users",
+      "url": "https://arxiv.org/abs/2102.00576",
+      "year": 2021
+    },
+    {
+      "authors": "Schrotenboer, A. H.; Wruck, S.; Vis, I. F. A.; Roodbergen, K. J.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/1909.01794",
+      "title": "Integration of returns and decomposition of customer orders in e-commerce warehouses",
+      "url": "https://arxiv.org/abs/1909.01794",
+      "year": 2019
+    },
+    {
+      "authors": "Huang, Q.; Kumarasinghe, P. J.",
+      "database": "europepmc",
+      "doi": "10.1016/j.heliyon.2024.e36621",
+      "source": "Heliyon",
+      "source_site": "https://doi.org/10.1016/j.heliyon.2024.e36621",
+      "title": "Unleashing global opportunities: Exploring the digitalization journey of small and medium-sized enterprises in China and Sri Lanka's thriving E-commerce landscapes",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e36621",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An embroidered table runner can cross an ocean more easily than its colour can cross a screen. The buyer sees a rectangle of light on a telephone or computer. The seller sees thread, cloth, daylight, shadow and the small differences between one dye lot and the next. When the parcel arrives, those two views meet for the first time. If the red looks browner, duller or darker than expected, the buyer may read the difference as a defect rather than as handmade variation. That reading matters because a return across a border can erase the margin on several successful orders.\n\nThis article examines that gap through an invented composite case. The artisan sells embroidered table runners abroad through her own virtual shop. She is not presented as a real person, and no real shop, buyer, carrier or country is assessed. The scenario is stated in full so that every calculation can be checked. Its purpose is theoretical and practical at once. It asks which listing practices make colour variation visible before payment, rather than discoverable only after delivery.\n\nOnline buying already separates touch, weight, texture and colour from the object itself. Research on clothing e-customisation shows that multisensory perception can shape purchase intent even when the buyer cannot handle the garment [1]. Work on fabric texture discrepancy likewise treats the gap between physical and digital presentation as a measurable online shopping problem [2]. Colour belongs in the same family of problems. A photograph is evidence, but it is also a translation. Lighting, camera processing, screen settings and surrounding colours all edit that translation before the buyer judges it.\n\nReturns research gives the translation a price. Fashion e-commerce studies try to predict returns even before purchase, because a returned item is not simply a cancelled sale [3]. For a large platform, return handling can be spread across warehouses, carriers and resale channels. For a single artisan, one reverse shipment may cost almost as much as the profit from the order itself. The smaller the seller, the more a preventable misunderstanding behaves like a fixed tax on exporting.\n\nCross-border selling adds a second layer to the same problem. Studies of small and medium-sized enterprises in cross-border e-commerce treat performance as a mix of product, platform, logistics and trust conditions [4]. Logistics service quality also shapes satisfaction and repurchase intention across borders [5]. A colour dispute therefore harms more than one transaction. It can produce a refund, a negative review, a lost repeat buyer and a parcel that returns too late to sell in the same season.\n\nThe contribution of this article is a novel audit framework called Name, Show, Bound, Code and Confirm. The framework is new in its combination, although each element is deliberately ordinary. It asks the seller to name colour in plain words, show it under two lights, bound the acceptable variation, code the dye lot and confirm the actual piece before dispatch. The claim is modest. Better colour information will not remove taste, fraud, damage or sizing errors. It should, however, move honest disagreement earlier, when a message costs minutes and a return costs money.\n\nThree questions organise the audit. First, how large must the reduction in returns be for extra colour work to pay for itself? Second, which parts of the framework address screen error, and which parts address real variation between dye lots? Third, where does disclosure stop helping and start burdening the buyer with confusing detail? The answers are developed through scenario arithmetic, sensitivity checks and a clear separation between invented values and cited literature.\n\nThe problem is easy to underestimate because colour words feel shared. Red, brick, rust, wine and terracotta appear to point to stable families. In practice, each word carries a local history of clay, fruit, cloth, paint and soil. A buyer in another country may attach the same English word to a different object. Translation therefore does not finish when the dictionary equivalent is found. The listing must anchor the word to visible comparisons that travel better than the word alone.\n\nA handmade object adds a second expectation that can conflict with the first. Buyers often say that they value irregularity, small stitches and signs of the hand. That tolerance usually has an unstated boundary. A slightly uneven edge may read as craft, while a darker red may read as the wrong product. The difference is not hypocrisy. Pattern irregularity confirms that a person made the piece. Colour shift can suggest that a different piece, a different batch or a different seller entered the parcel.\n\nExport distance changes the ethics of that boundary. A local buyer can return to a market stall, compare pieces side by side and exchange one runner for another. A distant buyer receives one object after weeks of waiting and must decide whether disappointment is worth another international parcel. The seller, meanwhile, cannot simply place the returned runner back on the stall the next morning. Distance turns a small perceptual gap into a decision with postage, delay, customs handling and seasonal loss attached.\n\nThis article therefore treats prevention as a form of respect for both parties. The buyer is not asked to become a colour scientist. The seller is not asked to buy a studio. Each side is given a clearer moment of agreement before the object travels. That moment is the real product of the framework. The photographs, names and codes are only tools for creating it.\n\nThe case also speaks to general knowledge in the broad sense used by this journal. A buyer needs to combine language, image, number and material judgement in one ordinary decision. A seller needs the same combination when she writes the listing. Neither side is helped by pretending that a photograph is the object itself. The audit makes that hidden reasoning explicit, step by step, so that it can be taught, checked and improved [1][2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Colour in an online listing is produced by a chain, not by a single photograph. Thread reflects light according to its dye, fibre, twist and surface. A camera sensor records that reflection under a chosen exposure and white balance. Software then compresses the image and a screen emits it again under different brightness and colour settings. The buyer finally compares the screen image with memory, room light and the cloth already on the table. A mismatch can enter at every link. Calling the result simply a bad photograph hides the number of places where care can help.\n\nTextile colour measurement shows why unaided naming is fragile. Machine-vision research on fabric colour difference treats small colour gaps as detectable signals that need controlled comparison [6]. An artisan without laboratory equipment cannot reproduce that precision at a kitchen table. She can still borrow the underlying discipline. A neutral reference card, a fixed distance, the same background and two named light conditions turn casual pictures into comparable records. The aim is not laboratory truth. The aim is a stable promise that the buyer can interpret.\n\nInformation richness also cuts both ways. Research on interface information richness links richer presentation with mental imagery and purchase intention, while also recognising cognitive load [7]. A listing with twelve photographs, five colour names and a long warning may look careful yet leave the buyer less certain. The useful unit is not more information in general. It is the smallest set of cues that separates three different claims. Those claims are the colour family, the expected variation range and the identity of the exact piece being sent.\n\nReviews complicate that separation after the sale. Online review sentiment and rating can spill over into later buyers' judgements, so one colour complaint may colour the whole shop [8]. A review saying that the red was darker than the photograph is ambiguous evidence. It may reveal a misleading image, a dark dye lot, a bright screen or a buyer who expected a different red. Without a dye-lot code and a retained dispatch image, the seller cannot tell which explanation fits. The shop then learns only that somebody was unhappy, not which link in the chain failed.\n\nProduct images also carry structured attributes, whether the seller states them or not. Research on product image understanding extracts attributes across categories from visual presentation [9]. Buyers perform a similar extraction informally. They infer colour, material, thickness, quality and even honesty from one image. If the listing text says handmade variation while the photograph shows a single saturated hero image, the image usually wins. The framework therefore treats photographs, names and codes as one message. Any part that contradicts the others weakens the whole promise.\n\nAccessibility research warns against making colour the only channel of information. Work on online shopping for blind or low-vision users shows how much product knowledge can be trapped inside images [10]. A plain colour name, a comparison with a familiar object and a written variation note help buyers who cannot rely on the photograph alone. They also help every buyer on a dim screen, in bright sunlight or with colour-vision difference. Good disclosure is therefore not a decorative extra. It is a second route to the same fact.\n\nReturns logistics complete the theoretical picture. Integrating returns into warehouse and order processes is a recognised e-commerce problem because returned goods need inspection, routing and a new decision [11]. A home-based artisan performs all those tasks herself. She opens the parcel, checks for stains or pulled threads, decides whether the piece can be resold, photographs it again and answers the buyer. The cash cost of reverse shipping is visible. The time cost is easier to ignore and therefore easier to underprice.\n\nDigitalisation research on smaller firms adds a final caution. Moving a small enterprise into e-commerce can open distant markets, but it also transfers tasks from intermediaries to the seller [12]. The artisan becomes photographer, translator, packer, customs clerk and returns desk. A framework that demands studio equipment would fail that reality. The test used here is stricter and more useful. Each step must be possible with a telephone, daylight, a printed grey card, thread labels and a short message template.\n\nMetamerism deepens the chain problem in a way that ordinary advice misses. Two threads can look alike under warm indoor light and separate under daylight. The reverse can also happen, with a clear daylight match becoming dull beside a lamp. A single photograph hides which light condition produced the agreement. Showing the piece under two lights does not remove metamerism. It reveals whether the colour family survives a change of room, which is the condition the buyer will actually test at home.\n\nTelephone photography adds automatic decisions that the seller may never see. Phones brighten shadows, saturate reds, sharpen edges and correct white balance toward an assumed neutral scene. Those choices are designed to make ordinary snapshots pleasing. A product listing needs a different virtue, namely repeatability. Locking exposure where possible, avoiding filters and keeping the grey card in frame all reduce silent editing. The resulting image may look less dramatic. That loss of drama is evidence that the listing is serving comparison rather than advertising alone.\n\nColour naming has a similar repeatability problem. A poetic name can help a buyer remember a design, but it cannot carry the specification by itself. Brick red becomes more useful when paired with two boundaries, such as darker than tomato and browner than scarlet. The comparison objects are imperfect, yet they locate the colour between familiar points. A buyer who dislikes brown-red can leave before payment. A buyer who wants exactly that muted tone can order with greater confidence.\n\nThe physical thread card inside the parcel also has theoretical weight. It gives the buyer a small sample that can be held beside the runner in home light. More importantly, it carries the dye-lot code in a form that survives after the listing page changes. If a second runner is ordered months later, the card lets both parties ask whether the same lot remains available. Without that object, repeat purchase depends on memory and on a photograph that may have been replaced.\n\nPlatform presentation can work against all these cautions. Marketplaces and social feeds reward saturated thumbnails that stop a scrolling thumb. A muted, accurate image may receive fewer clicks than a glowing one. The seller then faces a conflict between attention and accuracy. The framework resolves that conflict by separating the first image from the specification images. The first image may show the runner in a beautiful setting. The following images must do the plainer work of daylight, indoor light, variation bound and lot identity.\n\nEnvironmental cost belongs in the background as well, even when it is not priced in the ledger. A returned textile parcel consumes transport, packaging and handling for no final use. If the piece cannot be resold, the materials and labour are wasted as well. Preventing one avoidable return is therefore not only a margin decision. It is also a small refusal to spend fuel and cloth on a misunderstanding that a clearer listing could have settled.\n\nTrust is the final theoretical element, and it should not be reduced to a star rating. Trust grows when the delivered object falls inside the range that the listing taught the buyer to expect. It falls when each surprise requires a new explanation after payment. Richer information helps only when it narrows that expectation honestly, rather than decorating uncertainty with more images [7][8]. The framework is therefore a trust device as much as a colour device."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite ledger. No buyers were interviewed and no shop records were collected. The sample is a constructed set of 240 orders for one embroidered table runner design. The orders are split into two sequential regimes of 120 orders each. This design is chosen for transparent arithmetic, not for causal proof. A real sequential comparison would face season, price, traffic and reputation changes. Those confounders are named here so that the scenario is not mistaken for field evidence.\n\nThe first regime is the baseline listing. It uses one warm indoor photograph, the colour name terracotta red and no dye-lot code. The buyer sees the runner folded on a wooden table. The listing says that handmade pieces may vary slightly. It does not say whether slightly means a shade, a pattern shift or a different red family. After payment, the seller packs the next finished piece without sending a confirmation image. Colour disagreement can therefore appear only after international delivery.\n\nThe second regime applies the new framework to the same design. Name means a plain label such as brick red, darker than tomato and browner than scarlet. Show means two photographs, one in open shade daylight and one under warm indoor light, each with a neutral grey card at the edge. Bound means a third image with the lightest and darkest acceptable pieces from the current dye lot. Code means a lot label such as L3 on the listing, the thread card and the parcel note. Confirm means a short pre-dispatch message with a photograph of the actual piece.\n\nThe selection criteria for scenario values are stated before the results. The selling price is 68 monetary units per runner. Production and outbound delivery together cost 41 monetary units. The contribution before any return cost is therefore 27 monetary units per kept order. A return costs 29 monetary units in total. That total combines 19 units of reverse shipping, 4 units of inspection and repacking, and 6 units of expected discount loss on resale. These are invented audit values, not market estimates.\n\nThe extra cost of the second regime is 1.20 monetary units per order. It covers card printing, extra photographs, lot labelling and a four-minute confirmation message, all amortised across orders. Across 120 orders, the extra cost is 144 monetary units. The analysis compares contact counts, return counts, return cost and net saving. It then asks a break-even question. How many avoided returns would be needed to cover 144 units if each avoided return saves 29 units?\n\nThe protocol also separates contacts from returns. A contact is a buyer message saying that the colour differs from expectation. A return is a contact that ends with the parcel travelling back. Some contacts end with explanation, a partial refund or acceptance after seeing the piece in daylight. Counting only returns would hide the service burden. Counting only contacts would hide the cash loss. The audit therefore tracks both, and it treats a contact resolved without return as a partial success rather than as silence.\n\nFive dye lots are included in the invented data source. Lot codes run from L1 to L5 across the 240 orders. The lots differ in depth because thread was bought in separate batches. The audit records orders, colour contacts and returns by lot. This step tests whether a general listing improvement is enough. If one lot produces a disproportionate share of disputes, the correct response may be to relabel, discount, separate or withdraw that lot. Averages can hide exactly the batch that needs action.\n\nThe review procedure is deliberately conservative. Literature is used to ground mechanisms, not to borrow effect sizes. No cited study is treated as evidence that this artisan would obtain the invented reduction. The scenario result is read as a threshold exercise. It shows how much improvement would be enough, which costs dominate and which records a real seller should keep. That restraint is part of the method, because a theoretical article should not dress arithmetic as observation.\n\nThe audit record for each invented order contains eight fields. Those fields are order number, dye lot, listing regime, dispatch confirmation sent, buyer reply, colour contact, return outcome and resale outcome. A real seller could keep the same fields in a notebook or spreadsheet. The point of the record is not bureaucracy. It is to stop memory from rewriting a dispute after the refund has been paid. Written fields preserve whether the buyer saw the actual piece and which lot travelled.\n\nThree decision rules are fixed before the results are read. First, a lot is flagged when its contact rate is at least double the rate of the remaining lots. Second, the framework is judged by break-even avoided returns rather than by praise for richer listings. Third, a contact resolved without return is counted as service cost but not as return cost. These rules prevent the audit from moving its target after seeing favourable numbers. They also give a small seller actions that can be taken without statistical training.\n\nThe comparison does not assume that every buyer reads every word. Some buyers will look only at the first photograph and price. Some will open the confirmation message and reply with a symbol. Some will ignore the message until the parcel arrives. The framework is therefore layered. The plain colour name appears near the title, the bound image appears early in the gallery and the confirmation image arrives after payment. A buyer who misses one layer may still meet another before the parcel crosses a border.\n\nMade-to-order and ready-made pieces are treated differently inside the same protocol. A ready-made runner can be photographed as the exact object for sale. A made-to-order runner cannot be confirmed until it exists, so the listing must promise a confirmation step before dispatch. That promise adds waiting time and should be stated beside the production time. If the buyer refuses the finished shade, the seller still holds an unsold piece. Even then, refusal before international postage is cheaper than refusal after delivery.\n\nThe analysis also checks arithmetic consistency across tables. Contacts in the two regimes sum to the dye-lot contact total. Returns in the two regimes sum to the dye-lot return total. Orders in the dye-lot table sum to 240. Those checks sound elementary, yet they protect the audit from a common spreadsheet failure. A persuasive percentage built on inconsistent totals would be worse than no percentage at all.\n\nOne further safeguard concerns the order of reading. The break-even threshold is calculated before any judgement about whether the framework feels modern or professional. That order matters because attractive practices can survive long after their costs exceed their benefits. A small seller has limited evenings, limited thread money and limited attention. The method protects those limits by asking each added step to earn its place in avoided contacts, avoided returns or clearer records [11][12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a large fall in colour contacts in the invented ledger. The baseline regime produces 21 colour contacts from 120 orders, or 17.5 percent. The framework regime produces 7 contacts from 120 orders, or 5.8 percent. The difference is 14 fewer contacts, equal to 11.7 percentage points. This finding shows the service value of earlier disclosure even before cash is counted. Fourteen avoided disputes mean fourteen fewer long message threads, fewer photographs exchanged after delivery and fewer chances for a misunderstanding to harden into a public review.\n\nReturns fall by a smaller absolute number but with larger financial weight. The baseline regime produces 14 returns, or 11.7 percent of orders. The framework regime produces 4 returns, or 3.3 percent of orders. The difference is 10 avoided returns per 120 orders, or 8.3 percentage points. The relative reduction is about 71.4 percent. That relative figure sounds dramatic and should be handled carefully. With small counts, a change of two returns would move the percentage sharply. The absolute count is the safer unit for a small seller.\n\nThe cash result follows directly from those counts. Fourteen baseline returns at 29 monetary units each cost 406 units. Four framework returns at the same unit cost total 116 units. The avoided return cost is therefore 290 units per 120 orders. Against that saving stands the extra framework cost of 144 units. The net saving is 146 units per 120 orders, or about 1.22 units per order. The evidence in this scenario demonstrates a positive margin, but it does not demonstrate that any real shop would obtain the same counts.\n\nThe break-even result is more useful than the headline saving. Dividing the extra cost of 144 units by the saving of 29 units per avoided return gives 4.97 returns. In whole parcels, five avoided returns per 120 orders cover the extra work. That threshold is half the invented improvement of ten avoided returns. A seller does not need to believe the full scenario to use the test. She only needs to ask whether better colour disclosure could plausibly prevent five returns in her next 120 export orders.\n\nSensitivity analysis shows where the argument can break. If a return costs only 15 monetary units, because reverse shipping is cheap or resale is easy, the break-even point rises to 9.6 avoided returns. The invented improvement of ten would then barely cover the extra cost. If the extra framework cost doubles to 2.40 units per order, the break-even point also rises to about ten avoided returns. The framework is therefore strongest where reverse shipping is expensive, resale is uncertain and confirmation messages stay short. It is weakest where returns are cheap and seller time is scarce.\n\nThe dye-lot result prevents a purely photographic interpretation. Across both regimes, lot L3 accounts for 44 orders, 9 colour contacts and 6 returns. Its contact rate is about 20.5 percent and its return rate is about 13.6 percent. The other lots range from 4 to 6 contacts each. This pattern shows that one darker thread batch can drive a large share of disputes. Better photographs would reveal that batch more honestly. They would not make the batch match the earlier red. Coding the lot lets the seller separate L3 as deep brick, price it knowingly or reserve it for buyers who confirm that shade.\n\nThe distinction between screen error and real variation is the central discussion point. Screen error means the piece is within the promised range, but the buyer saw it wrongly. Real variation means the piece sits outside the range that earlier buyers received. The first problem calls for better images, names and reference cards. The second problem calls for batch control, relabelling or refusal to sell under the old name. Treating both as buyer misunderstanding would be unfair. Treating both as seller fault would be equally crude. The lot code is what allows the two explanations to be separated after a complaint.\n\nConfirmation before dispatch changes the timing of consent. In the baseline regime, the buyer consents to an ideal image and receives a particular piece. In the framework regime, the buyer sees the actual piece beside the grey card before it travels. Silence after a clear message is not perfect consent, and a seller should state the reply window plainly. Even so, a short confirmation step gives the buyer a cheap exit before postage becomes international. It also creates a dated record if the delivered colour is later disputed.\n\nThere is a risk that disclosure becomes a shield rather than a service. A seller could bury a real colour shift under warnings about screens, handmade variation and dye lots. That use would damage trust and would not be rescued by a framework name. The bound image must show the true lightest and darkest pieces that may be sent. The plain name must change when a new lot changes family. The confirmation photograph must show the actual piece, not the best piece. Without those disciplines, the framework becomes decoration on the same old promise.\n\nThe result also has a boundary at the level of taste. Some buyers will dislike a colour that was shown accurately. Some will order for a room that changes after purchase. Some will use a return policy as a free trial. Colour disclosure cannot and should not try to eliminate those cases. Its proper target is preventable surprise. That target is large enough to matter for a small exporter, because preventable surprise is the part of returns that better information can move from the border back to the listing page.\n\nThe contact result deserves separate attention because service time is often treated as free. Fourteen fewer colour contacts per 120 orders means fewer evenings spent answering messages across time zones. It also means fewer partial refunds offered simply to end a painful exchange. A seller who values her time at zero will underprice the framework benefit. A seller who counts message time honestly may find that contact reduction matters almost as much as avoided postage. The ledger keeps those benefits apart so that each reader can price time locally.\n\nThe lot pattern suggests a concrete action for L3. The seller should not keep selling that batch under the same unqualified name as the earlier lots. She can rename it deep brick, show it beside the standard brick piece and offer it to buyers who prefer the darker tone. If the batch is small, she can reserve it for local sale where comparison is easy. If the batch is large, a separate listing is cleaner than a warning buried in the old listing. Coding creates the option; judgement decides which option fits.\n\nConfirmation replies create another useful distinction. A buyer who approves the dispatch image and later complains about colour may still have a valid complaint about damage, size or stitching. The colour claim, however, becomes narrower and easier to discuss. A buyer who never received a confirmation image stands in a different position. The seller should not use the framework as a legal trap. Its value lies in shared evidence, not in winning an argument against a disappointed customer.\n\nThere is also a pricing implication that the headline saving hides. If colour disclosure reduces returns, the seller may choose to keep the price unchanged and rebuild margin. She may instead lower the export price slightly, offer a thread card in every parcel or pay for better packaging. The audit does not dictate that choice. It shows that preventable returns are a hidden price component. Once that component shrinks, the seller gains room to decide where the recovered value should go.\n\nThe framework could fail if the confirmation step delays dispatch beyond the promised date. Buyers may accept a colour check but not an unexplained extra week. The message template should therefore state the reply window and the default action. For example, the seller can say that the parcel will travel after approval or after two days without reply, according to the shop policy. That policy must be visible before payment. A surprise delay would replace colour surprise with time surprise.\n\nTranslation quality remains a residual risk. Plain colour comparisons can mistranslate when the comparison object is unfamiliar or differently coloured in another place. Tomato, brick and scarlet are widely known, but no comparison is universal. The bound image and grey card carry part of the load when words wobble. A short note in the buyer's language, checked by a competent speaker where possible, is better than a long automatic translation. Brevity is not only style here. It reduces the surface on which translation error can act.\n\nThe discussion finally returns to scale. A large retailer can absorb colour returns as a predictable percentage and negotiate reverse logistics. A single artisan experiences the same percentage as a few memorable parcels that consume a week of income. That difference explains why a modest framework can matter more at small scale. The absolute saving of 146 units may look minor in a platform report. In a household workshop, it can represent thread for the next batch or the cost of keeping the virtual shop open.\n\nA last result concerns learning speed. With lot codes and confirmation images retained, the seller can learn from a single dispute instead of waiting for a season of returns. One complaint attached to L3, a daylight image and an approval reply tells a different story from one complaint with no lot and no dispatch record. The evidence does not become perfect, but it becomes attributable. Attributable evidence is what allows a small workshop to change the right variable next time [6][9]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit supports a practical conclusion for the invented artisan case. Colour should be treated as part of the product specification, not as a photographic mood. A plain name, two-light images, a stated variation bound, a dye-lot code and a pre-dispatch confirmation together move disagreement earlier. In the scenario, contacts fall from 21 to 7 and returns fall from 14 to 4 per 120 orders. Those invented counts produce a net saving of 146 monetary units after extra listing cost [3][11].\n\nThe threshold result is the part most ready for real use. Five avoided returns per 120 orders cover the framework cost when each return costs 29 units. A seller can replace every invented value with her own price, postage, time and resale loss. She can then judge whether the required improvement is plausible before changing her shop. That local calculation matters more than the exact scenario outcome, because cross-border costs differ sharply by route and product [4][5].\n\nThe framework also protects fairness in both directions. Buyers receive a clearer promise and a chance to stop a parcel before it travels. Sellers receive records that separate screen error, dye-lot drift and simple change of taste. Those records make reviews, refunds and relabelling decisions more accurate [6][8]. They also respect buyers who cannot judge colour from an image alone, because the written name and bound carry information outside the photograph [10].\n\nThe final recommendation is therefore small, testable and reversible. Photograph the next dye lot beside a neutral card in daylight and indoor light. Name the colour against familiar objects. Show the lightest and darkest acceptable pieces. Put the lot code on the listing and parcel. Send the actual piece image before dispatch and keep the reply. If contacts and returns do not fall enough to pass the local break-even test, simplify the steps rather than adding more warnings. The contribution is not a promise that colour will match every screen. It is a disciplined way to make mismatch rarer, earlier and easier to explain.\n\nA seller who adopts the framework should begin with one design and one dye lot. She should record contacts, returns, message time and resale outcomes for the next 120 orders or for a stated shorter period. The record should be compared with the break-even threshold calculated from her own costs. That small test respects the limits of this theoretical audit. It also turns a general recommendation into local evidence without demanding a research project from a working artisan.\n\nThe wider lesson reaches beyond embroidery. Any small seller whose product depends on colour, texture, scent, sound or fit faces the same translation problem. The screen promises one sensory object and the parcel delivers another. Naming, showing, bounding, coding and confirming cannot abolish that gap. They can make the gap visible while it is still cheap to close. For the artisan selling abroad, that visibility is the difference between a colour that travels once and a red that has to travel twice.\n\nThat is the standard by which the framework should be judged in practice. It succeeds when fewer buyers are surprised, fewer parcels travel back and fewer disputes depend on memory. It fails when it adds delay, confusion or false confidence. The invented ledger shows a favourable case and the threshold at which favour would disappear. The next step belongs to real records, kept honestly by sellers who know their own costs [3][5]."
+    }
+  ],
+  "slug": "artisan-embroidery-export-screen-colour-dye-lot-return-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite colour contacts, returns and costs under a baseline listing and the Name, Show, Bound, Code and Confirm framework, with 120 orders in each regime.",
+      "rows": [
+        [
+          "Measure",
+          "Baseline listing",
+          "Framework listing",
+          "Difference"
+        ],
+        [
+          "Orders",
+          "120",
+          "120",
+          "0"
+        ],
+        [
+          "Colour contacts",
+          "21 (17.5 percent)",
+          "7 (5.8 percent)",
+          "14 fewer contacts"
+        ],
+        [
+          "Returns",
+          "14 (11.7 percent)",
+          "4 (3.3 percent)",
+          "10 fewer returns"
+        ],
+        [
+          "Return cost at 29 units each",
+          "406 units",
+          "116 units",
+          "290 units avoided"
+        ],
+        [
+          "Extra framework cost",
+          "0 units",
+          "144 units",
+          "144 units added"
+        ],
+        [
+          "Net position",
+          "406 units of return cost",
+          "260 units combined cost",
+          "146 units saved"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented composite orders, colour contacts and returns by dye lot across both listing regimes.",
+      "rows": [
+        [
+          "Dye lot",
+          "Orders",
+          "Colour contacts",
+          "Returns",
+          "Contact rate"
+        ],
+        [
+          "L1",
+          "48",
+          "4",
+          "2",
+          "8.3 percent"
+        ],
+        [
+          "L2",
+          "52",
+          "5",
+          "3",
+          "9.6 percent"
+        ],
+        [
+          "L3",
+          "44",
+          "9",
+          "6",
+          "20.5 percent"
+        ],
+        [
+          "L4",
+          "50",
+          "6",
+          "4",
+          "12.0 percent"
+        ],
+        [
+          "L5",
+          "46",
+          "4",
+          "3",
+          "8.7 percent"
+        ],
+        [
+          "Total",
+          "240",
+          "28",
+          "18",
+          "11.7 percent"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Red That Travelled Twice: A Screen Colour and Dye-Lot Return Audit for an Artisan Selling Embroidery Abroad"
+}
