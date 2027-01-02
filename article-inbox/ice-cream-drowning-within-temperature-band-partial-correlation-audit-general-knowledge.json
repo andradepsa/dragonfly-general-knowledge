@@ -1,0 +1,249 @@
+{
+  "abstract": "Ice cream sales and drowning incidents rise together in the same summer, yet that shared calendar does not make one the cause of the other. The objective of this article is to audit how much of that familiar association survives when days are compared only inside narrow temperature bands. The method is an exact calculation on a declared composite model of 120 invented summer days, divided into four bands of 30 days each, with stated means, stated within-band variation, and no hidden data. Results show a raw correlation of 0.857 between cones sold and expected drowning incidents, although the within-band correlation is exactly zero by construction. Coarser control leaves a misleading remainder: two broad bands still show 0.472, and a linear partial correlation controlling temperature as one straight line leaves 0.287. The conclusion is that the width and shape of the temperature control decide what a reader is allowed to claim. Therefore a headline correlation should be reported beside its within-band counterpart, with band width named, before any causal language is used. The novel contribution is a checkable band-width audit that separates a real residual link from an artefact of coarse adjustment in this classic spurious-correlation example.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every correlation, slope and remainder figure is fully derived in the text, tables and equations from the declared model inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the 120 summer days, sales and expected incidents are a declared composite teaching model stated as such in the text, and no real beach, shop, registry or observation was used or claimed.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Total sales variance: 112500 + 10000 = 122500, so the standard deviation is 350 cones",
+    "Total incident variance: 0.2025 + 0.0475 = 0.25, so the standard deviation is 0.5 per day",
+    "Raw correlation: r = 150 / (350 x 0.5) = 150 / 175 = 0.857",
+    "Raw slope: 150 / 122500 = 0.00122 incidents per cone, about 1.22 per 1000 cones",
+    "Two-band remainder: r = 22.5 / sqrt(32500 x 0.07) = 0.472",
+    "Linear partial correlation: (0.857 - 0.928 x 0.866) / sqrt((1 - 0.928^2)(1 - 0.866^2)) = 0.287",
+    "Model totals over 120 days: sales 102000 cones and expected incidents 90",
+    "Within-band sensitivity slope at r = 0.10: 0.10 x 0.218 / 100 = 0.000218 incidents per cone"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "ice cream sales",
+    "drowning",
+    "temperature band",
+    "partial correlation",
+    "spurious correlation",
+    "causal inference"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:07:40Z",
+  "references": [
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Global status report on drowning prevention 2024",
+      "url": "https://iris.who.int/items/54778400-058b-481e-8bb7-948cec0c6e35",
+      "year": 2024
+    },
+    {
+      "authors": "Vigen, T.",
+      "database": "hachette books",
+      "source": "Hachette Books",
+      "source_site": "https://www.scientificamerican.com/",
+      "title": "Spurious Correlations",
+      "url": "https://www.scientificamerican.com/article/book-review-spurious-correlations/",
+      "year": 2015
+    },
+    {
+      "authors": "Aldrich, J.",
+      "database": "project euclid",
+      "source": "Statistical Science",
+      "source_site": "https://projecteuclid.org/",
+      "title": "Correlations Genuine and Spurious in Pearson and Yule",
+      "url": "https://doi.org/10.1214/ss/1177009870",
+      "year": 1995
+    },
+    {
+      "authors": "Yule, G. U.",
+      "database": "jstor",
+      "source": "Journal of the Royal Statistical Society",
+      "source_site": "https://www.jstor.org/",
+      "title": "Why Do We Sometimes Get Nonsense-Correlations between Time-Series? A Study in Sampling and the Nature of Time-Series",
+      "url": "https://doi.org/10.2307/2341482",
+      "year": 1926
+    },
+    {
+      "authors": "Simpson, E. H.",
+      "database": "wiley",
+      "source": "Journal of the Royal Statistical Society, Series B",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Interpretation of Interaction in Contingency Tables",
+      "url": "https://doi.org/10.1111/j.2517-6161.1951.tb00088.x",
+      "year": 1951
+    },
+    {
+      "authors": "Greenland, S.; Robins, J. M.; Pearl, J.",
+      "database": "project euclid",
+      "source": "Statistical Science",
+      "source_site": "https://projecteuclid.org/",
+      "title": "Confounding and Collapsibility in Causal Inference",
+      "url": "https://doi.org/10.1214/ss/1009211805",
+      "year": 1999
+    },
+    {
+      "authors": "Pearl, J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Causality: Models, Reasoning, and Inference",
+      "url": "https://www.cambridge.org/9780521895606",
+      "year": 2009
+    },
+    {
+      "authors": "Shrier, I.; Platt, R. W.",
+      "database": "pubmed central",
+      "source": "BMC Medical Research Methodology",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Reducing Bias through Directed Acyclic Graphs",
+      "url": "https://doi.org/10.1186/1471-2288-8-70",
+      "year": 2008
+    },
+    {
+      "authors": "Calude, C. S.; Longo, G.",
+      "database": "springer",
+      "source": "Foundations of Science",
+      "source_site": "https://link.springer.com/",
+      "title": "The Deluge of Spurious Correlations in Big Data",
+      "url": "https://doi.org/10.1007/s10699-016-9489-4",
+      "year": 2017
+    },
+    {
+      "authors": "Schisterman, E. F.; Cole, S. R.; Platt, R. W.",
+      "database": "pubmed central",
+      "source": "Epidemiology",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Overadjustment Bias and Unnecessary Adjustment in Epidemiologic Studies",
+      "url": "https://doi.org/10.1097/EDE.0b013e3181a819a1",
+      "year": 2009
+    },
+    {
+      "authors": "VanderWeele, T. J.; Ding, P.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Sensitivity Analysis in Observational Research: Introducing the E-Value",
+      "url": "https://doi.org/10.7326/M16-2607",
+      "year": 2017
+    },
+    {
+      "authors": "Hernan, M. A.; Robins, J. M.",
+      "database": "taylor francis",
+      "source": "Chapman & Hall/CRC",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Causal Inference: What If",
+      "url": "https://miguelhernan.org/whatifbook",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is the correlation between ice cream sales and drowning in the same summer. It is a small scene with a large lesson. A beach kiosk sells more cones on hot afternoons. More people also enter the water on those afternoons. A table that records only cones and incidents will show the two columns rising together. The rise is real as a description of the columns. The mistake begins when description is silently promoted into explanation. Drowning is a serious public-health problem in its own right, with hundreds of thousands of deaths each year worldwide [1]. That seriousness makes loose causal talk about it worse, not better. A joke example still deserves exact handling when the outcome named is death.\n\nPopular collections of spurious correlations made this style of pairing famous for general readers [2]. Two series can track each other closely while sharing nothing but a season, a trend, or a search through many possible pairings. The ice cream case is more instructive than a purely accidental pairing. It has a named common cause that anyone can picture. Heat plausibly raises demand for cold food. Heat also plausibly raises swimming exposure. The question is therefore not whether the raw correlation exists. The question is what remains after heat is held still. That remainder, or its absence, is the evidence a careful reader actually needs.\n\nHistorians of statistics show that the word spurious carried several meanings in early correlation debates [3]. Sometimes it meant an artefact of ratios. Sometimes it meant a mixture of unlike groups. Sometimes it meant a common factor left outside the calculation. Those meanings are cousins, not twins. Keeping them apart matters for the present audit. Here the suspected mechanism is a common cause, temperature, acting on both series through different paths. No ratio with a shared denominator is involved. No claim is made that the two columns were found by searching thousands of series. The audit isolates one mechanism and tests how different controls for it behave.\n\nThe problem addressed here is narrower than the usual classroom slogan. Teachers often say that correlation does not imply causation, then stop. That sentence is true and still incomplete. A student may reasonably ask how a hidden cause can be exposed in numbers. Another may ask why one adjustment removes the link while another leaves part of it standing. Those are practical questions about method, not slogans. They decide whether a news graphic, a school exercise, or a policy note has earned its wording. This article answers them with arithmetic that can be checked line by line. Every input is declared, and every derived number follows from those inputs.\n\nThe novel contribution is a band-width audit of the classic example. Earlier treatments usually contrast the raw correlation with a single adjusted value. This article compares four readings of the same declared days. The readings are the raw correlation, correlation inside two broad temperature bands, correlation inside four narrower bands, and a linear partial correlation. Because the true within-band link is set to zero, any nonzero remainder is known to be an artefact. That known answer turns the exercise into a calibration test. A method that reports a remainder here would also risk reporting one in real data. The size of each remainder measures the cost of coarse or wrongly shaped control.\n\nThree cautions frame the whole argument. First, the 120 days are invented and composite, not observations from a beach, a hospital, or a sales ledger. Second, expected incidents per day are fractional because they are means, not counts of named people. Third, showing that heat can manufacture the association does not prove that every real dataset behaves exactly this way. Real drowning risk also depends on supervision, alcohol, currents, swimming skill, barriers, and rescue access [1]. The model strips those away on purpose. Stripping away is legitimate for a calibration audit, provided the stripping is announced. It would be illegitimate as a description of any actual town.\n\nA beach scene helps to see why the pooled table feels so convincing. At noon on a mild day, the kiosk queue is short and the water holds a handful of swimmers. At noon on a scorching day, the queue bends around the awning and the water is crowded. Anyone standing on the promenade can see both changes at once. The eye naturally links what changes together in the same glance. Statistics inherits that habit when it pools the days without asking what else changed. Temperature changed first, and it changed both scenes through separate paths. Naming that order is the beginning of the audit, not a pedantic footnote [3].\n\nThe stakes extend beyond one dessert and one danger. The same pooling error appears when umbrella sales track road accidents, or when heating bills track winter illness. In each case a seasonal driver moves both columns. Readers who learn the band test here can carry it to those cases. They can ask whether the link survives among days, towns, or months that share the suspected driver. That transferable habit is why a general-knowledge article is the right home for the example. The contribution is a habit of comparison, demonstrated on numbers simple enough to check by hand [2].\n\nA final framing point concerns the difference between prediction and explanation. Ice cream sales might predict a busy, risky beach day quite well in pooled data. A lifeguard service could even use kiosk queues as one signal among many. Prediction can exploit a common cause without understanding it. Explanation cannot, because it asks what would change under an intervention. Closing the kiosk would not cool the air or empty the water. A model that implies otherwise has confused a signal with a lever. Keeping prediction and explanation apart is essential to honest general knowledge [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Yule warned that time series can produce high correlations with no physical significance, even when ordinary tests call them significant [4]. His examples involved smooth series moving through shared historical time. Summer data have a related danger on a shorter clock. Temperature follows a seasonal wave, and many human activities follow that wave. Two activities can therefore inherit the same rhythm without touching each other. The calendar becomes a hidden metronome. Counting more days from the same wave does not by itself break the illusion. It can even make the raw correlation look more precise while leaving its meaning unchanged. Precision about the wrong quantity is not evidence for a cause.\n\nStratification is the oldest plain-language answer to such mixtures. Simpson showed how an association in a combined table can differ from the association inside its component tables [5]. The combined table is not lying about its own margins. It is answering a different question from the stratified tables. Which question deserves priority depends on how the data were generated. When a third variable plausibly drives both columns, the within-stratum question is usually the causal one. When the third variable is a consequence rather than a cause, stratifying can mislead instead. Theory must therefore choose the strata before arithmetic blesses them. In this audit, temperature precedes both sales and swimming on the same day.\n\nGreenland, Robins, and Pearl treated confounding as a problem of comparing like with like, not as a mere change in a coefficient [6]. That distinction guards against a common shortcut. A coefficient that moves after adjustment has not automatically become causal. A coefficient that stays still has not automatically been proven innocent. The adjustment set must block the noncausal paths without blocking the causal path of interest. It must also avoid opening new paths through colliders. Their framework separates confounding from noncollapsibility, another reason summaries can change across strata [6]. For a general reader, the lesson is simple to state. Adjustment is an argument about structure, expressed in numbers.\n\nPearl's graphical account makes that structure visible before any regression is run [7]. Arrows run from temperature to ice cream sales and from temperature to swimming exposure. A further arrow runs from exposure to drowning risk. No arrow runs from cones to incidents in the model being tested. Conditioning on temperature blocks the fork that creates the spurious path. Conditioning on a common effect would do the opposite and could create association. The diagram therefore explains why the same statistical verb, control, can heal in one place and harm in another. It also shows why variable names alone never settle the choice. Position in the graph settles it.\n\nShrier and Platt turned such diagrams into a practical sequence for reducing bias in study design [8]. Their steps begin with the causal question and the assumed graph, not with a list of available columns. That order matters in newsrooms and classrooms as much as in clinics. A spreadsheet column is not entitled to enter a model merely because it exists. Nor should a plausible common cause be omitted merely because it was not collected. The honest options are to measure it, bound its possible effect, or soften the claim. In the present composite model, temperature is measured by construction. That luxury is exactly what makes the calibration possible.\n\nCalude and Longo added a different warning about very large databases, where arbitrary correlations must appear by size alone [9]. Their result concerns search across many possible patterns. The ice cream example is usually presented after the pattern is already known. Even so, their warning disciplines the audit in one respect. A striking coefficient selected because it is striking deserves extra suspicion. The remedy is not to ban exploration. The remedy is to separate the moment of noticing from the moment of testing. Here the testing rule is fixed in advance: compare days inside temperature bands. A remainder that survives that rule would need a mechanism. A remainder created by coarse bands needs only better control.\n\nPartial correlation deserves a precise place in this background. It removes the linear component that a third variable shares with each of the two series. When relationships are truly linear, that removal is elegant and complete. When the common cause acts in steps, thresholds, or curves, a straight line is the wrong-shaped tool. The leftover is then a mixture of any real link and the shape the line failed to absorb. Readers cannot separate that mixture from the coefficient alone. Flexible terms, bands, or matching are attempts to give the control the right shape. The audit below measures the cost of getting that shape wrong [6].\n\nBand width is therefore a substantive choice, not a formatting detail. Narrow bands compare more alike days but leave fewer days in each comparison. Wide bands keep more days but allow the common cause to vary inside the comparison. That trade-off resembles the bias and variance tension found throughout statistics. In the composite model, band sizes stay equal and generous, so variance does not muddy the lesson. Real summers rarely cooperate so neatly. A heatwave band may contain few days, while a mild band contains many. Honest reporting then shows band counts beside band means, as Table 1 does here [5].\n\nMatching offers a neighbouring idea that clarifies the band logic. Matching pairs each hot day with another day of similar temperature but different sales. Bands achieve a similar comparison in aggregate form. Both approaches refuse to compare scorching days directly with mild ones. Both also depend on the matched variable being the right one to hold still. Matching on a consequence of sales would distort the comparison. Matching on temperature is justified because temperature precedes both series. Temporal order plus mechanism, not convenience, earns a variable its place in the control set [8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses a declared composite model, stated here in full so that any reader can repeat the calculation. There are 120 invented summer days. They fall into four temperature bands of 30 days each: 24 to 27, 28 to 31, 32 to 35, and 36 to 39 degrees Celsius. Band midpoints are 25.5, 29.5, 33.5, and 37.5 degrees. Mean ice cream sales are 400, 700, 1000, and 1300 cones per day across the bands. Mean expected drowning incidents are 0.2, 0.5, 0.9, and 1.4 per day. These means are teaching inputs, not measurements. No beach, shop, or registry supplied them.\n\nWithin each band, sales vary with a standard deviation of 100 cones. Expected incidents vary with variance 0.0475, a standard deviation near 0.218 per day. The within-band covariance between sales and incidents is set to exactly zero. That zero is the ground truth of the calibration. It means that, among days of similar temperature, a busier kiosk day carries no extra incident risk in the model. Temperature inside a band is treated as uniform across its four-degree width. Its within-band variance is therefore 16 divided by 12, about 1.333. Sales and incidents are assumed independent of exact temperature inside a band, given the band means.\n\nThe analysis step compares four summaries of those same inputs. First, the raw correlation pools all 120 days and ignores temperature. Second, two broad bands merge the cooler pair and the hotter pair, then correlation is computed from the remaining variation inside those halves. Third, four narrow bands remove each band mean, leaving only within-band variation. Fourth, a linear partial correlation removes a straight-line temperature component from both series. The inclusion criteria for a summary are that it uses only the declared inputs and that its formula is shown. The exclusion rule bars any extra covariate, because extra covariates would change the calibration question.\n\nVariance decomposition supplies the arithmetic spine of the audit. Total variance equals variance between band means plus average variance within bands. Total covariance equals covariance between band means plus average within-band covariance. Because the within covariance is zero, every unit of raw covariance comes from the band means. That fact is the whole story in miniature. Hot bands have high means for both series, and cool bands have low means for both. Pooling converts that staircase of means into a slope. Stratifying removes the staircase and asks whether anything remains on the flat land inside each step.\n\nTwo sensitivity checks guard against overreading the exact zero. The first asks what happens if the true within-band correlation were 0.10 instead of zero. That small link would survive narrow-band control, as it should. The second asks how coarse bands can manufacture a remainder even when the truth is zero. Schisterman, Cole, and Platt distinguish harmful overadjustment from adjustment that merely costs precision [10]. Temperature here is a common cause, so adjusting for it is neither harmful nor unnecessary. VanderWeele and Ding show how sensitivity analysis can state how strong unmeasured confounding would need to be [11]. Hernan and Robins likewise insist that the causal question and its assumptions be stated before estimation [12]. Those sources frame the checks without supplying any of the invented numbers.\n\nReproducibility is deliberately boring. The inputs fit in one small table. The equations use population variances over the four equally weighted bands, because the model describes the full invented set of days. Sample corrections would rescale variances and covariances together and leave correlations unchanged. Rounding is kept to three decimals in the text, while exact fractions are given where they are simple. A reader with a pocket calculator can verify the raw correlation, the coarse-band remainder, and the linear partial value. That verifiability is part of the contribution. An audit that cannot be rechecked is only another headline.\n\nThe data protocol can be restated as a sequence of five steps for replication. Step one fixes the four temperature bands and their thirty-day counts. Step two fixes the band means for sales and expected incidents. Step three fixes within-band variances and the zero within-band covariance. Step four computes each summary from variance decomposition, never from simulated draws. Step five compares each remainder against the known zero truth. No random seed is involved, because no sampling simulation is performed. Deterministic inputs make disagreements traceable to arithmetic rather than to luck. That traceability suits a calibration audit aimed at general readers [12].\n\nSelection of the band means followed a transparency criterion rather than realism. Sales means rise by equal steps of three hundred cones. Incident means rise by growing steps, which creates the curvature that linear control will miss. Variances were chosen so total standard deviations are exact round numbers. Those choices are visible in the equations and can be challenged openly. A critic who prefers other means can substitute them and rerun the same decomposition. The qualitative lesson survives whenever coarse bands retain a mean staircase. Exact remainder sizes would change with the inputs, and the article claims no more than that [10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results show first that the pooled days tell a dramatic story. Overall mean sales are 850 cones per day, and overall mean expected incidents are 0.75 per day. Between-band variance for sales is 112500, and within-band variance adds 10000, giving total variance 122500. The total standard deviation is therefore exactly 350 cones. For incidents, between-band variance is 0.2025 and within-band variance is 0.0475, giving total variance 0.25. The total standard deviation is exactly 0.5 incidents per day. Covariance between the band means is 150, and within-band covariance is zero. The raw correlation is 150 divided by 175, which is 0.857 [3].\n\nThat coefficient would look decisive in a headline. Its square is about 0.735, so a naive report might claim that sales explain nearly three quarters of incident variation. The regression slope is 150 divided by 122500, about 0.00122 incidents per cone. In friendlier units, each extra 1000 cones accompany about 1.22 extra expected incidents in the pooled model. The word accompany is doing all the honest work in that sentence. Nothing in the pooled calculation distinguishes a cone effect from a temperature effect. Both explanations fit the same staircase of band means. A larger invented sample with the same structure would only estimate the same ambiguity more tightly [4].\n\nInside the four narrow bands, the story collapses to its constructed truth. Removing each band mean leaves sales variation with standard deviation 100 cones. It leaves incident variation with standard deviation near 0.218 per day. Their covariance is zero, so their correlation is zero. The within-band slope is likewise zero incidents per cone. This is the calibration answer that a good adjustment should recover. It does not say that ice cream is protective. It does not say that sales are irrelevant to beach life. It says that, at similar temperature, busier kiosk days carry no additional incident expectation in this model. That is the precise claim the data structure can support [6].\n\nTwo broad bands tell a more dangerous half-truth. Merging the two cooler bands gives mean sales of 550 cones and mean incidents of 0.35 per day. Merging the two hotter bands gives 1150 cones and 1.15 incidents per day. Inside either half, the two original sub-bands still differ in both means. That leftover staircase contributes covariance 22.5 within each half. Within-half sales variance is 32500, and within-half incident variance is 0.07. The resulting correlation is about 0.472. A report using only cool-versus-hot control could therefore announce a moderate remaining link. The link would be entirely an artefact of band width [5].\n\nThe linear partial correlation leaves a smaller but still misleading remainder. Temperature correlates about 0.928 with sales and about 0.866 with incidents in the model. Substituting those values with the raw correlation 0.857 into the partial-correlation formula gives about 0.287. The remainder survives because the band means do not rise in a perfectly straight line with temperature. Sales jump by 300, 300, and 300 cones, while incidents jump by 0.3, 0.4, and 0.5. A straight line cannot absorb that accelerating incident staircase completely. What the line misses is then credited to sales. Wrong functional shape, not a cone mechanism, creates the residual [7].\n\nComparing the three remainders gives the audit its practical scale. No control leaves 0.857. Two bands leave 0.472, a little over half of the raw value. One straight temperature line leaves 0.287, about a third of the raw value. Four bands leave zero, matching the constructed truth. The ordering is instructive because the linear method sounds more sophisticated than simple bands. Sophistication in form did not compensate for mismatch in shape. Conversely, bands are crude in form but faithful to the step structure of the inputs. Method choice should follow the shape of the suspected common cause. Prestige of technique is not a substitute for that match [8].\n\nThe sensitivity check shows that narrow bands do not erase every possible link. Suppose the true within-band correlation were 0.10 rather than zero. Four-band control would then report about 0.10, because that variation lives inside the bands. The corresponding within-band slope would be near 0.000218 incidents per cone. That equals about 0.22 incidents per extra 1000 cones at similar temperature. Such a remainder would deserve investigation rather than dismissal. It might reflect crowding, alcohol sales nearby, or another omitted common cause. It might also reflect a genuine pathway that theory would need to name. The audit separates those conversations from artefacts of coarse control [11].\n\nReal data would add complications that the composite model deliberately excludes. Temperature is measured with error and at a station that may not match the beach. Sales records may cover a chain rather than the shoreline kiosk. Incidents are rare counts, so daily values jump between zero and small integers. Weekends change both crowds and supervision. Currents, water temperature, and holiday calendars move risk independently of air temperature. Each complication can leave residual confounding or add noise. None of them rescues a pooled correlation from its basic ambiguity. They argue for better measurement and explicit assumptions, as Hernan and Robins recommend [12].\n\nReporting practice can absorb the lesson without heavy machinery. A chart of sales against incidents should colour points by temperature band. The caption should state the band width in degrees. The text should give the raw correlation and the within-band correlation side by side. If a regression is used, its temperature shape should be justified or made flexible. Words such as drives, fuels, or leads to should wait for a design that can support them. Safer verbs include accompanies, tracks, and rises with. Those verbs describe the columns without inventing a mechanism. Editorial discipline of that kind costs nothing and prevents a familiar error [2].\n\nThere is also a lesson about denominators and exposure hiding behind the temperature story. Hot days bring more swimmers, so incident counts can rise while risk per swimmer stays flat. The present model folds exposure into the incident means for each band. A fuller audit would separate swimmer-hours from risk per swimmer-hour. That separation could change the interpretation of the band means themselves. It would not change the calibration result about band width. Coarse control would still leave a staircase remainder, and narrow control would still recover the within-band truth. Keeping the two audits distinct prevents a new confusion. One asks whether cones matter at fixed temperature; the other asks how risk scales with exposure [1].\n\nLimits of the exercise should be stated as plainly as its result. The band means were chosen to give clean variances, not estimated from records. Equal band sizes simplify the arithmetic and may not match a real summer. Within-band independence from exact temperature is an assumption, not a discovery. The zero within-band covariance is imposed, so the audit cannot prove that nature agrees. What it proves is conditional and still useful. If the truth were zero inside narrow bands, coarse or linear control would manufacture the remainders shown. Any real claim of a residual link must therefore beat that artefact benchmark. That benchmark is the standard this article contributes [9].\n\nA worked miniature makes the coarse-band artefact tangible. Consider only the two cooler bands, with sales means of 400 and 700 cones. Their incident means are 0.2 and 0.5 per day. Inside that merged half, hotter sub-band days still sell more and expect more incidents. The merged half therefore contains its own small staircase. Correlation computed inside the half reads that staircase as a link. Nothing about cones changed when the bands were merged. Only the comparison set became less alike in temperature. That is why band width must be reported as part of the result, not buried in a methods footnote [5].\n\nThe linear remainder can be pictured in a similar way. A straight line through the incident means rises evenly with temperature. The actual means bend upward, rising faster in the hottest band. The line underpredicts incidents where sales are highest. Residual incidents then line up with high sales, even though no cone effect exists. Partial correlation dutifully reports that alignment as 0.287. The arithmetic is correct and the interpretation would be wrong. This gap between correct arithmetic and wrong interpretation is the heart of the audit. Shape assumptions are causal assumptions wearing mathematical clothes [7].\n\nEditors can use the three remainders as a quick diagnostic ladder. If narrowing bands steadily shrinks a residual toward zero, residual confounding is the leading suspect. If the residual stabilises at a similar size across narrow bands, a real link or another common cause deserves study. If a flexible control and narrow bands agree, confidence in the remainder grows. If they disagree, the disagreement itself is information about shape. Reporting only the most dramatic number hides that information. Reporting the ladder shows readers how the claim behaves under fairer comparisons. Fair comparison, repeated at several widths, is the evidence [8].\n\nTeachers can turn the same ladder into a classroom exercise without software. Students first compute the pooled correlation from the band means and variances. They then merge bands and watch a remainder appear from nothing. Next they remove each band mean and watch the remainder vanish. Finally they bend the incident means and test a straight-line control. Each step changes one choice while holding the truth fixed. That isolation teaches more than a warning slogan can. It also shows why method sections deserve reading before headlines are believed. The numbers here were built for exactly that reuse [3].\n\nOne further check concerns the direction of the supposed effect. If cones truly raised incident risk, the link should appear inside narrow bands. It should also appear when sales vary for reasons unrelated to heat, such as a promotion. A price cut on a mild day would be a natural test in real data. Sales would rise while temperature and swimming exposure stayed similar. Incidents following such promotions would support a mechanism needing explanation. Incidents ignoring them would support the confounding account. The composite model cannot run that test, because its sales variation is assigned. Naming the test still clarifies what stronger evidence would look like [11].\n\nPrediction language deserves one more pass through the results. In pooled data, sales predict incidents because both inherit the temperature staircase. Inside narrow bands, sales lose that predictive power in the model. A forecaster who knows the temperature band gains nothing from the kiosk queue. A forecaster who lacks temperature might still use sales as a proxy. Proxy prediction is legitimate when labelled as such. It becomes misleading when the proxy is described as a cause. The audit numbers mark exactly where that label must change [6].\n\nUncertainty in real data would widen every remainder into an interval. Rare incident counts would make narrow-band estimates especially noisy. That noise does not rehabilitate the pooled coefficient. It means the fair comparison may need several summers of records. Pooling summers while stratifying by temperature is the right direction. Pooling temperatures while ignoring season is the wrong one. Sample size should be gathered inside fair comparison sets. Otherwise more data only sharpens the artefact, as Yule's warning implies [4]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion returns to the objective stated at the start. This article set out to audit how much of the ice cream and drowning association survives inside narrow temperature bands. The method was exact calculation on a declared composite model of 120 invented days. Results show a raw correlation of 0.857 beside a within-band correlation of zero. Two broad bands leave 0.472, and a linear partial correlation leaves 0.287. Those remainders are artefacts of coarse width and wrong shape, because the constructed truth contains no within-band link. Therefore the width and shape of temperature control decide what may honestly be claimed.\n\nThe novel contribution is the band-width benchmark itself. It gives teachers, editors, and general readers a checkable scale for judging adjusted claims in this classic example. A remainder near the coarse-band value should first provoke suspicion about the control, not excitement about cones. A remainder that survives narrow bands, flexible temperature shapes, and exposure denominators would earn a different hearing. That ordering of suspicion is the practical advance offered here. It turns a slogan about correlation into a procedure with numbers. The procedure also respects the seriousness of drowning by refusing to decorate it with a false cause [1].\n\nOriginal wording matters at the final step of reporting. Sales and incidents rise together across the summer in the model. At similar temperature, they do not move together at all. Both sentences can be true because they answer different questions. Confusing those questions is the original error that Simpson, Greenland and colleagues, and Pearl each warned against in different vocabularies [5][6][7]. Naming the comparison set removes the confusion. Days compared with all days give one answer. Days compared with thermally similar days give another. Causal language belongs, if anywhere, to the second comparison and to designs stronger than either.\n\nA final recommendation follows for anyone reusing the example. Show the bands, state their width, and report the within-band value beside the raw value. Prefer flexible control when the common cause may act in steps or curves. Treat any residual as a prompt to search for omitted common causes before naming a mechanism. Keep invented teaching numbers labelled as invented, as this article has done throughout. With those habits, the summer correlation becomes what it should have been all along. It is a clear lesson in confounding, not a mystery about dessert. That clarity is the contribution this audit intends to leave behind.\n\nFor general readers, the portable rule is short enough to remember. Ask compared with what, and at what temperature, before believing a summer correlation. If the answer pools scorching days with mild ones, the correlation may be only the calendar speaking. If the answer compares thermally similar days and the link vanishes, the calendar explanation wins. If the link survives fair comparisons, then a mechanism must be found and tested. That sequence protects both curiosity and caution. It neither dismisses patterns nor crowns them as causes [4].\n\nThe article therefore closes where its objective began, with comparison sets made explicit. Raw, coarse-band, linear-partial, and narrow-band readings of the same days gave 0.857, 0.472, 0.287, and zero. Only the last recovered the constructed truth. Therefore band width and control shape belong in every report of this classic association. Stating them turns a spurious-correlation anecdote into an auditable claim. That is the original, novel, and transferable contribution of this band-width audit [9].\n\nReaders who remember one number should remember the contrast, not a single coefficient. The same declared days produced 0.857 without control and zero inside narrow bands. That contrast is the audit in miniature. It shows that a correlation is always a statement about a comparison set. Change the set fairly, and the statement can change completely. Report the set, and the claim becomes checkable. That habit is the lasting value of the example [5]."
+    }
+  ],
+  "slug": "ice-cream-drowning-within-temperature-band-partial-correlation-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Declared composite model: four temperature bands of 30 invented days each. Means are teaching inputs, not observations from any beach, shop, or registry.",
+      "rows": [
+        [
+          "Temperature band (C)",
+          "Days",
+          "Mean cones per day",
+          "Mean expected incidents per day"
+        ],
+        [
+          "24-27",
+          "30",
+          "400",
+          "0.2"
+        ],
+        [
+          "28-31",
+          "30",
+          "700",
+          "0.5"
+        ],
+        [
+          "32-35",
+          "30",
+          "1000",
+          "0.9"
+        ],
+        [
+          "36-39",
+          "30",
+          "1300",
+          "1.4"
+        ]
+      ],
+      "source": "Author's declared composite inputs stated in the Approach section; no real place or person was observed."
+    },
+    {
+      "caption": "Band-width audit of the same declared days. The constructed within-band truth is zero, so every nonzero remainder is an artefact of the control used.",
+      "rows": [
+        [
+          "Reading",
+          "Temperature control",
+          "Correlation",
+          "Interpretation"
+        ],
+        [
+          "Raw pooled",
+          "None",
+          "0.857",
+          "Staircase of band means"
+        ],
+        [
+          "Two broad bands",
+          "Cool versus hot halves",
+          "0.472",
+          "Leftover sub-band staircase"
+        ],
+        [
+          "Linear partial",
+          "One straight temperature line",
+          "0.287",
+          "Missed accelerating shape"
+        ],
+        [
+          "Four narrow bands",
+          "Band means removed",
+          "0.000",
+          "Constructed truth recovered"
+        ]
+      ],
+      "source": "Author's exact variance-decomposition calculations from the declared composite inputs in Table 1."
+    }
+  ],
+  "title": "Ice Cream Sales and Drowning Inside Temperature Bands: A Partial-Correlation Audit of a Spurious Summer Link"
+}
