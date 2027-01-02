@@ -1,190 +1,37 @@
 {
-  "approved": [
-    {
-      "slug": "bathroom-grab-bar-bathtub-exit-older-adults",
-      "title": "Grab Bars Beside the Bathtub and the Wet Exit That Older Adults Fear Most",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "game-design",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T17:14:21Z",
-      "published_long": "2 January 2027, 17:14 UTC (GMT)",
-      "abstract": "A bathroom grab bar can look reassuring in a busy home while quietly losing the ability to prevent bathroom fall injury. The objective of this article is to audit how design, placement, maintenance and household routines shape protection from bathroom fall injury. The method compares peer reviewed evidence with a declared composite audit of household scenarios involving older adults leaving baths and retired couples renovating bathrooms. Scenarios were scored for completed protection, delay, confusion and the survival of failure modes such as a suction bar releasing and wet feet on enamel. Results show that layered protection, visible cues and named responsibility outperform ownership of a bathroom grab bar alone. Evidence also shows that grip force during bathtub exit and anchoring into wall studs explain why small delays and overlooked maintenance matter. The strongest designs made it easy to anchor bars into studs, dry feet before standing and record the next check date. Weaker designs relied on memory, supervision or warnings while soapy bath water and a plastic bath seat changed conditions around the device. The conclusion is that everyday prevention should be judged by completed protection during distraction, fatigue and ordinary family life. This original contribution offers a practical household routine for residents, landlords, carers and prevention workers concerned with bathroom fall injury.",
-      "keywords": [
-        "grab bars",
-        "bathtub exit",
-        "bathroom falls",
-        "older adults",
-        "home modification",
-        "shower safety"
-      ],
-      "code": "Pq1qD4MqzYBx"
-    },
-    {
-      "slug": "braille-six-dot-cell-contractions-reading-speed-display-audit",
-      "title": "Braille cell economics: sixty-three patterns, contraction savings and honest reading speed units",
-      "discipline": "General Knowledge",
-      "bncc": "EM13LGG101",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T18:45:00Z",
-      "published_long": "2 January 2027, 18:45 UTC (GMT)",
-      "abstract": "Objective: This study audits braille cell economics, including the six-dot inventory, contraction compression, reading speed units and refreshable display length. Method: The analysis combines combinatorics with MNREAD reading measurement, Unified English Braille rules and recent research on morphology, displays and tactile reading. Scenarios convert contraction cell savings into words per minute at fixed cells per second and estimate words per line by display length. Results: Six dots give sixty-three patterns, forcing context-dependent codes. A twenty percent cell saving raises words per minute by twenty-five percent without faster tactile processing. Longer displays hold more words per line and reduce panning, supporting faster reading. Conclusion: Therefore braille speed must be reported in cells per second and words per minute, with code level, cells per word, display length, accuracy and comprehension. This novel audit contributes a fair standard for braille research and assessment. The standard is intended for teachers, assessors, families, display purchasers and researchers who must separate reader skill from code compression, device geometry, text difficulty and instructional history.",
-      "keywords": [
-        "braille",
-        "contractions",
-        "reading speed",
-        "cells per second",
-        "refreshable display",
-        "literacy"
-      ],
-      "code": "TnebjXk3CqGy"
-    },
-    {
-      "slug": "gtin-check-digit-modulo-ten-transposition-blind-spot-audit",
-      "title": "GTIN check digits and the differ-by-five blind spot: what modulo-ten validation can prove",
-      "discipline": "General Knowledge",
-      "bncc": "EM13MAT101",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T18:45:00Z",
-      "published_long": "2 January 2027, 18:45 UTC (GMT)",
-      "abstract": "Objective: This study audits GTIN check digit error detection, deriving exactly which transcription errors the GS1 modulo-ten rule catches and which it misses. Method: The analysis formalises alternating three-and-one weights, counts blind adjacent transposition pairs, examines twin and jump errors, and benchmarks Verhoeff, Damm, modulo-eleven and modulo-ninety-seven schemes. Results: Every single-digit error is detected. About eighty-nine percent of adjacent transpositions are detected under uniform pairs, with an exact blind spot when neighbouring digits differ by five. Twin errors share that blind spot, jump transpositions escape, and random double errors cancel about one time in ten. Conclusion: Therefore a valid check digit proves internal consistency only, never issuance, ownership or authenticity. This novel audit contributes a layered validation standard for product identifiers. The standard is intended for data managers, marketplace operators, identifier designers, teachers and supply-chain practitioners who must separate format validation from allocation, ownership, product truth and fraud resistance in daily practice.",
-      "keywords": [
-        "GTIN",
-        "check digit",
-        "barcode",
-        "modulo ten",
-        "transposition error",
-        "error detection"
-      ],
-      "code": "FpV7XNqHPM7k"
-    },
-    {
-      "slug": "ladder-gutter-cleaning-three-point-contact-home",
-      "title": "Cleaning Gutters From a Ladder While Keeping Three Points of Contact at Home",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "game-design",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T17:11:14Z",
-      "published_long": "2 January 2027, 17:11 UTC (GMT)",
-      "abstract": "A extension ladder can look reassuring in a busy home while quietly losing the ability to prevent ladder fall injury. The objective of this article is to audit how design, placement, maintenance and household routines shape protection from ladder fall injury. The method compares peer reviewed evidence with a declared composite audit of household scenarios involving homeowners clearing gutters and grandparents painting eaves. Scenarios were scored for completed protection, delay, confusion and the survival of failure modes such as a slipping ladder foot and an unlocked extension section. Results show that layered protection, visible cues and named responsibility outperform ownership of a extension ladder alone. Evidence also shows that three points of contact maintaining balance and rung spacing and climbing rhythm explain why small delays and overlooked maintenance matter. The strongest designs made it easy to foot the ladder base, lock the extension sections and record the next check date. Weaker designs relied on memory, supervision or warnings while wet autumn leaves and a paint tin and brush changed conditions around the device. The conclusion is that everyday prevention should be judged by completed protection during distraction, fatigue and ordinary family life. This original contribution offers a practical household routine for residents, landlords, carers and prevention workers concerned with ladder fall injury.",
-      "keywords": [
-        "ladder falls",
-        "gutter cleaning",
-        "three points of contact",
-        "home maintenance",
-        "older adults",
-        "fall prevention"
-      ],
-      "code": "7bbGizTnkQBc"
-    },
-    {
-      "slug": "pool-fence-self-latching-gate-child-drowning",
-      "title": "The Pool Fence Gate Left Ajar and the Toddler Who Reaches Water in Seconds",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "game-design",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T17:20:35Z",
-      "published_long": "2 January 2027, 17:20 UTC (GMT)",
-      "abstract": "A pool fence gate can look reassuring in a busy home while quietly losing the ability to prevent child pool drowning. The objective of this article is to audit how design, placement, maintenance and household routines shape protection from child pool drowning. The method compares peer reviewed evidence with a declared composite audit of household scenarios involving parents hosting barbecues and neighbours attending parties. Scenarios were scored for completed protection, delay, confusion and the survival of failure modes such as a gate propped for groceries and a fence gap at ground level. Results show that layered protection, visible cues and named responsibility outperform ownership of a pool fence gate alone. Evidence also shows that isolation fencing separating house and water and supervision lapses during gatherings explain why small delays and overlooked maintenance matter. The strongest designs made it easy to test the self closer, inspect fence gaps and record the next check date. Weaker designs relied on memory, supervision or warnings while a propped open gate and a latch within toddler reach changed conditions around the device. The conclusion is that everyday prevention should be judged by completed protection during distraction, fatigue and ordinary family life. This original contribution offers a practical household routine for residents, landlords, carers and prevention workers concerned with child pool drowning.",
-      "keywords": [
-        "pool fencing",
-        "self latching gate",
-        "child drowning",
-        "backyard pool",
-        "water safety",
-        "barrier isolation"
-      ],
-      "code": "YZzYTkEqrQhp"
-    },
-    {
-      "slug": "tap-water-thermostat-scald-burns-bathroom",
-      "title": "Hot Tap Water at Sixty Degrees and the Thermostat Setting Behind Bathroom Scalds",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "game-design",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T17:23:42Z",
-      "published_long": "2 January 2027, 17:23 UTC (GMT)",
-      "abstract": "A water heater thermostat can look reassuring in a busy home while quietly losing the ability to prevent tap water scald burns. The objective of this article is to audit how design, placement, maintenance and household routines shape protection from tap water scald burns. The method compares peer reviewed evidence with a declared composite audit of household scenarios involving parents bathing toddlers and older adults testing water. Scenarios were scored for completed protection, delay, confusion and the survival of failure modes such as a thermostat set too high and an older adult slipping in baths. Results show that layered protection, visible cues and named responsibility outperform ownership of a water heater thermostat alone. Evidence also shows that water temperature and exposure time and scald depth progression in seconds explain why small delays and overlooked maintenance matter. The strongest designs made it easy to set storage temperatures safely, run cold water first and record the next check date. Weaker designs relied on memory, supervision or warnings while a thermostat dial at sixty and a faulty mixing valve changed conditions around the device. The conclusion is that everyday prevention should be judged by completed protection during distraction, fatigue and ordinary family life. The bathroom setting, the degrees chosen on the dial and the scalds that follow belong in the same conversation. This original contribution offers a practical household routine for residents, landlords, carers and prevention workers concerned with tap water scald burns.",
-      "keywords": [
-        "tap water scalds",
-        "thermostat setting",
-        "hot water burns",
-        "bathroom safety",
-        "children and older adults",
-        "burn prevention"
-      ],
-      "code": "4pE4JXSits6N"
-    },
-    {
-      "slug": "window-guard-children-falls-bedroom-screen",
-      "title": "The Bedroom Window Screen That Looks Solid and the Guard That Stops Child Falls",
-      "discipline": "General Knowledge",
-      "bncc": "EM13CHS202",
-      "article_type": "game-design",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2027-01-02T17:26:49Z",
-      "published_long": "2 January 2027, 17:26 UTC (GMT)",
-      "abstract": "A window guard can look reassuring in a busy home while quietly losing the ability to prevent child window fall injury. The objective of this article is to audit how design, placement, maintenance and household routines shape protection from child window fall injury. The method compares peer reviewed evidence with a declared composite audit of household scenarios involving parents opening bedroom windows and landlords fitting window locks. Scenarios were scored for completed protection, delay, confusion and the survival of failure modes such as a screen giving way and a restrictor cable snapping. Results show that layered protection, visible cues and named responsibility outperform ownership of a window guard alone. Evidence also shows that insect screens lacking load strength and guard bar spacing and strength explain why small delays and overlooked maintenance matter. The strongest designs made it easy to fit guards with release mechanisms, test guard fixings monthly and record the next check date. Weaker designs relied on memory, supervision or warnings while a flexible insect screen and a toy box used as steps changed conditions around the device. The conclusion is that everyday prevention should be judged by completed protection during distraction, fatigue and ordinary family life. This original contribution offers a practical household routine for residents, landlords, carers and prevention workers concerned with child window fall injury.",
-      "keywords": [
-        "window guards",
-        "child window falls",
-        "bedroom safety",
-        "insect screens",
-        "fall prevention",
-        "home safety"
-      ],
-      "code": "bWSkSDMRuHk7"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "carbon-monoxide-alarm-bedroom-expiry-chirp-sensor.json",
+      "file": "general-knowledge-heritage-tourism-rural-communities-challenges-and-responses-71300946.json",
       "reasons": [
-        "theme already published or too similar to published 'checking-a-home-for-carbon-monoxide-risks-and-alarm-placement' title 'Checking a home for carbon monoxide risks and alarm placement' (title word overlap 43%/21%, must be under 40%; shared words: ['alarm', 'carbon', 'monoxide']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: carbon-monoxide-alarm-bedroom-expiry-chirp-sensor | discipline: General Knowledge | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'checking-a-home-for-carbon-monoxide-risks-and-alarm-placement' title 'Checking a home for carbon monoxide risks and alarm placement' (title word overlap 43%/21%, must be under 40%; shared words: ['alarm', 'carbon', 'monoxide']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-heritage-tourism-rural-communities-challenges-and-responses-71300946 | discipline: General Knowledge | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "iso-a-series-paper-square-root-two-scaling-letter-conversion-audit.json",
+      "file": "general-knowledge-leisure-tourism-rural-communities-challenges-and-responses-71300944.json",
       "reasons": [
-        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: iso-a-series-paper-square-root-two-scaling-letter-conversion-audit | discipline: General Knowledge | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-leisure-tourism-rural-communities-challenges-and-responses-71300944 | discipline: General Knowledge | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "medicine-lock-box-children-poisoning-kitchen-drawer.json",
+      "file": "general-knowledge-tourism-heritage-rural-communities-challenges-and-responses-71300945.json",
       "reasons": [
-        "theme already published or too similar to published 'storing-medicines-in-a-locked-box-beyond-child-reach' title 'Storing medicines in a locked box beyond child reach' (title word overlap 43%/23%, must be under 40%; shared words: ['box', 'child', 'medicines']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: medicine-lock-box-children-poisoning-kitchen-drawer | discipline: General Knowledge | article_type: game-design\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'storing-medicines-in-a-locked-box-beyond-child-reach' title 'Storing medicines in a locked box beyond child reach' (title word overlap 43%/23%, must be under 40%; shared words: ['box', 'child', 'medicines']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: general-knowledge-tourism-heritage-rural-communities-challenges-and-responses-71300945 | discipline: General Knowledge | article_type: science-communication\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'general-knowledge-democracy-consumption-project-weeks-challenges-and-responses-105' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 488760,
+  "batch_inbox_bytes": 143324,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-Pq1qD4MqzYBx",
-    "Dragonfly-TnebjXk3CqGy",
-    "Dragonfly-FpV7XNqHPM7k",
-    "Dragonfly-7bbGizTnkQBc",
-    "Dragonfly-YZzYTkEqrQhp",
-    "Dragonfly-4pE4JXSits6N",
-    "Dragonfly-bWSkSDMRuHk7"
-  ]
+  "code_check": []
 }
