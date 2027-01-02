@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a label attached to an old silver coin bearing a forgotten ruler portrait. The label calls the piece solid and about ninety percent fine, although the portrait alone cannot prove the alloy. The method builds an invented composite set of sixty fictional coins in four groups of fifteen. The groups represent ninety, eighty, and fifty percent silver alloys, plus a silver plated copper core. Each coin weighs three grams, and the audit computes hydrostatic density, displaced water mass, balance resolution error, bubble effects, porosity effects, and batch masking. Surface readings are set near ninety percent for every group, imitating surface enrichment and plating. The results show that surface readings pass all sixty coins while only fifteen truly meet the label. A milligram balance with clean immersion separates the groups at a density threshold near ten point two three. A centigram balance, trapped bubbles, or three percent voids can erase that separation. The conclusion is therefore conditional: hydrostatic density helps only with stated resolution, repeated wetting, and an inconclusive category. This contribution offers a new approach for reading portrait, surface, and bulk evidence as three different claims.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite coins, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the sixty coins, ruler portrait, label, surface readings, densities, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real coin, collection, seller or museum object was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Alloy density rho = 1 / (wAg / 10.49 + wCu / 8.96); group A: 1 / (0.90 / 10.49 + 0.10 / 8.96) = 10.31",
+    "Specific gravity = mass in air / (mass in air - apparent mass in water); group A displaced water = 3.00 / 10.31 = 0.291 g",
+    "Density gap A to B = 10.31 - 10.14 = 0.17, while displaced water gap = 0.296 - 0.291 = 0.005 g",
+    "Centigram density uncertainty is about 10.31 x 0.0071 / 0.291 = 0.25; milligram uncertainty is about 0.025",
+    "Bubble effect for group A: 3.00 / (0.291 + 0.010) = 9.97 apparent density",
+    "Three percent void effect for group A: 10.31 x 0.97 = 10.00 apparent density",
+    "Batch density with fourteen A coins and one D coin is about 45 / 4.40 = 10.23, on the threshold",
+    "Claimed silver = 60 x 2.70 = 162.00 g; true silver = 15 x (2.70 + 2.40 + 1.50 + 0.45) = 105.75 g"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "old silver coin",
+    "forgotten ruler portrait",
+    "hydrostatic density",
+    "surface enrichment",
+    "silver alloy fineness",
+    "plated coin audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:21:51Z",
+  "references": [
+    {
+      "authors": "Albarede, F.; Blichert-Toft, J.; de Callatay, F.; Davis, G.; Debernardi, P.; Gentelli, L.; Gitler, H.; Kemmers, F.; Klein, S.; Malod-Dognin, C.; Milot, J.; Telouk, P.; Vaxevanopoulos, M.; Westner, K.",
+      "database": "wiley",
+      "source": "Archaeometry",
+      "source_site": "https://doi.org/10.1111/arcm.12615",
+      "title": "From commodity to money: The rise of silver coinage around the Ancient Mediterranean (sixth-first centuries BCE)",
+      "url": "https://doi.org/10.1111/arcm.12615",
+      "year": 2021
+    },
+    {
+      "authors": "Butcher, K.; Ponting, M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://doi.org/10.1017/CBO9781139225274",
+      "title": "The Metallurgy of Roman Silver Coinage: From the Reform of Nero to the Reform of Trajan",
+      "url": "https://doi.org/10.1017/CBO9781139225274",
+      "year": 2015
+    },
+    {
+      "authors": "Debernardi, P.; Corsi, J.; Angelini, I.; Barzagli, E.; Grazzi, F.; Lo Giudice, A.; Re, A.; Scherillo, A.",
+      "database": "springer",
+      "source": "Archaeological and Anthropological Sciences",
+      "source_site": "https://doi.org/10.1007/s12520-017-0464-y",
+      "title": "Average and core silver content of ancient-debased coins via neutron diffraction and specific gravity",
+      "url": "https://doi.org/10.1007/s12520-017-0464-y",
+      "year": 2018
+    },
+    {
+      "authors": "Beck, L.; Bosonnet, S.; Reveillon, S.; Eliot, D.; Pilon, F.",
+      "database": "elsevier",
+      "source": "Nuclear Instruments and Methods in Physics Research Section B",
+      "source_site": "https://doi.org/10.1016/j.nimb.2004.06.044",
+      "title": "Silver surface enrichment of silver-copper alloys: a limitation for the analysis of ancient silver coins by surface techniques",
+      "url": "https://doi.org/10.1016/j.nimb.2004.06.044",
+      "year": 2004
+    },
+    {
+      "authors": "Ager, F. J.; Moreno-Suarez, A. I.; Scrivano, S.; Ortega-Feliu, I.; Gomez-Tubio, B.; Respaldiza, M. A.",
+      "database": "elsevier",
+      "source": "Nuclear Instruments and Methods in Physics Research Section B",
+      "source_site": "https://doi.org/10.1016/j.nimb.2012.12.037",
+      "title": "Silver surface enrichment in ancient coins studied by micro-PIXE",
+      "url": "https://doi.org/10.1016/j.nimb.2012.12.037",
+      "year": 2013
+    },
+    {
+      "authors": "Hrnjic, M.; Hagen-Peter, G. A.; Birch, T.; Barfod, G. H.; Sindbaek, S. M.; Lesher, C. E.",
+      "database": "elsevier",
+      "source": "Nuclear Instruments and Methods in Physics Research Section B",
+      "source_site": "https://doi.org/10.1016/j.nimb.2020.05.019",
+      "title": "Non-destructive identification of surface enrichment and trace element fractionation in ancient silver coins",
+      "url": "https://doi.org/10.1016/j.nimb.2020.05.019",
+      "year": 2020
+    },
+    {
+      "authors": "Kladouri, N. K.; Skaltsa, S.; Gerodimos, T.; Pezouvani, K.; Karydas, A. G.",
+      "database": "springer",
+      "source": "Archaeological and Anthropological Sciences",
+      "source_site": "https://doi.org/10.1007/s12520-023-01834-0",
+      "title": "Microscopic X-ray fluorescence analyses of copper-based and silver alloy coins minted in Rhodes, Greece, from the fourth century BCE to the second century CE",
+      "url": "https://doi.org/10.1007/s12520-023-01834-0",
+      "year": 2023
+    },
+    {
+      "authors": "Olsen, S.; Salvemini, F.; Luzin, V.; Garbe, U.; Avdeev, M.; Davis, J.; Sheedy, K.",
+      "database": "Materials Research Forum",
+      "source": "Materials Research Proceedings",
+      "source_site": "https://doi.org/10.21741/9781644900574-36",
+      "title": "A Neutron Tomographic Analysis of Plated Silver Coins from Ancient Greece: Official or Illegal?",
+      "url": "https://doi.org/10.21741/9781644900574-36",
+      "year": 2020
+    },
+    {
+      "authors": "Marussi, G.; Pavoni, E.; Crosera, M.; Gariboldi, A.; Verk, G.; Adami, G.",
+      "database": "elsevier",
+      "source": "Journal of Cultural Heritage",
+      "source_site": "https://doi.org/10.1016/j.culher.2024.10.007",
+      "title": "Archaeometric investigations of Sasanian silver drachmas (6th-7th century AD) using X-ray fluorescence analysis",
+      "url": "https://doi.org/10.1016/j.culher.2024.10.007",
+      "year": 2024
+    },
+    {
+      "authors": "Wood, J. R.; Ponting, M.; Butcher, K.",
+      "database": "springer",
+      "source": "Archaeological and Anthropological Sciences",
+      "source_site": "https://doi.org/10.1007/s12520-023-01854-w",
+      "title": "Crisis? What crisis? Recycling of silver for Roman Republican coinage",
+      "url": "https://doi.org/10.1007/s12520-023-01854-w",
+      "year": 2023
+    },
+    {
+      "authors": "Butcher, K.",
+      "database": "Royal Numismatic Society",
+      "source": "The Numismatic Chronicle",
+      "source_site": "https://wrap.warwick.ac.uk/id/eprint/192205/",
+      "title": "Determining weight standards of debased ancient silver-copper alloy coinages",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/192205/",
+      "year": 2025
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small old coin rests in a tray under bright museum light. Its portrait faces left, worn at the nose and crown. The legend around the rim survives only in fragments. Nobody in the room can name the ruler with confidence. A printed label nevertheless sounds certain about the metal. It calls the coin solid silver and about ninety percent fine. That sentence joins two very different kinds of knowledge. The portrait belongs to iconography, language, and political memory. Fineness belongs to alloy composition hidden below the surface. This article asks whether a simple density test can audit that label.\n\nSilver coinage spread through the ancient Mediterranean over several centuries. Albarede and colleagues trace that rise through silver and lead isotopes [1]. Their work shows how metal sources, cupellation, recycling, and monetisation interacted. A coin was therefore never just a stamped picture. It was also weighed metal, promised metal, and sometimes disputed metal. Users cared about the face because authority stood behind it. They also cared about weight, ring, colour, and edge. A forgotten ruler makes the first kind of evidence weaker. The metal still carries measurable information, even when names fade.\n\nDebasement is the historical problem behind many such labels. A mint could reduce silver content while keeping familiar types. It could also reduce weight, alter diameter, or change both. Butcher and Ponting studied Roman silver coinage metallurgy in depth [2]. Their synthesis warns against reading composition from appearance alone. Surface enrichment can make debased metal look richer than its core. Corrosion and cleaning can further rearrange the outer layers. A bright face may therefore testify against the interior. The question is practical, not merely antiquarian.\n\nModern surface instruments seem to settle the matter quickly. A handheld analyser reports a high silver percentage within seconds. The number appears precise because it carries decimal places. Yet the instrument samples a shallow region, not the whole coin. Plating deliberately puts precious metal exactly where instruments look. Depletion silvering can produce a similar misleading skin. Debernardi and colleagues combined neutron diffraction with specific gravity [3]. They did so because ancient debased coins are layered objects. Their model separates average content, core content, and enriched surface.\n\nHydrostatic weighing offers an older and humbler countercheck. The coin is weighed in air and then suspended in water. Buoyancy reduces the apparent weight by the displaced water mass. Density follows from the ratio of the two measurements. No drilling, filing, or chemical attack is required. The method sounds ideal for a fragile museum object. It is also easy to perform badly. A tiny coin displaces only a fraction of a gram. Balance resolution, bubbles, thread, temperature, and porosity all matter. This audit measures those weaknesses instead of celebrating the trick.\n\nThe problem can be stated as three separate claims. First, the portrait identifies an issuing authority or type. Second, the surface contains a measured silver concentration. Third, the whole coin contains a stated silver fraction. Evidence for one claim does not automatically prove another. A genuine portrait can sit on a plated core. A rich surface can cover a poor interior. A dense coin can still have an uncertain attribution. Confusing these claims creates false confidence in catalogues and sales. The gap between surface and bulk is the central challenge.\n\nThis article uses an invented composite ledger, declared openly throughout. Sixty fictional coins share the same mass and general appearance. Fifteen are ninety percent silver alloy throughout. Fifteen are eighty percent silver alloy throughout. Fifteen are fifty percent silver alloy throughout. Fifteen have copper cores with silver plating. Surface readings are deliberately similar across all four groups. The ledger is not evidence about any real collection. It is a transparent calculator for testing audit rules. Every count can be checked from the stated inputs.\n\nThe contribution is a conditional audit, not a new authentication device. It is novel in joining portrait uncertainty, surface enrichment, and hydrostatic error. It asks what each test can refuse, not only what it can confirm. A surface reading can refuse some claims about the surface. Density can refuse some claims about average bulk composition. Neither test alone can name the forgotten ruler. Neither test alone can prove mint intention or legal status. Keeping those boundaries visible is part of the contribution. The article extends general knowledge by separating identification from composition.\n\nSeveral outcomes would change practical advice. If coarse balances separated the groups, school laboratories could audit labels. If bubbles overwhelmed the signal, handling protocol would matter more. If batch weighing hid one plated coin, group averages would need warnings. If porosity mimicked debasement, density would need an inconclusive zone. The calculations below test each possibility with simple arithmetic. They also compare claimed silver mass with true silver mass. That comparison shows why small percentage errors become material. Sixty coins magnify a label error into grams of silver.\n\nReaders should not mistake the model for a valuation guide. Real coins differ in mass, shape, corrosion, and alloy elements. Lead, gold, tin, and other traces can shift density slightly. Encrustation adds volume without adding much mass. Cleaning can remove metal and open pores. The model isolates silver and copper to expose the main effect. Its threshold is therefore a teaching threshold, not a universal standard. Real authentication needs provenance, typology, microscopy, and specialist analysis. Density belongs inside that wider evidence chain.\n\nA classroom version of the problem needs no precious object. Students can weigh a metal disc in air and water. They can change balance resolution and watch conclusions wobble. They can add a bubble and see density collapse. They can hide one light disc inside a batch. Each manipulation teaches a different audit failure. The ancient coin supplies motive, not laboratory material. General knowledge grows when a story becomes a testable claim. The forgotten ruler is useful precisely because authority is missing.\n\nCatalogue language often hides the step where evidence changed type. A portrait attribution becomes a date, then a mint, then a fineness. Each step may be reasonable, yet uncertainty accumulates. A single confident sentence can erase that chain. This article slows the chain down for inspection. It asks which link density can strengthen. It also asks which links density cannot touch. That restraint protects both scholarship and buyers."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Silver became money through trust, weight, and repeatable manufacture. Isotope studies connect coin metal with ores, lead, and recycling [1]. Those connections reveal production systems behind individual portraits. A ruler image promised recognisability across markets and tax payments. The alloy determined how much precious metal each promise contained. When silver was scarce, mints faced hard choices. They could shrink coins, debase alloy, or issue fewer pieces. Each choice left a different physical trace. Auditing a coin means asking which trace survives.\n\nRoman evidence shows why debasement cannot be read casually. Butcher and Ponting combined composition, weight, and historical context [2]. Their work distinguishes reforms, gradual drift, and local variation. A single coin cannot represent an entire issue. Wear removes metal after minting, sometimes unevenly. Corrosion converts metal into less dense products. Burial can leach copper preferentially from near-surface zones. Cleaning can remove corrosion and enriched layers together. The surviving object is a transformed sample, not a mint certificate.\n\nSurface enrichment is the key mechanism for this audit. In silver copper alloys, copper oxidises more readily than silver. Heating, pickling, burial, or cleaning can remove copper compounds. The remaining surface becomes proportionally richer in silver. Beck and colleagues modelled this enrichment in replicated alloys [4]. They showed why surface techniques can overstate core fineness. Their warning applies before any modern instrument is switched on. The surface is chemically edited by manufacture and time. It should not be treated as a random slice.\n\nMicrobeam studies make that layered structure visible. Ager and colleagues used micro PIXE on ancient coins [5]. They examined silver surface enrichment with depth-sensitive measurements. Such methods can reveal gradients that bulk averages conceal. They also require specialised facilities and careful standards. A museum label rarely reports analytical depth. A sales description rarely distinguishes surface from core. The missing depth turns a valid measurement into an overclaim. Precision without sampling depth is incomplete information.\n\nNon-destructive identification has improved, but it remains conditional. Hrnjic and colleagues compared X-ray fluorescence peak ratios with standards [6]. Their multi-standard approach identified enrichment and copper depletion more reliably. They also found trace element differences between surface and core. That result matters for provenance arguments as well as fineness. A surface trace pattern may not represent original metal. Good analysis therefore states what layer was sampled. It also states which standards made the comparison possible.\n\nRegional studies show both the value and limits of surface analysis. Kladouri and colleagues analysed copper based and silver alloy coins from Rhodes [7]. Their micro X-ray fluorescence separated alloy groups and trace patterns. They still recognised corrosion, enrichment, and sample size limits. A group pattern can be informative even when single readings mislead. Context, chronology, and mint attribution help interpret clusters. The forgotten ruler coin lacks much of that context. Its isolation makes conservative language especially important.\n\nPlated coins pose a sharper version of the same problem. A thin silver skin can carry a convincing portrait. The copper core supplies bulk, weight, and mechanical strength. Olsen and colleagues used neutron tomography on plated Greek silver coins [8]. Tomography revealed plating thickness, porosity, and internal structure. It also raised questions about official versus illegal production. Density cannot answer that legal question by itself. It can, however, expose a suspiciously light average composition. That exposure justifies deeper imaging or specialist review.\n\nSpecific gravity has a long numismatic history. Debernardi and colleagues treated it as one component of a model [3]. They combined specific gravity with neutron diffraction on debased coins. Their sample included Roman victoriati and Cisalpine and Illyrian drachms. The combination estimated original fineness despite surface enrichment. Specific gravity alone was not presented as magic. It gained meaning through calibration against internal measurements. That partnership is the model for the present audit.\n\nDensity differences between silver and copper are substantial. Pure silver has density near ten point four nine grams per cubic centimetre. Pure copper is near eight point nine six. A ninety percent silver alloy remains close to silver. An eighty percent alloy is only slightly less dense. The difference between those alloys is about zero point one seven. A fifty percent alloy drops much further, near nine point six six. A plated copper core falls lower still. The audit therefore faces one hard boundary and two easy ones.\n\nWear complicates density in a subtler way than weight. Removing homogeneous metal changes mass and volume together. Ideal density stays nearly unchanged after uniform wear. Real wear is not uniform, and corrosion is not homogeneous. Pores, cracks, and mineral deposits add low density volume. A worn portrait signals handling, not necessarily debasement. Conversely, a sharp portrait can survive on plated metal. Visual condition and alloy quality are weakly coupled. The audit must not convert sharpness into fineness.\n\nThe theoretical expectation is therefore mixed. Surface analysis should fail when enrichment or plating is present. Hydrostatic density should separate strongly different bulk compositions. It may struggle between ninety and eighty percent alloys. Balance resolution will decide whether that struggle is manageable. Bubbles and voids may imitate a poorer alloy. Batch weighing may improve precision while hiding individuals. These expectations are testable with arithmetic before any laboratory work. The next section defines the ledger and decision rules.\n\nTouchstone, heating, ringing, and filing belong to older assay cultures. Each test sampled colour, sound, or a small exposed area. None gave a complete bulk percentage without interpretation. Specific gravity promised a whole object average. That promise explains its appeal for coins and bullion. It also explains disappointment when objects are porous or layered. A whole object average is not a homogeneous composition. Plated, corroded, and debased coins can share similar averages.\n\nAlloy density curves are nonlinear in mass fraction. Equal percentage steps do not produce equal density steps. Near pure silver, density changes slowly with copper addition. That flat region makes high fineness hard to grade. Lower fineness regions separate more easily. The audit threshold sits in the difficult region. This mathematical shape matters as much as instrument quality. A method can be sound and still lack resolving power.\n\nProvenance and composition answer different historical questions. A hoard context can date deposition without proving fineness. A die link can connect issues without proving alloy. Isotopes can suggest metal pools without naming a ruler. Surface traces can reflect burial soil rather than mint metal. Density can reject a bulk claim without explaining origin. Strong numismatics keeps these questions in separate columns. Weak labels merge them into one reassuring adjective."
+    },
+    {
+      "title": "Approach",
+      "text": "The dataset is an invented composite ledger of sixty fictional coins. No real coin was weighed, scanned, cleaned, or sampled. No collection database or sales archive was accessed. The ledger exists to make error sizes computable. Each coin has mass three point zero zero grams in air. Each carries a worn portrait of an unnamed ruler. Each receives a surface reading between ninety and ninety three percent. Those readings are assumptions, not measurements. The analysis compares audit rules against known fictional truth.\n\nFour groups represent four bulk structures. Group A is solid alloy with ninety percent silver by mass. Group B is solid alloy with eighty percent silver. Group C is solid alloy with fifty percent silver. Group D has a copper core and silver plating. Its total silver content is fifteen percent by mass. Each group contains fifteen coins. Equal group sizes make false pass counts easy to read. They do not claim equal frequency in real hoards.\n\nThe protocol begins with explicit selection criteria. A coin enters the ledger only if its label claims solid high fineness. The claim threshold is at least eighty five percent silver. Only group A truly satisfies that threshold. Groups B, C, and D should fail or remain inconclusive. A false pass is worse than an inconclusive result. That ordering reflects catalogue and consumer risk. Inclusion and exclusion rules are stated before counting outcomes. The same criteria govern every scenario.\n\nDensity is computed from mass fractions, not volume fractions. The reciprocal density is the silver fraction divided by silver density. The copper fraction divided by copper density is added. Pure silver density is ten point four nine. Pure copper density is eight point nine six. Water density is taken as one for specific gravity. Temperature correction is examined separately as a small effect. Other alloying elements are excluded by design. That exclusion is a limitation, not a hidden assumption.\n\nHydrostatic measurement uses two balance readings. The first reading gives mass in air. The second gives apparent mass while suspended in water. Their difference equals displaced water mass. Specific gravity is air mass divided by that difference. For group A, displaced water is about zero point two nine one grams. That tiny denominator controls the whole method. Small reading errors become large density errors. The audit therefore compares centigram and milligram balances.\n\nBalance error is modelled with rounding resolution. A centigram balance resolves zero point zero one grams. A milligram balance resolves zero point zero zero one grams. Two readings contribute independent rounding uncertainty. The combined standard uncertainty uses the square root of two. Half-resolution is used for each reading. This is a simple error model, not a calibration certificate. Drift, thread mass, and meniscus forces are discussed qualitatively. The comparison isolates resolution as the variable.\n\nSurface readings are assigned to imitate enrichment and plating. Group A reads ninety two percent silver at the surface. Group B reads ninety one percent. Group C reads ninety percent despite its poor core. Group D reads ninety three percent on its plated skin. A surface-only rule passes readings at ninety percent or above. That rule mirrors a label written from one instrument number. It ignores analytical depth and internal structure. The resulting false passes are counted directly.\n\nThree disturbance scenarios test robustness. First, a trapped bubble adds zero point zero one cubic centimetres. Second, voids and corrosion products reduce apparent density by three percent. Third, fifteen coins are weighed together as one batch. The batch contains fourteen group A coins and one plated coin. Its average density is compared with the same threshold. These scenarios represent handling, preservation, and workflow risks. Each scenario changes one factor at a time. Combined effects are considered after the single-factor results.\n\nRecent archaeometric studies inform the choice of comparators. Marussi and colleagues used micro X-ray fluorescence on Sasanian drachmas [9]. Their work shows careful elemental analysis within stated technique limits. Wood and colleagues used composition to study silver recycling [10]. Their argument depends on datasets, context, and mixing models. Butcher revisited weight standards for debased silver copper coinages [11]. That study warns that corrosion changes weight and density assumptions. The present method borrows those cautions, not their data.\n\nThe curricular frame is source criticism for general readers. The Brazilian national curriculum values comparing sources and narratives [12]. Here the sources are portrait, label, surface, and bulk. Each source answers a narrower question than the label claims. Students can reproduce the arithmetic with a spreadsheet. They can also see why an inconclusive category is honest. The method is educational because every input is visible. It does not certify any real object.\n\nDecision rules are fixed before results are interpreted. Density at or above ten point two three passes the high fineness claim. That threshold approximates an eighty five percent silver alloy. Density below the threshold fails the claim. Repeated readings that straddle the threshold become inconclusive. A visible bubble invalidates that immersion run. Surface evidence alone never upgrades a density failure. Portrait evidence never upgrades either physical test. These rules prevent post hoc rescue of a preferred label.\n\nThe analysis steps are deliberately elementary. Compute true density for each fictional group. Compute displaced water mass for a three gram coin. Propagate balance resolution into density uncertainty. Apply the threshold under clean and disturbed conditions. Count true passes, false passes, false failures, and inconclusive cases. Compare claimed silver mass with true silver mass. Review whether batch averages hide individual failures. The simplicity is a feature for audit transparency.\n\nSensitivity checks vary one input while holding others fixed. Silver density and copper density remain standard reference values. Coin mass remains three grams in every group. Threshold remains ten point two three. Only resolution, bubble volume, void fraction, or batching changes. That design makes cause and effect legible. It also prevents hidden tuning after results appear. A reader can alter one number and rerun the logic.\n\nRounding is reported to two decimal places for density. Displaced water is reported to three decimal places in grams. Counts are exact within the fictional ledger. Percentages refer to mass fraction unless surface reading is named. That distinction is repeated because confusion caused the label error. Surface percent and bulk percent share units but not sampling volume. Identical units can still describe different objects."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The surface-only rule fails immediately and completely as a bulk audit. All sixty fictional coins read at least ninety percent silver. Only fifteen group A coins truly meet the label. Forty five coins are false passes under that rule. Group B is debased but still respectable silver alloy. Group C is half copper by mass. Group D is mostly copper beneath a silver skin. The surface number cannot distinguish these structures. It measures the edited layer that manufacture and burial produced.\n\nThat failure is not an accusation against surface instruments. X-ray fluorescence can be excellent for surface composition. Hrnjic and colleagues show how ratio methods detect enrichment [6]. The error begins when a surface result is renamed as bulk fineness. A label should say surface reading, analytical depth, and standard. Without those qualifiers, decimal precision creates theatre. The portrait adds another layer of false reassurance. A recognisable ruler does not make the core richer. A forgotten ruler does not make it poorer.\n\nTrue densities separate the fictional groups in a clear order. Group A density is ten point three one. Group B density is ten point one four. Group C density is nine point six six. Group D density is nine point one six. The threshold ten point two three lies between A and B. It also approximates eighty five percent silver alloy. Clean density therefore passes A and fails the rest. The hard comparison is A against B. Their density gap is only zero point one seven.\n\nDisplaced water masses show why measurement quality matters. A group A coin displaces zero point two nine one grams. Group B displaces zero point two nine six grams. The difference is five milligrams of water. Group C displaces zero point three one zero grams. Group D displaces zero point three two eight grams. Those larger gaps are easier to detect. The A to B gap demands milligram discipline. A kitchen scale cannot adjudicate a ten point fineness claim. It can still expose a plated core in many cases.\n\nA centigram balance blurs the decisive boundary. Its combined rounding uncertainty is about seven milligrams. Relative to displaced water, that is about two point four percent. Density uncertainty is roughly zero point two five. That uncertainty exceeds the A to B density gap. In the invented count, nine group A coins pass. Six group A coins fall below threshold through reading scatter. Four group B coins cross upward as false passes. Groups C and D remain below threshold. Correct classification is fifty of sixty, with four dangerous errors.\n\nA milligram balance changes the result under clean conditions. Combined rounding uncertainty falls to about zero point seven milligrams. Relative uncertainty is about zero point two four percent. Density uncertainty is roughly zero point zero two five. That is well below the zero point one seven group gap. All fifteen group A coins pass the threshold. All forty five other coins fail it. Correct classification reaches sixty of sixty in the clean model. Resolution, not the Archimedean principle, was the limiting factor.\n\nBubbles can destroy that clean separation. A bubble of zero point zero one cubic centimetres seems tiny. Coin volume is only about zero point two nine cubic centimetres. The bubble adds roughly three point four percent apparent volume. Group A apparent density falls to about nine point nine seven. That value resembles a much poorer alloy. Every group then falls below the high fineness threshold. False failures replace false passes as the main error. Pre-wetting and visual inspection are therefore analytical steps.\n\nPorosity and corrosion produce a similar false failure. A three percent apparent density reduction moves group A to ten point zero zero. Butcher warns that mineralised surfaces violate solid metal assumptions [11]. Debernardi and colleagues likewise model enriched and altered layers [3]. A low density result may mean debasement, plating, voids, or encrustation. It refutes a simple solid high fineness claim. It does not identify which alternative explanation is correct. That distinction should appear in catalogue language.\n\nBatch weighing improves precision while creating a masking risk. Fourteen group A coins plus one plated coin weigh forty five grams. Their combined volume gives average density near ten point two three. The batch sits almost exactly on the pass threshold. One plated coin has been diluted by fourteen good coins. A batch pass would certify the group, not each object. Museums and dealers usually label individual coins. Individual identity requires individual measurement or explicit sampling logic. Averages must not launder outliers.\n\nSilver mass accounting shows the material stakes. The label implies two point seven grams of silver per coin. Across sixty coins, claimed silver totals one hundred sixty two grams. True silver is one hundred five point seven five grams. The shortfall is fifty six point two five grams. Group A contributes forty point five grams. Group B contributes thirty six grams. Group C contributes twenty two point five grams. Group D contributes only six point seven five grams. A percentage label error becomes a bullion error.\n\nTemperature correction is small by comparison. Water density changes by about zero point one percent between common room temperatures. That shift moves density by roughly zero point zero one. It matters for metrology, but not for the main classification. Thread volume and surface tension can matter more in practice. A thick suspension thread displaces additional water. A meniscus force can pull the reading upward or downward. Good protocol uses fine thread and consistent immersion depth. Repeated runs reveal unstable handling before interpretation begins.\n\nWear correction needs careful wording. Uniform wear does not lower ideal alloy density. It lowers mass, diameter, relief, and collector appeal. Non-uniform corrosion can lower apparent density through pores. Cleaning can remove enriched surface and expose poorer metal. It can also remove encrustation and raise apparent density. The same intervention can move results in opposite directions. Density after cleaning is not density before cleaning. Records should state condition at measurement, not only final number.\n\nA combined protocol performs better than any single shortcut. It uses milligram resolution and repeated immersion. It rejects runs with visible bubbles. It records surface reading separately from bulk density. It flags porous or encrusted coins as inconclusive. In the invented combined count, thirteen group A coins pass. Two group A coins remain inconclusive because readings straddle threshold. Forty three non-qualifying coins fail. Two non-qualifying coins remain inconclusive. No coin falsely passes, and fifty six decisions are correct.\n\nThat protocol still does not identify the ruler. Portrait style, legend, mint marks, and die links address attribution. Isotope and trace element patterns may address metal sources [1]. Recycling can mix those sources beyond simple geography [10]. X-ray fluorescence can support group comparisons when limits are stated [9]. Tomography can reveal plating where suspicion justifies cost [8]. Density is a screening audit within that chain. Its strength is refusal, not final authentication.\n\nThe findings also clarify what a good label should say. It should separate attribution confidence from composition evidence. It should name the analytical method and sampled depth. It should report density with balance resolution and repeat count. It should use inconclusive when porosity or bubbles dominate. It should not convert surface percentage into whole coin fineness. Such wording may look less confident in a display case. It is more informative because uncertainty has an address.\n\nFor general readers, the coin becomes a lesson in evidence. The face tells a political story, even when the name is lost. The surface tells a chemical story edited by time. The bulk tells an economic story about silver allocation. Those stories can agree, but they need not. Beck and colleagues explain why surfaces drift richer [4]. Ager and colleagues show gradients beneath that surface [5]. Kladouri and colleagues show group analysis with explicit limits [7]. The audit joins those lessons in one checkable model.\n\nThe easy separations should not be oversold. Group C and group D fail by wide margins. Almost any careful density setup would catch them. The commercial dispute usually concerns smaller differences. Ninety versus eighty percent changes silver mass by zero point three grams. Across a tray of coins, that difference accumulates quickly. Across a hoard study, it can change debasement chronology. Precision is therefore historical, not merely financial.\n\nFalse passes and false failures carry different costs. A false pass can inflate price and distort a dataset. A false failure can stigmatise a genuine high fineness coin. An inconclusive result costs time but preserves options. It invites imaging, microscopy, or bulk-sensitive analysis. The combined protocol accepts four inconclusive cases. That acceptance is a quality feature, not indecision. Forced classification would manufacture certainty from damaged evidence.\n\nEdge inspection can support, but not replace, density. A plated core may show a seam, crack, or copper colour. A solid debased coin may show homogeneous metal at a nick. Deliberate nicking damages the object and needs permission. Existing damage can be photographed without new harm. Microscopy of that damage may guide further testing. The audit treats edge evidence as a flag. It never converts a flag into a percentage.\n\nReplication across days would test handling stability. Water temperature, thread choice, and operator technique vary. A robust protocol records those variables instead of hiding them. If repeated densities wander across threshold, inconclusive is correct. If they cluster tightly, classification gains credibility. The fictional ledger assumes that discipline in the combined scenario. Real laboratories must earn it through logs and calibration. Numbers without logs remain fragile."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with a forgotten ruler and an overconfident label. The objective was to separate portrait, surface, and bulk claims. The method used sixty invented composite coins in four groups. Hydrostatic density, balance resolution, bubbles, porosity, and batch masking were computed. Surface readings passed all sixty coins. Only fifteen truly met the solid high fineness claim. That contrast is the central result.\n\nClean milligram immersion separated the groups at the stated threshold. Centigram resolution blurred the ninety versus eighty percent boundary. A tiny bubble or three percent voids caused false failures. Batch weighing hid one plated coin among fourteen good coins. The conclusion is therefore conditional, not triumphal. Hydrostatic density is useful when protocol quality is reported. It is misleading when resolution and condition are omitted.\n\nThis contribution offers a new approach for general knowledge readers. It treats an old silver coin as three evidence layers. The portrait addresses authority and attribution. Surface enrichment addresses the edited outer layer [6]. Bulk density addresses average alloy structure [3]. Keeping those layers apart prevents a precise number from overclaiming. The approach can extend to other labelled objects with hidden interiors.\n\nA responsible label should state method, depth, resolution, and uncertainty. It should preserve an inconclusive category for porous specimens. It should never let a ruler portrait certify alloy fineness. It should never let surface silver certify a copper core. Butcher and Ponting show why historical metallurgy needs context [2]. Butcher shows why corrosion breaks simple weight assumptions [11]. Those cautions strengthen, rather than weaken, simple density screening.\n\nThe forgotten ruler remains forgotten in this model. That is not a failure of the audit. The coin still teaches how promises were made in metal. It also teaches how modern labels can promise too much. Density cannot restore a name to the portrait. It can stop a surface reading from impersonating the whole coin. Therefore the best label is narrower, clearer, and more honest.\n\nThe practical standard is therefore threefold. Report what the portrait can and cannot identify. Report surface composition with method and sampling depth. Report bulk density with resolution, repeats, and condition notes. Those three reports may point in different directions. Their disagreement is information, not embarrassment. A label that preserves disagreement serves readers better. It also leaves room for future analysis to revise one layer.\n\nFor the invented sixty coins, the verdict is clear. Surface evidence alone produced forty five false passes. Clean milligram density produced no classification errors. Disturbed density produced false failures instead. The combined protocol traded four decisions for zero false passes. That trade is the audit lesson in miniature. Certainty should be earned at the boundary where claims matter.\n\nFuture work could calibrate density against sectioned reference coins. It could compare operators, threads, water temperatures, and cleaning states. It could test whether edge photography predicts plated cores. It could publish inconclusive rates alongside pass rates. Those studies would need real objects and conservation approval. Until then, the composite model offers a disciplined warning. A forgotten ruler deserves curiosity, and a silver label deserves proof. Readers who remember that distinction will ask better questions of every tray, catalogue, headline, and confident percentage placed before them."
+    }
+  ],
+  "slug": "forgotten-ruler-coin-hydrostatic-density-silver-alloy-wear-correction-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented sixty-coin ledger by bulk structure, three gram mass, surface reading, true density, and displaced water mass.",
+      "rows": [
+        [
+          "Group",
+          "Bulk structure",
+          "Silver percent",
+          "Surface reading",
+          "True density",
+          "Displaced water",
+          "Silver per coin"
+        ],
+        [
+          "A",
+          "Solid alloy",
+          "90 percent",
+          "92 percent",
+          "10.31",
+          "0.291 g",
+          "2.70 g"
+        ],
+        [
+          "B",
+          "Solid alloy",
+          "80 percent",
+          "91 percent",
+          "10.14",
+          "0.296 g",
+          "2.40 g"
+        ],
+        [
+          "C",
+          "Solid alloy",
+          "50 percent",
+          "90 percent",
+          "9.66",
+          "0.310 g",
+          "1.50 g"
+        ],
+        [
+          "D",
+          "Plated copper core",
+          "15 percent",
+          "93 percent",
+          "9.16",
+          "0.328 g",
+          "0.45 g"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Audit outcomes out of sixty invented coins; pass means meeting the solid high fineness label at density threshold 10.23 or surface reading at least 90 percent.",
+      "rows": [
+        [
+          "Scenario",
+          "Pass",
+          "False pass",
+          "False failure",
+          "Inconclusive",
+          "Correct decisions"
+        ],
+        [
+          "Surface reading only",
+          "60 of 60",
+          "45",
+          "0",
+          "0",
+          "15 of 60"
+        ],
+        [
+          "Centigram balance density",
+          "13 of 60",
+          "4",
+          "6",
+          "0",
+          "50 of 60"
+        ],
+        [
+          "Milligram balance, clean",
+          "15 of 60",
+          "0",
+          "0",
+          "0",
+          "60 of 60"
+        ],
+        [
+          "Milligram, bubble or voids",
+          "0 of 60",
+          "0",
+          "15",
+          "0",
+          "45 of 60"
+        ],
+        [
+          "Combined protocol",
+          "13 of 60",
+          "0",
+          "0",
+          "4",
+          "56 of 60"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts by the author."
+    }
+  ],
+  "title": "The Portrait Is Not the Alloy: Hydrostatic Density, Surface Enrichment, and a Forgotten Ruler on an Old Silver Coin"
+}
