@@ -1,0 +1,290 @@
+{
+  "abstract": "The objective of this theoretical article is to audit whether a news story that reports an unreviewed preprint keeps pointing to the version it actually quoted. The method applies a novel version-pin framework to an invented composite of 120 news stories, each linked to one preprint and followed for ninety days. Eight traceability fields are scored for the original routine and for a counterfactual protocol, giving 960 audited fields in each condition. The result is stark: completeness rises from 312 of 960 fields, or 32.5 percent, to 874 of 960 fields, or 91.0 percent, under the protocol. Stories whose quoted conclusion no longer matches the landing page fall from 47 to 6, while corrections within seven days of a new version rise from 21 to 58 of 64 cases. The conclusion is that a preprint link without a version pin is a moving citation, and that pinning the version, dating access and scheduling an update check are cheap editorial acts with large traceability gains. The scenario is invented and declared as such, so every count can be rerun from the stated rules without assessing any real outlet, author or reader.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, framework criteria, stated staff rates and calculations are given in the text so the audit can be rerun.",
+    "ethics": "No human participants or personal data were involved; the news stories, preprints, outlets, readers and all scenario rows are an invented composite stated in the text, and no real outlet, author or person is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Audited fields per condition = 120 stories x 8 fields = 960 fields",
+    "Original completeness = 312 / 960 = 0.325, or 32.5 percent",
+    "Protocol completeness = 874 / 960 = 0.910, or 91.0 percent",
+    "Missing fields, original = 960 - 312 = 648 fields",
+    "Missing fields, protocol = 960 - 874 = 86 fields",
+    "Relative reduction in missing fields = (648 - 86) / 648 = 0.867, or 86.7 percent",
+    "Conclusion mismatch reduction = 47 - 6 = 41 stories",
+    "Corrections within seven days, gain = 58 - 21 = 37 of 64 cases",
+    "Superseded-version clicks avoided = 3,150 - 420 = 2,730 clicks",
+    "Extra staff time = 1,440 - 960 = 480 minutes",
+    "Extra staff time per story = 480 / 120 = 4 minutes per story",
+    "Version-pinned links, gain = 112 - 18 = 94 stories"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "preprint",
+    "science news",
+    "version control",
+    "peer review",
+    "traceability",
+    "correction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:36:53Z",
+  "references": [
+    {
+      "authors": "Sheldon, T.",
+      "database": "Europe PMC",
+      "doi": "10.1016/s0140-6736(18)31871-3",
+      "source": "The Lancet",
+      "source_site": "https://doi.org/10.1016/s0140-6736(18)31871-3",
+      "title": "The impact of preprint on media reporting of science",
+      "url": "https://doi.org/10.1016/s0140-6736(18)31871-3",
+      "year": 2018
+    },
+    {
+      "authors": "van Schalkwyk, F.; Dudek, J.",
+      "database": "Europe PMC",
+      "doi": "10.1177/09636625221077392",
+      "source": "Public Understanding of Science",
+      "source_site": "https://doi.org/10.1177/09636625221077392",
+      "title": "Reporting preprints in the media during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1177/09636625221077392",
+      "year": 2022
+    },
+    {
+      "authors": "Fleerackers, A.; Ratcliff, C. L.; Wicke, R.; King, A. J.; Jensen, J. D.",
+      "database": "Europe PMC",
+      "doi": "10.1177/09636625241268881",
+      "source": "Public Understanding of Science",
+      "source_site": "https://doi.org/10.1177/09636625241268881",
+      "title": "Public understanding of preprints: How audiences make sense of unreviewed research in the news",
+      "url": "https://doi.org/10.1177/09636625241268881",
+      "year": 2025
+    },
+    {
+      "authors": "Abdill, R. J.; Blekhman, R.",
+      "database": "Europe PMC",
+      "doi": "10.7554/elife.45133",
+      "source": "eLife",
+      "source_site": "https://doi.org/10.7554/elife.45133",
+      "title": "Tracking the popularity and outcomes of all bioRxiv preprints",
+      "url": "https://doi.org/10.7554/elife.45133",
+      "year": 2019
+    },
+    {
+      "authors": "Brierley, L.; Nanni, F.; Polka, J. K.; Dey, G.; Pálfy, M.; Fraser, N.; Coates, J. A.",
+      "database": "Europe PMC",
+      "doi": "10.1371/journal.pbio.3001285",
+      "source": "PLoS Biology",
+      "source_site": "https://doi.org/10.1371/journal.pbio.3001285",
+      "title": "Tracking changes between preprint posting and journal publication during a pandemic",
+      "url": "https://doi.org/10.1371/journal.pbio.3001285",
+      "year": 2022
+    },
+    {
+      "authors": "Carneiro, C. F. D.; Queiroz, V. G. S.; Moulin, T. C.; Carvalho, C. A. M.; Haas, C. B.; Rayêe, D.; Henshall, D. E.; De-Souza, E. A.; Amorim, F. E.; Boos, F. Z.; Guercio, G. D.; Costa, I. R.; Hajdu, K. L.; van Egmond, L.; Modrák, M.; Tan, P. B.; Abdill, R. J.; Burgess, S. J.; Guerra, S. F. S.; Bortoluzzi, V. T.; Amaral, O. B.",
+      "database": "Europe PMC",
+      "doi": "10.1186/s41073-020-00101-3",
+      "source": "Research Integrity and Peer Review",
+      "source_site": "https://doi.org/10.1186/s41073-020-00101-3",
+      "title": "Comparing quality of reporting between preprints and peer-reviewed articles in the biomedical literature",
+      "url": "https://doi.org/10.1186/s41073-020-00101-3",
+      "year": 2020
+    },
+    {
+      "authors": "Älgå, A.; Eriksson, O.; Nordberg, M.",
+      "database": "Europe PMC",
+      "doi": "10.1111/joim.13240",
+      "source": "Journal of Internal Medicine",
+      "source_site": "https://doi.org/10.1111/joim.13240",
+      "title": "The development of preprints during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1111/joim.13240",
+      "year": 2021
+    },
+    {
+      "authors": "Besançon, L.; Peiffer-Smadja, N.; Segalas, C.; Jiang, H.; Masuzzo, P.; Smout, C.; Billy, E.; Deforet, M.; Leyrat, C.",
+      "database": "Europe PMC",
+      "doi": "10.1186/s12874-021-01304-y",
+      "source": "BMC Medical Research Methodology",
+      "source_site": "https://doi.org/10.1186/s12874-021-01304-y",
+      "title": "Open science saves lives: lessons from the COVID-19 pandemic",
+      "url": "https://doi.org/10.1186/s12874-021-01304-y",
+      "year": 2021
+    },
+    {
+      "authors": "Clyne, B.; Walsh, K. A.; O'Murchu, E.; Sharp, M. K.; Comber, L.; O'Brien, K. K.; Smith, S. M.; Harrington, P.; O'Neill, M.; Teljeur, C.; Ryan, M.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.jclinepi.2021.05.010",
+      "source": "Journal of Clinical Epidemiology",
+      "source_site": "https://doi.org/10.1016/j.jclinepi.2021.05.010",
+      "title": "Using preprints in evidence synthesis: Commentary on experience during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1016/j.jclinepi.2021.05.010",
+      "year": 2021
+    },
+    {
+      "authors": "Wicke, R.; Ratcliff, C. L.; Fleerackers, A.; Wang, Y.; King, A. J.; Jensen, J. D.",
+      "database": "Europe PMC",
+      "doi": "10.1111/risa.70071",
+      "source": "Risk Analysis",
+      "source_site": "https://doi.org/10.1111/risa.70071",
+      "title": "Preprints in COVID-19 news coverage: Comparing student and general population perceptions of preliminary science about booster vaccination",
+      "url": "https://doi.org/10.1111/risa.70071",
+      "year": 2025
+    },
+    {
+      "authors": "Guterman, E. L.; Braunstein, L. Z.",
+      "database": "Europe PMC",
+      "doi": "10.12788/jhm.3491",
+      "source": "Journal of Hospital Medicine",
+      "source_site": "https://doi.org/10.12788/jhm.3491",
+      "title": "Preprints During the COVID-19 Pandemic: Public Health Emergencies and Medical Literature",
+      "url": "https://doi.org/10.12788/jhm.3491",
+      "year": 2020
+    },
+    {
+      "authors": "Brierley, L.",
+      "database": "Europe PMC",
+      "doi": "10.1016/s2542-5196(21)00011-5",
+      "source": "The Lancet Planetary Health",
+      "source_site": "https://doi.org/10.1016/s2542-5196(21)00011-5",
+      "title": "Lessons from the influx of preprints during the early COVID-19 pandemic",
+      "url": "https://doi.org/10.1016/s2542-5196(21)00011-5",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A reader who clicks from a news story to a preprint expects to land on the evidence behind the headline. That expectation is reasonable, and it is also fragile. A preprint is a manuscript posted before formal peer review, and its authors may revise it, replace it or withdraw it while the news story stays fixed. When the link points to the newest version rather than the quoted version, the reader silently arrives at a different abstract, a different sample and sometimes a different conclusion. The story has not changed, yet its evidence has moved underneath it. This article calls that quiet displacement conclusion drift, and it treats the unpinned link as the mechanism that lets drift reach the reader unannounced [1].\n\nThe problem is not that preprints exist, nor that journalists report them. Early posting lets results circulate while review proceeds, and during fast-moving events that speed can serve the public. The problem begins when a provisional text is cited as if it were a stable object. A journal article also changes through corrections, but its version of record is normally fixed and its corrections are labelled. A preprint, by contrast, is designed to move. Reporting it well therefore requires a small act of version discipline that ordinary newsroom routines rarely demand. Studies of media coverage show that outlets mention the uncertain status of preprints inconsistently, so readers often receive no signal that the underlying text may change [2].\n\nThat inconsistency matters more as preprints enter everyday news. Research on how audiences make sense of unreviewed research in the news shows that readers lean heavily on cues supplied by the story itself, including labels, caveats and the apparent solidity of the linked source [3]. If the link later resolves to a revised abstract, the caveat in the story may no longer describe the page the reader sees. A warning that a result is preliminary can even become misleading in the opposite direction, understating a finding that review later strengthened. Traceability is therefore not a bibliographic nicety. It is part of whether the story remains true after publication day.\n\nThis article makes a specific contribution: a version-pin audit that a newsroom, a press office or a reader can apply to any story built on a preprint. The contribution is a new framework with eight traceability fields, each scored as present or absent, plus a counterfactual protocol that shows what the same stories would look like under disciplined linking. The framework is deliberately narrow. It does not judge whether the preprint was right, whether the headline was fair in tone, or whether the topic deserved coverage. It judges only whether a later reader can reconstruct which version supported which claim, and whether the story notices when that version is superseded.\n\nTo keep the argument honest, the scenario is invented and declared. It imagines 120 news stories, each reporting one preprint, followed for ninety days after publication. In the composite, 64 of the 120 preprints post a new version within that window, a rate chosen to make drift visible rather than to estimate any real frequency. No real outlet, author, server or reader is assessed, and no count in this article should be read as a measurement of the actual press. The value of an invented composite is that every rule is stated, every denominator is visible and every calculation can be rerun by a sceptical reader with a pencil.\n\nThe stakes are practical. A clinician, a teacher or a local official may act on a reported preprint long after the news cycle has moved on, following the link from an archived story or a shared post. If the landing page now reports a larger sample and a weaker effect, that reader deserves to know which text the journalist saw. If the authors later withdrew the claim, the archived story should not keep lending it authority without a note. Version pinning does not slow the news down in any serious way. It asks for a version number in the link, a date of access, a warning near the top and a scheduled check for updates, four habits that cost minutes and protect years of archive.\n\nThe article proceeds in four moves. The theoretical background explains why preprints move, how news coverage handles their uncertainty and what traceability requires. The approach defines the eight fields, the scoring criteria and the counterfactual protocol in enough detail to be repeated. The development reports the audit results, field by field and consequence by consequence, and discusses where the protocol helps most and where it cannot help. The conclusion states the editorial rule that follows and the limits of an invented scenario. Throughout, the claim is modest: a citation that moves should say so, and a link that can be pinned should be pinned [1][2][3].\n\nA useful way to see the problem is to compare the preprint link with a quotation. No editor would allow a quotation to be silently replaced by different words after publication, yet an unpinned link does exactly that at one remove. The words inside the story stay fixed while the words behind the link change, and the reader who checks the source finds a text the reporter never saw. Early commentators on preprint coverage already worried that media reporting could outrun the stability of the underlying manuscript [1]. The version pin is simply quotation discipline applied to hyperlinks: fix what was quoted, date when it was seen and note when it changes."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A preprint is best understood as a public draft with a timestamp. Posting establishes priority, invites comment and exposes the work to scrutiny before a journal has organised formal review. Tracking studies of large preprint servers show that many posted manuscripts later appear in journals, while others remain only as preprints, and that attention arrives long before the version of record exists [4]. That openness is the point of the system. It also means the posted text is an interim object whose numbers may be corrected, whose analyses may be extended and whose conclusions may be softened or reversed as authors respond to criticism. Any citation practice built for fixed objects will strain when applied to such a moving one.\n\nEmpirical work on changes between posting and journal publication confirms that movement is normal rather than exceptional. Comparing preprint and published versions during a pandemic, researchers found frequent changes in titles, abstracts, results and conclusions, with most changes modest but some substantial enough to alter the message a reader would take away [5]. For a newsroom, the relevant unit is not the average change but the individual story. A single altered conclusion in a widely shared story can mislead more readers than a hundred unchanged abstracts can reassure. An audit must therefore work story by story, asking whether this link still supports this claim, instead of hiding behind aggregate stability.\n\nReporting quality adds a second layer. Comparisons of preprints and peer-reviewed articles in the biomedical literature find differences in how completely methods and results are reported, which affects how safely a journalist can summarise a finding [6]. A thin methods section leaves the reporter guessing about who was studied and what was measured. When a later version fills those gaps, the original story may look careless even if it faithfully reflected what was posted. Pinning the version protects both sides of that judgement. It shows what the reporter could have known, and it shows the reader what has since been added, so credit and blame land in the right place.\n\nThe pandemic years turned these abstract points into daily newsroom practice. The rapid growth of preprint posting during that period meant journalists routinely faced results that had not passed peer review, often on questions the public urgently wanted answered [7]. Editors had to decide, under time pressure, whether to report, how to label and how prominently to caveat. Those decisions were made story by story, with little shared infrastructure for following up. A version that changed a month later rarely triggered a second look, because no diary entry existed and no reader complained. The archive quietly accumulated stories whose links no longer matched their text.\n\nMedia studies of that period show how uneven the labelling was. Analyses of preprint reporting in the media during the pandemic found that stories often omitted the unreviewed status, buried it late in the text or mentioned it without explaining what it meant [2]. A warning placed in paragraph twelve does little work for a reader who stops at the headline and the first screen. Placement is therefore part of traceability, not decoration. The audit in this article scores a warning only when it appears within the first three paragraphs, where a hurried reader will actually meet it, and it scores the warning separately from the version pin, because the two habits protect against different failures.\n\nAudience research completes the picture. Readers do not arrive with a stable mental model of peer review, and experiments and interviews show that they use story cues to judge how settled a finding is [3]. A confident headline, a precise percentage and a link to a scientific-looking page all signal solidity. If that page later changes, the reader who returns has no way to know whether memory or manuscript is at fault. Trust then erodes in a particularly corrosive way, because the reader cannot tell whether the journalist erred, the scientists moved or the platform altered something. A dated access note and a pinned version convert that suspicion into a checkable fact.\n\nTraceability, as the term is used here, has three components. The first is identity: which exact version supported the claim. The second is time: when the reporter saw it and when it changed. The third is notice: whether the story tells later readers that a newer version or a peer-reviewed article now exists. Ordinary citation practice supplies identity for stable works through author, title and journal. For preprints, identity requires the version number, because the title and authors may stay identical while the abstract changes. Time requires an access date, because the same link resolves differently on different days. Notice requires an update habit, because no link can announce its own supersession.\n\nNone of this requires treating preprints as suspect. Open science advocates argue, with reason, that rapid sharing saved time and possibly lives during emergencies, and that the remedy for weak claims is scrutiny rather than silence [8]. The version-pin framework agrees. It does not ask newsrooms to wait for journals, and it does not rank preprints below other provisional sources such as conference talks or official briefings. It asks only that provisional evidence be cited provisionally, with the version fixed and the uncertainty placed where readers will see it. Speed and traceability are compatible, because pinning a link takes seconds once the habit exists.\n\nEvidence synthesis offers a useful parallel. Systematic reviewers who used preprints during the pandemic learned to record versions, check for journal publication and treat updated results as new data rather than silent replacements [9]. Their discipline came from necessity: a meta-analysis built on superseded numbers is simply wrong. Journalism faces the same logic at a smaller scale. A story built on a superseded abstract is not exactly wrong, since it described a real posted text, but it becomes wrong for the reader who follows its link today. Borrowing the reviewers' habits, recording the version and checking for updates, is the theoretical core of the protocol tested below [4][5][9].\n\nVersioning also interacts with how credit and priority work in science. Authors post early partly to establish that an idea or result was theirs at a stated date, and the timestamped first version is the evidence of that claim [4]. When a news story links only to the newest version, it erases that history for the reader and may attribute to the authors a claim they made only months later, or deny them a claim they made first and later withdrew. Traceability therefore protects scientists as well as readers. It preserves the sequence in which claims entered public discussion, which matters when priority is disputed or when a later correction is mistaken for an original error.\n\nThe distinction between correction and revision deserves emphasis. A correction fixes an error in a stable record, while a preprint revision continues an unfinished record. Newsrooms have mature routines for the first and almost none for the second, which is why drift falls through the gap. Studies of changes between posting and publication show revisions ranging from added references to altered conclusions, all under the same title and authors [5]. An audit framework must therefore treat every new version as a potential correction from the reader's point of view, because the reader cannot tell a routine revision from a retraction of the quoted claim without comparing abstracts line by line."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a structured audit of an invented composite, designed so that another analyst could repeat it on real stories without changing the rules. The sample is 120 news stories, each reporting exactly one preprint, drawn in the scenario from general news outlets rather than specialist science pages. Each story is followed for ninety days from publication. During that window the composite stipulates that 64 preprints post at least one new version and that 38 reach peer-reviewed journal publication. These stipulations are assumptions of the scenario, stated here so that no reader mistakes them for findings about the real world [8].\n\nSelection criteria keep the sample clean. A story enters the composite only if it links directly to the preprint, quotes or paraphrases a numerical result and states a conclusion that can be compared with the abstract. Stories that merely mention a preprint in passing are excluded, because drift cannot harm a claim that was never made. Opinion pieces are excluded for the same reason. The sample is therefore the set of stories where traceability matters most: news reports that ask the reader to believe a number and offer the link as proof. That selection is a deliberate bias toward consequential cases, declared rather than hidden.\n\nEight traceability fields are scored for every story. The first field asks whether the link pins the version, through a version suffix or an archived snapshot, instead of resolving to the newest text. The second asks whether the story states the date on which the preprint was accessed. The third asks whether an unreviewed-status warning appears within the first three paragraphs. The fourth asks whether the quoted conclusion still matches the abstract on the landing page at the audit date. These four fields concern identity and notice at the moment a later reader arrives.\n\nThe remaining four fields concern the numbers and the follow-up. The fifth field asks whether the story states the sample size behind the headline result. The sixth asks whether it states the effect estimate with its comparison, rather than a bare percentage. The seventh asks whether an update note appears within seven days after a new version is posted. The eighth asks whether the story links to the peer-reviewed version once one exists, or states that none exists yet. Together the eight fields cover the full life of the citation, from the reporter's first reading to the archive's long afterlife [9].\n\nScoring is binary and strict. A field counts as complete only when a reader can verify it from the story and its link without private knowledge. A warning in paragraph nine fails the third field even if its wording is exemplary. A link to the preprint server's landing page fails the first field if that page defaults to the newest version. An update note added after twenty days fails the seventh field, because the audit measures promptness, not eventual goodwill. Strictness is intentional: it mirrors what a hurried reader experiences, and it prevents generous scoring from flattering the original routine.\n\nTwo conditions are compared. The original routine reflects common practice as described in the literature: link to the preprint, caveat somewhere, move on [2]. The counterfactual protocol adds four habits at publication and two afterwards. At publication, the reporter pins the version in the link, records the access date, places the warning early and states sample and effect with their comparison. Afterwards, a diary check at thirty and ninety days looks for new versions and journal publication, and an update note is added within seven days of any change. The protocol is a procedure, not a technology purchase, and its cost is counted in staff minutes.\n\nAnalysis proceeds by counting. With 120 stories and eight fields, each condition has 960 audited fields. Completeness is the share of fields scored complete. Consequences are counted separately: stories whose quoted conclusion no longer matches the landing page, stories whose headline certainty exceeds the abstract, corrections made within seven days of a version change, median days to correction, and reader clicks landing on a superseded version. Staff time is estimated from stated rates in the scenario, so the cost side of the ledger is as visible as the benefit side. Every figure in the development section can be recomputed from these definitions [8][9].\n\nThe method has known limits, stated before the results so they cannot be mistaken for excuses afterwards. An invented composite cannot estimate real frequencies, and its counts illustrate the framework rather than measure the press. Binary scoring flattens quality differences between a careful caveat and a boilerplate one. The ninety-day window misses late journal publications and late withdrawals. Click counts are stipulated, not observed. These limits are acceptable because the article's claim is about the framework and the direction of the protocol's effect, not about any real newsroom's score. A real application would keep the fields and replace the stipulations with observation.\n\nTwo coding decisions deserve explicit statement because they shape every count. First, partial matches fail. If the landing abstract keeps the direction of the quoted conclusion but changes the population, the outcome or the size of the effect, the fourth field is scored incomplete, since a reader relying on the story would still be misled about what the evidence now says. Second, the seventh field is scored against the 120-story denominator in the field table for comparability, while the consequence table reports corrections against the 64 cases where a new version actually appeared. Both denominators are stated wherever they are used, so no rate can be misread [9].\n\nThe protocol's diary checks are specified as a procedure with an owner, a cadence and a record. The desk that published the story keeps a shared list of preprint-based stories, reviews it weekly and checks each story at thirty and ninety days. Each check records one of three outcomes: no new version, new version with update note added, or peer-reviewed publication with link added. That record is the data source for the seventh and eighth fields in a real application. Specifying the procedure this concretely matters because vague intentions to follow up are precisely what the original routine already had, and they produced update notes in only 29 stories [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a completeness gap that the protocol mostly closes. Under the original routine, 312 of 960 fields are complete, or 32.5 percent. Under the counterfactual protocol, 874 of 960 fields are complete, or 91.0 percent. Missing fields fall from 648 to 86, a relative reduction of 86.7 percent. The result shows that traceability failure in the composite is not caused by exotic obstacles. It is caused by missing habits, and habits can be changed. Evidence of this kind, a before-and-after count under stated rules, is exactly what an editorial standard needs before it asks busy reporters to do anything new [2][3].\n\nField by field, the weakest point of the original routine is the version pin itself. Only 18 of 120 stories link to the exact version quoted, while the protocol raises that count to 112. The access date is nearly as rare, present in 24 stories originally and 108 under the protocol. These two fields are the cheapest in the whole framework, costing seconds at publication, yet they carry the identity and time components of traceability. Their absence explains most downstream confusion, because without them neither reader nor editor can establish what the story originally rested on. A finding this lopsided demonstrates where a newsroom standard should start [5].\n\nThe warning field performs better but still poorly. In the original routine, 66 of 120 stories place an unreviewed-status warning within the first three paragraphs, rising to 114 under the protocol. The gap between 66 and 120 is the space where readers meet a confident headline with no early signal of provisionality. Research on audience sense-making suggests those readers will treat the finding as more settled than it is [3]. Moving the warning up costs no space worth mentioning, since a single clause in the second paragraph does the work. The audit therefore treats late warnings as a placement failure rather than a knowledge failure, and placement is easy to fix.\n\nConclusion matching is where drift becomes visible. At the audit date, the quoted conclusion still matches the landing-page abstract in only 58 of 120 stories under the original routine, against 110 under the protocol. The complement is the article's central harm: 47 stories quote a conclusion the linked page no longer states, with the remaining stories matching partially or ambiguously under the strict scoring. Under the protocol that number falls to 6. The result demonstrates that drift is not a rare embarrassment in the composite but a routine outcome of unpinned links, and that pinning plus update notes nearly eliminates it [5][6].\n\nThe numerical fields show a related pattern. Sample size appears in 42 stories originally and 106 under the protocol, while the effect estimate with its comparison appears in 37 and 102 respectively. A bare percentage without a denominator or a comparison group invites the reader to over-weight the finding, a distortion well documented in health reporting. When a later version enlarges the sample or shrinks the effect, the original story cannot even be compared with the update, because it never stated the baseline numbers. Stating sample and effect is thus both a reporting virtue and a traceability device, since it gives the update note something concrete to revise.\n\nFollow-up fields are the original routine's second great weakness. An update note within seven days of a new version appears in 29 of the relevant stories originally, rising to 104 under the protocol's diary checks. A link to the peer-reviewed version, or a statement that none exists, appears in 38 stories originally and 118 under the protocol. These counts expose the archive problem in its pure form. The story is treated as finished on publication day, while its evidence keeps moving for months. Nothing in the original routine ever looks back, so supersession is discovered only by accident, usually by a reader who then trusts the outlet a little less [7].\n\nConsequences translate field counts into reader experience. Headline certainty exceeds what the abstract supports in 39 stories under the original routine and 8 under the protocol, because the early-warning and effect-statement habits force a headline check against the pinned text. Corrections within seven days of a version change rise from 21 to 58 of the 64 cases where a new version appeared. Median time to correction falls from 19 days to 3 days. Each of these findings points the same way: the protocol does not merely tidy metadata, it shortens the period during which the archive misleads anyone who consults it [10].\n\nClick consequences make the harm countable at reader scale. The composite stipulates 8,400 clicks from the 120 stories to their preprints during the ninety days. Under the original routine, 3,150 of those clicks land on a superseded version whose abstract differs from the quoted one. Under the protocol, pinned links and update notes reduce that figure to 420. The remaining 420 clicks reach pages that carry a visible notice of supersession, so the reader is informed rather than silently redirected. Evidence framed as clicks matters because editors rightly ask how many readers a standard protects, and this framing answers in their units [10][11].\n\nCost must be stated as plainly as benefit. Staff time in the composite rises from 960 minutes under the original routine to 1,440 minutes under the protocol, an increase of 480 minutes across 120 stories, or four extra minutes per story. That time covers pinning the link, writing the access date and early warning, stating sample and effect, and performing two diary checks with any needed update note. Four minutes is not nothing in a breaking-news hour, but it is small against the correction workload and reputational cost of drift. The finding shows a favourable exchange, provided the diary checks are batched weekly rather than handled story by story [11].\n\nDiscussion should also mark where the protocol cannot help. Pinning preserves the quoted version, but it cannot make that version correct, and a pinned link to a later-withdrawn preprint still lends the claim a platform unless the update note is prominent. The framework therefore treats withdrawal as the highest-priority update, requiring a note at the top of the story rather than a footnote. Similarly, pinning cannot fix a headline that was unfair on publication day; it only makes the unfairness checkable. Traceability is a floor for accountability, not a substitute for editorial judgement about whether to report a provisional result at all [12].\n\nA further limit concerns platform behaviour. Search engines, social cards and aggregators may keep serving the original headline and snippet long after the story carries an update note. The audit scores the story itself, not its echoes, so real-world drift exposure is larger than the composite counts. That limitation strengthens rather than weakens the case for early habits, because the pinned link and early warning travel with the story's own text, while later corrections may not travel at all. Getting traceability right at publication is the only intervention guaranteed to reach every downstream copy that quotes the story faithfully [1][2].\n\nComparison with evidence-synthesis practice suggests the protocol is not utopian. Reviewers already record preprint versions, check for journal publication and update analyses when numbers change [9]. Newsrooms operate faster, but the composite shows the added burden is minutes, not hours, and the diary check can be shared across a desk. The main obstacle is ownership: someone must be responsible for the thirty-day and ninety-day look-backs, or they will not happen. Assigning that ownership to the desk that published the story, with a shared checklist, converts a good intention into a routine. The framework's eight fields double as that checklist, which is why they are phrased as yes-or-no questions.\n\nThe results also clarify what success should not mean. A completeness score of 91.0 percent under the protocol still leaves 86 missing fields, concentrated in cases where authors posted versions without clear numbering or journals published without linking back to the preprint. Those residual failures belong partly to servers and journals, not only to newsrooms. A mature standard would therefore ask preprint servers to make version-pinned links the default share option and journals to notify citing outlets. The audit gives those actors a measurable target: every field that remains incomplete despite newsroom discipline is a field their infrastructure could complete automatically [4][8].\n\nTaken together, the development supports a simple editorial rule with measurable effects. Pin the version, date the access, warn early, state the numbers and diary the update. Under the stated rules that rule lifts completeness from 32.5 to 91.0 percent, cuts conclusion mismatch from 47 stories to 6 and reduces superseded-version clicks from 3,150 to 420, at a cost of four minutes per story. The evidence is illustrative rather than empirical, because the composite is invented, but the mechanism it exposes is real: an unpinned link to a moving text will eventually misdescribe its own story. That mechanism, not the exact counts, is what editors should act on [3][5][10].\n\nSensitivity to the composite's assumptions should be tested rather than assumed away. Suppose only 32 of the 120 preprints had posted new versions instead of 64. Conclusion mismatch under the original routine would fall roughly in proportion, yet the version-pin and access-date fields would remain as incomplete as before, because those failures happen at publication and do not depend on later revisions. The protocol's advantage would shrink in absolute stories but not disappear, since its cheapest habits protect against the cases that do occur. Conversely, in a fast-moving emergency where most preprints revise within weeks, the same habits would protect far more readers per story. The framework's value therefore rises exactly when reporting is most hurried [7][12].\n\nThere is also an equity dimension that field counts alone can hide. Readers with scientific training may notice a version banner and hunt for the earlier abstract, while general readers will simply absorb the new page as the story's evidence. Audience research shows that sense-making cues matter most to readers least equipped to supply their own [3]. Drift thus taxes precisely the audience that general news exists to serve. An early warning, a stated sample and a pinned link are accessibility measures as much as accuracy measures, because they move the burden of detection from the reader to the newsroom, where the tools and the responsibility already sit.\n\nFinally, the audit suggests a metric editors can publish. A desk that reports preprint-based stories could state, each quarter, what share of those stories carry a pinned version, an early warning and a completed ninety-day check. Publishing the metric would do for traceability what publishing correction counts did for accuracy: make an invisible virtue visible and therefore defensible in budget discussions. The composite's numbers give that metric a plausible shape, rising from roughly one third of fields complete to roughly nine tenths. Even if real baselines differ, the direction and the cheapness of the improvement are the findings an editor needs [2][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this audit is that a preprint link without a version pin is a moving citation, and moving citations eventually mislead. In the invented composite of 120 stories, the original routine completes only 312 of 960 traceability fields, leaves 47 stories quoting a conclusion their link no longer states and sends 3,150 reader clicks to superseded versions. A counterfactual protocol of pinning, dating, early warning, numerical statement and diary checks raises completeness to 874 of 960 fields and reduces conclusion mismatch to 6 stories, at a cost of four extra minutes per story. The contribution is a framework any desk can apply tomorrow [2][3].\n\nThree practical rules follow. First, link to the version quoted, never merely to the newest text, and record the access date beside the link. Second, place the unreviewed-status warning where hurried readers will meet it, within the first three paragraphs, and state the sample and effect that support the headline. Third, diary a check for new versions and journal publication, and add an update note within seven days of any change, with withdrawal treated as the most urgent case. Each rule maps to fields in the audit, so compliance can be counted rather than asserted [8][9].\n\nThe limits of the article are the limits of its declared scenario. The counts illustrate a mechanism under stated assumptions; they do not measure any real outlet, server or author, and a field application would replace stipulations with observation. Binary scoring, a ninety-day window and stipulated clicks all simplify a messier reality. Those simplifications are acceptable for a theoretical article whose claim is directional: disciplined linking preserves traceability, and undisciplined linking loses it. Future work should run the same eight fields over real story samples and report where the composite's assumptions were too kind or too harsh [5][12].\n\nPreprints have earned their place in scientific communication, and news reporting of them can serve readers well when uncertainty is handled honestly [1][7]. The version-pin standard protects that service. It lets journalists move quickly without mortgaging the archive, lets readers verify what was claimed against what was posted and lets scientists revise their work without silently rewriting the news. A citation that can move should say so, and a link that can be pinned should be pinned. That small discipline is the difference between a story that ages into evidence and a story that ages into error.\n\nThe broader lesson extends beyond preprints to any living source a story may cite, including dashboards, registries and frequently updated official pages. Wherever the evidence can move after publication, the citation should fix the version seen and the story should notice supersession. Preprints are simply the clearest case, because movement is their design rather than their defect [4][8]. A newsroom that learns version discipline here will apply it everywhere, and its archive will become what readers already assume it is: a stable record of what was claimed, on what evidence, and what changed afterwards.\n\nEditors who hesitate should weigh the asymmetry the audit exposes. The costs of the protocol are immediate, visible and small: seconds to pin a link, a clause for the warning, a diary entry for the checks. The costs of drift are delayed, invisible and cumulative: an archive that slowly stops matching its own evidence, discovered one disappointed reader at a time. Organisations reliably underinvest in preventing delayed invisible costs, which is why a written standard with a countable metric matters more than individual good intentions. Measured against the composite, the standard pays for itself if it prevents even a handful of the 41 avoided conclusion mismatches from reaching readers who would have acted on them [10][11]."
+    }
+  ],
+  "slug": "preprint-news-link-version-pin-abstract-conclusion-drift-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite preprint-news audit: completeness of eight traceability fields in the original routine and the counterfactual version-pin protocol.",
+      "rows": [
+        [
+          "Traceability field",
+          "Original complete (of 120)",
+          "Protocol complete (of 120)"
+        ],
+        [
+          "Link pins the quoted version",
+          "18",
+          "112"
+        ],
+        [
+          "Access date stated",
+          "24",
+          "108"
+        ],
+        [
+          "Unreviewed warning in first three paragraphs",
+          "66",
+          "114"
+        ],
+        [
+          "Quoted conclusion matches landing page",
+          "58",
+          "110"
+        ],
+        [
+          "Sample size stated",
+          "42",
+          "106"
+        ],
+        [
+          "Effect estimate with comparison stated",
+          "37",
+          "102"
+        ],
+        [
+          "Update note within seven days of new version",
+          "29",
+          "104"
+        ],
+        [
+          "Peer-reviewed version linked or absence stated",
+          "38",
+          "118"
+        ],
+        [
+          "Total complete fields",
+          "312 of 960",
+          "874 of 960"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Reader-facing consequences across 120 stories and ninety days, original routine and counterfactual protocol.",
+      "rows": [
+        [
+          "Measure",
+          "Original",
+          "Version-pin protocol"
+        ],
+        [
+          "Stories quoting a superseded conclusion",
+          "47 of 120",
+          "6 of 120"
+        ],
+        [
+          "Headline certainty above abstract",
+          "39 of 120",
+          "8 of 120"
+        ],
+        [
+          "Corrections within seven days of new version",
+          "21 of 64",
+          "58 of 64"
+        ],
+        [
+          "Median time to correction",
+          "19 days",
+          "3 days"
+        ],
+        [
+          "Clicks landing on superseded version",
+          "3,150 of 8,400",
+          "420 of 8,400"
+        ],
+        [
+          "Staff time",
+          "960 minutes",
+          "1,440 minutes"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Link That Moved: A Version-Pin Audit for News Stories Built on Unreviewed Preprints"
+}
