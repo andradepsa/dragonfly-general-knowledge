@@ -1,0 +1,303 @@
+{
+  "abstract": "The objective of this theoretical article is to audit credential transfer in an invented vaccine interview where an outside expert climbs a question ladder. The method applies a novel disclosure-decay framework to a stated eight-minute composite timeline, scoring domain distance, disclosure age, caption persistence and eight disclosure elements. The result is that distance-three answers occupy 235 of 400 answer seconds, the boundary statement is 318 seconds old by the child-schedule answer, and a generic caption displays authority for 420 seconds against twelve seconds of boundary speech. Disclosure completeness is only two of eight elements, and all three imagined clips fail to carry the field boundary. A same-length counterfactual repeats the boundary before far questions, uses a field-specific caption and adds a specialist check. The conclusion is that outside experts should be labelled by field at the moment questions leave that field, so that authority does not travel farther than competence. The audit is designed for producers, editors and media-literacy teaching in ordinary broadcast settings.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite timeline, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the interview, guest, host, caption, timeline and all scenario rows are an invented composite stated in the text, and no real broadcaster, clinician, patient, product or service is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Total segment = 12 introduction + 58 host questions + 400 answers + 10 close = 480 seconds",
+    "Distance-three answer time = 75 + 90 + 70 = 235 seconds",
+    "Distance-three share = 235 / 400 = 0.588, or 58.8 percent of answer time",
+    "Weighted distance sum = 45x1 + 60x2 + 75x3 + 90x3 + 70x3 + 60x2 = 990 distance-seconds",
+    "Weighted mean distance = 990 / 400 = 2.475, or about 2.48 on a zero-to-three scale",
+    "Disclosure age at schedule answer = 330 - 12 = 318 seconds",
+    "Credential-to-boundary ratio = 420 caption seconds / 12 boundary seconds = 35.0",
+    "Caption share of segment = 420 / 480 = 0.875, or 87.5 percent",
+    "Disclosure completeness = 2 / 8 = 0.250, or 25.0 percent of elements present",
+    "Counterfactual repair time = 3 x 8 boundary repeats + 30 specialist check = 54 seconds",
+    "Counterfactual answer time = 400 - 54 = 346 seconds within the same 480-second segment",
+    "Counterfactual completeness = 8 / 8 = 1.000, or 100.0 percent of elements present"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "vaccine communication",
+    "outside expert",
+    "source credibility",
+    "disclosure decay",
+    "question ladder",
+    "science communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:01:05Z",
+  "references": [
+    {
+      "authors": "Simmonds, B. P.; Ransom, K. J.; Mullins, E.; Stephens, R. G.",
+      "database": "Europe PMC",
+      "doi": "10.3758/s13423-026-02943-2",
+      "source": "Psychonomic Bulletin & Review",
+      "source_site": "https://doi.org/10.3758/s13423-026-02943-2",
+      "title": "The effect of source expertise on the persuasiveness and sharing of health information on social media: A systematic review",
+      "url": "https://doi.org/10.3758/s13423-026-02943-2",
+      "year": 2026
+    },
+    {
+      "authors": "MacDonald, N. E.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.vaccine.2015.04.036",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/10.1016/j.vaccine.2015.04.036",
+      "title": "Vaccine hesitancy: Definition, scope and determinants",
+      "url": "https://doi.org/10.1016/j.vaccine.2015.04.036",
+      "year": 2015
+    },
+    {
+      "authors": "Dubé, E.; Laberge, C.; Guay, M.; Bramadat, P.; Roy, R.; Bettinger, J.",
+      "database": "Europe PMC",
+      "doi": "10.4161/hv.24657",
+      "source": "Human Vaccines & Immunotherapeutics",
+      "source_site": "https://doi.org/10.4161/hv.24657",
+      "title": "Vaccine hesitancy: an overview",
+      "url": "https://doi.org/10.4161/hv.24657",
+      "year": 2013
+    },
+    {
+      "authors": "Betsch, C.; Schmid, P.; Heinemeier, D.; Korn, L.; Holtmann, C.; Böhm, R.",
+      "database": "Europe PMC",
+      "doi": "10.1371/journal.pone.0208601",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0208601",
+      "title": "Beyond confidence: Development of a measure assessing the 5C psychological antecedents of vaccination",
+      "url": "https://doi.org/10.1371/journal.pone.0208601",
+      "year": 2018
+    },
+    {
+      "authors": "Brewer, N. T.; Chapman, G. B.; Rothman, A. J.; Leask, J.; Kempe, A.",
+      "database": "Europe PMC",
+      "doi": "10.1177/1529100618760521",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1177/1529100618760521",
+      "title": "Increasing Vaccination: Putting Psychological Science Into Action",
+      "url": "https://doi.org/10.1177/1529100618760521",
+      "year": 2017
+    },
+    {
+      "authors": "van der Linden, S. L.; Leiserowitz, A. A.; Feinberg, G. D.; Maibach, E. W.",
+      "database": "Europe PMC",
+      "doi": "10.1371/journal.pone.0118489",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0118489",
+      "title": "The scientific consensus on climate change as a gateway belief: experimental evidence",
+      "url": "https://doi.org/10.1371/journal.pone.0118489",
+      "year": 2015
+    },
+    {
+      "authors": "Chan, M. S.; Jones, C. R.; Hall Jamieson, K.; Albarracín, D.",
+      "database": "Europe PMC",
+      "doi": "10.1177/0956797617714579",
+      "source": "Psychological Science",
+      "source_site": "https://doi.org/10.1177/0956797617714579",
+      "title": "Debunking: A Meta-Analysis of the Psychological Efficacy of Messages Countering Misinformation",
+      "url": "https://doi.org/10.1177/0956797617714579",
+      "year": 2017
+    },
+    {
+      "authors": "Xu, J.; Yu, J.; Zhou, W. A.; Zhao, Y.; Shi, J.",
+      "database": "Europe PMC",
+      "doi": "10.3389/fpsyg.2026.1800821",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://doi.org/10.3389/fpsyg.2026.1800821",
+      "title": "How corrective messages persuade in AI era: message sidedness, source attribution, and psychological pathways in health misinformation correction",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1800821",
+      "year": 2026
+    },
+    {
+      "authors": "Alblas, M. C.; Verhoeven, K.; Fischer, V. M.",
+      "database": "Europe PMC",
+      "doi": "10.1038/s41598-026-63041-w",
+      "source": "Scientific Reports",
+      "source_site": "https://doi.org/10.1038/s41598-026-63041-w",
+      "title": "Message accuracy labels but not source verification labels affect message engagement and persuasion of nutrition-related social media content through information credibility",
+      "url": "https://doi.org/10.1038/s41598-026-63041-w",
+      "year": 2026
+    },
+    {
+      "authors": "Monahhova, E.; Morozova, A.; Gorodnicheva, J.; Mening, S.; Zinchenko, O.; Klucharev, V.",
+      "database": "Europe PMC",
+      "doi": "10.3389/fnhum.2026.1867901",
+      "source": "Frontiers in Human Neuroscience",
+      "source_site": "https://doi.org/10.3389/fnhum.2026.1867901",
+      "title": "Neurocognitive mechanisms of source credibility: how work experience and patient ratings modulate the processing of medical veracity cues",
+      "url": "https://doi.org/10.3389/fnhum.2026.1867901",
+      "year": 2026
+    },
+    {
+      "authors": "Chen, S. X.; Ye, F. T.; Cheng, K. L.; Ng, J. C. K.; Lam, B. C. P.; Hui, B. P. H.; Au, A. K. Y.; Wu, W. C. H.; Gu, D.; Zeng, Y.",
+      "database": "Europe PMC",
+      "doi": "10.1093/pnasnexus/pgad318",
+      "source": "PNAS Nexus",
+      "source_site": "https://doi.org/10.1093/pnasnexus/pgad318",
+      "title": "Social media trust predicts lower COVID-19 vaccination rates and higher excess mortality over 2 years",
+      "url": "https://doi.org/10.1093/pnasnexus/pgad318",
+      "year": 2023
+    },
+    {
+      "authors": "Tayebi, S.; Ruano, A. L.; Ishchenko, L.; Lapii, F.; Pavlova, I.; Korzh, O.; Belousova, O.; Haque, U.",
+      "database": "Europe PMC",
+      "doi": "10.1186/s12939-026-02845-8",
+      "source": "International Journal for Equity in Health",
+      "source_site": "https://doi.org/10.1186/s12939-026-02845-8",
+      "title": "\"A single viral video can undo months of health education\": social media, trust, and vaccine hesitancy in wartime Ukraine",
+      "url": "https://doi.org/10.1186/s12939-026-02845-8",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A television interview can change its subject without changing its guest. The opening question may concern trust in science in general. The next may ask how a vaccine trains the immune system. Later questions may demand efficacy numbers, rare adverse events, a child schedule, and a mandate rule. Each step sounds like a natural follow-up. Yet the expertise required by the ladder has moved. A guest who was a reasonable commentator on the first rung may be an outsider on the fourth. The screen, however, often keeps the same reassuring label. A name, a university, and the word professor remain visible while the topic travels away from the field that earned those titles.\n\nThis article audits that movement in an invented composite interview. The guest is a materials engineer with a doctorate and a university chair. The guest is not a physician, an immunologist, an epidemiologist, or a paediatrician. The host introduces the engineering field once, during a twelve-second opening. The host also says, once, that the guest is not a medical doctor. After that, the lower-third caption shows only a name, a professorial title, and a university. The caption stays for most of the segment. No boundary statement is repeated before the medical questions begin.\n\nThe problem is not that an outsider may never speak. Citizens, engineers, teachers, parents, and ethicists all have legitimate things to say about vaccination. The problem is credential transfer across a question ladder. Authority earned in one domain is silently lent to claims in another. Source expertise can make health information more persuasive and more shareable [1]. That influence is valuable when the expertise matches the claim. It becomes misleading when the match decays but the visual credential does not. The audit therefore asks when disclosure stops travelling with the claim it was meant to qualify.\n\nVaccine hesitancy is not a single refusal or a single missing fact [2]. An overview of hesitancy likewise warns against treating one voice as a map of the whole field [3]. It is a changing relation among confidence, convenience, complacency, calculation, and collective responsibility [4]. A broadcast that mixes general trust, mechanism, risk, schedule, and policy touches several of those relations at once. If the speaker boundary is unclear, the audience cannot tell which parts are expert judgement, which parts are informed opinion, and which parts are merely confident recollection. The ladder format hides exactly the distinctions that such caution requires.\n\nThe contribution of this article is a novel disclosure-decay framework for interview ladders. The framework joins three measures that are usually separated. First, it scores the distance between the guest field and each question. Second, it measures the age of the last boundary disclosure when each answer begins. Third, it compares persistent credential display with episodic boundary speech. The result is a simple audit that a producer can run before broadcast. It does not ban outside guests. It requires the label, the question, and the qualification to move together.\n\nThe invented scenario is deliberately ordinary. There is no villain, no forged degree, and no dramatic falsehood. The guest answers calmly and often sensibly. The host is polite and pressed for time. The failure is structural. A single disclosure at the start is asked to govern eight minutes of changing claims. Meanwhile, a caption repeats the strongest authority cue hundreds of times in visual form. The asymmetry between a fading spoken caveat and a persistent printed title is the object of study.\n\nThree questions organise the audit. How far does the ladder move from the guest field? How old is the boundary disclosure when the farthest answers are given? What minimal redesign would keep the interview useful without pretending that one credential covers every rung? The answers are calculated from the stated composite timeline. They are not measurements of a real programme. No real broadcaster, guest, patient, or vaccine product is assessed. The value lies in making a familiar production habit visible enough to repair.\n\nThe argument also protects legitimate outside speech. An engineer may explain measurement, manufacturing quality, cold-chain logistics, or the mathematics of coverage. A philosopher may discuss mandates. A parent may describe access barriers. Trouble begins when the format lets those contributions borrow clinical authority. A clear boundary does not weaken a good guest. It tells the audience what kind of weight each answer can bear. In a contested health topic, that clarity is part of the information itself [5].\n\nA useful way to see the ladder is to imagine the booking note beside the transcript. The booking note says that an engineering professor will discuss public trust and technology. The transcript shows clinical numbers, child advice, and mandate judgement. Both documents describe the same segment. Only one describes the warrant the audience actually received. The gap between booking intention and broadcast effect is where disclosure decay lives. Producers often review the first document. Viewers only ever meet the second. An audit must therefore start from the aired sequence, not from the invitation email [1].\n\nThe ladder also creates a fairness problem for the guest. A careful outsider may add small hedges while answering. Those hedges are easy to lose beside a confident caption. If a claim later proves wrong, the guest carries blame for a role the format assigned. If the claim proves right, the format still taught a bad lesson about credentials. Either way, the programme borrowed authority without marking the loan. Clear boundaries protect guests from being used as generic authority. They also protect specialists whose work is silently replaced by a nearby title [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Source credibility has at least two components that interviews often merge. One component is competence in a defined field. The other is trustworthiness as a person. A guest can be honest, intelligent, and accomplished while still lacking competence for a particular clinical claim. Audiences, however, may read a title as a general licence. Research on source expertise and health information shows why that reading matters for persuasion and sharing [1]. The cue travels faster than the qualification. A caption can be read in one second. A boundary sentence must be remembered for minutes.\n\nExpertise is relational rather than portable. It links a person, a body of methods, a set of data, and a class of questions. Change the question class and the relation must be rebuilt. A materials engineer knows fatigue, tolerances, sensors, and failure testing. Those skills may illuminate syringe manufacture or temperature monitoring. They do not by themselves settle the frequency of a rare adverse event. Nor do they settle the timing of doses for an infant with a particular history. The ladder audit treats that difference as measurable production information.\n\nVaccine hesitancy research gives a second reason to separate rungs. Hesitancy varies by vaccine, place, group, and moment [2]. It also has psychological antecedents that do not move together [4]. A question about trust in institutions is not the same as a question about myocarditis risk. A question about school mandates is not the same as a question about dose intervals. When one guest answers all of them under one caption, the format implies a unity that the subject does not have. The audience receives a person where it needed a map.\n\nReviews of hesitancy stress that communication should match the concern actually being raised [3]. That matching principle applies to speakers as well as messages. A concern about rare harm needs clinical and epidemiological competence. A concern about fairness needs legal and ethical competence. A concern about factory quality needs engineering competence. A single ladder can visit all three concerns. It should not pretend that the same credential answers them in the same way. Matching is not censorship. It is accurate labelling of the warrant behind each answer.\n\nPsychological science for vaccination also distinguishes information from the conditions under which people can act on it [5]. A confident answer may reduce uncertainty in the moment while creating a later correction problem. If the answer was outside the guest field, the correction must fight both the claim and the title that carried it. That is an avoidable burden. Better production design prevents the false warrant from forming. It does not rely on a later fact-check to remove authority that the programme itself supplied.\n\nScientific consensus communication adds a related lesson. Perceived consensus can act as a gateway belief for other judgements [6]. In an interview, a lone titled guest may be read as a proxy for consensus even when no consensus has been stated. The effect is stronger when the guest speaks in numbers. A percentage sounds like a field speaking. Yet a number recalled by an outsider is not the same as a number endorsed by the relevant discipline. The audit therefore gives special weight to numeric rungs. They borrow the form of evidence while possibly lacking its source.\n\nCorrection research shows that countering misinformation is possible but rarely costless [7]. A correction must be noticed, understood, and accepted. It must also compete with the original memory. If the original claim arrived with a professorial caption, the correction may need to explain both the fact and the credential mismatch. That explanation is longer than the claim. Prevention through disclosure design is therefore more economical than repair after broadcast. The framework proposed here is a prevention tool for producers, not a punishment tool for guests.\n\nRecent work on corrective messages stresses source attribution as part of persuasion [8]. Attribution tells the audience who is speaking and on what basis. In a ladder interview, attribution must be renewed when the basis changes. A single opening attribution cannot cover a new basis that appears five minutes later. The same point follows from label research. Accuracy labels and source labels can affect engagement through perceived credibility [9]. A caption is a label. If it labels only rank and institution, it teaches the audience to weight rank over relevance.\n\nCredibility cues are also processed through experience and ratings in medical contexts [10]. Viewers bring habits from other screens. They have learned that a lower-third title signals why a person was invited. When the title omits the field, the signal becomes ambiguous. Ambiguity usually resolves in favour of authority. Few viewers will pause a live segment to search a guest publication record. The programme must do that work in the caption itself. Field-specific captions are therefore not decorative detail. They are the shortest form of disclosure.\n\nTrust in social media has been linked with vaccination outcomes at population scale [11]. Broadcast clips also travel into social feeds, often without the opening minute. A clip may begin at the adverse-event answer. The boundary disclosure from the introduction is then absent entirely. The caption, by contrast, survives the cut. This republication path makes disclosure decay more severe. What was merely old in the full segment becomes missing in the clip. A durable audit must therefore ask what qualification remains inside any thirty-second excerpt.\n\nA single viral video can undo months of health education in some settings [12]. That warning is not an argument against interviews. It is an argument for designing interviews whose excerpts remain honest. If a far-domain answer is clipped, the field boundary should be visible or audible inside the clip. Otherwise the excerpt manufactures an expert. The new framework treats clip survival as a design criterion. Disclosure that cannot survive excerpting is incomplete for contemporary circulation.\n\nThe theory can be stated compactly. Authority cues persist, boundary cues decay, and question distance grows. Risk rises when all three move together. A near-domain question soon after disclosure is low risk. A far-domain numeric question long after disclosure, under a generic caption, is high risk. The framework does not claim that every viewer is fooled. It claims that the format makes a mistaken weighting easy and a correct weighting effortful. Good communication design reverses that effort gradient [1][8].\n\nThree kinds of authority should be distinguished in any interview. Epistemic authority rests on methods and evidence inside a field. Institutional authority rests on rank, affiliation, and honours. Experiential authority rests on lived contact with a problem. A good segment may use all three. It should not let one impersonate another. The generic caption displays institutional authority. The clinical answer requires epistemic authority. The parent at home holds experiential knowledge that neither caption captures. Confusing these forms makes discussion look simpler than it is. It also makes disagreement look like ignorance when it may be a different kind of knowledge [5].\n\nTime is the hidden variable in that confusion. A disclosure spoken once must compete with everything said afterwards. New claims overwrite old qualifications in working memory. Visual cues do not face the same competition. They remain present while claims change. That is why disclosure age belongs beside domain distance. A far claim made immediately after a clear boundary is less risky. The same claim made five minutes later carries a different practical meaning. The words may be identical. The labelling environment is not. Communication theory should treat that environment as part of the message [8][9].\n\nConsensus language needs the same care. A field can converge on efficacy while debating mandate design. It can converge on a schedule while studying rare harms. A single guest answering every rung flattens those different states of knowledge. The audience hears one confidence level for unlike questions. That flattening is especially harmful when numbers appear. Numbers imply denominators, follow-up periods, and comparison groups. If those details are absent, the number is a souvenir of evidence rather than evidence itself. The audit flags that souvenir effect through distance and source-type coding [6][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite eight-minute interview. The sample is one stated timeline, not a corpus of real broadcasts. The data source is the scenario specified in this section. The protocol has five steps. First, segment the interview into introduction, host questions, guest answers, and close. Second, score each question for domain distance from materials engineering. Third, record the age of the last boundary disclosure at each answer. Fourth, compare credential display time with boundary speech time. Fifth, build a same-length counterfactual and compare the two designs.\n\nThe selection criteria for the scenario were ordinariness and auditability. The guest had to be genuinely expert somewhere. The questions had to move gradually rather than jump absurdly. The disclosure had to be present once, so the case would not depend on total omission. The caption had to be generic, as many captions are. The total length had to fit a common segment. These criteria make the case harder, not easier, for the framework. If decay appears here, it can appear in well-intentioned production.\n\nThe timeline is fixed as follows. The introduction runs from second zero to second twelve. It names the engineering chair and states that the guest is not a medical doctor. The first host question runs to second twenty. The first answer, on general trust in science, runs from twenty to sixty-five. The second answer, on how a vaccine trains immunity, runs from seventy-three to one hundred thirty-three. The third answer, on efficacy numbers, runs from one hundred forty-three to two hundred eighteen.\n\nThe fourth answer concerns rare adverse events. It runs from second two hundred thirty to second three hundred twenty. The fifth answer concerns a child dose schedule. It runs from three hundred thirty to four hundred. The sixth answer concerns mandate policy. It runs from four hundred ten to four hundred seventy. The close occupies the final ten seconds. Host questions occupy fifty-eight seconds in total. Guest answers occupy four hundred seconds. The introduction and close occupy twenty-two seconds. The parts sum to four hundred eighty seconds.\n\nDomain distance uses a zero-to-three scale. Zero means the question sits inside materials engineering. One means a neighbouring general question where an academic may reasonably comment. Two means an adjacent technical or policy question needing another discipline. Three means a clinical or epidemiological question needing medical or public-health expertise. The trust question scores one. The mechanism question scores two. Efficacy, adverse events, and child schedule each score three. Mandate policy scores two. The scale is judgement-based, but the criteria are stated so another analyst can contest them.\n\nDisclosure age is measured from the end of the opening boundary statement. That statement ends at second twelve. The age at the first answer is therefore eight seconds. At the second answer it is sixty-one seconds. At the third it is one hundred thirty-one seconds. At the fourth it is two hundred eighteen seconds. At the fifth it is three hundred eighteen seconds. At the sixth it is three hundred ninety-eight seconds. No repeat disclosure occurs. The measure is deliberately simple. It captures memory burden without pretending to model individual recall.\n\nCredential display is measured separately. The generic caption appears at second twenty and remains until second four hundred forty. Its display time is four hundred twenty seconds. Boundary speech occupies twelve seconds. The ratio is thirty-five to one. The caption names rank and university but not field. It therefore repeats authority without repeating relevance. This contrast is central to the analysis. A spoken caveat is an event. A caption is an environment.\n\nThe analysis also codes eight disclosure elements. They are field named, non-physician status, topic limit, evidence type, uncertainty statement, referral to a specialist, repeat before far questions, and correction route. The original design contains the first two elements. It lacks the other six. Completeness is therefore two of eight. The counterfactual must contain all eight without lengthening the segment. It may shorten answers and add brief boundary repeats. It may also change the caption text. It may not add a second guest, because many segments cannot.\n\nThe compare step uses four outcomes. The first is weighted mean domain distance across answer seconds. The second is far-domain answer time, defined as distance three. The third is maximum disclosure age before a far answer. The fourth is disclosure completeness. These outcomes follow the theory. Distance captures warrant mismatch. Age captures memory burden. Completeness captures repair quality. Together they form the new framework in operational form.\n\nThe procedure includes a clip test. Three thirty-second excerpts are imagined from the efficacy, adverse-event, and schedule answers. Each excerpt is checked for a visible or audible boundary. The original caption fails the test because it lacks the field. The counterfactual caption passes if it carries field and limit in every excerpt. This test reflects how segments now circulate [11][12]. A design that only works for viewers who saw the opening is fragile.\n\nLimitations are explicit. The scenario is invented. The distance scores are reasoned judgements, not measurements of audience belief. No viewer was surveyed. No claim is made that a particular answer was false. The audit concerns warrant and labelling, not the truth of each sentence. That restraint is important. A true statement can still be mislabelled. A false statement by a true expert is a different failure. The method separates those failures so producers can fix the one they control.\n\nThe review standard is conservative. If a question could plausibly sit inside the guest field, it receives the lower score. Mandate policy receives two rather than three for that reason. Mechanism receives two rather than three. Even with that restraint, the ladder reaches distance three for three consecutive answers. The finding does not depend on harsh coding. It depends on the ordinary drift of follow-up questions [2][3].\n\nTwo sensitivity checks were built into the procedure. In the first check, mechanism is rescored from two to one. That change favours the original design. Weighted mean distance then falls, but distance-three time does not change. The central finding survives because it rests on the three clinical rungs. In the second check, mandate policy is rescored from two to three. That change favours the audit. It is not adopted, because citizens may reasonably debate mandates. Reporting both checks shows where judgement matters and where it does not. The repair rule depends on the robust part of the result [2][4].\n\nThe counterfactual was constrained in three further ways. It could not rely on viewers reading a website during the segment. It could not assume a second guest or a longer slot. It could not turn the host into a clinician. Those constraints reflect ordinary production limits. The host-read specialist check therefore names its source and date. The boundary repeats use plain language rather than legal formulas. The caption carries field and limit in one line. If a repair needs ideal conditions, it will not survive a busy studio. This repair needs only seconds and editorial will [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a ladder that spends most answer time far from the guest field. Guest answers total four hundred seconds. Distance-three answers total two hundred thirty-five seconds. That is fifty-eight point eight percent of all answer time. Distance-two answers add one hundred twenty seconds. Only the opening trust answer, at forty-five seconds, sits at distance one. No answer sits at distance zero. The engineer is never asked about engineering. The segment uses the credential while abandoning the competence that justified it.\n\nThe weighted mean distance is two point four eight on a zero-to-three scale. The calculation multiplies each answer duration by its distance score. The sum is nine hundred ninety distance-seconds. Dividing by four hundred answer seconds gives the mean. This finding shows that drift is not a brief excursion. It is the main body of the interview. A producer who reviewed only the booking note would miss it. A producer who reviewed the ladder would see it at once. The framework makes that review numerical without making it complicated.\n\nDisclosure age grows in the opposite direction to relevance. The nearest answer begins eight seconds after the boundary statement. The first distance-three answer begins one hundred thirty-one seconds after it. The adverse-event answer begins two hundred eighteen seconds after it. The schedule answer begins three hundred eighteen seconds after it. By then, the caveat is more than five minutes old. The caption has been present throughout. Evidence from source-cue research suggests the persistent cue will do more work than the remembered caveat [1][10]. The design therefore weights authority upward as warrant falls.\n\nThe credential-to-boundary ratio sharpens the point. Generic caption display lasts four hundred twenty seconds. Boundary speech lasts twelve seconds. The ratio is thirty-five to one. Even if every viewer heard the opening, the visual environment repeats a simpler message. It says professor, university, trust this person. It does not say engineer, not a clinician, check the field. Label research indicates that such cues can shape credibility judgements [9]. The caption is not neutral furniture. It is the most repeated sentence in the segment, written without verbs.\n\nDisclosure completeness is two of eight elements, or twenty-five percent. The field is named once. Non-physician status is stated once. No topic limit is announced. No evidence type is distinguished. No uncertainty statement is required. No specialist referral is offered. No repeat occurs before far questions. No correction route is named. The missing elements are not bureaucratic ornaments. Each one answers a question a careful viewer would ask. Together they convert a title into a usable warrant.\n\nThe clip test fails in all three excerpts. A thirty-second efficacy clip contains numbers and a generic caption. It contains no field boundary. An adverse-event clip contains risk language and the same caption. It contains no referral. A schedule clip contains practical advice for children. It contains no statement that the speaker is outside paediatrics. This demonstrates why opening disclosure is insufficient under current circulation. Social sharing can detach claims from their qualifications [11]. A viral excerpt can then carry manufactured authority further than the programme intended [12].\n\nThe counterfactual keeps the same four hundred eighty seconds. It shortens guest answers by fifty-four seconds in total. It adds three eight-second boundary repeats before the efficacy, adverse-event, and schedule answers. It adds a thirty-second specialist check, read by the host from a named public-health source. The caption changes to a field-specific form. It reads as an engineering professor speaking outside clinical medicine. The close names a correction page and a specialist source for schedule decisions. No second guest is required.\n\nUnder the counterfactual, disclosure completeness rises to eight of eight. Maximum disclosure age before a far answer falls below ninety seconds by design. The boundary is repeated at the moment distance rises. The caption carries relevance in every clip. The specialist check supplies the missing warrant for numeric claims. Answer time falls, but answer weight becomes honest. The trade is favourable. Fifty-four seconds of outsider elaboration are exchanged for qualification, referral, and a checkable source. That exchange aligns with correction research favouring attribution clarity [8].\n\nThe redesign also improves the guest contribution. Freed from pretending to cover clinical ground, the engineer can speak where engineering helps. A short passage on cold-chain sensors or manufacturing tolerances would sit at distance zero. It would add distinctive value that a clinician might not supply. The ladder would then move toward the guest before moving away. That order matters. It establishes real competence first. It also makes the later boundary intelligible. Viewers understand what the guest knows because they have seen it used.\n\nA possible objection is that audiences already know titles are field-specific. Some viewers do. The audit does not require universal confusion. It requires only that the format make confusion easy for a reasonable viewer joining late or watching a clip. Broadcast design should protect the late joiner. It should also protect the viewer who trusts the caption. Source expertise effects would be unimportant if cues never moved judgement [1]. The fact that they can move judgement is precisely why caption design belongs in editorial standards.\n\nAnother objection is that repeating boundaries sounds defensive. The counterfactual repeats are short and factual. A host can say that the next question leaves engineering and enters clinical evidence. The guest can say that a number should be checked against the specialist source. Such sentences model intellectual honesty. They may increase trust rather than reduce it. Hesitancy communication often fails when it sounds dismissive of concern [3][5]. A boundary stated calmly respects the audience. It shows that the programme knows the difference between opinion and expertise.\n\nA third objection concerns policy questions. Mandates involve values, law, and social trust. An engineer may hold a view as a citizen. The framework scores that rung at distance two, not three. It asks only that the view be labelled as citizen or interdisciplinary opinion. It does not silence the view. This distinction protects democratic speech. It also prevents a technical title from settling a normative dispute. Consensus language should be reserved for matters where a field has actually converged [6].\n\nThe framework generalises beyond vaccines. A celebrity chef may climb from taste to toxicology. An economist may climb from markets to virology. A retired athlete may climb from training to cardiology. In each case, the ladder, the caption, and the disclosure age can be audited. The subject changes. The structure remains. That generality is the contribution. It gives producers a portable check for a recurring format failure. It also gives media literacy teaching a concrete exercise. Students can score a segment and redesign its caption.\n\nThe limits remain clear. The audit does not measure belief change. It does not prove that any viewer acted on the schedule answer. It does not rank the guest character. It identifies a design risk with stated criteria and arithmetic. Stronger studies could test recall of boundaries at different ages. They could compare generic and field-specific captions. They could measure clip comprehension with and without repeats. Those studies would refine thresholds. They are not needed to justify the basic repair. A caption should name the field it invokes.\n\nThe evidence therefore supports a modest production rule. When question distance reaches three, disclosure must be renewed. When a numeric health claim is made, its source type must be named. When a clip could circulate alone, the boundary must live inside the clip. These rules cost seconds. They save corrections. They also honour the guest real expertise by refusing to spend it where it does not apply [7][8].\n\nThe sensitivity checks confirm the robustness of the finding. Rescoring mechanism downward lowers the weighted mean only slightly. It leaves two hundred thirty-five distance-three seconds untouched. It leaves disclosure age untouched. It leaves the caption ratio untouched. The case for repair therefore does not depend on one contested score. Even a generous coder must confront three consecutive clinical answers. Even a generous coder must ask what qualification remained visible during them. The answer in the original design is almost none. That near-absence is the practical problem [1][9].\n\nConsider the viewer who joins at minute five. That viewer never heard the opening boundary. The caption offers rank and university. The guest discusses a child schedule with calm assurance. Nothing on screen suggests another specialist should be consulted. The viewer is not careless. The programme has withheld the very fact needed for careful weighting. Late joining is normal in broadcast and streaming. Design that punishes late joining is design that fails ordinary use. A field-specific caption would repair the failure at almost no cost. It would also help viewers watching without sound.\n\nConsider next the viewer who watches the whole segment. That viewer heard the boundary once. Memory must then survive five topic changes. Each new question resets attention toward content. The caption keeps resetting attention toward rank. By the schedule rung, the boundary is an old premise. The title is a current perception. Perception usually wins under time pressure. This is why repeats must occur at distance changes rather than at fixed clock intervals alone. The trigger is epistemic, not merely temporal. When the warrant changes, the label must change with it [10].\n\nThe specialist check deserves separate emphasis. It does not ask the host to adjudicate medicine. It asks the host to attribute a number to a named source. Attribution converts recollection into a checkable claim. It also tells the audience where to look next. That function matters for hesitancy, where trust is built through usable pathways rather than slogans [4][5]. A parent deciding about a schedule needs a route to authoritative guidance. A debate about trust needs room for values. The counterfactual gives each need its proper form. It refuses to let one voice supply both.\n\nThere is also an archival reason for repair. Segments become clips, transcripts, and search results. Captions become screenshots. Boundary sentences buried in an introduction may vanish from every later form. A field-specific caption travels into screenshots. A repeated boundary travels into transcripts. A named specialist source travels into citations. Durable disclosure is therefore better disclosure. It survives the transformations that modern media routinely performs. The viral-video warning shows why durability is not a luxury [12]. Once an excerpt escapes, only the qualification inside it can still work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The invented interview fails not because an engineer spoke about vaccination. It fails because the format let a credential travel farther than the competence behind it. Three distance-three answers occupied two hundred thirty-five of four hundred answer seconds. The boundary disclosure was more than five minutes old by the schedule answer. A generic caption repeated authority for four hundred twenty seconds. Completeness was only two of eight elements. Those numbers describe a design choice, not a personal defect.\n\nThe novel framework joins question distance, disclosure age, credential persistence, and clip survival. It gives producers a short audit before broadcast. Score the ladder. Age the caveat. Read the caption as a claim. Test the excerpt. If distance rises, renew the boundary. If numbers appear, name their source. If advice touches children or rare harm, refer to the relevant specialist. The same segment length can carry those repairs [1][8].\n\nOutside experts should remain welcome in public discussion. Their value rises when their field is visible and their limits are plain. A boundary is not a warning against a person. It is a map for the audience. In vaccine communication, where hesitancy has many roots and trust is uneven, that map is part of responsible speech [2][4]. The caption should tell the truth that the introduction told once. It should keep telling it while the questions climb.\n\nProducers can apply the audit in minutes. List the questions in order. Score the distance of each rung. Mark the last boundary before each answer. Read the caption as the audience will read it. Cut one clip and ask what qualification survives. If the clip manufactures expertise, redesign the label before broadcast. The exercise needs no new technology. It needs attention to sequence. Sequence is where ladders either respect expertise or quietly spend it [3][8].\n\nThe broader lesson concerns respect for knowledge. Respect does not mean treating every title as universal. It means naming the field that earned the title. It means letting engineers speak as engineers and clinicians as clinicians. It means giving citizens a voice without dressing opinion as clinical evidence. Such clarity strengthens public discussion. It also makes trust easier to earn. A programme that labels its warrants honestly has already begun to deserve belief [5][6]."
+    }
+  ],
+  "slug": "vaccine-interview-outside-expert-question-ladder-disclosure-decay-audit",
+  "tables": [
+    {
+      "caption": "Invented composite vaccine interview: question ladder, answer duration, domain distance and disclosure age.",
+      "rows": [
+        [
+          "Rung",
+          "Answer seconds",
+          "Distance",
+          "Disclosure age at start"
+        ],
+        [
+          "General trust in science",
+          "45",
+          "1",
+          "8 seconds"
+        ],
+        [
+          "How a vaccine trains immunity",
+          "60",
+          "2",
+          "61 seconds"
+        ],
+        [
+          "Efficacy numbers",
+          "75",
+          "3",
+          "131 seconds"
+        ],
+        [
+          "Rare adverse events",
+          "90",
+          "3",
+          "218 seconds"
+        ],
+        [
+          "Child dose schedule",
+          "70",
+          "3",
+          "318 seconds"
+        ],
+        [
+          "Mandate policy",
+          "60",
+          "2",
+          "398 seconds"
+        ],
+        [
+          "All answers",
+          "400",
+          "2.48 weighted mean",
+          "12-second opening boundary"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Disclosure completeness audit: eight elements in the original design and the same-length counterfactual.",
+      "rows": [
+        [
+          "Disclosure element",
+          "Original",
+          "Counterfactual"
+        ],
+        [
+          "Field named",
+          "Present once",
+          "In caption throughout"
+        ],
+        [
+          "Non-physician status",
+          "Present once",
+          "In caption and repeats"
+        ],
+        [
+          "Topic limit",
+          "Absent",
+          "Stated before far rungs"
+        ],
+        [
+          "Evidence type",
+          "Absent",
+          "Named for numeric claims"
+        ],
+        [
+          "Uncertainty statement",
+          "Absent",
+          "Required on risk rung"
+        ],
+        [
+          "Specialist referral",
+          "Absent",
+          "Host-read specialist check"
+        ],
+        [
+          "Repeat before far questions",
+          "Absent",
+          "Three eight-second repeats"
+        ],
+        [
+          "Correction route",
+          "Absent",
+          "Named in close"
+        ],
+        [
+          "Completeness",
+          "2 of 8 (25.0%)",
+          "8 of 8 (100.0%)"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "The Caption Stayed, the Caveat Faded: Question Ladders and Disclosure Decay in a Vaccine Interview"
+}
