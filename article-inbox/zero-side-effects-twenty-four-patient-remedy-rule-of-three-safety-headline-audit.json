@@ -1,0 +1,314 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a no side effects headline built on a remedy tested in few people. The method uses a declared invented composite trial with twenty-four adults followed for fourteen days and zero serious adverse events. Exact binomial bounds, the rule of three, reversed zero-event probabilities, required sample sizes, subgroup limits, and person-time limits are computed from stated inputs. The results show an exact one-sided upper bound of eleven point seven percent, so a serious-event rate near one in nine remains compatible with the clean count. A true five percent rate would still produce zero events in twenty-four people about twenty-nine percent of the time. Excluding rates above one percent would require two hundred ninety-nine zero-event participants, and excluding rates above zero point one percent would require two thousand nine hundred ninety-five. Older participants and short follow-up widen uncertainty further, while mild and delayed effects were not measured. The conclusion is that zero observed events must be reported with denominator, definition, duration, and upper bound, never as proof of no side effects.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, counts, tables and equations are fully stated in the text so every result can be recomputed.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the twenty-four participants, remedy, headline, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real product, patient, clinician or trial was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Rule of three upper bound: 3 / 24 = 0.125 = 12.5 percent",
+    "Exact one-sided 95 percent upper bound: 1 - 0.05^(1/24) = 0.117 = 11.7 percent",
+    "Two-sided exact upper bound: 1 - 0.025^(1/24) = 0.143 = 14.3 percent",
+    "Chance of zero events at true rate p: (1 - p)^24; at p = 0.05, 0.95^24 = 0.292 = 29.2 percent",
+    "Chance of at least one event: 1 - (1 - p)^24; at p = 0.01, 1 - 0.99^24 = 0.214 = 21.4 percent",
+    "Zero-event sample to exclude rate p: n = ln(0.05) / ln(1 - p); for p = 0.01, n = 298.1, rounded up to 299",
+    "Person-time observed: 24 people x 14 days = 336 person-days; bound 3 / 336 = 0.0089 per person-day = 0.89 per 100 person-days",
+    "Older subgroup bound: 1 - 0.05^(1/6) = 0.393 = 39.3 percent; twelve-person subgroup bound: 1 - 0.05^(1/12) = 0.221 = 22.1 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "zero adverse events reporting harms randomized trials",
+    "rule of three confidence intervals single proportion binomial",
+    "remedy safety headline exaggeration health news press releases",
+    "absence of evidence medications benefits risks",
+    "upper bound small trial science communication",
+    "adverse events not yet occurred statistical reminder"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:04:22Z",
+  "references": [
+    {
+      "authors": "Hanley, J. A.; Lippman-Hand, A.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://jamanetwork.com/journals/jama/article-abstract/385438",
+      "title": "If nothing goes wrong, is everything all right? Interpreting zero numerators",
+      "url": "https://doi.org/10.1001/jama.1983.03330370053031",
+      "year": 1983
+    },
+    {
+      "authors": "Eypasch, E.; Lefering, R.; Kum, C. K.; Troidl, H.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://www.bmj.com/content/311/7005/619",
+      "title": "Probability of adverse events that have not yet occurred: a statistical reminder",
+      "url": "https://doi.org/10.1136/bmj.311.7005.619",
+      "year": 1995
+    },
+    {
+      "authors": "Altman, D. G.; Bland, J. M.",
+      "database": "pubmed",
+      "source": "BMJ",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/7647644/",
+      "title": "Absence of evidence is not evidence of absence",
+      "url": "https://doi.org/10.1136/bmj.311.7003.485",
+      "year": 1995
+    },
+    {
+      "authors": "Ioannidis, J. P. A.; Evans, S. J. W.; Gotzsche, P. C.; O'Neill, R. T.; Altman, D. G.; Schulz, K.; Moher, D.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/15545678/",
+      "title": "Better reporting of harms in randomized trials: an extension of the CONSORT statement",
+      "url": "https://doi.org/10.7326/0003-4819-141-10-200411160-00009",
+      "year": 2004
+    },
+    {
+      "authors": "Schulz, K. F.; Altman, D. G.; Moher, D.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://www.bmj.com/content/340/bmj.c332",
+      "title": "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials",
+      "url": "https://doi.org/10.1136/bmj.c332",
+      "year": 2010
+    },
+    {
+      "authors": "Sumner, P.; Vivian-Griffiths, S.; Boivin, J.; Williams, A.; Venetis, C. A.; Davies, A.; Ogden, J.; Whelan, L.; Hughes, B.; Dalton, B.; Boy, F.; Chambers, C. D.",
+      "database": "pubmed central",
+      "source": "BMJ",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262123/",
+      "title": "The association between exaggeration in health related science news and academic press releases: retrospective observational study",
+      "url": "https://doi.org/10.1136/bmj.g7015",
+      "year": 2014
+    },
+    {
+      "authors": "Bratton, L.; Adams, R. C.; Challenger, A.; Boivin, J.; Bott, L.; Chambers, C. D.; Sumner, P.",
+      "database": "pubmed central",
+      "source": "Wellcome Open Research",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6833989/",
+      "title": "The association between exaggeration in health-related science news and academic press releases: a replication study",
+      "url": "https://doi.org/10.12688/wellcomeopenres.15486.2",
+      "year": 2019
+    },
+    {
+      "authors": "Berthelsen, D. B.; Woodworth, T. G.; Goel, N.; Ioannidis, J. P. A.; Tugwell, P.; Devoe, D.; Williamson, P.; Terwee, C. B.; Suarez-Almazor, M. E.; Strand, V.",
+      "database": "elsevier",
+      "source": "Seminars in Arthritis and Rheumatism",
+      "source_site": "https://www.sciencedirect.com/science/article/pii/S0049017220301905",
+      "title": "Harms reported by patients in rheumatology drug trials: a systematic review of randomized trials in the Cochrane Library from an OMERACT working group",
+      "url": "https://doi.org/10.1016/j.semarthrit.2020.09.023",
+      "year": 2021
+    },
+    {
+      "authors": "Moynihan, R.; Bero, L.; Ross-Degnan, D.; Henry, D.; Lee, K.; Watkins, J.; Mah, C.; Soumerai, S. B.",
+      "database": "nejm",
+      "source": "New England Journal of Medicine",
+      "source_site": "https://www.nejm.org/doi/full/10.1056/NEJM200006013422206",
+      "title": "Coverage by the news media of the benefits and risks of medications",
+      "url": "https://doi.org/10.1056/NEJM200006013422206",
+      "year": 2000
+    },
+    {
+      "authors": "Ioannidis, J. P. A.",
+      "database": "plos medicine",
+      "source": "PLOS Medicine",
+      "source_site": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "title": "Why most published research findings are false",
+      "url": "https://doi.org/10.1371/journal.pmed.0020124",
+      "year": 2005
+    },
+    {
+      "authors": "Clopper, C. J.; Pearson, E. S.",
+      "database": "oxford academic",
+      "source": "Biometrika",
+      "source_site": "https://academic.oup.com/biomet/article-abstract/26/4/404/2915",
+      "title": "The use of confidence or fiducial limits illustrated in the case of the binomial",
+      "url": "https://doi.org/10.1093/biomet/26.4.404",
+      "year": 1934
+    },
+    {
+      "authors": "Newcombe, R. G.",
+      "database": "wiley",
+      "source": "Statistics in Medicine",
+      "source_site": "https://onlinelibrary.wiley.com/doi/10.1002/(SICI)1097-0258(19980430)17:8%3C857::AID-SIM777%3E3.0.CO;2-E",
+      "title": "Two-sided confidence intervals for the single proportion: comparison of seven methods",
+      "url": "https://doi.org/10.1002/%28SICI%291097-0258%2819980430%2917%3A8%3C857%3A%3AAID-SIM777%3E3.0.CO%3B2-E",
+      "year": 1998
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "https://www.gov.br/mec/pt-br",
+      "title": "Base Nacional Comum Curricular: Ensino Medio",
+      "url": "https://www.gov.br/mec/pt-br",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A headline announces a remedy with no side effects. The sentence sounds clean, final, and reassuring. It also hides the only number that gives it meaning. Behind the headline sits a small invented trial in this audit. Twenty-four people took the remedy for fourteen days. Nobody reported a serious adverse event during that short window. A press note then turned zero observed events into zero risk. That jump is the problem examined here. Zero in a sample is an observation, not a promise. Hanley and Lippman-Hand posed the question directly in 1983 [1]. If nothing goes wrong, is everything all right? Their answer was careful, quantitative, and still useful today. A zero numerator supports an upper bound, not certainty [1]. Eypasch and colleagues repeated the warning for adverse events [2]. Altman and Bland gave the same logic its famous wording [3]. Absence of evidence is not evidence of absence [3]. The headline ignores that distinction completely.\n\nThe research question is therefore narrow and practical. What may a reader honestly conclude from zero events in twenty-four people? How large could the true serious-event rate still be? How often would such a trial miss a harm affecting one user in twenty? How many people must be watched before rare harms become unlikely? These questions matter because safety language travels faster than methods. A reader rarely sees denominators, follow-up time, or event definitions. The reader sees a bold claim and a smiling photograph. Harms reporting guidance asks for definitions, timing, and collection methods [4]. Without those details, the word safe has no audit trail. This article supplies the missing arithmetic in plain language. It also proposes a replacement sentence for editors and teachers. The contribution is a new approach to reading safety headlines. It treats every zero as a bound with a denominator attached.\n\nThe scenario is deliberately ordinary rather than dramatic. A fictional remedy is tested in a few dozen volunteers. The volunteers are adults without severe illness at entry. Six participants are older than sixty-five years. Twelve participants are women and twelve are men. Each person is followed for fourteen days after starting. Staff ask about hospital visits, fainting, rash, and severe pain. They also record any event judged serious by a clinician. The final count for serious adverse events is zero. Mild headache and nausea are outside the invented headline claim. That boundary matters, because side effects include mild effects too. The headline promises no side effects at all, unqualified. Even before statistics, the wording already exceeds the measurement. The trial counted one narrow class of harm. The headline speaks about every possible harm. That mismatch is the first failure in the chain.\n\nSmall studies are not useless, and this audit does not claim otherwise. A pilot can test recruitment, dosing, adherence, and measurement procedures. It can reveal very common harms that appear almost immediately. It can also justify a larger and better designed trial. What it cannot do is certify uncommon safety. Small samples make safety claims fragile, as later sections show. Precision grows with the number of people observed. It also grows with follow-up time and careful ascertainment. Twenty-four people observed briefly provide limited precision. The honest result is an interval with a wide upper end. Reporting only the zero deletes that interval from view. Readers then mistake a small window for the whole landscape.\n\nScience communication research shows why this deletion is common. Exaggeration often enters before journalists write their stories. Press releases can strengthen advice beyond the underlying paper. Replication work found similar links for several claim types. News coverage of medicines has often omitted quantitative risks. Those findings describe a system, not a single careless editor. Each step rewards certainty and punishes careful qualification. A bound such as below twelve percent sounds weak. A phrase such as no side effects sounds decisive. Yet the weak sounding sentence is the truthful one. The decisive sentence claims knowledge nobody collected. General knowledge readers deserve the bound, not the slogan. They also deserve to know who was studied. They deserve to know for how long, and how harms were sought. This audit keeps those questions attached to every number.\n\nThe objective is to audit the headline, not the remedy. No real product, patient, clinician, or company is examined here. The twenty-four participants are an invented composite teaching case. Every input is declared so readers can recompute each result. The method compares the headline with exact binomial bounds. It also computes the chance of seeing zero under several true rates. It then asks how large a zero-event study must become. The target rates range from one in ten to one in ten thousand. Subgroup and follow-up limits receive separate attention. The conclusion will offer a short reader checklist. That checklist fits on an index card or classroom slide. It asks for denominator, definition, duration, bound, and population. Five questions can deflate most absolute safety claims. They also preserve what small trials genuinely teach.\n\nConsider how the same zero changes with denominator alone. Zero events in twenty-four people leaves a wide bound. Zero events in two hundred ninety-nine people excludes rates above one percent. Zero events in two thousand nine hundred ninety-five people excludes rates above zero point one percent. The numerator never changes across those three sentences. Only the denominator changes, yet the meaning transforms completely. Headlines that print the numerator without the denominator hide that transformation. They present identical zeros as identical reassurance. Readers cannot tell a pilot study from a safety database. They cannot judge whether rare harms were ever detectable. A general knowledge reader should therefore hunt for the denominator first. It is the single most informative missing number. Without it, the word zero carries almost no content. With it, the rule of three gives an instant bound. That habit takes seconds and prevents a common deception. It also respects the researchers who ran the small trial. Their work may be careful, useful, and honestly reported. The deception enters when communication inflates its scope. Auditing the headline protects the science underneath it. Proportional language is not an attack on innovation. It is the condition for trusting early results at all. A remedy that survives larger surveillance earns stronger wording later. Until then, encouraging and preliminary are the honest adjectives. They keep hope alive without manufacturing certainty. They also leave room for later evidence to refine the picture. Science advances by narrowing bounds, not by deleting them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with the zero numerator problem. Hanley and Lippman-Hand addressed clinicians facing exactly this situation [1]. A procedure had caused no observed complication in a sample. The clinician still needed a risk estimate for the next patient. Their rule of three gives an approximate upper bound. With zero events in n people, the bound is about three divided by n. The statement uses a one-sided ninety-five percent confidence level. It assumes independent people with a shared event probability. It also assumes events would have been detected if present. Those assumptions deserve as much attention as the formula. A bound computed from missed events protects nobody. Ascertainment quality therefore belongs inside every safety claim.\n\nEypasch and colleagues restated the rule for operations and complications [2]. Their reminder targeted reported complication rates of zero. Surgeons were urged to remember the maximum compatible risk. The formula is simple enough for bedside and newsroom use. For n above thirty, three divided by n works well. Below thirty, the approximation slightly overstates the exact bound. That direction is conservative, which suits safety communication. Our invented sample has only twenty-four treated people. The rule gives three divided by twenty-four, or twelve point five percent. The exact one-sided bound is slightly lower. Both values are far from the headline claim of zero. The gap between bound and slogan is the story.\n\nAltman and Bland supplied the interpretive principle behind the arithmetic [3]. A nonsignificant or empty result does not prove no effect. It may simply show that the study lacked power. Their warning concerned treatment differences and public health decisions. The same logic applies to a zero harm count. The trial may have been too small to see the harm. It may also have ended before delayed harms appeared. It may have excluded people most likely to be harmed. Each possibility weakens the headline in a different way. Good reading separates those possibilities instead of blending them. Sample size limits frequency claims. Follow-up limits timing claims. Eligibility limits population claims. Event definitions limit scope claims.\n\nHarms reporting standards turn those distinctions into checklist items. Ioannidis and colleagues extended CONSORT for harms reporting [4]. They asked authors to define addressed adverse events clearly. They also asked how harms information was collected. Timing, attribution, and monitoring rules should be explicit. The extension prefers the word harms over safety. Safety sounds like a settled property of a product. Harms keeps attention on events, counts, and uncertainty. Schulz, Altman, and Moher updated the main CONSORT statement [5]. That statement asks for outcomes, numbers analysed, and effect estimates. Precision measures belong beside the headline result. A zero without a confidence bound fails that spirit. The bound is not decoration for specialists. It is the part that tells readers what remains possible.\n\nExaggeration research explains how bounds disappear in public. Sumner and colleagues compared press releases, papers, and news [6]. Exaggerated advice appeared in forty percent of press releases. Exaggerated causal claims appeared in about one third. News stories often carried the same exaggeration onward. Bratton and colleagues later replicated parts of that pattern [7]. Their replication covered causal claims and human inference especially. Advice exaggeration did not replicate in the same way. The mixed result is itself a useful lesson. Communication systems vary, but certainty remains commercially attractive. A careful bound must therefore be built into the release. Leaving it for specialists guarantees that headlines will drop it.\n\nRecent harms research shows reporting gaps persist inside trials. Berthelsen and colleagues reviewed harms reported by patients [8]. Their review covered ninety-three pharmacological trials in rheumatology. Severity grading was discernible in only nine percent of adverse events. Many harm terms needed clustering before patterns became visible. Patient-reported harms formed a large share of the total. A headline writer who reads only the abstract misses this texture. Moynihan and colleagues found similar gaps in medication news [9]. Only forty-seven percent of stories mentioned potential harm. Quantitative benefit reporting was also frequently incomplete. The public thus receives benefits as numbers and harms as adjectives. That asymmetry makes a zero sound stronger than it is.\n\nSmall-study fragility completes the theoretical frame. Ioannidis argued that claimed findings depend on power and bias [10]. Smaller studies produce less reliable positive claims. Flexible definitions and selective reporting add further risk. Safety zeros face a mirror image of that problem. A small sample can produce a reassuring false negative. Selective event definitions can manufacture a clean zero. Short follow-up can hide delayed outcomes entirely. None of this requires fraud or bad faith. Ordinary design choices can narrow the window of observation. The headline then widens the claim beyond that window. Auditing the window is therefore the central task.\n\nInterval methods for proportions provide the exact machinery. Clopper and Pearson built confidence limits from the binomial distribution [11]. Their exact method guarantees at least the nominal coverage. For zero events, the upper limit has a simple form. Newcombe compared seven interval methods for a single proportion [12]. He recommended tail-area and score methods over crude approximations. The Wald interval collapses to zero when no events occur. That collapse is precisely the headline error in formula form. A method that returns zero width at zero events is misleading. Exact and score intervals keep uncertainty visible. They remind readers that the sample is finite. Finiteness is not a technical footnote here. It is the whole reason the bound exists.\n\nBrazilian curriculum guidance supports this kind of reading. The BNCC skill EM13CNT303 concerns science communication texts [13]. It asks students to interpret data presentation and conclusions. It also asks them to select reliable information sources. A safety headline is an ideal classroom specimen. Students can find the denominator and compute the bound. They can rewrite the claim without exaggeration. They can ask who was excluded and for how long. Those moves combine mathematics, language, and health literacy. They also serve general knowledge beyond school walls. Every adult reader meets similar claims weekly. The rule of three fits in a pocket. Few statistical tools offer so much protection so cheaply.\n\nA Bayesian reader might ask whether prior knowledge changes the bound. Related products, animal studies, and mechanism can inform a prior. A reassuring prior would pull the posterior bound downward. An alarming prior would push it upward instead. Either way, twenty-four observations contribute limited information. The likelihood from zero events is broad and flat. It cannot overwhelm a strong prior in either direction. Headlines never state which prior they are using. They present the zero as if it stood alone. That omission matters when a remedy resembles known risky classes. It also matters when decades of traditional use exist. Traditional use is itself informal surveillance with unknown denominators. Harms may have been missed, misattributed, or never recorded. Formal counting remains necessary for credible bounds. Reporting standards exist precisely to make that counting visible [4][5]. They ask for definitions, timing, attribution, and numbers analysed. A reader who cannot find those items should discount the claim. Discounting is not dismissal; it is proportional belief. The bound computed here is the frequentist version of that discount. It needs no prior and no specialised software. It can be taught in one lesson with one division. That teachability suits the BNCC science communication aim [13]. Students learn that uncertainty is a quantity, not a mood. They also learn that zero is a measurement with limits. Few lessons transfer so directly to daily health decisions."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach uses a declared invented composite scenario. No real remedy, trial, participant, or headline was examined. The sample contains twenty-four treated adults. Zero serious adverse events occur within fourteen days. The older subgroup contains six people above sixty-five. Sex balance is even, with a dozen women and a dozen men. These subgroup counts support later sensitivity checks. The headline under audit says no side effects. A secondary phrase calls the remedy a definitive solution. The audit tests the safety phrase, not efficacy. Efficacy would need a comparator and a benefit endpoint. Safety auditing needs denominator, definition, duration, and bound. Keeping those four items visible is the method.\n\nThe first step defines the event precisely. A serious adverse event means hospitalisation, fainting, severe rash, or severe pain. Mild headache and nausea are recorded separately. They are not part of the zero count. This definition already refutes the unqualified headline. No side effects would require counting mild effects too. It would also require longer and broader surveillance. The audit nevertheless grants the narrow count. Even granting it, the statistical claim fails. That generous choice strengthens the conclusion. The headline cannot survive even on its own narrow terms. Readers should notice how often claims shift definitions. A narrow measurement becomes a broad promise in transit.\n\nThe second step computes upper bounds for the true rate. Let p denote the serious-event probability per treated person. Assume independent participants with the same underlying probability. The chance of zero events equals one minus p, raised to twenty-four. Setting that chance to five percent gives the exact bound. Solving yields p near eleven point seven percent. The rule of three gives twelve point five percent [1]. A two-sided exact interval reaches fourteen point three percent [11]. Each bound answers a slightly different question. The one-sided bound suits a safety claim best. It asks how bad the rate could plausibly be. The headline answers zero, which no bound supports.\n\nThe third step reverses the calculation. It fixes several possible true rates in advance. For each rate, it computes the probability of seeing zero. Rates tested are one, two, five, eight, and ten percent. A rate of one in a thousand is also tested. This reversal speaks directly to intuition. Readers can ask whether zero would be surprising. If zero remains likely, the trial taught little. If zero becomes unlikely, the bound tightens meaningfully. The same table shows expected events per thousand users. That translation connects trial arithmetic to public scale. A rate invisible in twenty-four people can matter nationally.\n\nThe fourth step asks how large a zero-event study must be. The target is excluding rates above chosen thresholds. Thresholds are ten, five, two, one, and zero point one percent. A threshold of zero point zero one percent is added. The required sample solves a simple logarithmic equation. Each result assumes zero events are still observed. It also assumes complete detection and similar participants. Those assumptions are optimistic in real settings. Real surveillance usually needs even larger numbers. The computed sizes are therefore minimum requirements. They show why rare-harm safety is expensive to prove. They also show why post-marketing surveillance exists.\n\nThe fifth step examines subgroups and follow-up time. Older participants number only six in the scenario. Women and men number twelve each. Zero events in a subgroup gives a much wider bound. The audit computes exact bounds for each subgroup. Follow-up contributes twenty-four times fourteen person-days. That total equals three hundred thirty-six person-days. A person-time bound uses three divided by that total. The result is about zero point eight nine events per hundred person-days. Delayed harms after day fourteen remain unobserved. The audit treats that silence as missing information. It does not convert silence into reassurance.\n\nSelection criteria for references favoured primary methodological sources. The rule of three papers anchor the zero numerator logic [1][2]. Reporting standards anchor definitions and collection detail [4][5]. Exaggeration studies anchor the communication pathway [6][7]. Interval papers anchor exact computation choices [11][12]. Curriculum guidance anchors the educational use case [13]. Analysis compared headline wording against each computed bound. Criteria for passing were strict and explicit. A claim passes only if its scope matches measurement. It must state denominator, definition, duration, and uncertainty. It must avoid universal words such as no, never, and safe. The invented headline fails every criterion. The replacement sentence in the discussion passes them all.\n\nSensitivity checks test how fragile the headline is. One single serious event would change the observed rate to four point two percent. The headline would collapse from no side effects to a visible risk. A claim that one event can destroy was never robust. The audit therefore treats fragility as evidence against certainty. It also checks imperfect detection as a scenario. If staff detected only eighty percent of serious events, effective observation shrinks. The bound would widen beyond the headline values computed here. If follow-up missed the final three days for some participants, person-time shrinks too. Each imperfection moves the honest bound upward. None of them moves it toward zero. That one-directional sensitivity is typical of safety auditing. Real-world messiness almost always weakens a clean zero. It rarely strengthens it. The protocol therefore reports best-case bounds deliberately. Even under perfect detection, the headline fails. Under realistic detection, it fails by a wider margin. Readers can apply the same sensitivity logic elsewhere. Ask what one event would do to the claim. Ask what missed events would do to the denominator. Ask whether the claim survives either disturbance. If not, the claim was wording, not evidence. This step-by-step procedure needs no specialist training. It needs only the denominator, the definition, and division. Schools can teach it alongside percentages and probability. Newsrooms can apply it before approving any safety headline."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the bound the headline omitted. Zero serious events in twenty-four people sounds spotless. The rule of three gives an upper bound of twelve point five percent [1]. That exact one-sided limit equals eleven point seven percent. In plain words, a rate near one in nine remains compatible. The two-sided exact calculation extends to fourteen point three percent [11]. That is roughly one serious event in seven users. Nobody should call that possibility no side effects. The observation is encouraging but weak. It rules out extremely common serious harms reasonably well. It does not rule out harms that matter clinically. A one-in-twenty harm would be unacceptable for many remedies. This trial cannot exclude even that level.\n\nReversing the calculation makes the weakness vivid. Suppose the true serious-event rate is one percent. The chance of zero events in twenty-four people is seventy-eight point six percent. Zero is therefore the expected outcome, not a surprise. At a two percent rate, zero still occurs sixty-one point six percent of the time. At five percent, zero occurs twenty-nine point two percent of the time. Nearly one trial in three would look perfectly clean. At eight percent, zero occurs thirteen point five percent of the time. At ten percent, zero occurs eight percent of the time. Only above eleven point seven percent does zero become unlikely. The headline treats a common outcome as proof of absence. Altman and Bland warned against exactly that reading [3].\n\nPublic scale reverses the emotional meaning of small rates. A one percent serious-event rate means ten events per thousand users. It means one hundred events per ten thousand users. Yet a twenty-four-person trial usually sees none of them. A five percent rate means five hundred events per ten thousand users. The trial still sees zero almost thirty percent of the time. At the exact upper bound, about eleven hundred seventy events per ten thousand remain compatible. That figure is not a prediction or an accusation. It marks the edge of what the data cannot exclude. Honest communication keeps that edge in view. Dishonest communication crops the picture at zero.\n\nSample-size requirements show the cost of stronger claims. To exclude rates above ten percent, twenty-nine zero-event participants suffice. To exclude rates above five percent, fifty-nine are needed. Excluding rates above two percent requires one hundred forty-nine people. Excluding rates above one percent requires two hundred ninety-nine people. Excluding rates above zero point one percent requires two thousand nine hundred ninety-five people. Excluding rates above zero point zero one percent requires twenty-nine thousand nine hundred fifty-six people. Each number assumes zero events and perfect detection. Real studies also face dropout, misclassification, and heterogeneity. The true requirement is therefore larger in practice. A twenty-four-person pilot sits far below every serious threshold. It cannot carry a definitive safety claim.\n\nSubgroup silence is even weaker evidence. Six older participants had zero serious events. Their exact upper bound is thirty-nine point three percent. A harm affecting one older user in three remains compatible. Twelve women had zero serious events. Their exact upper bound is twenty-two point one percent. The same bound applies to the twelve men. Headlines rarely mention such subgroup fragility. Yet older users often face higher baseline risk. They also take more interacting medicines. Excluding them or enrolling few of them narrows relevance. Harms guidance asks who was studied and how events were sought [4]. Without that context, generalisation is guesswork dressed as certainty.\n\nFollow-up time imposes another hard limit. Fourteen days cannot reveal harms appearing after two months. The observed total is three hundred thirty-six person-days. The person-time upper bound is about zero point eight nine per hundred person-days. That bound sounds small until time accumulates. It also says nothing about delayed mechanisms. Some harms need cumulative exposure before appearing. Others appear after stopping the remedy. A short trial is blind to both patterns. The headline contains no time limit at all. It implies safety for every duration of use. That implication exceeds the observation window completely. Duration belongs in every rewritten claim.\n\nDefinition drift completes the failure. The zero counted only serious adverse events. Mild headache and nausea sat outside that count. The headline says no side effects without qualification. Even a perfect serious-event result would not support it. Side effects include mild, moderate, delayed, and interaction effects. They include effects in pregnancy and chronic disease. They include effects with alcohol and common medicines. None of those categories was measured here. Berthelsen and colleagues showed severity reporting is often unclear [8]. Moynihan and colleagues showed news often omits potential harm [9]. Together they explain how narrow zeros become broad slogans. The audit therefore separates scope failure from statistical failure. Both must be repaired before publication.\n\nThe replacement sentence is longer but honest. It reads as follows in this invented example. No serious adverse events were observed among twenty-four adults over fourteen days. Rates up to about twelve percent remain statistically compatible. Mild effects, delayed effects, and effects in excluded groups were not assessed. Larger and longer surveillance is needed before safety claims. That paragraph will never trend on social media. It nevertheless tells readers what was actually learned. Editors can shorten it without deleting the bound. A compact version keeps denominator, duration, and upper bound. Zero serious events in twenty-four people over fourteen days; rates near one in nine remain possible. That single sentence defeats the original headline.\n\nA reader checklist follows from the arithmetic. First, ask how many people were actually observed. Second, ask which harms were counted and which were ignored. Third, ask how long participants were followed. Fourth, ask for the upper bound, not only the zero. Fifth, ask whether people like you were included. These questions operationalise CONSORT harms guidance for lay readers [4]. They also reflect the BNCC aim of interpreting science texts critically [13]. Teachers can apply them to any remedy headline. Students need only division and one exponent to begin. The rule of three supplies the first approximation [1][2]. Exact bounds refine it when calculators are available [11][12].\n\nLimitations of this audit deserve explicit statement. The scenario is invented and deliberately simplified. Real event probabilities vary across people and time. Detection is imperfect, and attribution is contested. Competing risks and dropout complicate person-time analysis. Bayesian methods would add prior information from related products. Such priors could narrow or widen the bound. They would not rescue an unqualified zero claim. The binomial model is a teaching approximation. Its virtue is transparency rather than realism. Every number can be checked with school mathematics. That checkability is the point for general readers. A claim that cannot survive simple arithmetic should not survive editing.\n\nThe discussion also clarifies what small trials are for. They can show feasibility and detect very common harms. They can refine dose, schedule, and monitoring procedures. They can identify outcomes worth measuring at scale. They cannot certify rare-event safety or universal tolerability. Ioannidis warned that small studies invite exaggerated claims [10]. Sumner and Bratton showed exaggeration travels through press releases [6][7]. The remedy is not cynicism about all research. The remedy is proportional language matched to evidence. Encouraging early result is proportional. No side effects is not. Definitive solution is even less proportional. Precision in wording protects both readers and researchers.\n\nEditors may object that bounds confuse ordinary readers. The evidence points in the opposite direction. A bound expressed as one in nine is concrete. It invites comparison with familiar risks and benefits. Zero, by contrast, invites no comparison at all. It closes discussion instead of informing choice. Patients deciding about a remedy need trade-offs, not slogans. A possible benefit must be weighed against a possible harm. If harm is presented as impossible, the weighing never happens. Consent built on impossible harm is not informed consent. Clinicians also need bounds for counselling conversations. They can explain that early data exclude very common serious harms. They can add that uncommon harms remain untested. That framing preserves trust when later harms emerge. Surprise destroys trust far faster than admitted uncertainty. Regulators understand this logic through staged approval and surveillance. Small trials support cautious next steps, not final verdicts. Post-marketing systems exist because rare harms need huge denominators. Spontaneous reports then supply signals that trials could not. A headline that declares the question closed undermines that system. It discourages reporting by implying harms cannot occur. Patients who experience harm may blame themselves instead. They may never file the report that surveillance needs. Absolute safety language thus damages future evidence collection. Proportional language keeps the reporting channel open. It tells users that their experience still counts. That social function of uncertainty deserves editorial respect.\n\nA final comparison clarifies the scale of the error. Weather forecasters never promise zero chance of rain from one dry week. Engineers never certify a bridge from twenty-four uneventful crossings. Food inspectors never declare a factory sterile from twenty-four clean swabs. Each field respects denominator, duration, and detection limits instinctively. Health headlines should meet the same ordinary standard. The mathematics here is not exotic or controversial. It is the binomial arithmetic taught in secondary school. Applying it to safety claims is a literacy act. General knowledge grows when such acts become habitual. Readers then greet absolute claims with calm suspicion. They ask for numbers instead of adjectives. That shift improves every subsequent health decision they face."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit a no side effects headline. The method used an invented composite trial of twenty-four adults. Zero serious adverse events occurred over fourteen days. The results show that zero is a weak safety signal. The rule of three bound is twelve point five percent. The exact one-sided bound is eleven point seven percent. A true rate of five percent would often produce zero. Excluding a one percent rate needs two hundred ninety-nine people. Subgroup and follow-up limits widen uncertainty further. Mild and delayed effects were never measured at all. The headline therefore fails on scope and statistics.\n\nThe contribution is a portable reading habit for safety claims. Attach every zero to its denominator and duration. Convert the zero into an upper bound immediately. Ask which harms and which people were excluded. Demand proportional language from press releases and headlines. Those moves honour Hanley and Lippman-Hand's original warning [1]. They also honour Altman and Bland's interpretive principle [3]. Absence of evidence must never be sold as evidence of absence. A small clean trial is a beginning, not a certificate. Readers who remember three divided by n will ask better questions. Editors who print the bound will mislead fewer people. That is the conclusion this audit asks headlines to carry.\n\nThe replacement wording proposed here is deliberately unglamorous. It states zero serious events in twenty-four adults over fourteen days. It adds that rates near one in nine remain compatible. It notes that mild, delayed, and excluded-group effects were unmeasured. It calls for larger and longer surveillance before safety claims. Every clause answers a question the headline suppressed. Denominator, definition, duration, bound, and population all appear. A reader can now weigh benefit against possible harm. A teacher can now show students how certainty is manufactured. An editor can now see where the original sentence broke. None of this requires rejecting the remedy or the researchers. It requires only matching words to the evidence collected. Early encouraging results deserve publication and follow-up. They do not deserve universal safety language. The distinction protects patients, clinicians, journalists, and scientists alike. It also protects the remedy itself from later backlash. Harms discovered after absolute promises look like betrayals. Harms discovered after honest bounds look like science working. Trust follows the second path far more reliably. Remember three divided by n whenever a zero appears. Ask how many people, which harms, and how long. Demand the upper bound before accepting any safety claim. That small discipline is the lasting contribution of this audit.\n\nOne last distinction keeps the conclusion fair to researchers. A pilot trial that reports its bound honestly has done good work. It has shown feasibility and excluded extremely common serious harms. It has earned the right to a larger, longer study. What it has not earned is absolute public language. Separating the study from the slogan protects both. Criticism lands on the headline, where the inflation happened. Credit stays with the careful counting underneath it. That separation is the mature reading this audit recommends. It replaces hype and cynicism with proportional belief. Zero events in twenty-four people is a start. The bound tells everyone exactly how small that start is."
+    }
+  ],
+  "slug": "zero-side-effects-twenty-four-patient-remedy-rule-of-three-safety-headline-audit",
+  "tables": [
+    {
+      "caption": "Probability of observing zero serious adverse events among twenty-four treated people, under several possible true event rates, with expected events at public scale.",
+      "rows": [
+        [
+          "True serious-event rate",
+          "Chance of zero in 24 (%)",
+          "Chance of at least one (%)",
+          "Expected events per 1,000 users",
+          "Expected events per 10,000 users"
+        ],
+        [
+          "0.1%",
+          "97.6",
+          "2.4",
+          "1",
+          "10"
+        ],
+        [
+          "1%",
+          "78.6",
+          "21.4",
+          "10",
+          "100"
+        ],
+        [
+          "2%",
+          "61.6",
+          "38.4",
+          "20",
+          "200"
+        ],
+        [
+          "5%",
+          "29.2",
+          "70.8",
+          "50",
+          "500"
+        ],
+        [
+          "8%",
+          "13.5",
+          "86.5",
+          "80",
+          "800"
+        ],
+        [
+          "10%",
+          "8.0",
+          "92.0",
+          "100",
+          "1,000"
+        ],
+        [
+          "11.7% (exact upper bound)",
+          "5.0",
+          "95.0",
+          "117",
+          "1,174"
+        ]
+      ],
+      "source": "Computed from the declared invented composite inputs: zero events, twenty-four treated adults, fourteen days of follow-up, and the binomial probability (1-p)^24."
+    },
+    {
+      "caption": "Zero-event sample sizes required to exclude serious-event rates above chosen thresholds, and exact upper bounds for the invented subgroups.",
+      "rows": [
+        [
+          "Safety statement tested",
+          "People with zero events needed",
+          "Exact one-sided 95% upper bound",
+          "Reading"
+        ],
+        [
+          "Exclude rate above 10%",
+          "29",
+          "9.8%",
+          "Still a common harm"
+        ],
+        [
+          "Exclude rate above 5%",
+          "59",
+          "5.0%",
+          "One in twenty excluded"
+        ],
+        [
+          "Exclude rate above 2%",
+          "149",
+          "2.0%",
+          "One in fifty excluded"
+        ],
+        [
+          "Exclude rate above 1%",
+          "299",
+          "1.0%",
+          "One in a hundred excluded"
+        ],
+        [
+          "Exclude rate above 0.1%",
+          "2,995",
+          "0.1%",
+          "One in a thousand excluded"
+        ],
+        [
+          "Exclude rate above 0.01%",
+          "29,956",
+          "0.01%",
+          "One in ten thousand excluded"
+        ],
+        [
+          "Older subgroup in scenario",
+          "6 observed",
+          "39.3%",
+          "Subgroup silence is weak"
+        ],
+        [
+          "Women or men in scenario",
+          "12 observed",
+          "22.1%",
+          "Subgroup silence is weak"
+        ],
+        [
+          "Whole invented trial",
+          "24 observed",
+          "11.7%",
+          "Headline claim fails"
+        ]
+      ],
+      "source": "Computed from n = ln(0.05)/ln(1-p) rounded up for exclusion thresholds, and exact one-sided bounds 1-0.05^(1/n) for subgroups of the declared invented composite trial."
+    }
+  ],
+  "title": "No Side Effects in Twenty-Four People: A Rule-of-Three Audit of a Remedy Safety Headline"
+}
