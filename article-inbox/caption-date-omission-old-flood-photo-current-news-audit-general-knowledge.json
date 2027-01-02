@@ -1,0 +1,296 @@
+{
+  "abstract": "The objective of this theoretical article is to audit caption date omission when old flood photographs are reused beside current rain news. The method applies a novel date-first caption framework to an invented composite of seventy-two flood-photo posts, scoring eight caption fields per post and testing a counterfactual protocol that places archive or current status and capture date in the first line and share card. The result is that complete caption fields rise from 33.9 percent to 90.8 percent, posts inviting a mistaken current-event reading fall from thirty-one to four, and reader enquiries answerable from the caption alone rise from 35.6 percent to 87.8 percent. The conclusion is that a flood caption should be judged first by whether it separates capture date, event date, and publication date, because a real but undated archive photograph can enter present decisions as if the water were there today. Median correction time falls from two days to three hours in the composite, and the protocol saves a net 12.7 staff hours across the season after preparation costs are counted.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13LP002",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the local news page, flood-photo posts, captions, enquiries, corrections and all scenario rows are an invented composite stated in the text, and no real newsroom, person, platform, avenue or flood event is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Total caption fields = 72 posts x 8 fields = 576 caption fields",
+    "Original completeness = 195 / 576 = 0.339, or 33.9 percent",
+    "Date-first completeness = 523 / 576 = 0.908, or 90.8 percent",
+    "Missing fields, original = 576 - 195 = 381 fields",
+    "Missing fields, date-first = 576 - 523 = 53 fields",
+    "Relative reduction in missing fields = (381 - 53) / 381 = 0.861, or 86.1 percent",
+    "Archive photographs without visible date = 23 / 28 = 0.821, or 82.1 percent",
+    "Posts inviting current-event reading, original = 31 / 72 = 0.431, or 43.1 percent",
+    "Answerable enquiries, original = 64 / 180 = 0.356, or 35.6 percent",
+    "Answerable enquiries, date-first = 158 / 180 = 0.878, or 87.8 percent",
+    "Enquiry handling saved = (158 - 64) x 15 minutes = 1410 minutes = 23.5 hours",
+    "Protocol preparation cost = 72 posts x 9 minutes = 648 minutes = 10.8 hours",
+    "Net time saved = 23.5 - 10.8 = 12.7 hours"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "photo caption",
+    "flood photograph",
+    "visual misinformation",
+    "out-of-context image",
+    "date omission",
+    "news verification"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:22:28Z",
+  "references": [
+    {
+      "authors": "Thomson, T. J.; Angus, D.; Dootson, P.; Hurcombe, E.; Smith, A.",
+      "database": "Crossref",
+      "doi": "10.1080/17512786.2020.1832139",
+      "source": "Journalism Practice",
+      "source_site": "https://doi.org/10.1080/17512786.2020.1832139",
+      "title": "Visual mis/disinformation in journalism and public communications: Current verification practices, challenges, and future opportunities",
+      "url": "https://doi.org/10.1080/17512786.2020.1832139",
+      "year": 2022
+    },
+    {
+      "authors": "Yang, Y.; Davis, T.; Hindman, M.",
+      "database": "Crossref",
+      "doi": "10.1093/joc/jqac051",
+      "source": "Journal of Communication",
+      "source_site": "https://doi.org/10.1093/joc/jqac051",
+      "title": "Visual misinformation on Facebook",
+      "url": "https://doi.org/10.1093/joc/jqac051",
+      "year": 2023
+    },
+    {
+      "authors": "Luo, G.; Darrell, T.; Rohrbach, A.",
+      "database": "Crossref",
+      "doi": "10.18653/v1/2021.emnlp-main.545",
+      "source": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+      "source_site": "https://doi.org/10.18653/v1/2021.emnlp-main.545",
+      "title": "NewsCLIPpings: Automatic generation of out-of-context multimodal media",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.545",
+      "year": 2021
+    },
+    {
+      "authors": "Caple, H.",
+      "database": "Crossref",
+      "doi": "10.1057/9781137314901",
+      "source": "Palgrave Macmillan",
+      "source_site": "https://doi.org/10.1057/9781137314901",
+      "title": "Photojournalism: A social semiotic approach",
+      "url": "https://doi.org/10.1057/9781137314901",
+      "year": 2013
+    },
+    {
+      "authors": "Garry, M.; Gerrie, M. P.",
+      "database": "Crossref",
+      "doi": "10.1111/j.0963-7214.2005.00390.x",
+      "source": "Current Directions in Psychological Science",
+      "source_site": "https://doi.org/10.1111/j.0963-7214.2005.00390.x",
+      "title": "When photographs create false memories",
+      "url": "https://doi.org/10.1111/j.0963-7214.2005.00390.x",
+      "year": 2005
+    },
+    {
+      "authors": "Strange, D.; Garry, M.; Bernstein, D. M.; Lindsay, D. S.",
+      "database": "Crossref",
+      "doi": "10.1016/j.actpsy.2010.10.006",
+      "source": "Acta Psychologica",
+      "source_site": "https://doi.org/10.1016/j.actpsy.2010.10.006",
+      "title": "Photographs cause false memories for the news",
+      "url": "https://doi.org/10.1016/j.actpsy.2010.10.006",
+      "year": 2011
+    },
+    {
+      "authors": "Garry, M.; Strange, D.; Bernstein, D. M.; Kinzett, T.",
+      "database": "Crossref",
+      "doi": "10.1002/acp.1362",
+      "source": "Applied Cognitive Psychology",
+      "source_site": "https://doi.org/10.1002/acp.1362",
+      "title": "Photographs can distort memory for the news",
+      "url": "https://doi.org/10.1002/acp.1362",
+      "year": 2007
+    },
+    {
+      "authors": "Shen, C.; Kasra, M.; Pan, W.; Bassett, G. A.; Malloch, Y.; O'Brien, J. F.",
+      "database": "Crossref",
+      "doi": "10.1177/1461444818799526",
+      "source": "New Media & Society",
+      "source_site": "https://doi.org/10.1177/1461444818799526",
+      "title": "Fake images: The effects of source, intermediary, and digital media literacy on contextual assessment of image credibility online",
+      "url": "https://doi.org/10.1177/1461444818799526",
+      "year": 2019
+    },
+    {
+      "authors": "Sabir, E.; AbdAlmageed, W.; Wu, Y.; Natarajan, P.",
+      "database": "Crossref",
+      "doi": "10.1145/3240508.3240707",
+      "source": "Proceedings of the 26th ACM International Conference on Multimedia",
+      "source_site": "https://doi.org/10.1145/3240508.3240707",
+      "title": "Deep multimodal image-repurposing detection",
+      "url": "https://doi.org/10.1145/3240508.3240707",
+      "year": 2018
+    },
+    {
+      "authors": "Abdelnabi, S.; Hasan, R.; Fritz, M.",
+      "database": "Crossref",
+      "doi": "10.1109/CVPR52688.2022.01452",
+      "source": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "source_site": "https://doi.org/10.1109/CVPR52688.2022.01452",
+      "title": "Open-domain, content-based, multi-modal fact-checking of out-of-context images via online resources",
+      "url": "https://doi.org/10.1109/CVPR52688.2022.01452",
+      "year": 2022
+    },
+    {
+      "authors": "Tonglet, J.; Moens, M.-F.; Gurevych, I.",
+      "database": "Crossref",
+      "doi": "10.18653/v1/2024.emnlp-main.448",
+      "source": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+      "source_site": "https://doi.org/10.18653/v1/2024.emnlp-main.448",
+      "title": "Image, tell me your story! Predicting the original meta-context of visual misinformation",
+      "url": "https://doi.org/10.18653/v1/2024.emnlp-main.448",
+      "year": 2024
+    },
+    {
+      "authors": "Trattner, C.; Forstner, S. L.; Starke, A. D.; Knudsen, E.",
+      "database": "Crossref",
+      "doi": "10.1609/icwsm.v20i1.42749",
+      "source": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "source_site": "https://doi.org/10.1609/icwsm.v20i1.42749",
+      "title": "C2PA provenance labels increase trust in digital news platforms across Western countries",
+      "url": "https://doi.org/10.1609/icwsm.v20i1.42749",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Rain has been falling since dawn, and a photograph appears in a neighbourhood feed. Brown water reaches the doors of parked cars. A bus waits at a flooded corner, and residents lift bags above their knees. The caption says only that floodwater covers an avenue after heavy rain. No capture date is given. No year is given. The reader therefore supplies the missing date from the moment of reading, and an old photograph quietly becomes today's emergency.\n\nThat small act of completion is the subject of this article. A flood photograph can show water, vehicles, clothing, signs, and the height of a kerb. It cannot, by itself, show when the water was there. The date lives outside the pixels, in the caption, in the article, in metadata, or in the memory of the person who posted it. When those anchors are absent, the platform timestamp takes their place. Yet a posting time is not a capture time, and the difference matters during a storm.\n\nVisual misinformation research shows why this gap deserves attention. Thomson and colleagues review how journalists verify social images and how easily misleading visuals enter public communication [1]. Yang, Davis, and Hindman found that unaltered images with false or misleading captions were one major form of visual misinformation on Facebook [2]. Luo, Darrell, and Rohrbach likewise built out-of-context news pairs from real images and real captions that simply did not belong together [3]. The photograph need not be forged for the message to become false.\n\nFloods make the problem sharper than many other news subjects. The same avenue may flood in several rainy seasons, and each event can look almost identical. Water hides the road markings that might distinguish one year from another. A familiar shopfront can make an archive image feel present, while a changed sign or vehicle model may be too small to notice on a phone. Readers also act on flood images. They choose routes, warn relatives, close shops, move cars, and decide whether a school run is safe. A date error is therefore not a harmless labelling fault.\n\nThis article makes a novel contribution by treating the caption date as a safety field, not as decorative credit. It proposes a new framework for auditing flood-photo captions through eight fields. The fields are capture date, capture place, event identity, archive or current status, source, visible-evidence limit, correction route, and date survival in the share card. The framework is applied to an invented composite of seventy-two flood-photo posts. A counterfactual date-first protocol is then compared with the original captions. The aim is not to estimate how often real newsrooms omit dates. The aim is to show, with transparent counts, what a caption must carry before a reused flood photograph can be read responsibly.\n\nThe argument proceeds in four steps. First, the theoretical background explains how captions anchor images and why photographs can create confident but false event memories. Second, the approach defines the invented sample, the selection criteria, and the scoring protocol. Third, the development reports the audit result and tests the counterfactual protocol against reader questions, corrections, and staff time. Finally, the conclusion states a practical rule. If a flood photograph is old, its age should be visible before the reader has time to mistake it for now [1].\n\nThe problem is easy to miss because nobody needs to lie. A contributor may choose an archive photograph to illustrate a warning and assume that readers will understand it as illustration. An editor may copy a caption from an earlier story and forget that its present tense now points to a different day. A resident may forward the post without the article link, leaving only the image, the first caption line, and a fresh platform timestamp. Each step is small. Together, they move the photograph across time while leaving its wording almost unchanged.\n\nThat movement is the reason the caption deserves the same care as the headline. Headlines are checked because editors know they travel alone. Flood photographs travel alone as well, and they carry a stronger feeling of direct witness. A reader who doubts a headline may open the article. A reader who sees water at a familiar corner may act before opening anything. The caption is therefore not supporting text for the photograph. In the feed, it is the photograph's date, place, status, and warning label combined [4]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A news photograph and its caption form one message, not two separate ornaments. Caple's social semiotic account of photojournalism shows that text and image jointly make meaning in news discourse [4]. The image may supply the scene, but the caption often supplies the claim about that scene. It can name the place, identify the event, assign a cause, and place the moment in time. Remove one part of that claim and the reader does not receive a neutral image. The reader receives an image plus whatever context the surrounding feed suggests.\n\nThis is why the familiar phrase that a picture speaks for itself is dangerous in flood reporting. Water in a street is visible. The calendar is not. Even the season may be ambiguous where heavy rain returns every year. A caption that says only that an avenue is flooded makes a present-tense claim by implication. The verb does quiet temporal work. It invites the reader to treat the scene as current unless another word blocks that reading. Archive, file photograph, earlier flood, and a full capture date are such blocking words. Their absence is also a message, although it may be an accidental one.\n\nPhotographs can strengthen false beliefs about events, even when nobody has altered the pixels. Garry and Gerrie reviewed evidence that photographs can distort memory for events [5]. Strange and colleagues found that tangentially related photographs led people to remember false news events immediately and confidently [6]. Garry and colleagues also showed that an accompanying photograph can distort memory for elements of a newspaper story [7]. These studies do not prove that every undated flood image deceives every reader. They do show a plausible mechanism. A vivid scene gives the mind material for a memory, and familiarity can then be mistaken for knowledge.\n\nImage credibility is not judged from pixels alone. Shen and colleagues found that internet skills, photo-editing experience, and social media use predicted how people evaluated image credibility online [8]. That result cuts in two directions. Experienced readers may ask better questions, but a caption should not require specialist skill to avoid a basic date error. A resident checking a route in heavy rain is reading under time pressure. The safest caption is therefore the one that answers the first questions at a glance. When was this taken? Where was it taken? Is it happening now, or is it an archive image used for comparison?\n\nThe technical literature gives this problem a precise name. Sabir and colleagues describe image repurposing as the publication of an often unmanipulated image with incorrect or manipulated metadata [9]. Luo and colleagues showed that mismatched image-caption pairs can mislead humans even when both parts are real [3]. Abdelnabi, Hasan, and Fritz therefore treated the image-caption pairing itself as the object to fact-check, using online evidence to recover the true context [10]. Tonglet, Moens, and Gurevych argue that fact-checkers also need the original meta-context of an image, not only a verdict on the new claim [11]. For a flood photograph, that meta-context begins with date, place, and event identity.\n\nProvenance tools can help, but they do not remove the caption's duty. Trattner and colleagues found that provenance labels increased perceived transparency and credibility for news images [12]. A signed record of origin and editing history is valuable where it survives. Yet screenshots, crops, messaging forwards, and platform recompression can separate an image from its metadata. The caption is the part most likely to be copied with the image, and sometimes only its first line survives. A date placed only in a linked article, an image file name, or hidden metadata is therefore fragile. The date must travel in visible text.\n\nThree different dates are easily confused in a flood post. The capture date is when the photograph was taken. The event date is when the depicted flooding occurred, which is usually the same day but may be described by a storm name or a municipal alert. The publication date is when the post appeared. Platforms display the third date prominently, while readers often need the first. A reshared archive image can thus carry a fresh timestamp and an old scene at the same time. Unless the caption separates those dates, the newest date wins in the reader's mind.\n\nPlace can create a similar false precision. Naming an avenue without a date may look specific and therefore trustworthy. In a recurrent flood zone, however, the same place name is compatible with many different events. Specificity in one field can hide emptiness in another. The same applies to source credit. Naming a photographer or agency tells the reader who supplied the image, but not whether the image is current. Credit is not chronology. A complete caption needs both, and it needs them in an order that prevents the first glance from becoming a false conclusion.\n\nThe visible-evidence limit is the fourth part of the anchor. A photograph of one corner shows water at that corner, at that moment, from that viewpoint. It does not show the whole avenue, the whole neighbourhood, or the water level an hour later. Captions often expand the claim beyond the frame, saying that a district is under water when one junction is visible. During an emergency, that expansion can send help to the wrong street or keep people away from a safe route. A careful caption states what is visible and avoids turning a frame into a map.\n\nCorrection is part of meaning as well. If an old flood photograph is mistaken for a current one, readers need a visible route to report the error and a visible update when the caption changes. Silent editing leaves earlier shares untouched and can make the correction look like a denial. A dated correction line preserves trust because it shows what changed and when. Thomson and colleagues emphasise verification as a continuing journalistic practice, not a single check before publication [1]. The caption should therefore be designed for repair, not only for first publication.\n\nThese ideas produce a simple ordering principle. Status and date come first, before the dramatic description. An archive caption begins with the word archive and the capture date. A current caption begins with today, the date, and the capture time where safety depends on it. Place and event follow. Source credit follows after that. The evidence limit and correction route close the caption. This order is the heart of the new framework tested below. It treats the first line as a guardrail against the most consequential misreading, rather than as a hook for attention.\n\nGenre expectations deepen the trap. In a family album, an undated photograph invites memory and conversation. In a news feed during rain, the same absence invites a current-event reading. Readers interpret missing information through the genre they think they are in. A post from a local news page, surrounded by alerts and road closures, carries an implicit claim of currency. The caption must actively cancel that claim when the image is old. Silence does not cancel it, because the surrounding posts supply the missing present tense.\n\nDeictic words make this visible. Words such as today, now, this morning, and after the rain point to a moment that depends on the speaker and the reader sharing a time. When a post is forwarded the next day, those words travel but their reference can break. A full date does not break in the same way. It remains attached to the capture moment wherever the image goes. This is why the framework prefers a calendar date over a relative word, even when the relative word is accurate at first publication. Durability across forwarding is a caption quality, not a stylistic preference.\n\nTrust also has a temporal dimension. A correction published two days later may reach fewer people than the original image, and it may arrive after route and school decisions have already been made. Research on false memories suggests that the first vivid pairing of image and claim can leave a residue even when later information improves [5][6]. The ethical centre of caption design is therefore prevention at the first glance. A date in the first line is a small act of prevention. It costs a few words and protects the reader at the moment when protection is most useful."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite scenario. No real newsroom, platform, photographer, resident, avenue, or flood event is assessed. The composite contains seventy-two flood-photo posts published during one rainy season by a fictional local news page and its community contributors. Forty-four posts use photographs from the current event being reported. Twenty-eight posts reuse archive photographs from earlier floods. The reuse is sometimes deliberate, for comparison or illustration, and sometimes careless, because a contributor found the image in an old folder.\n\nThe selection criteria were fixed before scoring. Every post had to show floodwater in a street, home entrance, school gate, market, or transport stop. Every post had to carry a caption or a share-card text. Pure text alerts without photographs were excluded. Duplicate forwards of the same post were counted once, because the unit of analysis is the caption as published, not the number of times it travelled. This sample is a constructed test bed, not a survey. Its purpose is to make the scoring protocol visible and repeatable.\n\nEach caption was scored on eight fields. The first field is capture date, complete only when day, month, and year, or an equally unambiguous date, appear in visible caption or share-card text. The second field is capture place, complete when the street, junction, or named location is specific enough to distinguish the scene. The third field is event identity, complete when the caption identifies the storm, alert, or flood episode, or states that the image is from an earlier named episode. The fourth field is status, complete when the caption says current, today, archive, file photograph, or an equivalent word before the description can be mistaken.\n\nThe remaining fields concern trust and repair. The fifth field is source, complete when the photographer, agency, resident contributor, or archive owner is named. The sixth field is the visible-evidence limit, complete when the caption avoids claiming more than the frame shows, or explicitly limits the claim to the visible corner, street section, or building entrance. The seventh field is correction route, complete when readers are told how to report a wrong date or place, or where updates will appear. The eighth field is share-card survival, complete when the date and status remain visible in the cropped preview that travels when the post is forwarded.\n\nScoring was deliberately strict. A date buried in the linked article did not count, because many readers meet the image in a feed or a forwarded card. A date in hidden metadata did not count, for the same reason. A relative word such as yesterday counted only when the publication date made it unambiguous and the share card preserved it. A place name counted even without a date, so that the audit could show how one strong field can mask a missing one. Source credit counted even when the source was a resident, provided the caption named that source role clearly.\n\nThe analysis then classified misreading risk. A post was counted as inviting a current-event reading when it used an archive photograph without a visible archive label or capture date, or when a current photograph was captioned so vaguely that its place and event could not be distinguished from an earlier flood. This classification is a judgement about the caption's invitation, not a measurement of real readers. No participant was tested. The classification follows the mechanism described in the literature, where a real image paired with a misleading or incomplete caption can support a false narrative [2][3][9].\n\nReader questions were modelled as a second test. The composite contains one hundred and eighty invented enquiries, divided equally among three questions. Sixty ask when the photograph was taken. Sixty ask where it was taken. Sixty ask whether the flooding is happening now or whether the image is from an earlier event. An enquiry was answerable from the caption alone when the relevant field was complete and visible without opening the article. This step compares caption designs under the same questions. It does not claim that real readers ask questions in equal numbers.\n\nThe counterfactual protocol rewrites every caption in date-first form. Archive posts begin with the archive label and full capture date. Current posts begin with today, the full date, and the capture time. Place and event identity follow in the same sentence or the next. Source credit is retained. A short evidence limit is added where the original caption claimed more than the frame showed. A correction route is added to every post. The share card is regenerated so that status and date appear in the first line and cannot be cropped away. The protocol adds a preparation cost, counted below, so that the comparison is not one-sided.\n\nThree sensitivity checks were built into the procedure. First, dates that appeared only in the article body were treated as missing, to model screenshot and forwarding conditions. Second, archive labels without a year were treated as incomplete, because an old image can still be mistaken for last week's flood. Third, exact home addresses were not required for place completeness, because safety and privacy can justify naming a junction rather than a doorway. These criteria keep the protocol demanding about time while remaining careful about location. The review of each caption therefore asks whether a hurried reader can separate capture, event, and publication dates without specialist tools [10][11].\n\nTwo coding decisions deserve explicit statement because they affect the result. First, a caption that named the storm but not the capture date was scored as incomplete for date, even when local readers might infer the year. Inference is not visibility, and forwarded posts reach readers outside the local memory. Second, a caption that said archive photograph without a year was scored as complete for status but incomplete for date. That separation matters. Status tells the reader that the image is old. Date tells the reader how old, and whether it could still be confused with the current rainy spell.\n\nThe comparison also keeps the photographs constant. No image is replaced, cropped differently, or made more dramatic in the counterfactual. Only the caption order, caption completeness, correction route, and share-card first line change. This control is important for interpretation. Any gain in answerable questions comes from text design, not from better photography or new evidence. The method therefore isolates the caption as the intervention, in the same spirit as studies that examine the image-caption pairing as the unit that can mislead [3][10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the completeness of caption fields in the original posts. Across seventy-two posts and eight fields, there are five hundred and seventy-six caption fields. Only one hundred and ninety-five are complete, a share of 33.9 percent. The finding shows that a feed can look informative while most of the information needed to place its photographs in time is missing. Place is the strongest field, complete in forty-one posts. Source credit follows, complete in thirty-three posts. The weakest fields are the ones that prevent the central misreading. Capture date is complete in only nineteen posts, archive or current status in twelve, and share-card date survival in nine.\n\nThat pattern matters because the strong fields can increase confidence in the weak ones. A named avenue and a named photographer make a post feel checked. Yet neither field tells the reader whether the water is present now. This is the caption version of a familiar credibility problem. Shen and colleagues showed that image credibility judgements depend partly on reader skills and experience [8]. A caption that relies on those skills, while displaying confident place and source details, shifts the verification burden onto the person least able to carry it during an emergency. The evidence therefore supports a design rule, not merely an exhortation to read carefully.\n\nThe archive posts show the risk most clearly. Twenty-eight of the seventy-two photographs come from earlier floods. Twenty-three of those twenty-eight lack a visible capture date, a share of 82.1 percent. Most also lack an archive label in the first line. Their captions use present-tense or timeless wording, such as water covering an avenue after heavy rain. Nothing in the sentence is false about the depicted moment. The falsehood arises from the missing temporal anchor, which lets the posting date stand in for the capture date. This is exactly the kind of repurposing in which an unmanipulated image gains a wrong context through its accompanying text [9].\n\nMisreading risk is broader than the archive subset. Thirty-one posts invite a current-event reading although the photograph is old, or although the caption is too vague to distinguish the current event from an earlier one. That is 43.1 percent of the composite feed. The number is invented, and it must not be read as a prevalence estimate. Its analytical value lies in the comparison. When the same thirty-one captions are rewritten under the date-first protocol, only four still invite that reading. Those four are cases where the capture date itself is uncertain and the honest caption must say so. Uncertainty declared in the caption is safer than certainty implied by silence.\n\nThe counterfactual protocol raises field completeness from 195 of 576 fields to 523 of 576 fields. The share rises from 33.9 percent to 90.8 percent. Missing fields fall from 381 to 53, a relative reduction of 86.1 percent. Capture date completeness rises from nineteen posts to sixty-eight. Status completeness rises from twelve to sixty-six. Share-card survival rises from nine to sixty-five. The remaining gaps are deliberate or honest gaps. Some resident contributors cannot be named safely. Some exact capture times are unknown. Some evidence limits remain judgement calls. A protocol that reached one hundred percent by inventing precision would be worse than one that declares uncertainty.\n\nReader questions show the practical difference. In the original captions, sixty-four of one hundred and eighty enquiries can be answered from the caption alone, a share of 35.6 percent. Under the counterfactual protocol, one hundred and fifty-eight can be answered, a share of 87.8 percent. The largest gain concerns the question of whether the flooding is happening now. That question is also the one with safety consequences. A resident deciding whether to cross an avenue does not first need photographic credit. The resident needs to know whether the water in the image is today's water. Date-first ordering answers that question before the dramatic description begins.\n\nCorrections improve for a related reason. In the original composite, sixteen date or place corrections are needed during the season. The median correction time is two days, and nine corrections remain unresolved after seven days. Under the protocol, the median correction time falls to three hours, and only one correction remains unresolved after seven days. The mechanism is mundane. A correction route in every caption tells readers where to send the warning. A dated update line shows what changed. A share card that carries the date makes the error easier to spot when the post travels. Verification becomes a visible routine rather than a private embarrassment [1].\n\nStaff time must be counted honestly, because a protocol that saves readers but exhausts a small newsroom will not survive the rainy season. Preparing the date-first caption and share card adds nine minutes per post in the composite. For seventy-two posts, that cost is six hundred and forty-eight minutes, or 10.8 hours. Answerable enquiries rise by ninety-four. If each avoided enquiry saves fifteen minutes of checking and replying, the saving is one thousand four hundred and ten minutes, or 23.5 hours. The net saving is therefore 12.7 hours in the season. The result does not prove that every newsroom will save time. It shows that caption completeness can be an efficiency measure, not only an ethical one.\n\nSeveral counterexamples test the framework. Breaking news is the first. In the first minutes of a flood, a newsroom may receive a photograph before the capture time is confirmed. The protocol does not require delay until every field is perfect. It requires the caption to say that the time is unconfirmed and to update the caption visibly when confirmation arrives. Speed is compatible with honesty when uncertainty is labelled. The dangerous caption is not the incomplete one that admits its limits. The dangerous caption is the incomplete one that sounds complete.\n\nPrivacy and safety form the second counterexample. A photograph of water entering a home may identify a vulnerable resident if the exact address is published. The framework therefore requires a place specific enough to guide action, not a doorway address. A junction, street section, or public landmark is usually enough. Date completeness should not be traded against resident safety. The same care applies to children at a school gate and to people receiving help. A caption can be temporally precise while remaining protective about identity and exact location.\n\nHistorical comparison is the third counterexample. An archive flood photograph can be valuable when placed beside a current image of the same corner. The comparison can show whether water reached a higher step, whether a drain was later rebuilt, or whether the same homes flood repeatedly. The protocol supports that use. It asks only that the archive status and date appear before the comparison invites a present-tense reading. Tonglet and colleagues' emphasis on original meta-context is relevant here [11]. The old photograph's first context is part of its evidentiary value, not an obstacle to reuse.\n\nA fourth risk is false precision. A confident but wrong date is worse than a missing date, because it blocks further checking. Provenance labels can also be overtrusted if readers treat them as proof that the caption claim is true. Trattner and colleagues found that such labels increase trust [12]. Increased trust is desirable only when the underlying record deserves it. The protocol therefore separates three claims. The image origin claim says where the file came from. The capture claim says when and where the scene was photographed. The event claim says what the flooding means now. Each claim needs its own evidence, and the caption should not let one borrow authority from another.\n\nThe framework also has limits that the counts cannot remove. The composite is invented, so its percentages describe the test bed, not the world. Coding a caption as inviting a current-event reading involves judgement, especially where local readers know a corner well. Platforms differ in how much caption text they display before truncation. A date in the first line on one service may be hidden behind a fold on another. The protocol must therefore be checked in the actual share card, not only in the article editor. Abdelnabi and colleagues' work on checking image-caption pairings against online evidence remains necessary where the original context is disputed [10].\n\nClassrooms can use the same audit without waiting for a flood. Students can take a captioned photograph and separate what the image shows from what the caption claims. They can then rewrite the caption in date-first form and test which reader questions become answerable. That exercise teaches relations between parts of a text in a concrete setting. It also shows why a caption is not a summary added after the real work. The caption is part of the evidence. Garry and Gerrie's warning that photographs can distort memory gives the exercise its stakes [5]. A vivid image with a weak caption can leave a confident memory of an event that did not happen when the reader thought it did.\n\nThe distribution of missing fields also warns against a common editorial repair. Adding a longer caption does not by itself solve the problem. Several original captions in the composite are long, emotional, and detailed about residents, while still omitting the capture date. Length can even hide the omission, because the reader feels informed. The protocol is therefore not a call for longer captions in general. It is a call for a fixed order in which the anchoring fields cannot be displaced by colour, quotation, or drama. A short caption with status, date, place, and source is safer than a long caption without them.\n\nShare-card survival deserves separate attention because it is where good article practice often fails. An editor may write a careful caption inside the article and still publish a preview card that shows only the image and a dramatic first line. When that card is forwarded, the careful caption stays behind. In the composite, only nine original posts keep date and status visible in the share card. The protocol raises that number to sixty-five by moving those fields into the card's first line. This is a production check, not a writing preference. The unit that travels must carry the anchor.\n\nThere is also a municipal consequence. Flood archives are evidence for drainage investment, insurance disputes, and repeated harm to the same streets. If archive photographs circulate without dates, the public record becomes harder to reconstruct. Residents may remember three floods where there were two, or assign damage to the wrong year. A dated caption protects both immediate decisions and later accountability. It lets a community show that the same corner flooded in specific years, rather than relying on a pile of vivid but unplaced images. Caption discipline is therefore also archive discipline.\n\nNone of this requires treating every reader as careless. Careful readers exist, and local knowledge can correct many weak captions. The framework is designed for the conditions under which flood information is actually used. Rain is falling, phones are wet, children need collecting, and a road decision cannot wait for reverse image search. Under those conditions, the caption should do the first verification work itself. Thomson and colleagues describe verification practices that journalists can apply before publication [1]. Date-first captioning is the reader-facing end of that practice. It publishes the result of the check where the reader can use it.\n\nA final check concerns tone. Date-first captions can sound plain beside the drama of a flooded street, and plainness may be mistaken for weak writing. The audit suggests the opposite. Plain temporal language is what allows the dramatic image to be trusted. The caption does not compete with the photograph. It steadies it. When the first line gives status and date, the following description can be vivid without becoming misleading. Accuracy and narrative force are not rivals here. The anchor is what lets the story be told at full strength.\n\nThe broader lesson extends beyond floods. Fire, snow, protest, drought, and storm-damage photographs can all be reused because the scene resembles a later event. Floods are a strong case because recurrence and urgency combine. The same avenue floods again, and the reader must decide quickly. Where those two conditions meet, date omission is not a minor style fault. It is a failure of the caption's main anchoring job. The audit demonstrates that the repair is mostly ordering and completeness, not expensive technology. Put status and date first. Keep them in the share card. Declare uncertainty. Leave a correction route. Those four habits carry most of the gain."
+    },
+    {
+      "title": "Conclusion",
+      "text": "An old flood photograph becomes current news through a missing date more often than through a forged pixel. In the invented composite, only 33.9 percent of caption fields are complete in the original posts. Twenty-three of twenty-eight archive photographs lack a visible capture date. Thirty-one posts invite a current-event reading that their captions cannot support. The date-first protocol raises completeness to 90.8 percent and answerable reader enquiries from 35.6 percent to 87.8 percent. It also shortens corrections and saves net staff time in the composite season.\n\nThe conclusion is a rule for any caption that accompanies a reusable emergency image. Status and capture date belong in the first line, before the description of the scene. Place, event identity, and source credit follow. The caption should state the limit of what the frame shows and should tell readers how to report an error. Where the date is uncertain, the caption should say so plainly. These habits reflect the literature on visual misinformation, repurposed images, and original meta-context [1][9][11]. They also respect the reader who meets the image in a feed, under time pressure, without opening the article.\n\nThe practical test is simple enough for a newsroom wall or a classroom board. Cover the article and look only at the image, the first caption line, and the share card. If a reader cannot tell when the photograph was taken, where it was taken, and whether it shows the current event, the caption is not finished. That test takes seconds. It would have caught most of the failures in the composite before publication [2][3].\n\nA caption is small, but it decides whether water from another year can enter today's decisions. The photograph shows the flood. The caption must show the calendar."
+    }
+  ],
+  "slug": "caption-date-omission-old-flood-photo-current-news-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite flood-caption audit: completeness of eight caption fields in the original posts and the date-first protocol.",
+      "rows": [
+        [
+          "Caption field",
+          "Original complete (of 72)",
+          "Date-first complete (of 72)"
+        ],
+        [
+          "Capture date",
+          "19",
+          "68"
+        ],
+        [
+          "Capture place",
+          "41",
+          "69"
+        ],
+        [
+          "Event identity",
+          "38",
+          "67"
+        ],
+        [
+          "Archive or current status",
+          "12",
+          "66"
+        ],
+        [
+          "Source",
+          "33",
+          "64"
+        ],
+        [
+          "Visible-evidence limit",
+          "17",
+          "61"
+        ],
+        [
+          "Correction route",
+          "26",
+          "63"
+        ],
+        [
+          "Date and status survive in share card",
+          "9",
+          "65"
+        ],
+        [
+          "All caption fields",
+          "195 of 576 (33.9%)",
+          "523 of 576 (90.8%)"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Whole-feed consequences of caption date omission, original and counterfactual.",
+      "rows": [
+        [
+          "Measure",
+          "Original",
+          "Date-first protocol"
+        ],
+        [
+          "Archive photographs reused",
+          "28 of 72",
+          "28 of 72"
+        ],
+        [
+          "Archive photographs without visible capture date",
+          "23 of 28 (82.1%)",
+          "2 of 28"
+        ],
+        [
+          "Posts inviting mistaken current-event reading",
+          "31 of 72 (43.1%)",
+          "4 of 72"
+        ],
+        [
+          "Reader enquiries answerable from caption",
+          "64 of 180 (35.6%)",
+          "158 of 180 (87.8%)"
+        ],
+        [
+          "Median correction time",
+          "2 days",
+          "3 hours"
+        ],
+        [
+          "Corrections unresolved after 7 days",
+          "9 of 16",
+          "1 of 16"
+        ],
+        [
+          "Net staff time in the season",
+          "Reference",
+          "12.7 hours saved"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "When Was This Water Here? Caption Date Omission and the Reuse of Old Flood Photographs as Current News"
+}
