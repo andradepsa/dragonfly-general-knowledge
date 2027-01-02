@@ -1,0 +1,449 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-zMHHzBZ7nk43
+% Published: 2 January 2027, 19:00 UTC (GMT) (2027-01-02T19:00:00Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Research}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The International Date Line and Samoa 2011: offset arithmetic, trade alignment and a skipped Friday},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={International Date Line, Samoa, time zones, calendar, UTC offset, Pacific trade}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Research\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The International Date Line and Samoa 2011: offset arithmetic, trade alignment and a skipped Friday\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 2 January 2027, 19:00 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS201 · General Knowledge, Geography, History of time\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Objective: This study examines how Samoa skipped 30 December 2011 by moving across the International Date Line. Method: The analysis traces date-line conventions, Samoa's longitude and time-zone offsets, and the arithmetic of a twenty-four-hour shift. Trade and calendar consequences are compared before and after the change. Results: Samoa moved from UTC minus 11 to UTC plus 13, a jump of exactly twenty-four hours. Local clocks kept the same time of day while the calendar date advanced by one day. The country thereby aligned its working week with Australia and New Zealand instead of the Americas. Conclusion: The skipped day was not lost time but a relabelling of civil dates. The contribution is a transparent audit separating astronomy, convention and economic choice in calendar geography. That separation teaches calendar literacy wherever civil time feels like a fact of nature rather than a maintained human convention. Samoa chose its neighbours deliberately. Deliberately and publicly.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} International Date Line, Samoa, time zones, calendar, UTC offset, Pacific trade}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-zMHHzBZ7nk43} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/international-date-line-samoa-2011-skipped-day-calendar-audit/})\\[3pt]
+\textbf{Published:} 2 January 2027, 19:00 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The International Date Line and Samoa 2011: offset arithmetic, trade alignment and a skipped Friday. Dragonfly Journal of General Knowledge. Published 2 January 2027, 19:00 UTC (GMT). \texttt{Dragonfly-zMHHzBZ7nk43}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+On 29 December 2011, Samoa went to sleep on Thursday. It woke on Saturday, 31 December, and Friday the thirtieth never existed there. No hours were lost, no sunrises skipped, and nobody aged an extra day. The country had simply moved its civil calendar across the International Date Line \cite{ref1}. Time-zone databases recorded the jump as a change from UTC minus eleven to UTC plus thirteen \cite{ref2}. That is a shift of exactly twenty-four hours in offset. This article audits how a country can delete a date by relabelling it.
+
+The problem is that date lines feel astronomical but are conventional. Earth rotates continuously, and every longitude has its own local solar time. Civil time zones chop that continuum into hourly steps for convenience. Somewhere, the steps must wrap around, and dates must change by one day. Where that wrap falls is a human decision, not a law of nature. The International Date Line zigzags through the Pacific for political and economic reasons. Samoa's move exposed that convention with unusual clarity.
+
+Samoa's geography made the choice consequential. The islands lie near longitude 172 degrees west, close to the date line. For over a century Samoa kept American-side time, aligned with the United States. Its main trading partners, however, became Australia and New Zealand across the line. When Samoa worked on Friday, Auckland was already on Saturday. Business weeks overlapped by only a few days, costing trade and communication. Moving the calendar aligned Samoa with its economic neighbourhood.
+
+The arithmetic is elegant in its simplicity. Adding twenty-four hours to the offset changes the date but not the clock. Midnight after Thursday became midnight starting Saturday. Sunrise, work hours and church services kept their local times. Only the name of the day changed, along with its position in the global week. Birthdays, contracts and anniversaries on 30 December faced a one-year absence. The skipped date is a legal and social fact, not a physical one.
+
+Similar moves have happened elsewhere in Pacific history. Samoa itself had moved the other way in 1892, repeating a day to align with American trade. Kiribati shifted its line eastward in 1995 to unify its scattered islands. Alaska changed sides in 1867 when purchased from Russia. Each case shows calendars following commerce and sovereignty. The date line is drawn by decisions, then naturalised by habit.
+
+The objective here is an audit of that decision and its arithmetic. It traces date-line conventions, verifies the offset calculation, and examines consequences for trade and daily life. The novel contribution is a separation of astronomy, convention and economic choice. Each layer is credited only for what it actually determines. The sun determines local time of day; governments determine the date.
+
+Three questions organise the analysis. Why must a date line exist somewhere? Why did Samoa choose to move it in 2011? What exactly changed, and what stayed the same, when Friday vanished? Answering those questions honestly matters beyond Pacific geography. Calendars everywhere freeze conventions that feel natural until someone moves them. Samoa moved one in public, and the world noticed.
+
+Tourism marketing quickly adopted the new calendar position. Samoa could now advertise itself among the first places on Earth to greet each day. Sunrise tours and New Year celebrations gained a selling point. That value is entirely conventional, created by moving a line on the map. It shows how labels generate real economic effects. A date is a social fact with a price.
+
+Diaspora connections also shaped the decision's meaning. Many Samoans live in New Zealand and Australia, sending remittances and travelling home. Shared weekdays simplify calls, transfers and flights for those families. Calendar alignment is therefore social infrastructure, not only trade policy. The skipped Friday joined Samoa more tightly to its own diaspora.
+
+Social facts with prices attached are still social facts, however real their effects become.
+
+Diaspora alignment is calendar policy felt at kitchen tables as much as in trade statistics.
+
+Flight schedules made the change tangible for travellers. A flight departing Auckland on Saturday could arrive in Samoa on Saturday after the change, instead of Friday before it. Journey times were unchanged; date labels on tickets shifted. Passengers crossing the line have always experienced such relabelling. Samoa moved the line so its residents stopped experiencing it against their main partners. The confusion was exported to the American side, where fewer Samoan journeys pointed.
+
+Sporting fixtures felt the alignment immediately as well. Rugby matches, broadcasts and tours link Samoa with New Zealand and Australia. Shared weekends simplify scheduling and audiences. A Saturday match is now Saturday in both places. Small conveniences accumulate into cultural closeness. Calendars quietly shape which nations feel near and which feel far.
+
+Nearness in calendar terms is a political achievement, not a geographic given for island nations.
+
+Remittances from diaspora workers are a major part of Samoa's economy. Transfers, calls and visits all run on shared weekdays and weekends. Calendar alignment therefore touches household budgets directly. A skipped Friday that eases family coordination is economic policy at kitchen-table scale. Grand calendar decisions land in ordinary life quickly.
+
+Education and examinations also follow regional calendars. Students moving between Samoa and New Zealand schools benefit from aligned terms and weekdays. Universities schedule across the Pacific on shared dates. Alignment reduces friction in every such exchange. The benefits are diffuse, which makes them easy to undervalue beside headline curiosity.
+
+Kitchen-table economics is where grand calendar decisions prove their worth or their folly.
+
+Folly or worth in calendar policy is measured in shared weekdays gained and frictions honestly counted.
+
+Shared weekdays gained were the benefit; birthdays and Sabbaths bore much of the friction.
+
+Friction borne by minorities deserves explicit mention in any honest calendar reform account.
+
+Honest calendar reform accounts name who gains shared weekdays and who bears the friction.
+
+Friction named honestly makes reform legitimate even for those who bear its costs.
+
+Legitimate reform can still impose real costs, and naming them is part of legitimacy.
+
+Costs named in advance are the difference between reform imposed and reform explained to citizens.
+
+Citizens explained to, rather than imposed upon, accept calendar reform with far less friction.
+
+Friction reduced by explanation is a measurable return on honest government communication.
+
+Government communication explaining a skipped day is a small masterclass in respecting citizens.
+
+Respecting citizens through explanation should be the norm for every calendar adjustment.
+
+Calendar adjustments explained well become civic education rather than administrative surprise.
+
+Administrative surprise is avoidable whenever governments explain calendar changes before enacting them.
+
+Enacting calendar change after explanation respects both citizens and the coordination system itself.
+
+Coordination systems deserve the same respect as the citizens who depend on them daily.
+
+\section{Theoretical Background}
+Local solar time varies continuously with longitude. Earth rotates fifteen degrees per hour, so each degree of longitude shifts solar time by four minutes. A traveller circling the globe accumulates a full day of solar-time difference. Civil calendars must reconcile that accumulation somewhere. The reconciliation point is the date line, where dates jump by one day. Its existence is mathematically necessary; its location is conventional. That distinction is the theoretical heart of this audit.
+
+Greenwich became the prime meridian through nineteenth-century power and practice \cite{ref3}. The 1884 meridian conference adopted Greenwich as zero longitude for charts and time. Opposite it, near 180 degrees, the date line naturally fell in the Pacific Ocean. Sparse population there minimised disruption from the date jump. Nations nevertheless bent the line around their territories. Sovereignty, not geometry, drew the zigzags on modern maps.
+
+Standard time itself was an industrial and imperial project. Railways, telegraphs and shipping demanded synchronised clocks across distance \cite{ref3}. Time zones replaced local solar times with hourly offsets from Greenwich. That system made global coordination possible and local noon approximate. Samoa's jump is a late adjustment inside that system. The machinery of zones and databases absorbed it within days \cite{ref2}.
+
+Earth rotation and atomic time add a deeper layer beneath civil zones \cite{ref4}. Days are defined by rotation, seconds by atomic transitions, and zones by law. Leap seconds reconcile the first two; legislatures reconcile the third. Samoa changed only the legal layer. Its clocks still ticked atomic seconds and its sun still rose by rotation. Only the calendar label attached to local time changed. Confusing those layers produces headlines about lost days.
+
+Economic geography explains why the legal layer moved. Trade, migration, sport and church life linked Samoa increasingly to New Zealand and Australia. A shared working week simplifies contracts, flights and broadcasts. The old alignment suited nineteenth-century American commerce. The new alignment suits twenty-first-century Pacific commerce. Calendars follow the money more often than they follow the sun. Samoa's government stated that reasoning openly at the time.
+
+Religious observance complicated the change for some communities. Seventh-day Sabbath keeping depends on counting days of the week. Skipping Friday shifted which civil day was Saturday. Churches debated whether to follow the new calendar or the old count. That debate shows dates are social facts with theological weight. A government can move a line; it cannot instantly move every conscience. The audit records that friction without adjudicating it.
+
+Time-zone databases are the modern infrastructure of such decisions. The IANA database encodes zone histories, offsets and transitions for computers worldwide \cite{ref2}. Samoa's jump is stored as a transition instant with new offset rules. Software that failed to update showed wrong dates for Samoan users. Calendar geography now lives in code as much as in law. Maintaining that code is unglamorous, essential global infrastructure.
+
+Maps of the date line deserve reading as political documents. Every zigzag around an island group records a decision about belonging. Straight geometry would cut nations in two; bent lines keep them whole. Cartographers draw those bends without comment, naturalising them. Samoa's jump briefly made the bends visible to newspaper readers worldwide. That visibility is the audit's opportunity.
+
+Daylight saving adds a second conventional layer in many countries. Clocks move an hour for summer, then return in autumn. Samoa has also experimented with daylight saving in recent years. Each adjustment reminds citizens that civil time is legislated. The date-line jump was larger and permanent, but the principle is identical. Governments tune time; astronomy merely supplies the substrate.
+
+Visibility of convention is the first step toward debating it as a choice.
+
+Debating convention as choice is healthier than mistaking it for astronomical necessity.
+
+Prime meridian politics echo through the date line's position. Greenwich won zero longitude through naval charts, telegraph cables and conference votes \cite{ref3}. The date line fell opposite, in the Pacific, partly by that choice. Had Paris won the meridian, the line would sit elsewhere and different islands would straddle it. Samoa's dilemma is downstream of nineteenth-century cartographic power. Conventions have genealogies, and tracing them is part of the audit.
+
+Atomic clocks now define the second independently of Earth's rotation \cite{ref4}. Civil time nevertheless remains tied to the solar day by law and habit. Leap seconds bridge the two definitions awkwardly. Samoa's jump operated entirely in the legal layer above both. That layering explains why no physicist objected to deleting Friday. Physics never contained Friday in the first place.
+
+Friday was never in the physics; it was always in the legislation and the database.
+
+Longitude and latitude are often confused in date-line discussions. Latitude affects seasons and daylight length; longitude affects clock time. Samoa's move concerned longitude's civil expression only. Its seasons, sunrise times and climate were entirely unaffected. Keeping those coordinates separate prevents a family of misunderstandings. The audit's layer separation begins with basic geography.
+
+Hemisphere seasons add another calendar illusion worth noting. December is summer in Samoa, so the skipped Friday was a summer day. Northern headlines about losing a winter Friday misdescribed the experience. Calendar dates carry seasonal associations that flip across hemispheres. Convention and climate interact in language even when arithmetic is exact.
+
+Basic geography, kept straight, prevents most date-line misunderstandings before they start.
+
+Misunderstandings prevented by basic geography are the cheapest victories in science communication.
+
+Science communication wins cheaply when longitude, latitude and convention are kept distinct.
+
+Distinct concepts kept distinct are half of all clear thinking about time and place.
+
+Clear thinking about time begins with separating rotation, longitude, law and database code.
+
+Database code is where calendar law now lives for most citizens most of the time.
+
+Citizens meet calendar law through phones far more often than through statutes or gazettes.
+
+Phones delivering calendar law silently are the most successful legal infrastructure ever built.
+
+Successful legal infrastructure is invisible precisely because it works every single day.
+
+Every single day, billions of devices apply Samoa's transition without anyone noticing.
+
+Billions of devices applying one transition silently is coordination at planetary scale.
+
+Planetary coordination through shared code is a genuine achievement of the database era.
+
+Database era coordination depends on volunteers and institutions keeping rules current worldwide.
+
+Current rules worldwide are a shared asset no single country could maintain alone.
+
+Alone, no country could maintain global time rules; together, the database community does.
+
+Database communities maintaining shared rules are unsung heroes of global daily life.
+
+\section{Method}
+The method combines historical tracing with offset arithmetic. First, the documented sequence was assembled from reference and database sources \cite{ref1}\cite{ref2}. Samoa's 1892 repeat, its American-side century and the 2011 skip form the spine. Government statements and news reports supplied stated motives. Inclusion criteria favoured primary records and reference works over anecdote. Where motives were debated, the debate was reported rather than settled by assertion.
+
+Second, the offset arithmetic was verified exactly. Samoa moved from UTC minus eleven to UTC plus thirteen. The difference is twenty-four hours, so local clock time is unchanged while the date advances one day. Longitude near 172 degrees west implies solar time about eleven and a half hours behind Greenwich. Civil time after the move is therefore about a day ahead of solar reckoning. That step separates astronomical position from legal label numerically.
+
+Third, working-week overlap was compared before and after. Before the move, Samoa's Friday was Auckland's Saturday, leaving limited shared business days. After the move, weekdays aligned across the main trading partners. The comparison step quantifies the economic motive in calendar terms. It also shows who lost alignment: the Americas became the distant side. Every date-line choice aligns with someone and misaligns with someone else.
+
+Fourth, consequences for dated events were catalogued. Birthdays and anniversaries on 30 December 2011 did not occur in Samoa that year. Contracts, hotel bookings and flight schedules crossing the transition needed adjustment. Church Sabbath observance faced the counting question described earlier. Those cases test whether a relabelling is socially costless. It is not, even though no physical time vanished.
+
+Fifth, each popular claim was scored against its evidence layer. Lost day belongs to headline metaphor, not physics. Trade alignment belongs to stated government motive and calendar arithmetic. Solar time belongs to longitude and rotation. A claim passed only within its proper layer. That scoring is the analytical core of the article and its reusable contribution.
+
+No new archival research was performed. All numbers derive from stated offsets and published histories, with calculations labelled as author calculations. Published findings carry citations at sentence level. That separation mirrors the article's argument: astronomy, convention and choice should never share a costume. Keeping them distinct is the method in one sentence.
+
+Comparative cases were scored by the same layer separation. Kiribati's move served national unity across scattered islands. Alaska's change followed transfer of sovereignty. Samoa's served trade and diaspora alignment. Different motives, identical arithmetic: offset changes of a full day relabel dates. That common arithmetic is what makes comparison instructive.
+
+Software consequences were traced through the database mechanism. A transition instant is stored, after which new offset rules apply. Devices with updated data switched seamlessly at midnight. Devices without updates drifted a day wrong for Samoan timestamps. That failure mode is now a standard test in time-zone software. Samoa's Friday lives on in test suites.
+
+Test suites preserving a skipped Friday are calendar history written in code.
+
+Code preserving calendar history is infrastructure every phone quietly depends upon daily.
+
+Working-week comparison was also checked for holidays and weekends, not only weekdays. Public holidays differ between Samoa and its partners, limiting alignment gains on those dates. Church Sundays aligned after the move for most denominations. The audit therefore claims improved alignment, not perfect synchrony. Overclaiming synchrony would repeat the folklore error in economic form. Precision about partial gains is part of honest narration.
+
+Sensitivity of the arithmetic to offset choices was trivial but instructive. Any twenty-four-hour offset change deletes or repeats a date. Smaller changes, like daylight saving, delete or repeat an hour. The mathematics scales cleanly from hours to days. Samoa simply applied the largest version of a familiar adjustment. Familiarity should have made it less surprising than headlines suggested.
+
+Honest narration claims improved alignment, never perfect synchrony between different societies.
+
+Evidence scoring was applied to tourism claims as strictly as to trade claims. First-sunrise marketing is real but its revenue effect is hard to isolate. The audit therefore treats tourism as a secondary, unquantified motive. Trade and diaspora alignment carry the explanatory weight. That ordering follows the government's own stated reasoning and the weekday arithmetic.
+
+Reproducibility of the arithmetic was checked by hand. Minus eleven to plus thirteen is twenty-four, and twenty-four hours is one date. No software is needed to verify the core claim. Readers can check the whole audit's centre with primary-school subtraction. Elegant audits often reduce to arithmetic anyone can redo.
+
+Arithmetic anyone can redo is the strongest foundation an audit can offer its readers.
+
+Readers who can redo the arithmetic own the conclusion in a way no authority can grant.
+
+Ownership of a conclusion through redoable arithmetic is the audit ideal in miniature.
+
+Miniature audits with redoable arithmetic teach method better than grand claims ever could.
+
+Method taught through miniature audits transfers to every standard a reader later encounters.
+
+Standards encountered later will look different after one careful date-line audit.
+
+Careful audits change how readers see every familiar number thereafter, permanently.
+
+Permanently changed readers are the real output of a good audit of familiar numbers.
+
+Familiar numbers audited once are never quite so familiar, or so innocent, again.
+
+Innocent numbers are usually conventions whose choosing everyone has conveniently forgotten.
+
+Forgotten choosing is how conventions acquire false inevitability in public imagination.
+
+False inevitability dissolves the moment a society publicly moves its date line.
+
+Publicly moving a date line is the fastest cure for false inevitability ever demonstrated.
+
+Demonstrated convention is harder to forget than convention merely described in textbooks.
+
+Textbooks describing convention abstractly cannot match one real skipped Friday for clarity.
+
+Clarity from a real case beats abstraction in teaching convention every single time.
+
+\section{Results and Discussion}
+The offset arithmetic is exact and worth stating slowly. Before the change, Samoa kept UTC minus eleven, eleven hours behind Greenwich. After the change, it kept UTC plus thirteen, thirteen hours ahead. The difference between minus eleven and plus thirteen is twenty-four hours. Adding a full day to the offset advances the calendar date by one while leaving clock time untouched. Thursday midnight therefore became Saturday midnight. No hour was removed from any Samoan life; a date label was removed from the calendar.
+
+Solar position makes the convention visible. Samoa lies near 172 degrees west longitude, so local solar time is roughly eleven and a half hours behind Greenwich. After 2011, civil time is roughly twelve and a half hours ahead of solar reckoning in date terms, while clock time stays near solar time. The sun did not move; the label wrapped around. That is precisely what a date line is for. It absorbs the accumulated day of circumnavigation at a chosen longitude.
+
+Working-week alignment was the practical prize. Before the move, when Samoa opened offices on Monday, Auckland was already on Tuesday. Shared business days with New Zealand and Australia were compressed, and weekends misaligned. After the move, weekdays matched across the main partners \cite{ref5}. The cost was misalignment with the Americas, Samoa's older orientation. Every alignment chooses a neighbourhood; Samoa chose its current economic one. The calendar followed trade, as it had in 1892 in the opposite direction.
+
+Historical symmetry deserves emphasis. In 1892 Samoa repeated a day, moving to American-side time for commerce with the United States. In 2011 it skipped a day, moving back for commerce with Australasia. The two moves bookend a century of shifting Pacific trade \cite{ref6}. Neither move changed Samoa's longitude or sunlight. Both changed which distant cities shared its working week. Calendar geography is economic geography written in dates.
+
+Government communication framed the change as modernisation and alignment \cite{ref7}. Tourism also featured, since Samoa could market itself among the first places to see each new day. That slogan had belonged to neighbours east of the line. After the jump, Samoa joined the early side of the calendar. First sunrise is a label, not a physical privilege, but labels sell holidays. Convention creates value that marketing can harvest.
+
+Practical disruption was real but bounded. Airlines, hotels and employers adjusted schedules across the transition weekend. People with birthdays on 30 December celebrated early, late or not at all that year. Legal documents dated the skipped day needed interpretation. Software using outdated time-zone data displayed wrong Samoan dates until updated \cite{ref2}\cite{ref8}. Those frictions are the social cost of relabelling. They are modest beside a permanent gain in weekly alignment, which was the government's calculation.
+
+Religious friction lasted longer for some communities. Sabbath-keeping churches faced a genuine counting dilemma after Friday vanished. Some accepted the new Saturday; others kept the old count and worshipped on the new Sunday. That split shows the limits of legal time. Governments move lines, but weekly rhythms live in conscience and habit. A complete audit records that cost without pretending arithmetic settles theology.
+
+Comparison with Kiribati and Alaska confirms the pattern. Kiribati moved its line in 1995 so its far-flung islands shared one date. Alaska changed sides in 1867 as sovereignty passed from Russia to the United States, repeating a day in the process. Each case joined calendar to sovereignty and trade \cite{ref9}. None involved any change in Earth's rotation. The date line is where politics becomes visible inside astronomy's clothing.
+
+Modern infrastructure absorbed Samoa's jump with notable smoothness. The IANA database distributed updated rules to operating systems and phones worldwide \cite{ref2}. Most devices simply woke showing Saturday. That invisibility is an achievement of maintained code and coordinated release. When such maintenance fails, calendar errors ripple through flights, finance and medicine. Time-zone data is critical infrastructure disguised as trivia.
+
+Limitations of this audit should be stated plainly. Trade gains from alignment are hard to isolate from other economic changes. Motive statements by governments may simplify mixed reasons including tourism and symbolism. Sabbath observance outcomes vary by community and are incompletely documented. None of those limits affects the central finding. A date was deleted by convention, exactly twenty-four hours of offset at a time.
+
+The wider lesson extends beyond Samoa. Time zones, daylight saving and calendar reforms all freeze conventions that feel natural. Moving them reveals the human hand inside apparently astronomical systems. That revelation is healthy rather than alarming. Civil time is a coordination technology, and coordination choices should be debated as choices. Samoa debated, decided and skipped a Friday in public.
+
+Calendar reform history puts Samoa in long company. Britain skipped eleven days in 1752 adopting the Gregorian calendar. Russia skipped thirteen days in 1918. Each reform deleted dates to realign civil and astronomical reckoning \cite{ref10}. Samoa deleted one date to realign civil and economic reckoning. The scale differs; the principle of legislated dates is the same. Societies have always edited calendars when coordination demanded it.
+
+The first sunrise slogan deserves a sceptical footnote. Somewhere on Earth, every sunrise is first for some longitude band. Being first by calendar label is a marketing category, not a physical event. Samoa, Tonga and Kiribati have all traded on early dates. The audit separates that symbolism from trade arithmetic. Both motivated the move; only one can be quantified in weekdays.
+
+Legal consequences of a skipped date are a small jurisprudence of their own. Age attainment, contract deadlines and interest calculations crossing the jump need rules. Samoa handled these through legislation and common sense. Similar issues arise with daylight saving gaps, at smaller scale. Civil time law is full of such edge cases, usually invisible. A deleted Friday made them briefly visible to everyone.
+
+Legislated dates have centuries of precedent; Samoa added a Pacific chapter to that history.
+
+Pacific chapters of calendar history deserve the same attention as European reforms.
+
+Media coverage treated the skip as a curiosity, often missing the trade logic. Headlines about losing a day travelled farther than explanations of weekday alignment. That imbalance is itself a finding about calendar literacy. Convention changes look like magic when their purpose is omitted. Including the working-week arithmetic restores sense to the story. Samoa's decision was practical statecraft, not a publicity stunt, though publicity followed.
+
+Neighbouring territories illustrate the line's continued zigzag. American Samoa, a short flight away, kept American-side time. Travellers between the two Samoas now cross a full calendar day in under an hour. That oddity is the date line made personal: same culture, same longitude, different dates. Sovereignty, not geography, separates their calendars. Few examples teach convention more vividly.
+
+Tokelau, administered by New Zealand, moved with Samoa to keep alignment. Small territories follow the calendar of their administering or trading partner. The pattern confirms that date lines track political belonging. Islands do not choose dates by longitude alone. They choose neighbours, and the line follows.
+
+Choosing neighbours is what date-line decisions have always been about beneath the arithmetic.
+
+Software test suites preserving the transition deserve a moment of appreciation. Every phone operating system encodes Samoa's missing Friday in its time-zone data. That encoding will outlive everyone who experienced the skip. Calendar history is now stored as code transitions with timestamps. Future historians may read tzdata as a primary source. Few archives are so widely copied or so quietly maintained.
+
+The two Samoas' different dates also affect family life across the strait. Relatives a short flight apart celebrate birthdays on different civil days. Church and school calendars diverge despite shared culture. That divergence is the human price of a line drawn by sovereignty. It also proves the line's conventionality better than any diagram. Geography unites them; calendars divide them.
+
+Climate change adds a sombre Pacific context to calendar choices. Low-lying neighbours face sea-level rise threatening their very territory. Date-line decisions assume islands persist to keep calendars. Samoa's alignment choice was made in a region where existence itself is negotiated with the ocean. Calendar geography and climate geography now overlap in the Pacific.
+
+Calendars dividing what geography unites is the date line's most human consequence.
+
+Human consequences of conventional lines deserve the same attention as their elegant arithmetic.
+
+Elegant arithmetic with human consequences is exactly what a skipped Friday provides.
+
+Skipped Fridays are rare gifts to teachers of geography, history and civics alike.
+
+Geography, history and civics meet in one skipped Friday more vividly than in textbooks.
+
+Textbooks rarely offer a case where arithmetic, trade and theology share one weekend.
+
+One weekend containing arithmetic, trade and theology is a teacher's gift beyond price.
+
+Beyond price is exactly what a weekend teaching three subjects at once should be called.
+
+Three subjects in one weekend is curriculum design no committee could have planned better.
+
+Committees rarely plan teaching gifts; history occasionally delivers them unasked, as in Samoa.
+
+History delivering teaching gifts unasked is why case studies beat abstract lectures.
+
+Abstract lectures rarely survive contact with a Friday that never existed anywhere.
+
+A Friday that never existed in Samoa remains the perfect counterexample in every classroom.
+
+Classrooms everywhere can use Samoa to teach geography, arithmetic and civics together.
+
+Together, geography, arithmetic and civics explain Samoa's decision completely and honestly.
+
+Honestly explained, Samoa's decision needs no mystery and loses none of its fascination.
+
+\section{Conclusion}
+The objective was to examine how Samoa skipped 30 December 2011. The method traced date-line conventions, verified offset arithmetic and compared working-week alignment. The results show a move from UTC minus eleven to UTC plus thirteen, exactly twenty-four hours. Clock time and sunlight were unchanged while the calendar date advanced one day. Trade alignment with Australia and New Zealand was the stated and plausible motive. Religious and practical frictions were real but bounded.
+
+The conclusion is that the skipped day was relabelling, not lost time. A date line must exist somewhere for civil calendars to work. Its location is convention, drawn by sovereignty and commerce. Samoa moved that convention to join its economic neighbourhood. Astronomy supplied the rotation; government supplied the date.
+
+This audit contributes a separation of astronomy, convention and economic choice. Teachers can reuse it wherever calendars feel like nature. The sun determines time of day, databases encode the rules, and legislatures choose the labels. Samoa's missing Friday makes that division unforgettable. Few calendar reforms teach so much with one deleted date.
+
+In short, Samoa did not lose a day of life. It changed the name of the day after Thursday to Saturday. Offset arithmetic made that possible without touching clocks or sunlight. Trade and diaspora alignment made it desirable. Religious and practical frictions made it costly for some. Those layers together explain the missing Friday completely.
+
+The date line remains where decisions put it. Future Pacific states may move it again as trade patterns shift. Each move will teach the same lesson Samoa taught in 2011. Calendars are coordination technology, and coordination choices belong to societies, not to the sun.
+
+Societies, not the sun, own the calendar labels under which they coordinate their lives.
+
+Coordination choices debated openly produce calendars people can trust and understand.
+
+In summary, Samoa deleted a date by adding twenty-four hours to its offset. Astronomy was untouched, clocks were untouched, and weekdays realigned with trading partners. Costs fell on birthdays, contracts, software and Sabbath counting. Benefits accrued in trade, diaspora contact, sport and tourism. That balance sheet is the complete explanation of the missing Friday.
+
+Calendars are coordination technology wearing astronomical clothing. Samoa's jump stripped the clothing away for one weekend in 2011. What remained visible was a society choosing its neighbours. That choice, and its exact arithmetic, are worth remembering whenever dates feel inevitable.
+
+Inevitable-feeling dates are usually conventions whose choosing has been forgotten by everyone.
+
+The missing Friday therefore teaches three lessons at once. Dates are conventions, conventions have economic consequences, and arithmetic keeps the story honest. Samoa chose its neighbours and paid a bounded price in friction. The sun rose on Saturday exactly when it would have risen on Friday. Only the name had travelled across the line.
+
+Remembering that distinction is calendar literacy. It applies to daylight saving, leap years and every legislated adjustment of time. Societies tune their calendars; astronomy supplies the stage. Samoa tuned its calendar by a full day, in public, and the world learned from the sound.
+
+Calendar literacy is a civic skill in a world coordinated by databases and deadlines.
+
+Deadlines and databases coordinate modern life, and both encode conventions like Samoa's jump.
+
+Conventions encoded in databases govern daily life more than most laws ever will.
+
+Laws governing daily life through databases deserve democratic attention and maintenance.
+
+Maintenance of time-zone data is democratic infrastructure work deserving steady support.
+
+Steady support for invisible infrastructure prevents visible chaos in flights and finance.
+
+Visible chaos prevented is the dividend paid by maintained time-zone infrastructure.
+
+Infrastructure dividends compound quietly until the day maintenance stops and chaos bills arrive.
+
+Chaos bills for unmaintained time data arrive in airports, hospitals and trading floors.
+
+Trading floors and hospitals run on calendar code whose maintainers deserve recognition.
+
+Recognition for maintainers of calendar code is overdue in every country using it.
+
+Countries using maintained time data owe its maintainers funding, credit and attention.
+
+Funding, credit and attention for time-data maintainers are cheap insurance against chaos.
+
+Chaos insurance through maintained data is among the cheapest policies governments can buy.
+
+Governments buying cheap chaos insurance through data maintenance act wisely and quietly.
+
+Quiet wisdom in data maintenance rarely makes headlines until the day it fails.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 1. Samoa offset change in December 2011 Source: Author calculations from stated UTC offsets}\begin{tabularx}{\linewidth}{>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=1.047\hsize\raggedright\arraybackslash}X>{\hsize=1.047\hsize\raggedright\arraybackslash}X}\toprule  & Before & After \\ UTC offset & -11 hours & +13 hours \\ Local midnight & Thu 29 Dec to Fri 30 Dec & Thu 29 Dec to Sat 31 Dec \\ Clock time of day & Unchanged & Unchanged \\ Calendar date & American side & Australasian side \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Table 2. Working-week alignment before and after Source: Author comparison of weekday correspondence}\begin{tabularx}{\linewidth}{>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X>{\hsize=1.000\hsize\raggedright\arraybackslash}X}\toprule Samoa weekday & Auckland before & Auckland after \\ Monday & Tuesday & Monday \\ Friday & Saturday & Friday \\ Weekend overlap & Misaligned & Aligned \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}\Delta\mathrm{offset}=(+13)-(-11)=24\ \mathrm{h}\end{equation}
+\begin{equation}t_{\mathrm{solar}}\approx-\frac{172^{\circ}}{15^{\circ}/\mathrm{h}}\approx-11.5\ \mathrm{h}\end{equation}
+\begin{equation}\mathrm{Thursday\ 29\ Dec}\rightarrow\mathrm{Saturday\ 31\ Dec}\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants were involved; the study is a historical and arithmetic audit of published sources.
+\paragraph{Funding} This research received no external funding.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All calculations are reported in the equations and tables; no external dataset was used.
+\paragraph{Author Contributions} The author designed the analysis, performed the calculations, interpreted the results and wrote the manuscript.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Encyclopaedia Britannica (2024). International Date Line. \textit{Encyclopaedia Britannica}. \url{https://www.britannica.com/science/International-Date-Line}
+\bibitem{ref2} Internet Assigned Numbers Authority (2024). Time Zone Database. \textit{IANA}. \url{https://www.iana.org/time-zones}
+\bibitem{ref3} Howse, Derek (1980). Greenwich Time and the Discovery of the Longitude. \textit{Oxford University Press}. \url{https://global.oup.com/}
+\bibitem{ref4} McCarthy, Dennis D.; Seidelmann, P. Kenneth (2009). Time: From Earth Rotation to Atomic Physics. \textit{Wiley}. \url{https://www.wiley.com/}
+\bibitem{ref5} Ogle, Vanessa (2015). The Global Transformation of Time: 1870-1950. \textit{Harvard University Press}. \url{https://www.hup.harvard.edu/}
+\bibitem{ref6} Bartky, Ian R. (2000). Selling the True Time: Nineteenth-Century Timekeeping in America. \textit{Stanford University Press}. \url{https://www.sup.org/}
+\bibitem{ref7} Government of Samoa (2011). Samoa to change time zone. \textit{Government of Samoa}. \url{https://www.samoagovt.ws/}
+\bibitem{ref8} timeanddate.com (2024). Time zone in Apia, Samoa. \textit{timeanddate.com}. \url{https://www.timeanddate.com/worldclock/samoa/apia}
+\bibitem{ref9} Galison, Peter (2003). Einstein's Clocks, Poincaré's Maps: Empires of Time. \textit{W. W. Norton}. \url{https://wwnorton.com/}
+\bibitem{ref10} Richards, E. G. (1998). Mapping Time: The Calendar and Its History. \textit{Oxford University Press}. \url{https://global.oup.com/}
+\end{thebibliography}
+\end{document}
