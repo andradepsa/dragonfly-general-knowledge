@@ -1,0 +1,259 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the claim that a mall multiplex automatically gives a town more cinema choice than the street cinema it replaces. The problem is that screen counts and title counts can rise while prime-time choice narrows. The method builds a declared composite ledger for one invented representative week. A two-screen street cinema offering fifty-six showtime slots is compared with an eight-screen mall multiplex offering two hundred and twenty-four slots. Programming diversity is measured by distinct titles, slot shares, Brazilian title shares, and the effective number of titles implied by concentration. The results show distinct titles rising from eight to eighteen, while the effective number rises only from 6.85 to 7.51. Prime-time effective diversity falls from 4.90 to 4.39, because three leading titles occupy forty-two of fifty-six mall prime slots. Brazilian titles fall from 26.8 percent of street slots to 4.0 percent of mall slots. The conclusion is that more screens widen the catalogue at the edges but can concentrate the hours most people can actually attend. A fair audit therefore counts showtime slots, prime-time access, duplication, and origin, not screens alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS103",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used to draft and revise the text and to run the format and quality checks; the author reviewed the final article and remains responsible for its content.",
+    "author_contributions": "The author conceived the framework, wrote the article and performed the audit calculations.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All materials analysed in this article are the invented composite ledgers and distributions described in the Approach section; no external dataset was used.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the town, venues, listings, admissions and slot distributions are invented materials in a declared composite scenario.",
+    "funding": "This article received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Street weekly slots: 2 screens x 4 showtimes x 7 days = 56 slots",
+    "Mall weekly slots: 8 screens x 4 showtimes x 7 days = 224 slots",
+    "Street concentration: 458 / 3136 = 0.146, so effective titles = 1 / 0.146 = 6.85",
+    "Mall concentration: 6678 / 50176 = 0.133, so effective titles = 1 / 0.133 = 7.51",
+    "Street prime concentration: 40 / 196 = 0.204, so effective prime titles = 4.90",
+    "Mall prime concentration: 714 / 3136 = 0.228, so effective prime titles = 4.39",
+    "Brazilian slot share: street 15 / 56 = 26.8 percent; mall 9 / 224 = 4.0 percent",
+    "Leading mall prime share: 42 / 56 = 75.0 percent of prime slots"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "street cinema",
+    "mall multiplex",
+    "showtime slots",
+    "programming diversity",
+    "prime-time screen share",
+    "Brazilian film exhibition"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:04:46Z",
+  "references": [
+    {
+      "authors": "Carvalho, N. S.",
+      "database": "OpenEdition Journals",
+      "source": "Atlante",
+      "source_site": "https://journals.openedition.org/atlante/16922",
+      "title": "Políticas públicas e o público de cinema no Brasil",
+      "url": "https://doi.org/10.4000/atlante.16922",
+      "year": 2017
+    },
+    {
+      "authors": "Calabre, L.; Tavares, T. S.",
+      "database": "scielo",
+      "source": "Estudos Históricos",
+      "source_site": "https://www.scielo.br/",
+      "title": "O Fundo Setorial do Audiovisual e as políticas audiovisuais: interfaces com os estudos de cultura visual",
+      "url": "https://doi.org/10.1590/S2178-149420210110",
+      "year": 2021
+    },
+    {
+      "authors": "Coate, B.; Verhoeven, D.; Arrowsmith, C.; Zemaityte, V.",
+      "database": "springer",
+      "source": "Australian Screen in the 2000s",
+      "source_site": "https://link.springer.com/",
+      "title": "Feature Film Diversity on Australian Cinema Screens: Implications for Cultural Diversity Studies Using Big Data",
+      "url": "https://doi.org/10.1007/978-3-319-48299-6_16",
+      "year": 2017
+    },
+    {
+      "authors": "Merrington, P.; Hanchard, M.; Wessels, B.",
+      "database": "Edinburgh University Press",
+      "source": "Journal of British Cinema and Television",
+      "source_site": "https://www.euppublishing.com/",
+      "title": "Inequalities in regional film exhibition: policy, place and audiences",
+      "url": "https://doi.org/10.3366/jbctv.2021.0566",
+      "year": 2021
+    },
+    {
+      "authors": "Davis, P.",
+      "database": "wiley",
+      "source": "The Journal of Industrial Economics",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Measuring the business stealing, cannibalization and market expansion effects of entry in the U.S. motion picture exhibition market",
+      "url": "https://doi.org/10.1111/j.1467-6451.2006.00290.x",
+      "year": 2006
+    },
+    {
+      "authors": "Chisholm, D. C.; Norman, G.",
+      "database": "springer",
+      "source": "Journal of Cultural Economics",
+      "source_site": "https://link.springer.com/",
+      "title": "Spatial competition and market share: an application to motion pictures",
+      "url": "https://doi.org/10.1007/s10824-012-9168-4",
+      "year": 2012
+    },
+    {
+      "authors": "Collins, A.; Hand, C.; Ryder, A.",
+      "database": "sage",
+      "source": "Environment and Planning A",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The lure of the multiplex? The interplay of time, distance, and cinema attendance",
+      "url": "https://doi.org/10.1068/a3756",
+      "year": 2005
+    },
+    {
+      "authors": "Jun, D. B.; Kim, J.; Park, M. H.; Cha, K. C.",
+      "database": "elsevier",
+      "source": "International Journal of Forecasting",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modeling patronage shift to a new entrant for predicting disproportionate losses for incumbent outlets",
+      "url": "https://doi.org/10.1016/j.ijforecast.2011.11.005",
+      "year": 2012
+    },
+    {
+      "authors": "Orhun, A. Y.; Venkataraman, S.; Chintagunta, P. K.",
+      "database": "INFORMS",
+      "source": "Marketing Science",
+      "source_site": "https://pubsonline.informs.org/",
+      "title": "Impact of competition on product decisions: movie choices of exhibitors",
+      "url": "https://doi.org/10.1287/mksc.2015.0909",
+      "year": 2015
+    },
+    {
+      "authors": "Liu, Y.-H.; Chisholm, D. C.; Norman, G.",
+      "database": "springer",
+      "source": "Review of Industrial Organization",
+      "source_site": "https://link.springer.com/",
+      "title": "Product-line decisions and rapid turnover in movie markets",
+      "url": "https://doi.org/10.1007/s11151-023-09901-5",
+      "year": 2023
+    },
+    {
+      "authors": "Leung, T. C.; Qi, S.; Yuan, J.",
+      "database": "springer",
+      "source": "Review of Industrial Organization",
+      "source_site": "https://link.springer.com/",
+      "title": "Movie industry demand and theater availability",
+      "url": "https://doi.org/10.1007/s11151-019-09706-5",
+      "year": 2020
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A town can gain screens and still lose choice at the hour when choice matters. That sentence sounds paradoxical only if a screen is treated as a unit of freedom. A screen that repeats the same blockbuster at seven, eight, and nine in the evening adds capacity. It does not add three different evenings to a resident who finishes work at six. The research problem of this article begins with that distinction. The question is not whether a mall multiplex is modern, comfortable, or commercially successful. The question is whether its arrival proves that the town now has more programming diversity than it had with a street cinema. The objective is to audit that claim with countable showtime slots. The gap is practical as well as theoretical. Public debate often celebrates the number of rooms, seats, and posters in a lobby. It less often asks which titles receive the Friday evening slot, which titles are pushed to a Tuesday afternoon, and which local or Brazilian works remain visible when families can attend together.\n\nThe Brazilian background makes the question concrete rather than abstract. Carvalho documented a long movement of exhibition into shopping centres and a shrinking share for street cinemas in Brazil [1]. That movement changed more than architecture. It changed rent structures, neighbourhood routines, transport patterns, concession strategies, and the bargaining position of small exhibitors. Calabre and Tavares likewise showed that audiovisual policy in Brazil had to confront an exhibition park concentrated in large urban centres and commercial complexes [2]. Their account warns against reading a rise in total rooms as a simple rise in cultural access. A room inside a mall may be geographically central for drivers and socially distant for residents who relied on a walkable street venue. A room may also be technically available while its programme is governed by chain-wide agreements negotiated far from the town. The audit therefore separates physical capacity from programmed opportunity.\n\nChoice has at least four layers in cinema exhibition. The first layer is existence: a title appears somewhere in the weekly listing. The second layer is frequency: the title receives enough showtime slots to be found without heroic planning. The third layer is timing: at least some slots fall in prime time, when workers, students, and families can realistically attend. The fourth layer is distinctiveness: the slot offers something not already duplicated by a neighbouring screen at nearly the same hour. A multiplex can expand the first layer while compressing the third and fourth. It can list eighteen titles and still devote most of its best hours to three heavily marketed releases. It can also keep a Brazilian film technically in programme while placing it only at hours when its likely audience is at work or school. Counting posters would call that diversity. Counting slots tells a stricter story.\n\nThe invented town in this article is a composite, and every number in its ledger is declared as invented. Its street cinema has two screens on a main avenue, near a bus stop and a bakery that stays open after the last session. Its mall multiplex has eight screens beside a food court, with parking, air conditioning, and a larger concession stand. Neither venue is presented as a real business. Neither ledger is field data. The value of the composite is that every total can be checked by hand. Four showtimes per screen per day, seven days in the representative week, and a prime window from seven to nine in the evening produce transparent denominators. The reader can dispute the assumptions and rerun the arithmetic with another week. That reproducibility is the contribution of the audit framework. It turns a familiar argument about progress and loss into a set of fractions that can be inspected.\n\nThree hypotheses organise the comparison. The first hypothesis says that title diversity grows in proportion to screens. If eight screens replace two, a naive version expects roughly four times the meaningful choice. The second hypothesis says that concentration cancels part of that growth. A few titles may absorb so many slots that the effective number of titles rises only slightly. The third hypothesis says that prime time is where concentration bites hardest. Distributors and exhibitors both want the safest titles in the most valuable hours, so the evening programme may be narrower than the full weekly listing suggests. These hypotheses can all be partly true at once. The multiplex may genuinely help a viewer who wants a rare title on a Wednesday afternoon. It may simultaneously hurt a viewer who wants a Brazilian drama on Saturday night. A single verdict about more choice would hide that split.\n\nThe article also asks what happens during overlap, before the street cinema closes. In many towns the old venue does not vanish on the day the mall opens. It survives for months or years with a weaker programme, later releases, and a loyal but shrinking audience. During that overlap, residents may appear to enjoy the sum of both listings. Yet duplication can make the sum misleading. If the street cinema uses eleven of its fourteen prime slots for titles also showing at the mall within thirty minutes, its independent contribution to evening choice is small. Its closure then removes less distinct programming than nostalgia suggests, even though it removes a place, a memory, and a walkable routine. The opposite case is equally possible. A street cinema that programmes documentaries, Brazilian releases, school matinees, and local festivals may contribute choice far beyond its two screens. The audit must therefore measure duplication before mourning or celebrating a closure.\n\nThis framing matters for general knowledge because cinema is a common school example of technology, urban change, and cultural consumption. Students can grasp the difference between a numerator and a denominator through a listing they already know how to read. They can ask who chooses the programme, who can reach the building, who can pay for parking and popcorn, and whose stories receive the best hour. Those questions connect arithmetic with citizenship without reducing culture to arithmetic. The numbers in this article are deliberately modest. They do not prove what happened in any real Brazilian town. They prove what kind of evidence would be needed before a claim about diversity deserves belief. That is a useful lesson wherever a larger building is offered as evidence of a larger freedom."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Film diversity research has long warned that counting titles is only the beginning of the analysis. Coate and colleagues used showtime data to show that many titles can be present while screen share remains concentrated in a narrow group of films [3]. Their distinction between availability in a catalogue and practical access through screenings is central here. A title with one early afternoon slot is not equivalent to a title with twenty evening slots. Both count once in a poster count. They do not count equally in the life of an audience. The effective number of titles used in this audit follows that insight. It weights each title by its share of slots, so a long tail of barely visible works cannot disguise the dominance of a few releases. Diversity becomes a property of the schedule, not only of the inventory.\n\nRegional exhibition research adds a second warning about place. Merrington, Hanchard, and Wessels found uneven provision of diverse film across English regions and showed that audiences interpret access through local proximity as well as through online availability [4]. Their work matters because a multiplex may improve choice for a region while weakening it for a particular neighbourhood. A resident with a car experiences the mall as near. A teenager dependent on the last bus may experience it as far. An older viewer who walked to the street cinema may not transfer the habit to a shopping centre. Place is therefore not a decorative detail around the programme. It is part of the programme's real availability. The present audit keeps place in view through duplication and prime-time access, although its invented ledger cannot measure transport or belonging.\n\nIndustrial organisation gives a third lens, focused on entry. Davis measured business stealing, cannibalisation, and market expansion when new screens entered the United States exhibition market [5]. Entry can expand total attendance by attracting people who previously stayed home. It can also steal admissions from incumbents without creating an equal amount of new demand. Those two effects have different meanings for a town. Market expansion suggests that the multiplex found an audience the street cinema could not serve. Pure business stealing suggests that the same audience merely changed address. A diversity audit needs both ideas because a crowded mall lobby does not by itself prove new cultural participation. It may prove better parking, stronger air conditioning, or a more effective campaign for the same opening weekend.\n\nSpatial competition sharpens the entry story. Chisholm and Norman found that competition effects can dominate agglomeration effects in motion picture attendance, with impacts decaying across space [6]. Nearby screens are therefore not neutral additions to a map. They alter the demand faced by every rival, especially when they offer similar titles at similar times. Collins, Hand, and Ryder approached the same problem from the traveller's side and examined how time, distance, and the lure of the multiplex shape cinema trips [7]. Their perspective helps explain why a mall venue can win even when its programme is not more diverse. Reduced uncertainty, combined shopping, predictable parking, and several start times for the same hit can be worth more to many viewers than a wider catalogue. Convenience is a real benefit. The audit does not deny it. The audit only refuses to rename convenience as programming diversity.\n\nForecasting research on patronage shift adds a warning about unequal losses. Jun and colleagues modelled how a new entrant draws customers disproportionately from incumbent outlets, rather than taking the same share from each [8]. Substitutability matters more than simple distance in their account. A street cinema showing the same commercial titles as the mall is highly substitutable and therefore vulnerable. A street cinema with a distinct identity may lose fewer of its core viewers, even if it is physically close. That distinction supports the duplication measure in this article. The relevant question is not only how many screens entered. It is how similar the old programme was to the new one, hour by hour. Similarity can turn a small venue into a weaker copy of a larger rival.\n\nExhibitors also respond strategically after entry, and those responses shape the programme itself. Orhun, Venkataraman, and Chintagunta studied how competition affects exhibitors' decisions to screen expected popular movies and when to adopt new releases [9]. Their findings caution against treating programming as a passive reflection of taste. Incumbents may chase the same hits earlier and more often when a rival appears. That response can protect short-term revenue while eroding the distinctiveness that once justified a separate venue. Liu, Chisholm, and Norman later examined product-line decisions and rapid turnover in movie markets, where titles move quickly through screens [10]. Rapid turnover can make a weekly listing look fresh while shortening the time in which a smaller film can find its audience by word of mouth. A title that disappears after four days has less practical presence than its opening poster promised.\n\nDemand and availability research completes the theoretical frame. Leung, Qi, and Yuan analysed how theatre availability interacts with movie industry demand [11]. Availability is not a background condition; it helps create the demand that exhibitors then observe. If a Brazilian title receives no prime slot, its low admissions may be recorded as weak taste. If the same title receives a Saturday evening slot, a school partnership, and a visible poster, admissions may reveal a demand that the earlier schedule suppressed. The audit therefore treats admissions as an outcome of programming, not as a pure measure of preference. This point is essential for fairness. A schedule can manufacture the evidence later used to justify the schedule. Counting slots before counting tickets interrupts that circular reasoning.\n\nBrazilian policy history sits behind these general mechanisms. Carvalho's account of public policy and cinema audiences in Brazil shows how exhibition concentrated in shopping centres while street rooms declined as a share of the park [1]. Calabre and Tavares show that sectoral policy had to address production, distribution, and exhibition together, because a film that cannot reach a screen cannot meet its public [2]. Read together, the Brazilian sources prevent a purely consumer-choice interpretation. The programme in a mall is shaped by chains, distributors, tax incentives, credit lines, and the economics of real estate. The programme in a street cinema is shaped by rent, local loyalty, and access to copies or digital files. Diversity is therefore an institutional outcome before it is a personal preference. The audit's fractions are small, but the institutions behind them are large."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared composite scenario, not a field study of a real town. The objective is to test whether a claim about more choice survives stricter counting. The first step defines the two venues. The street cinema has two screens, one hundred and eighty seats per screen, and four showtimes per screen on each day of the representative week. The mall multiplex has eight screens, one hundred and sixty seats per screen, and the same four daily showtimes per screen. These capacities are invented for transparency. They are not estimates for Brazil, for any chain, or for any named municipality. The second step defines the week. Seven days are used because cinema programming usually turns over by the week, with Thursday or Friday openings and a weekend peak. The third step defines prime time as the single daily slot beginning between seven and nine in the evening. That definition is narrow enough to count and wide enough to represent the hour most constrained by work and school.\n\nThe slot totals follow directly from those definitions. The street cinema offers two screens multiplied by four showtimes multiplied by seven days, which equals fifty-six weekly slots. The mall multiplex offers eight screens multiplied by four showtimes multiplied by seven days, which equals two hundred and twenty-four weekly slots. Prime slots are one per screen per day. The street cinema therefore has fourteen prime slots, and the mall has fifty-six prime slots. These denominators are the backbone of the audit. Every share in the results can be traced back to fifty-six, two hundred and twenty-four, fourteen, or fifty-six. No hidden weighting is introduced. A slot is counted once regardless of seat capacity in the diversity measures, because the question concerns programmed opportunity. Seat capacity enters only in a secondary admissions illustration, where occupancy helps separate a full small room from an empty large one.\n\nTitle distributions are invented to represent a plausible contrast, and they are stated in full so that the reader can recompute them. In the street week, eight distinct titles receive twelve, ten, eight, eight, six, five, four, and three slots. Those counts sum to fifty-six. Three of the eight titles are Brazilian, and together they receive fifteen slots. In the mall week, eighteen distinct titles receive fifty-six, forty-two, twenty-eight, eighteen, fourteen, twelve, ten, eight, seven, six, five, four, four, three, three, two, one, and one slot. Those counts sum to two hundred and twenty-four. Three of the eighteen mall titles are Brazilian, and together they receive nine slots. The contrast is intentionally sharp but not absurd. The mall lists more than twice as many titles, yet its three leading titles absorb one hundred and twenty-six slots. The street cinema lists fewer titles, yet its leading title absorbs only twelve slots.\n\nPrime-time distributions are stated separately because the evening schedule is the audit's decisive test. In the street week, six titles appear in prime time with four, three, three, two, one, and one prime slots. Those counts sum to fourteen, and Brazilian titles receive four of the fourteen. In the mall week, seven titles appear in prime time with twenty, fourteen, eight, five, four, three, and two prime slots. Those counts sum to fifty-six, and Brazilian titles receive only one of the fifty-six. The three leading mall titles therefore occupy forty-two prime slots. This is the numerical heart of the article. A resident who can attend only in the evening does not meet eighteen titles in any meaningful sense. That resident meets a schedule dominated by three titles, with a small number of alternatives at the margin.\n\nDiversity is measured in four complementary ways. The first measure is the raw count of distinct titles. The second measure is concentration, calculated as the sum of squared slot shares. The third measure is the effective number of titles, calculated as the reciprocal of concentration. An effective number of seven means that the schedule has the same concentration as seven equally weighted titles, even if the poster count is higher. The fourth measure is origin share, calculated as Brazilian title slots divided by all slots, and separately as Brazilian prime slots divided by all prime slots. Together these measures prevent a single favourable number from carrying the whole verdict. Raw titles can rise while effective titles stagnate. Effective titles can rise while prime diversity falls. Prime diversity can look acceptable while Brazilian visibility collapses. The audit reports the tension instead of averaging it away.\n\nDuplication during overlap is measured with a simple rule. A street prime slot is duplicated when the same title begins at the mall within thirty minutes on the same evening. In the invented overlap week, eleven of the street cinema's fourteen prime slots meet that rule. Only three prime slots offer a title or timing not duplicated by the mall. The rule is strict, and another researcher could choose fifteen or sixty minutes. The point is to make the rule explicit before counting. Without such a rule, defenders of the street cinema can claim that two venues always mean more choice, while defenders of the mall can claim that the old venue adds nothing. Both claims become testable once duplication is defined. The same logic applies to a festival week, a school programme, or a repertory season, where distinctiveness may be much higher.\n\nAdmissions are used only as a secondary illustration, because ticket sales reflect price, marketing, weather, and the appeal of particular releases. In the invented baseline, the street cinema sells two thousand eight hundred admissions in its representative week, an average of fifty admissions per slot. In the overlap week, the mall sells eight thousand nine hundred and sixty admissions, an average of forty per slot, while the street cinema falls to one thousand one hundred and twenty admissions, an average of twenty per slot. The town total rises from two thousand eight hundred to ten thousand and eighty admissions. That rise shows market expansion in the composite, not merely business stealing. Yet the street share of admissions falls to about eleven percent. The illustration therefore separates three questions that debate often merges: whether more people attend, whether the old venue survives, and whether the programme becomes more diverse. The answers can differ.\n\nThe selection criteria for references favoured studies of exhibition, programming, entry, spatial competition, and Brazilian audiovisual policy. Sources were checked through scholarly indexes and publisher records, with digital object identifiers used where available. No interviews were conducted, no box-office database was accessed, and no real exhibitor was observed. The inclusion criterion was relevance to a mechanism in the audit, not agreement with its conclusion. The exclusion criterion removed general celebrations of cinema and general laments about malls, because neither can test a slot share. This procedure keeps the theoretical background tied to the arithmetic. The slot-weighting rule follows the showtime evidence that screen share, not title presence alone, governs practical access [3]. Each cited study supplies a reason to count something that a poster count would miss. The composite ledger then shows how those reasons change the verdict in a fully checkable example."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the one most likely to be quoted in a ribbon-cutting speech. Distinct titles rise from eight in the street week to eighteen in the mall week. That is an increase of ten titles, or one hundred and twenty-five percent. Screens rise from two to eight, an increase of three hundred percent. Weekly slots rise from fifty-six to two hundred and twenty-four, also three hundred percent. If the audit stopped there, the multiplex would win easily. A resident browsing the full listing would indeed see more posters, more genres, and more chances to find a niche title at some hour. The result should not be dismissed as propaganda. A larger catalogue can matter greatly to the viewer whose taste is poorly served by a two-screen programme. The problem begins only when catalogue size is treated as the whole meaning of choice.\n\nConcentration tells the second part of the story. In the street week, the squared slot counts sum to four hundred and fifty-eight, and the concentration index is four hundred and fifty-eight divided by three thousand one hundred and thirty-six, or about 0.146. The effective number of titles is therefore about 6.85. In the mall week, the squared slot counts sum to six thousand six hundred and seventy-eight, and the concentration index is that sum divided by fifty thousand one hundred and seventy-six, or about 0.133. The effective number is therefore about 7.51. Effective diversity rises by only 0.66 titles, or about nine point seven percent. The catalogue more than doubles, but the schedule behaves like fewer than eight equally weighted titles in both venues. This finding matches the warning from showtime research that screen share can remain concentrated while title counts grow [3]. The mall adds a long tail. It does not distribute its week evenly across that tail.\n\nThe long tail deserves a fair interpretation. Titles receiving one, two, or three slots may be documentaries, festival repeats, children's matinees, or Brazilian releases testing a market. Their presence can be culturally valuable even when their slot share is tiny. A single screening can anchor a school visit, a debate, or a local premiere. The audit does not claim that a title with one slot is worthless. It claims that such a title should not be counted as equal to a title with fifty-six slots when the claim concerns everyday choice. Weighting by slots is a choice about the question being asked. If the question is whether a town ever hosts a rare film, the raw count is appropriate. If the question is what a resident can choose on an ordinary evening, slot weighting is more honest. Much public argument fails because it slides between those questions without announcing the slide.\n\nPrime time reverses the headline result. Street prime concentration is forty divided by one hundred and ninety-six, or about 0.204, giving an effective number of 4.90 prime titles. Mall prime concentration is seven hundred and fourteen divided by three thousand one hundred and thirty-six, or about 0.228, giving an effective number of 4.39 prime titles. The mall has four times as many prime slots and fewer effective prime choices. Three leading titles occupy forty-two of fifty-six mall prime slots, exactly seventy-five percent. In the street week, the leading prime title occupies four of fourteen slots, about twenty-eight point six percent. A worker choosing a film after dinner therefore faces a narrower effective menu in the larger building. This is the audit's central evidence. It shows that timing can defeat scale.\n\nThe mechanism behind prime concentration is not mysterious. Evening slots are scarce and valuable, so exhibitors protect them with the titles most likely to fill seats and sell concessions. Distributors also press for strong opening weekends, and opening strength is judged heavily in prime hours. Orhun and colleagues showed that competition changes exhibitors' product decisions, including the choice of expected popular movies [9]. Liu and colleagues showed how rapid turnover shapes product-line decisions in movie markets [10]. Together those mechanisms predict exactly the pattern in the composite. The mall uses its many screens to multiply the safest titles at the safest hours. Its diversity appears at the edges of the day, where risk is cheaper. That strategy can be rational for the firm while still disappointing a citizen who expected eight screens to mean eight different evenings.\n\nBrazilian visibility falls even more sharply than prime diversity. Brazilian titles receive fifteen of fifty-six street slots, or 26.8 percent. They receive nine of two hundred and twenty-four mall slots, or 4.0 percent. The absolute number of Brazilian slots also falls, from fifteen to nine, despite a fourfold rise in total slots. In prime time the contrast is stronger. Brazilian titles receive four of fourteen street prime slots, or 28.6 percent, but only one of fifty-six mall prime slots, or 1.8 percent. A Brazilian film can therefore be present in the mall listing and nearly absent from the town's shared evening culture. Carvalho's history of exhibition concentration helps explain why such an outcome is plausible in Brazil [1]. Calabre and Tavares show why policy cannot treat production support as sufficient when exhibition remains concentrated [2]. A film financed to exist still needs an hour in which its public can arrive.\n\nOrigin share should not be read as a demand for nationalist programming. Brazilian titles include comedies, dramas, documentaries, children's films, and genre works of uneven quality. Foreign titles include masterpieces that a town should be glad to host. The audit uses origin because Brazilian exhibition policy has explicitly concerned itself with the space available to Brazilian works. Origin is also easy to count without judging taste. A richer audit could classify by language, genre, budget, region of production, age rating, and whether a title is a first release or a repertory screening. Each classification would reveal a different margin of diversity. The present result is narrower and therefore stronger. Even on a simple origin count that policy already recognises, the larger venue gives less room in absolute slots and far less room in prime time.\n\nOverlap duplication complicates any simple defence of the street cinema. During the invented overlap week, eleven of its fourteen prime slots duplicate a mall title within thirty minutes. Only three prime slots add a distinct evening option. If the street cinema merely repeats the mall's hits later, smaller, and with weaker sound, its closure removes little programming diversity. Jun and colleagues' patronage-shift logic predicts that such a substitutable incumbent will lose disproportionately [8]. Chisholm and Norman's spatial competition account likewise predicts that nearby similarity intensifies the pressure [6]. The street venue in that condition is not a diverse alternative. It is a vulnerable copy. Nostalgia for its marquee should not be converted into a false claim about its programme. The audit is equally strict with both sides of the argument.\n\nThe counterfactual is where the street cinema could have mattered most. Suppose its fourteen prime slots had been rebuilt around three Brazilian or independent titles absent from the mall, plus a weekly repertory classic and a school-linked documentary. Duplicated prime slots might fall from eleven to four, and distinct prime options might rise from three to ten. The venue would still have only two screens. It would nevertheless contribute more evening diversity than its screen count suggests. That counterfactual is not evidence that such a strategy would have paid the rent. It is evidence that programming identity, not building size alone, determines the diversity contribution of a venue. A small cinema with a distinct schedule can be a cultural institution. A small cinema imitating a multiplex is only a smaller multiplex with worse parking.\n\nAdmissions illustrate why commercial success and diversity can move apart. In the composite overlap week, town admissions rise from two thousand eight hundred to ten thousand and eighty. That is a large expansion, consistent with the possibility that entry creates new demand rather than only stealing business [5]. Collins and colleagues help explain the expansion through convenience, combined trips, and reduced time-cost uncertainty at a multiplex [7]. Leung and colleagues remind us that availability itself can generate demand [11]. None of those findings rescue the diversity claim. More people can attend a narrower prime programme. Indeed, concentration may help admissions in the short run by giving every group of friends an easy consensus title. The town gains a busier cinema culture and a thinner evening menu at the same time. Both facts belong in the record.\n\nA school activity can reproduce the audit without any specialised software. Students collect one week of listings from a real or invented venue, count slots by title, mark prime slots, and compute shares with a calculator. They then compare raw titles with effective titles and ask whose films receive the best hours. The activity fits the Brazilian curricular expectation that students elaborate hypotheses, select evidence, and compose arguments about social and cultural processes [12]. It also teaches a transferable suspicion of denominators. A claim that choice rose by one hundred and twenty-five percent sounds decisive until the class asks choice of what, at what hour, for whom, and duplicated where. Those four questions travel well beyond cinema. They apply to streaming catalogues, supermarket shelves, course offerings, and news feeds.\n\nSeveral limitations bound the conclusion. The composite week is invented, so its exact percentages describe no real town. A festival week, a school holiday, or a major Brazilian hit could change every distribution. The prime window excludes late-night screenings that matter to young audiences and early evening screenings that matter to families with small children. Slot weighting ignores seat capacity, ticket price, subtitle availability, accessibility, and the social meaning of a venue. Origin is a crude proxy for cultural diversity. The audit also treats each title as internally uniform, although a dubbed family animation and a subtitled drama may reach different publics under the same title count. These limitations do not invalidate the method. They define the next measurements a serious local study should add before recommending subsidy, protection, or closure.\n\nThe policy implication is therefore conditional rather than nostalgic. If a town wants the multiplex to deliver diversity, it should negotiate or incentivise measurable programming outcomes. Examples include a minimum share of prime slots for Brazilian titles, a protected weekly slot for documentaries or repertory works, transparent reporting of slot shares, and school matinees priced for public institutions. If a town wants to preserve a street cinema, support should reward distinct programming rather than mere survival. A grant that helps the old venue duplicate the mall's hits protects a building, not a choice. A grant tied to distinct prime programming protects the public value that justified intervention. In both cases, the audit supplies the metric. Screens are inputs. Slots, timing, duplication, and origin are outcomes.\n\nThe strongest objection is that audiences reveal their preferences by filling the concentrated prime programme. If residents wanted Brazilian dramas at eight in the evening, the objection runs, exhibitors would schedule them. The audit answers that revealed preference is schedule-dependent. A title absent from prime time cannot reveal prime demand. A title present only once cannot build word of mouth. Marketing budgets also differ so sharply that opening admissions compare campaigns as much as films. None of this proves that a protected prime slot would succeed. It proves that failure under an unequal schedule is weak evidence about taste. A fair test would give selected titles comparable hours, visibility, and time to find an audience. Until such a test is run, humility is required from both the mall's defenders and its critics.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit whether a mall multiplex automatically gives a town more cinema choice than the street cinema it replaces. The method counted showtime slots in a declared composite week instead of counting screens and posters alone. The street cinema offered fifty-six slots across eight titles. The mall multiplex offered two hundred and twenty-four slots across eighteen titles. Those raw results favour the mall, and the article does not deny the wider catalogue or the convenience that can expand admissions. The stricter results change the meaning of that expansion. Effective title diversity rose only from 6.85 to 7.51, even though distinct titles rose by one hundred and twenty-five percent. Prime-time effective diversity fell from 4.90 to 4.39. Three leading titles occupied forty-two of fifty-six mall prime slots. Brazilian titles fell from 26.8 percent of street slots to 4.0 percent of mall slots, and from four prime slots to one. The conclusion follows from those fractions. More screens widened the catalogue at the edges while concentrating the hours most people can actually attend.\n\nThe novel contribution is a reusable audit rather than a verdict on every multiplex. Count distinct titles, but weight them by slots, as showtime research on screen share recommends [3]. Count total slots, but separate prime time. Count Brazilian or independent visibility in absolute slots and in shares. Count duplication before claiming that two venues double choice or that one venue adds nothing. Those steps turn an argument about progress, nostalgia, and taste into evidence that residents, students, exhibitors, and policymakers can inspect together. A street cinema that duplicates the mall deserves no diversity credit for its marquee. A multiplex that protects distinct prime programming deserves credit beyond its screen count. The fair question is never only how many rooms a town has gained. The fair question is what a resident can choose, at a reachable place, at a possible hour, that was not already duplicated next door."
+    }
+  ],
+  "slug": "street-cinema-showtime-slot-programming-diversity-mall-multiplex-audit",
+  "tables": [
+    {
+      "caption": "Invented representative week: slot totals, title counts, concentration and Brazilian visibility for a street cinema and a mall multiplex.",
+      "rows": [
+        [
+          "Measure",
+          "Street cinema",
+          "Mall multiplex"
+        ],
+        [
+          "Screens",
+          "2",
+          "8"
+        ],
+        [
+          "Weekly showtime slots",
+          "56",
+          "224"
+        ],
+        [
+          "Distinct titles",
+          "8",
+          "18"
+        ],
+        [
+          "Effective number of titles",
+          "6.85",
+          "7.51"
+        ],
+        [
+          "Brazilian title slots",
+          "15 of 56 (26.8 percent)",
+          "9 of 224 (4.0 percent)"
+        ],
+        [
+          "Leading title slots",
+          "12 of 56",
+          "56 of 224"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the Approach section; all counts can be recomputed from the distributions given there."
+    },
+    {
+      "caption": "Invented prime-time comparison and overlap duplication between the street cinema and the mall multiplex.",
+      "rows": [
+        [
+          "Prime-time measure",
+          "Street cinema",
+          "Mall multiplex"
+        ],
+        [
+          "Prime slots per week",
+          "14",
+          "56"
+        ],
+        [
+          "Titles in prime time",
+          "6",
+          "7"
+        ],
+        [
+          "Effective prime titles",
+          "4.90",
+          "4.39"
+        ],
+        [
+          "Three leading prime titles",
+          "10 of 14 slots",
+          "42 of 56 slots"
+        ],
+        [
+          "Brazilian prime slots",
+          "4 of 14 (28.6 percent)",
+          "1 of 56 (1.8 percent)"
+        ],
+        [
+          "Duplicated street prime slots in overlap",
+          "11 of 14",
+          "Not applicable"
+        ]
+      ],
+      "source": "Invented composite ledger stated in the Approach section; prime time is the daily slot beginning between seven and nine in the evening."
+    }
+  ],
+  "title": "More Screens, Fewer Prime Choices? Showtime Slots, Programming Diversity and the Street Cinema After the Mall Multiplex"
+}
