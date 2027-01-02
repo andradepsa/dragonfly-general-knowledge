@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this theoretical article is to audit failed carrier collection for a quilombola community that gains internet access and sells its production online. The method is a counterfactual audit of an invented composite ledger with 360 orders, split into a free-form address baseline and a coded pickup-point framework of 180 orders each. The framework codes one association point, fixes collection windows, names a paid custodian and deputy, and logs every handover. The result is that first-attempt collection rises from 112 to 164 orders, failed visits fall from 68 to 16, and net saving is 552 monetary units per 180 orders after custody and upkeep. Break-even requires 22 avoided failed visits at the stated cost. The conclusion is that a coded point is a novel and useful repair only when local failure counts, producer travel, carrier acceptance and collective governance support it. Sensitivity checks, producer travel burden, privacy limits and carrier acceptance are reported beside the money result, so the recommendation stays conditional and locally testable.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework steps and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the quilombola community, producers, buyers, carrier, orders, prices, costs and all scenario rows are an invented composite stated in the text, and no real person or community is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "First-attempt collection rate, baseline = 112 / 180 = 62.2 percent",
+    "First-attempt collection rate, framework = 164 / 180 = 91.1 percent",
+    "Avoided failed visits = 68 - 16 = 52 per 180 orders",
+    "Avoided failed-visit cost = 52 x 18 = 936 monetary units per 180 orders",
+    "Framework cost = 180 x 1.80 + 60 = 384 monetary units per 180 orders",
+    "Net saving = 936 - 384 = 552 monetary units per 180 orders",
+    "Break-even avoided failed visits = 384 / 18 = 21.33, so 22 whole visits per 180 orders",
+    "Late-dispatch reduction = 57 - 19 = 38 orders per 180 orders",
+    "Refund reduction = 23 - 7 = 16 refunds per 180 orders"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "quilombola community",
+    "pickup point",
+    "address code",
+    "rural e-commerce",
+    "last-mile delivery",
+    "digital inclusion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:54:30Z",
+  "references": [
+    {
+      "authors": "Lopes, I. da S.; Leal, D. de U.",
+      "database": "crossref",
+      "doi": "10.33137/ijidi.v8i2.43500",
+      "source": "The International Journal of Information, Diversity, & Inclusion",
+      "source_site": "https://doi.org/10.33137/ijidi.v8i2.43500",
+      "title": "Quilombola women confronting digital discrimination in Brazil: ICT access as an axis of intersectional oppression",
+      "url": "https://doi.org/10.33137/ijidi.v8i2.43500",
+      "year": 2024
+    },
+    {
+      "authors": "Lunardi, F. C.; Moraes, B. F. de",
+      "database": "crossref",
+      "doi": "10.18623/rvd.v22.n2.2955",
+      "source": "Veredas do Direito",
+      "source_site": "https://doi.org/10.18623/rvd.v22.n2.2955",
+      "title": "Access to justice for quilombola communities, sustainability and digital inclusion: a case study in the quilombola community of Remanso",
+      "url": "https://doi.org/10.18623/rvd.v22.n2.2955",
+      "year": 2025
+    },
+    {
+      "authors": "Jiang, X.; Wang, H.; Guo, X.; Gong, X.",
+      "database": "mdpi",
+      "doi": "10.3390/su11143937",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su11143937",
+      "title": "Using the FAHP, ISM, and MICMAC approaches to study the sustainability influencing factors of the last mile delivery of rural e-commerce logistics",
+      "url": "https://doi.org/10.3390/su11143937",
+      "year": 2019
+    },
+    {
+      "authors": "Kou, X.; Zhang, Y.; Long, D.; Liu, X.; Qie, L.",
+      "database": "mdpi",
+      "doi": "10.3390/su14031291",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su14031291",
+      "title": "An investigation of multimodal transport for last mile delivery in rural areas",
+      "url": "https://doi.org/10.3390/su14031291",
+      "year": 2022
+    },
+    {
+      "authors": "Mommens, K.; Buldeo Rai, H.; van Lier, T.; Macharis, C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jtrangeo.2021.103095",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://doi.org/10.1016/j.jtrangeo.2021.103095",
+      "title": "Delivery to homes or collection points? A sustainability analysis for urban, urbanised and rural areas in Belgium",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2021.103095",
+      "year": 2021
+    },
+    {
+      "authors": "Guarino Neto, L.; Vieira, J. G. V.",
+      "database": "elsevier",
+      "doi": "10.1016/j.jretconser.2023.103425",
+      "source": "Journal of Retailing and Consumer Services",
+      "source_site": "https://doi.org/10.1016/j.jretconser.2023.103425",
+      "title": "An investigation of consumer intention to use pick-up point services for last-mile distribution in a developing country",
+      "url": "https://doi.org/10.1016/j.jretconser.2023.103425",
+      "year": 2023
+    },
+    {
+      "authors": "Deutsch, Y.; Golany, B.",
+      "database": "taylor francis",
+      "doi": "10.1080/00207543.2017.1395490",
+      "source": "International Journal of Production Research",
+      "source_site": "https://doi.org/10.1080/00207543.2017.1395490",
+      "title": "A parcel locker network as a solution to the logistics last mile problem",
+      "url": "https://doi.org/10.1080/00207543.2017.1395490",
+      "year": 2018
+    },
+    {
+      "authors": "Zhang, Q.; Demir, E.",
+      "database": "frontiers",
+      "doi": "10.3389/ffutr.2025.1654621",
+      "source": "Frontiers in Future Transportation",
+      "source_site": "https://doi.org/10.3389/ffutr.2025.1654621",
+      "title": "Parcel locker solutions for last mile delivery: a systematic literature review and future research directions",
+      "url": "https://doi.org/10.3389/ffutr.2025.1654621",
+      "year": 2025
+    },
+    {
+      "authors": "Rautela, H.; Janjevic, M.; Winkenbach, M.",
+      "database": "elsevier",
+      "doi": "10.1016/j.rtbm.2021.100681",
+      "source": "Research in Transportation Business & Management",
+      "source_site": "https://doi.org/10.1016/j.rtbm.2021.100681",
+      "title": "Investigating the financial impact of collection-and-delivery points in last-mile e-commerce distribution",
+      "url": "https://doi.org/10.1016/j.rtbm.2021.100681",
+      "year": 2022
+    },
+    {
+      "authors": "Lim, S. F. W. T.; Wang, Q.; Webster, S.",
+      "database": "wiley",
+      "doi": "10.1111/poms.13926",
+      "source": "Production and Operations Management",
+      "source_site": "https://doi.org/10.1111/poms.13926",
+      "title": "Do it right the first time: Vehicle routing with home delivery attempt predictors",
+      "url": "https://doi.org/10.1111/poms.13926",
+      "year": 2023
+    },
+    {
+      "authors": "Oliveira, L. K. de; Oliveira, I. K. de; França, J. G. da C. B.; Balieiro, G. W. N.; Cardoso, J. F.; Bogo, T.; Bogo, D.; Littig, M. A.",
+      "database": "mdpi",
+      "doi": "10.3390/su141710853",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/10.3390/su141710853",
+      "title": "Integrating freight and public transport terminals infrastructure by locating lockers: Analysing a feasible solution for a medium-sized Brazilian cities",
+      "url": "https://doi.org/10.3390/su141710853",
+      "year": 2022
+    },
+    {
+      "authors": "Zhou, Y.; Luo, L.; Wang, Y.; Feng, X.; Huang, Z.; Feng, W.; Pang, L.",
+      "database": "crossref",
+      "doi": "10.23055/ijietap.2025.32.4.10231",
+      "source": "International Journal of Industrial Engineering",
+      "source_site": "https://doi.org/10.23055/ijietap.2025.32.4.10231",
+      "title": "Pickup hub location problem with prospective customers in rural area: A case study",
+      "url": "https://doi.org/10.23055/ijietap.2025.32.4.10231",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A quilombola community that gains internet access can display its production to buyers far beyond the nearest town. A photograph, a price and a payment link can travel in seconds. The parcel still has to leave by road. It still needs a place where a carrier can stop, a person who can hand it over, and an address description that a driver who has never visited can follow without local help. When that last physical step is vague, the digital shop can look open while dispatch quietly fails.\n\nThis gap matters because connectivity itself remains uneven in quilombola territories. Research with quilombola women leaders found territories without internet service, with direct effects on information, health, education and participation [1]. A case study of digital inclusion in a quilombola community likewise stresses usability, community facilitators, infrastructure and geographic barriers together, rather than signal alone [2]. Those findings warn against treating a new connection as the end of inclusion. The connection opens a channel. It does not by itself organise collection, custody, labelling, returns or proof of handover.\n\nThe invented composite community in this article has already crossed the first threshold. Its association runs a small online shop for preserves, dried fruit, woven goods and seedlings packed for transport. Orders arrive through a shared phone and a simple storefront. Payment is confirmed before packing. The weak point is the carrier collection. Some labels carry only the community name and a road description. Some name a house near a landmark. Some give a phone number that belongs to whoever held the shop phone that week. Drivers therefore arrive at different gates, wait for different people, or leave without the parcels.\n\nRural electronic commerce research shows why that weakness is expensive. In rural last-mile delivery, return convenience, goods integrity, advance pickup reservation and delivery cost are foundational sustainability factors [3]. A vague collection point damages all four at once. Parcels wait in heat or rain, so integrity falls. Pickup is not reserved in a usable window, so drivers improvise. Failed visits raise cost. Returns become harder because the buyer, the carrier and the association do not share one stable destination for the reverse journey.\n\nThe objective of this theoretical article is to audit that collection failure and price a repair. The repair is deliberately modest. It does not promise a new road, a warehouse or a fleet. It gives the association one coded pickup point, fixed collection windows, a named custodian with a deputy, shelf codes for packed orders, and a paper scan log that also works when the phone battery is empty. The contribution is a novel address-code audit that separates finding the place, meeting the person, proving the handover and absorbing a return. Those four tasks are often compressed into the single word address, although each can fail on its own.\n\nThe central claim is narrow and testable in the invented ledger. A coded pickup point is worthwhile when it prevents enough failed carrier visits to cover custodian time, labels and upkeep. It is not worthwhile merely because it looks modern. It also carries risks that must be designed against from the start. A single point can concentrate power in one custodian. It can expose producers to queues at inconvenient hours. It can publish a location more widely than the community wishes. It can fail when the road is cut, whatever the label says. The audit therefore counts benefits, costs, break-even points and safeguards in the same frame.\n\nNo real community, carrier, buyer or producer is described. Every count, price and cost in the scenario is an invented composite stated in the text. The literature is real and cited so that the mechanisms can be checked. The numbers are a transparent model for discussion, not a measurement of any actual quilombola territory. That distinction protects both honesty and usefulness. A community considering such a point should replace every invented value with its own counts before spending money or changing a label.\n\nThree questions organise the article. First, which parts of a failed collection are really address failures, and which are failures of timing, custody or communication? Second, how many failed visits must a coded point prevent before it pays for itself under stated costs? Third, what safeguards keep a shared point from becoming a new gate controlled by one person? The answers matter beyond one shop. They show how digital inclusion can be audited at the exact place where a screen promise becomes a physical handover.\n\nA useful way to see the problem is to follow one parcel through an ordinary week. A producer harvests, cooks, seals and labels jars on Monday because the shop page promised dispatch within two days. The carrier van passes on Tuesday, but the driver receives three different directions from three different people and leaves with only part of the load. On Wednesday the buyer sends a message asking why tracking has not moved. On Thursday the producer travels to town, pays for transport, and posts the parcel individually at a higher price. The sale survives, yet the margin and the producer time are consumed by a failure that never appears in a connectivity statistic.\n\nThat small story explains the audit boundary. The article does not ask whether internet access is desirable. It asks what physical arrangement must accompany access so that a community shop can keep its promises. The answer is deliberately unglamorous: a gate that can be found, a shelf that can be trusted, a window that can be planned, and a log that can settle disputes. Unglamorous infrastructure often decides whether a celebrated connection becomes income or merely becomes a new source of messages, waiting and blame [2] [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Digital inclusion is often described as access, skills and meaningful use. For a producing community, meaningful use includes the ability to complete a sale after payment. A buyer who pays and then waits through two missed collections experiences the shop as unreliable, even if the storefront worked perfectly. A producer who packed perishable goods for a van that never found the gate experiences connectivity as extra work without income. Inclusion therefore has a logistics tail. The tail is short in distance and long in consequences.\n\nRural delivery differs from dense urban delivery because stops are dispersed and each failed stop wastes a longer detour. Multimodal rural delivery research starts from high distribution cost and combines local providers, public transport and crowdsourcing to reduce it [4]. The lesson for a small association is not to copy a complex transport model. The lesson is that consolidation matters when demand is thin. One known point, served in a predictable window, turns scattered handovers into a single stop that a carrier can plan around. It also turns local knowledge into a public instruction that does not depend on one resident answering a phone.\n\nCollection points are not automatically superior to home delivery. A Belgian comparison of home delivery and collection points found different sustainability results by area type, with home delivery preferred in rural and urbanised areas on external costs alone in that setting [5]. That caution is important here. A pickup point can shift travel from the carrier to producers and buyers. If women must walk long distances with heavy parcels, or if the point opens only during care and farm work, the apparent carrier saving may be a private burden moved onto residents. The audit must therefore count who travels, who waits and who is paid, not only what the van saves.\n\nConsumer research in a developing-country setting adds a second caution. Intention to use pickup point services depends on trialability, compatibility and relative advantage, and low-income consumers reported high exposure to delivery problems [6]. A point that residents cannot try safely, or that clashes with market days and bus times, will be bypassed. A point that solves a recognised problem, such as parcels left at the wrong gate, has a clearer relative advantage. Compatibility is social as well as technical. The point should sit where people already gather, with shade, seating and a reason to be there that is not only waiting for a van.\n\nParcel locker research clarifies the value of asynchronous handover. A locker network can reduce failed delivery by letting carrier and customer arrive at different times, while location and size choices decide whether the network is profitable [7]. A staffed association shelf is not a locker bank, and it should not pretend to be one. It borrows only the asynchronous principle. Producers can deposit packed orders before the window. The custodian checks labels and shelf codes. The carrier collects in one stop. Buyers returning goods use the same named destination. Asynchrony is achieved with a shelf, a logbook and paid custody, rather than with expensive hardware.\n\nRecent reviews of parcel lockers also warn that benefits depend on use, integration and local density, and that underuse can erase expected gains [8]. That warning applies with more force to a small rural point. If only a handful of parcels move each month, a paid custodian and printed labels may cost more than occasional failed visits. If orders grow, the same point can prevent repeated detours and refund losses. The decision is therefore a threshold decision. It should be revisited as order volume changes, instead of being treated as a permanent symbol of modernisation.\n\nAn address code in this article is not a claim that every house needs a public code. Publishing household locations can create privacy and safety risks, especially where residents already face discrimination or land pressure. The code identifies only the association pickup point, which the community chooses to make findable for trade. It can combine a short community-chosen word, a point number, a shelf letter and a window code. The label also carries ordinary language directions from the nearest town junction. A driver without a smartphone application can still read the label. A driver with a phone can use the same code in a message without receiving a producer home location.\n\nCustody is the second half of the address. A findable gate with nobody authorised to release parcels is only a better place to wait. A named custodian, a deputy, opening windows and a handover log convert location into responsibility. The log records order code, producer code, shelf, time in, time out, carrier name and any visible damage. It does not record buyer payment details. It does not need to record producer income. Minimal records reduce both error and exposure. They also let the association prove whether a parcel left, which matters when a buyer claims non-delivery or a carrier claims collection.\n\nReturns deserve equal design attention. A sale is not complete if a damaged jar, wrong size or changed mind cannot travel back without a fresh negotiation. The same coded point gives returns a destination that buyers can copy from the original label. It gives the association a place to inspect returned goods away from a producer home. It also prevents return parcels from being left with a neighbour who never agreed to store them. Rural delivery research treats return convenience as foundational, not as an afterthought [3]. The audit follows that ordering.\n\nEquity safeguards belong in the theory, not only in implementation advice. Quilombola digital inclusion research shows that access gaps intersect with gender, territory and social position [1]. A pickup point governed without women producers, elders or residents with limited mobility can reproduce those gaps at the shelf. Paid custody, rotating deputies, transparent fees and assembly review are therefore part of the mechanism. They decide whether consolidation serves the collective shop or becomes a private toll. The framework below prices custody openly for that reason. Unpaid goodwill is treated as a cost hidden in a person, not as a saving.\n\nThe address code also changes the meaning of local knowledge. In the baseline, local knowledge is private and perishable. It lives in the memory of whoever answers the phone, and it disappears when that person travels, falls ill or changes number. In the framework, the part of local knowledge needed by a driver is written once, tested, corrected and printed. Residents keep the rest of their knowledge private. This distinction matters for a traditional community, where not every path, house or gathering place should become public data for commercial convenience [1] [2].\n\nConsolidation has a second theoretical effect: it makes demand visible. Scattered parcels look like isolated favours that a carrier may postpone. A shelf with thirty logged parcels in a known window looks like a stop worth serving. Visibility can improve bargaining power, because the association can show volume, regularity and failure reasons in one record. Rural pickup hub models treat prospective customers and equity as variables in location choice [4]. Here, visibility and equity meet in the logbook. The same record that persuades a carrier also lets the assembly see whether outlying producers are actually using the point or quietly dropping out.\n\nThere is also a temporal theory inside the window. A vague instruction creates waiting without a boundary, and unbounded waiting is usually assigned to the person with least power. Producers wait near a gate, buyers wait for tracking, and the custodian waits for a van that may already have passed. A fixed window does not remove waiting, but it bounds and prices it. Custodian time is paid for named hours. Producer deposit has a cutoff. Carrier lateness becomes a recorded event rather than a rumour. Time discipline, fairly shared, is part of inclusion."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a counterfactual audit of an invented composite ledger with 360 outbound orders. The ledger is split into two regimes of 180 orders each. The baseline regime uses free-form collection instructions, as described in the introduction. The framework regime uses the coded pickup point with fixed windows, named custody and a handover log. Order mix, parcel size, road distance and carrier tariff are held constant across regimes. Only the collection arrangement changes, so differences can be read as the modelled effect of that arrangement.\n\nThe framework has four steps with short names that can be printed on a wall chart. Step one is Code the Point, meaning one association address code, one shelf map and ordinary language directions on every label. Step two is Fix the Window, meaning two published collection windows each week and a cutoff time for depositing parcels. Step three is Name the Custodian, meaning a paid custodian and deputy with authority to release only logged parcels. Step four is Scan Every Handover, meaning a paper log entry and, when available, a phone photograph of the label at deposit and collection. The steps are a new framework for this audit, built from the literature rather than copied from a carrier manual.\n\nSelection criteria for the point are stated before counting. The point must be reachable by the carrier vehicle in wet weather, visible without entering a private yard, and close enough to producers that deposit does not require paid transport for most parcels. It must have shade, a lockable shelf or cabinet, and space to inspect returns. It must not require buyers or drivers to pass through a school, health post or place of worship in a way that disturbs those activities. If no site meets those criteria, the correct audit result is to reject the point and improve instructions instead. A code cannot repair an unsafe or unreachable site.\n\nThe data source for the model is the invented ledger itself. Each order is coded for first-attempt collection success, failed visit, dispatch delay beyond two days, refund linked to delay or failed collection, and the main failure reason when collection failed. Failure reasons can overlap in real life, so the ledger assigns one main reason per failed order for counting clarity. That simplification is declared here and revisited in the discussion. Costs are stated in monetary units to avoid pretending that one tariff fits every Brazilian region or carrier contract.\n\nThe protocol for a real community adapting this audit would begin with a four-week count before any purchase. Volunteers would record every order, collection attempt, waiting time, phone call and refund. They would interview producers about travel to the proposed point, including who carries parcels and at what hour. They would ask the carrier which label fields its drivers actually read. Only then would they print labels or pay a custodian. This sequence matters because collection-and-delivery points can reduce failed-delivery cost by aggregating demand, but the size of the benefit depends on local failure rates and demand density [9].\n\nAnalysis compares rates, counts and costs between regimes. The main outcome is avoided failed visits per 180 orders. Secondary outcomes are first-attempt collection rate, late dispatch, refunds and net cost after custodian and label expenses. Break-even analysis asks how many avoided failed visits are needed to cover framework cost at a stated cost per failed visit. Sensitivity analysis then halves the failed-visit cost and doubles upkeep, to show where the conclusion breaks. Prediction research on failed home delivery shows that failure is patterned rather than random, which supports counting reasons instead of treating each miss as bad luck [10].\n\nA comparison with locker placement in a Brazilian city is used only as a design check, not as a cost estimate. That research located lockers in public transport infrastructure and treated failed deliveries as a major electronic commerce challenge [11]. The association point follows the same integration idea at village scale. It attaches parcels to a place people already use, instead of creating a separate destination that needs its own trips. Rural pickup hub research likewise treats equity and changing prospective customers as part of location choice, not as decoration after optimisation [12]. The audit therefore reports travel burden and governance beside money.\n\nReview of the model used three checks. First, every table row was recomputed from the ledger counts. Second, every equation was checked against the table it summarises. Third, claims about literature were limited to what each cited study actually examined. No claim is made that the invented rates match any real community. The sample is a teaching sample, large enough to show arithmetic clearly and small enough for a reader to audit by hand. That transparency is the method contribution, because a community assembly can rerun the same steps with its own notebook counts.\n\nThree alternative designs were considered and rejected for stated reasons. A locker bank was rejected because purchase, power, connectivity and maintenance costs exceed the invented order volume, even though locker research shows real benefits at suitable density [7] [8]. Home collection from each producer was rejected because it repeats the baseline search problem and publishes household locations to changing drivers. A town depot as the only point was rejected as the main design because it transfers travel to producers on every order, although it remains a fallback if the carrier refuses the village point. Recording rejected alternatives matters, because a framework that wins against no alternative has not been tested.\n\nThe audit also defines stopping rules. The point should be suspended or redesigned if custody cannot be paid, if deposit travel falls mainly on one group, if the carrier repeatedly ignores windows, or if the log shows rising damage and disputes. It should be expanded only if order volume grows without longer queues or unsafe storage. These rules prevent a pilot from becoming permanent by inertia. They also give the assembly a decision calendar: review counts after four weeks, after three months, and whenever carrier tariff or road access changes materially [9] [10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is that the coded point prevents most, but not all, failed collections in the invented ledger. First-attempt collection rises from 112 of 180 orders in the baseline to 164 of 180 under the framework. Failed visits fall from 68 to 16, a reduction of 52 failed visits per 180 orders. The evidence shows a large modelled gain because the baseline failure rate is high. That condition must not be forgotten when the result is quoted. A shop with only five failed visits per 180 orders cannot save fifty-two, whatever label it prints.\n\nLate dispatch falls from 57 orders to 19 orders. Refunds linked to delay or failed collection fall from 23 to 7. Those secondary results matter because a failed visit is not only a carrier cost. It can spoil packed food, miss a buyer event, trigger a refund and teach buyers not to reorder. The finding demonstrates why collection reliability belongs in digital inclusion accounting. The storefront may have converted attention into payment, but the shelf and the window decide whether payment becomes a completed exchange.\n\nMoney follows the same pattern, with a clear break-even line. At 18 monetary units per failed visit, avoiding 52 visits saves 936 units per 180 orders. Framework cost is 384 units, made of 324 units for custodian time and labels across 180 orders plus 60 units for signage and shelf upkeep. Net saving is therefore 552 units per 180 orders before counting avoided refunds. Break-even is 384 divided by 18, which is 21.33, so 22 avoided failed visits cover the framework. The invented ledger avoids 52, more than twice the break-even count.\n\nSensitivity analysis shows where the argument weakens. If a failed visit costs only 9 units, avoided cost falls to 468 units and net saving shrinks to 84 units. If upkeep and custody double to 768 units while failed visits still cost 18 units, net saving falls to 168 units. If both changes happen together, the framework loses 300 units per 180 orders on carrier cost alone. It might still be justified by fewer refunds, less producer waiting or safer returns, but those benefits would need to be counted openly. The audit refuses to hide a weak money case behind general praise for technology.\n\nFailure reasons explain which part of the framework does the work. In the baseline, the main reasons are missing or vague landmark in 24 failed orders, wrong gate in 17, unreachable phone in 15, and nobody authorised to release parcels in 12. Under the framework, those counts fall to 3, 2, 4 and 2 respectively, with 5 failures assigned to road or vehicle problems that a code cannot solve. This pattern shows that the code mainly repairs findability, while the window and custodian repair meeting and authority. A community that only prints a code, without custody, should expect the last category to remain.\n\nThe remaining 16 failures are instructive. Five are road or vehicle problems. Four involve an unreachable phone even under the framework, usually when the carrier changes the window without notice. Three involve vague landmark use by a substitute driver who ignores the printed directions. Two involve the wrong gate, and two involve custody absence during illness or a funeral. The result is not a promise of perfection. It is a smaller, more legible failure set. Legibility itself has value, because the association can negotiate with the carrier about window changes instead of arguing about whose cousin gave which direction.\n\nReturns improve in the model for a related reason. Buyers can copy the coded point from the dispatch label, so return parcels arrive at the association shelf instead of a producer house. The custodian logs condition on arrival and separates food, fragile goods and resaleable items. That separation prevents a returned jar from being mixed with fresh stock. It also creates evidence when a return is damaged in transit. Collection point research shows that aggregating forward and return flows is part of the financial benefit, especially when failed return pickups are counted [9]. The invented ledger does not price return savings in the headline net figure, so the money case remains conservative on that point.\n\nTravel burden is the main reason not to celebrate too quickly. In the invented setting, most producers live within a short walk of the association hall, and deposit is combined with existing trips. If that condition were false, the point could shift cost from carrier to producers, a risk highlighted by rural collection point comparisons [5]. Women carrying heavy parcels, elders with limited mobility and producers in outlying households would bear the shift first. A real audit should therefore record deposit travel time by producer group, not only total orders. It should also consider a rotating collection basket from outlying households, paid from the same saving that the point creates.\n\nGovernance decides whether the shelf remains a commons. The custodian handles parcels, money-adjacent information and buyer complaints, so the role needs pay, rotation, a deputy and assembly review. A single unpaid volunteer may look cheaper in the ledger while accumulating invisible power and exhaustion. Consumer adoption research suggests that compatibility and relative advantage shape use [6]. Governance is part of compatibility. Producers will use a point they trust, at hours they helped choose, with fees they can inspect. They will bypass a point that feels like a private shop inside the collective shop.\n\nPrivacy needs the same deliberate design. The public code identifies the association point only. Producer codes on the log should not reveal household location, income or family composition. Buyer names should stay on carrier labels, not on a wall list. Photographs of labels should be stored only as long as needed for disputes. Digital inclusion in quilombola territories is already entangled with rights and recognition [2]. A trade address should not become a new map of vulnerability. The community should decide what is public, what is carrier-only and what is never recorded.\n\nCarrier acceptance is a practical limit. Some carriers may refuse a community code and demand a standard street address or a town depot. In that case, the code still helps local organisation, but it does not solve the carrier interface. The association may need to negotiate a named collection point, use a partner shop in town, or consolidate parcels for one weekly trip. Rural multimodal research supports mixing transport modes when one mode cannot serve dispersed demand economically [4]. The framework is therefore modular. Code, window, custodian and log can attach to a town partner point if the village point is refused, although travel burden then rises and must be recounted.\n\nPerishable and fragile goods set another limit. A fixed window can harm produce if packing happens too early or the carrier arrives late. The deposit cutoff should be set from product life, not only from driver convenience. Shade, ventilation and separation from cleaning chemicals are basic shelf requirements. Locker reviews note that secure handling and flexible retrieval can improve reliability, while poor integration can leave facilities underused [8]. A staffed shelf has the opposite risk profile. It is flexible and human, but it depends on attendance, storage discipline and trust. The log and deputy are not bureaucracy. They are the reliability mechanism.\n\nThe broader contribution is a way to audit the physical tail of online selling without buying a platform or publishing household addresses. It translates inclusion from signal coverage into completed handovers. It also gives a community a negotiating artefact. Instead of telling a carrier that deliveries are hard, the association can show counts of failed visits by reason, window adherence and refund loss. Instead of telling a funder that internet arrived, it can show whether orders left on time. That evidence is modest, local and hard to fake for long, because the log must match carrier receipts and buyer complaints.\n\nLimitations are substantial and should travel with the conclusion. The ledger is invented, so rates are illustrative rather than estimated. Main-reason coding simplifies overlapping failures. Costs exclude road repair, vehicle ownership, platform fees, payment charges and producer packing time. The model assumes carrier acceptance of the point and stable order mix. It does not measure emissions, although fewer failed detours would usually help and extra producer trips could offset that gain. It does not prove that a coded point suits every quilombola community, every product or every road. It shows how to decide with counts that a community can collect itself.\n\nA further result concerns trust between producers. In the baseline, a missed van can create suspicion that another producer received priority, that the shop phone holder forgot a message, or that a parcel was taken to town without record. The shelf log reduces that suspicion by giving every deposit a time and a place. Trust is not a soft extra in a collective shop. It decides whether producers keep supplying the storefront or return to individual gate sales. The money table does not price trust, yet the refund and late-dispatch rows hint at its operational value.\n\nThe framework also changes what a buyer learns about the community. A clear label, a predictable dispatch window and a return destination present the association as organised without exposing private life. That presentation can support repeat orders and fair prices, because reliability is part of product quality for distant buyers. It should not require producers to perform identity for marketing, disclose household locations, or answer personal messages at all hours. The coded point is therefore also a boundary device. It lets the community be findable for trade and private for everything else [1] [2].\n\nImplementation order matters if a real community adapts the model. The first purchase should not be signage. The first step is counting, the second is carrier negotiation, the third is choosing and preparing the site, and only the fourth is printing labels. Reversing that order creates a handsome code that no driver honours. A short trial with paper labels can test findability before permanent signs are made. Substitute drivers should be included in the trial, because a point that only the regular driver can find has not solved the address problem.\n\nFinally, the audit suggests a modest indicator set for digital inclusion programmes that fund connectivity for producing communities. Beside signal coverage and training attendance, programmes could ask for first-attempt collection rate, failed visits by reason, dispatch delay, return completion and producer travel time to the collection point. Those indicators are cheap to collect and hard to interpret without local context, which is a virtue. They force a conversation about roads, custody, gendered travel and carrier behaviour, instead of letting a coverage map stand in for completed income [3] [4] [12].\n\nOne more safeguard deserves emphasis because it is easy to omit in a cheerful pilot. The association should decide in advance who may see the log, how long label photographs are kept, and how a producer can challenge an entry. A record that settles disputes with a carrier can also become a record used to shame a producer who deposited late or a buyer who returned goods. Access rules, retention limits and a correction procedure keep the log an operational tool rather than a surveillance file. That restraint is consistent with the wider lesson of quilombola digital inclusion research, where technology, rights and community facilitation must advance together [1] [2]. A point that is efficient but feared will be bypassed, and bypassed infrastructure saves nothing."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The coded pickup point works in the invented audit because it repairs four distinct failures at once. It makes the place findable, the window predictable, the custodian authorised and the handover provable. First-attempt collection rises from 112 to 164 of 180 orders, failed visits fall by 52, and net saving is 552 monetary units per 180 orders after custody and upkeep. The break-even point is 22 avoided failed visits, so the conclusion depends on a high baseline failure rate and should be retested with local counts.\n\nFor a quilombola community selling production online, the recommendation is conditional rather than universal. Count failed collections for four weeks, map producer travel to a possible association point, ask the carrier what label it will honour, and price paid custody before printing codes. Adopt the point only if avoided failures, refunds and waiting plausibly cover its cost without shifting unpaid travel onto women, elders or outlying households. Digital inclusion research in quilombola territories already warns that signal, usability, facilitators and geography must be treated together [1] [2]. This audit adds the shelf, the window and the log to that list.\n\nThe novel contribution is not the code itself. It is the discipline of separating address, timing, custody and proof, then pricing each failure before choosing a repair. A community that can show that separation can negotiate with carriers, funders and platforms from evidence rather than hope. The parcel still leaves by road. The difference is that everyone, including a substitute driver, can now find the same gate at the same hour and prove what changed hands there.\n\nThe practical test is simple to state and demanding to pass. A substitute driver, given only the label, should reach the association point inside the window, meet an authorised custodian, collect logged parcels, accept a return, and leave a record that producers can inspect. When that sequence becomes ordinary, internet access has been converted into a reliable route to market. When it remains exceptional, more bandwidth alone will not repair the failure."
+    }
+  ],
+  "slug": "quilombola-internet-sale-pickup-point-address-code-delivery-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite collection outcomes under free-form instructions and the coded pickup-point framework, with 180 outbound orders in each regime.",
+      "rows": [
+        [
+          "Measure",
+          "Free-form baseline",
+          "Coded point framework",
+          "Difference"
+        ],
+        [
+          "Outbound orders",
+          "180",
+          "180",
+          "0"
+        ],
+        [
+          "First-attempt collections",
+          "112 (62.2 percent)",
+          "164 (91.1 percent)",
+          "52 more"
+        ],
+        [
+          "Failed carrier visits",
+          "68 (37.8 percent)",
+          "16 (8.9 percent)",
+          "52 fewer"
+        ],
+        [
+          "Dispatch delayed beyond two days",
+          "57",
+          "19",
+          "38 fewer"
+        ],
+        [
+          "Refunds linked to delay or failure",
+          "23",
+          "7",
+          "16 fewer"
+        ],
+        [
+          "Failed-visit cost at 18 units each",
+          "1224 units",
+          "288 units",
+          "936 units avoided"
+        ],
+        [
+          "Custody, labels, signage and upkeep",
+          "0 units",
+          "384 units",
+          "384 units added"
+        ],
+        [
+          "Net position",
+          "1224 units of failed-visit cost",
+          "672 units combined cost",
+          "552 units saved"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Invented composite main reason for failed collection by regime; one main reason is assigned per failed order.",
+      "rows": [
+        [
+          "Main failure reason",
+          "Baseline failures",
+          "Framework failures",
+          "Reduction"
+        ],
+        [
+          "Missing or vague landmark",
+          "24",
+          "3",
+          "21"
+        ],
+        [
+          "Wrong gate",
+          "17",
+          "2",
+          "15"
+        ],
+        [
+          "Unreachable phone or changed window",
+          "15",
+          "4",
+          "11"
+        ],
+        [
+          "Nobody authorised to release parcels",
+          "12",
+          "2",
+          "10"
+        ],
+        [
+          "Road or vehicle problem",
+          "0",
+          "5",
+          "5 more recorded"
+        ],
+        [
+          "All failed visits",
+          "68",
+          "16",
+          "52"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    }
+  ],
+  "title": "The Code at the Gate: A Pickup-Point Address Audit for a Quilombola Community Selling Online"
+}
