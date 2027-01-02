@@ -1,0 +1,273 @@
+{
+  "abstract": "The objective of this theoretical article is to audit why a reservoir can fall during a month when a headwater rain gauge reports heavy rain. The method uses an invented composite catchment of 200 square kilometres, three gauges with unequal area weights, a declared soil moisture deficit, and a complete reservoir water balance for thirty days. Areal rainfall is computed by Thiessen-style weighting, partitioned among soil refill, evapotranspiration, delayed subsurface storage and stream inflow, and then compared with evaporation, withdrawals, environmental release and seepage. The results show that a 120 millimetre headwater reading becomes only 33 millimetres of areal rainfall once the drier middle and lower gauges receive their proper weights. After the declared losses, stream inflow is 5 millimetres over the catchment, or 1.0 million cubic metres, while reservoir outputs reach 4.27 million cubic metres. Storage therefore falls by 3.17 million cubic metres and the level drops by about 0.32 metres, despite the wettest gauge. Break-even would require 48.9 millimetres of areal rainfall, or a 279 millimetre headwater reading if the other gauges stayed unchanged. The conclusion is that one gauge, one deficit and one outflow ledger must be read together before any reservoir headline is believed.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS103",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the catchment, gauges, reservoir, rainfall values, withdrawals and scenarios are invented composite teaching constructions declared as such in the text, and no real operator, community or water body was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Areal rainfall = 0.10 x 120 + 0.40 x 40 + 0.50 x 10 = 33 mm",
+    "Volume conversion: 1 mm over 200 km2 = 0.2 million m3, so 33 mm = 6.6 million m3",
+    "Rainfall partition: 33 = 18 soil refill + 6 evapotranspiration + 4 delayed storage + 5 inflow, all in mm",
+    "Stream inflow volume = 5 mm x 0.2 million m3 per mm = 1.0 million m3",
+    "Storage change = (1.0 + 0.10) - 4.27 = -3.17 million m3",
+    "Level change = -3.17 million m3 / 9.8 km2 = -0.32 m",
+    "Break-even areal rainfall = 20.85 mm inflow + 28 mm losses = 48.85 mm, about 48.9 mm",
+    "Break-even headwater reading = (48.85 - 21) / 0.10 = 278.5 mm, about 279 mm"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "reservoir level",
+    "headwater rain gauge",
+    "areal rainfall",
+    "soil moisture deficit",
+    "rainfall runoff",
+    "reservoir evaporation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:13:28Z",
+  "references": [
+    {
+      "authors": "Ribeiro, A. S.; Almeida, M. C.; Cox, M. G.; Sousa, J. A.; Martins, L.; Loureiro, D.; Brito, R.; Silva, M.; Soares, A. C.",
+      "database": "iop publishing",
+      "source": "Metrologia",
+      "source_site": "https://doi.org/10.1088/1681-7575/ac0d49",
+      "title": "Role of measurement uncertainty in the comparison of average areal rainfall methods",
+      "url": "https://doi.org/10.1088/1681-7575/ac0d49",
+      "year": 2021
+    },
+    {
+      "authors": "Cheng, Chun-dan; Cheng, Shin-jen; Wen, Jet-chau; Lee, Ju-huang",
+      "database": "springer",
+      "source": "Water Resources Management",
+      "source_site": "https://doi.org/10.1007/s11269-011-9898-7",
+      "title": "Effects of raingauge distribution on estimation accuracy of areal rainfall",
+      "url": "https://doi.org/10.1007/s11269-011-9898-7",
+      "year": 2012
+    },
+    {
+      "authors": "Einfalt, Th.; Johann, G.; Pfister, A.",
+      "database": "crossref",
+      "source": "Water Science and Technology",
+      "source_site": "https://doi.org/10.2166/wst.1998.0427",
+      "title": "On the spatial validity of heavy point rainfall measurements",
+      "url": "https://doi.org/10.2166/wst.1998.0427",
+      "year": 1998
+    },
+    {
+      "authors": "Sunwoo, Wooyeon; Choi, Minha",
+      "database": "doaj",
+      "source": "Water",
+      "source_site": "https://doi.org/10.3390/w9020077",
+      "title": "Robust initial wetness condition framework of an event-based rainfall-runoff model using remotely sensed soil moisture",
+      "url": "https://doi.org/10.3390/w9020077",
+      "year": 2017
+    },
+    {
+      "authors": "Valle Junior, Luiz Claudio Galvao do; Rodrigues, Dulce Buchala Bicca; Oliveira, Paulo Tarso Sanches de",
+      "database": "scielo",
+      "source": "Revista Brasileira de Recursos Hidricos",
+      "source_site": "https://doi.org/10.1590/2318-0331.241920170199",
+      "title": "Initial abstraction ratio and Curve Number estimation using rainfall and runoff data from a tropical watershed",
+      "url": "https://doi.org/10.1590/2318-0331.241920170199",
+      "year": 2019
+    },
+    {
+      "authors": "Lee, Kenneth Kai Fong; Ling, Lloyd; Yusop, Zulkifli",
+      "database": "doaj",
+      "source": "Water",
+      "source_site": "https://doi.org/10.3390/w15030491",
+      "title": "The revised Curve Number rainfall-runoff methodology for an improved runoff prediction",
+      "url": "https://doi.org/10.3390/w15030491",
+      "year": 2023
+    },
+    {
+      "authors": "Lorenzo-Lacruz, J.; Moran-Tejeda, E.; Vicente-Serrano, S. M.; Garcia, C.",
+      "database": "agu publications",
+      "source": "Earth's Future",
+      "source_site": "https://doi.org/10.1029/2024EF005675",
+      "title": "Losing water by storing it: The oversighted side of intensive water regulation and damming",
+      "url": "https://doi.org/10.1029/2024EF005675",
+      "year": 2025
+    },
+    {
+      "authors": "Feitosa, Gabriela Pinheiro; Araujo, Jose Carlos de",
+      "database": "scielo",
+      "source": "Revista Caatinga",
+      "source_site": "https://doi.org/10.1590/1983-21252021v34n217rc",
+      "title": "Different methods for measuring evaporation in a tropical reservoir: The case of the Gaviao reservoir in the state of Ceara",
+      "url": "https://doi.org/10.1590/1983-21252021v34n217rc",
+      "year": 2021
+    },
+    {
+      "authors": "Campos, Jose N. B.; Lima Neto, Iran E.; Studart, Ticiana M. C.; Nascimento, Luiz S. V.",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciencias",
+      "source_site": "https://doi.org/10.1590/0001-3765201620150124",
+      "title": "Trade-off between reservoir yield and evaporation losses as a function of lake morphology in semi-arid Brazil",
+      "url": "https://doi.org/10.1590/0001-3765201620150124",
+      "year": 2016
+    },
+    {
+      "authors": "Kuria, Faith W.; Vogel, Richard M.",
+      "database": "iop publishing",
+      "source": "Environmental Research Letters",
+      "source_site": "https://doi.org/10.1088/1748-9326/9/9/095006",
+      "title": "A global water supply reservoir yield model with uncertainty analysis",
+      "url": "https://doi.org/10.1088/1748-9326/9/9/095006",
+      "year": 2014
+    },
+    {
+      "authors": "Perry, Zachary; Segura, Catalina; Penna, Daniele",
+      "database": "wiley",
+      "source": "Hydrological Processes",
+      "source_site": "https://doi.org/10.1002/hyp.70791",
+      "title": "Divergent hydrological responses to storms: Soil moisture and streamflow across catchments",
+      "url": "https://doi.org/10.1002/hyp.70791",
+      "year": 2026
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Rain falls on the hills, the river rises a little, and yet the reservoir gauge keeps sliding downward. A resident who saw dark clouds over the headwaters may reasonably ask whether water is being hidden, wasted or stolen. The question sounds like an accusation, but underneath it sits a measurement problem. One rain gauge records weather at a point, whereas a reservoir responds to water gathered over an entire catchment. Those two quantities can differ so much that both reports are honest and the apparent contradiction still disappears.\n\nThis article examines that gap through a deliberately simple audit. The setting is invented, the numbers are declared, and every step can be checked with a pocket calculator. A headwater gauge records 120 millimetres of rain in thirty days. Two other gauges, covering most of the catchment, record far less. The reservoir then loses more water through evaporation and scheduled releases than the streams deliver. Nothing mysterious is required for the level to fall.\n\nThe problem is wider than one fictional valley. Public discussion often treats the wettest gauge, the nearest gauge or the most dramatic photograph as if it described a whole basin. Hydrologists have long warned that areal rainfall is an estimate built from scattered point observations, not a direct reading from the sky [1]. The placement and density of gauges change that estimate, sometimes enough to alter the story told about a storm or a season [2]. A single instrument can also overstate the rain that actually fell over the surrounding area, especially when weather patterns are uneven [3].\n\nThree separate discounts therefore stand between a headline rainfall figure and a rising reservoir. First, point rain must be converted into areal rain over the catchment. Second, areal rain must survive the claims of dry soil, plants, interception and delayed underground storage before part of it becomes stream inflow. Third, inflow must exceed evaporation from the lake surface plus every withdrawal and release. A failure at any one of these gates can leave storage lower at the end of the month.\n\nThe contribution of this article is to put those three gates into one transparent ledger and to solve for the break-even point. Rather than asking only whether rain fell, the audit asks how much areal rain would have been needed, how large the headwater reading would have needed to be, and which assumption could flip the sign of the result. That break-even framing is the novel element here. It turns a puzzling anecdote into a testable accounting question with explicit thresholds.\n\nSeveral rival explanations deserve a fair hearing before the ledger is trusted. A leaking dam could lower storage even in a wet month. Unrecorded pumping could do the same. A faulty level sensor could invent a decline that never happened. Sediment could change the relation between level and volume. The audit does not deny those possibilities; it asks whether ordinary rainfall geometry and ordinary outflows already explain the fall, because an explanation that needs no hidden villain should be examined first.\n\nTiming also matters, although it is not the main mechanism studied here. Rain that falls late in a month may reach the reservoir in the next accounting period. Groundwater may travel slowly through fractured rock. A monthly ledger can therefore show a fall followed by a delayed recovery. The present model includes a modest delayed-storage term, but its central claim concerns space and partitioning rather than lag alone. The wettest corner of the catchment simply represents too little area.\n\nReaders should also notice what the article does not claim. It does not estimate rainfall for any real Brazilian reservoir. It does not accuse any operator of mismanagement, and it does not excuse one either. It does not replace gauging, inspection or a calibrated hydrological model. Its purpose is educational and diagnostic: to show which quantities must be demanded before a falling level during rainy weather is called impossible, suspicious or proof of waste.\n\nThe argument proceeds from measurement to mechanism to arithmetic. The theoretical background reviews areal rainfall, antecedent soil moisture, initial abstraction, reservoir evaporation and storage yield. The approach then defines the invented catchment, the three gauges, the partition of rainfall and the reservoir balance. Development and discussion apply the ledger, test its sensitivity and compare the break-even thresholds with the observed fictional values. The conclusion restates the audit as a short checklist for journalists, students and water users.\n\nA final word on language will prevent confusion. Millimetres of rain describe a depth spread over an area. Million cubic metres describe a volume. Converting between them requires the area, and forgetting that conversion is one of the easiest ways to make rain sound larger than it is. In this catchment, one millimetre over 200 square kilometres equals 0.2 million cubic metres. That single conversion, repeated carefully, carries much of the argument that follows.\n\nConsider the same month described by three different witnesses. A farmer near the headwater gauge reports flooded footpaths and a stream too deep to cross. A shopkeeper in the lower town reports dust, a dry yard and only one brief shower. The reservoir operator reports a falling level and a list of releases that could not be postponed. A careless editor chooses the most vivid witness and treats the others as mistaken. A careful audit instead asks where each witness stood, what area each observation represented, and which flows connected those places during the month.\n\nThat discipline matters beyond hydrology. Many public arguments fail because a local observation is promoted into a system average without the promotion being noticed. A crowded clinic becomes a national epidemic, one empty shelf becomes a famine, and one wet hillside becomes a full reservoir. The remedy is not to distrust witnesses. It is to give every witness a location, a denominator and a weight, then to check whether the weighted picture still supports the dramatic conclusion that the single scene suggested."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A rain gauge is a small funnel with an honest but narrow view. It samples precipitation at one location, under one exposure to wind, trees, roofs and slope. Turning several such samples into catchment rainfall requires a spatial rule. Arithmetic averaging gives every gauge equal influence, Thiessen polygons weight each gauge by the area nearest to it, and isohyetal methods draw contours between observations. Each rule carries uncertainty, and the uncertainty grows when gauges are sparse or rainfall is patchy [1].\n\nGauge geometry is not a clerical detail. Cheng and colleagues showed that the distribution of raingauges affects the accuracy of areal rainfall estimation when Thiessen and kriging methods are compared [2]. A network clustered in wet headwaters will describe those hills well and the dry lowlands badly. A network placed only near roads and towns may miss orographic rain on ridges. The map of instruments is therefore part of the evidence, not a footnote to it.\n\nPoint measurements have a limited spatial validity, particularly for heavy rainfall. Einfalt, Johann and Pfister found that a central gauge could overestimate areal rainfall calculated from a wider network under particular weather situations [3]. Their warning fits the present puzzle closely. A gauge under a slow-moving storm cell may collect a dramatic total while nearby valleys receive only a shower. Reporting that total without its area weight invites readers to spread the storm over places it never reached.\n\nOnce areal rainfall is estimated, the catchment begins its own negotiation with the water. Dry soil behaves like a sponge with a memory of the preceding drought. The first rain rewets the surface, fills small depressions, wets leaves and litter, and restores moisture that roots can later use. Only after those stores begin to fill does a larger share of additional rain become quick runoff or sustained streamflow. Antecedent wetness thus changes the meaning of the same rainfall total.\n\nSoil moisture information improves rainfall-runoff prediction precisely because it describes that starting state. Sunwoo and Choi found that remotely sensed soil moisture reduced runoff prediction error compared with a simple antecedent rainfall index in their event-based framework [4]. The lesson for a general reader is plain. Two identical storms can produce different inflows if one arrives after weeks of drought and the other arrives on saturated ground. The calendar total alone cannot settle the matter.\n\nEngineering hydrology compresses part of this behaviour into initial abstraction. In curve-number methods, some rainfall is lost before direct runoff begins, and the size of that loss is uncertain. Valle Junior, Rodrigues and Oliveira estimated initial abstraction ratios in a tropical watershed and found values far from a single universal constant [5]. Their result cautions against treating any fixed loss term as a law of nature. It also supports declaring the loss openly, as this audit does, instead of hiding it inside a black box.\n\nLater revisions of curve-number methodology reach a similar conclusion from another direction. Lee, Ling and Yusop argued that the traditional relation between initial abstraction and maximum retention deserved re-examination because observed ratios were often much smaller than the textbook value [6]. For the present article, the important point is not which curve-number variant wins. It is that rainfall partitioning is an empirical question with a range, so a responsible audit should test whether its conclusion survives across that range.\n\nReservoirs add a second surface to the story. The catchment collects rain, but the lake itself exposes stored water to sun, wind and dry air. Evaporation from reservoirs can be large enough to matter at regional scale, and storing water inland can create losses that a river flowing quickly to the sea would not incur in the same way [7]. A broad, shallow reservoir is especially vulnerable because each metre of depth is spread under a wide evaporating surface.\n\nBrazilian semi-arid reservoirs illustrate the measurement challenge behind that loss term. Feitosa and Araújo compared methods for estimating evaporation in a tropical reservoir in Ceará and found that the choice of method changed estimated water availability appreciably [8]. Their study also reminds readers that evaporation is rarely observed directly at the scale of a whole lake. It is inferred from weather, energy balance or water balance, each with its own assumptions and error.\n\nLake shape links evaporation to yield in a way that a level reading alone conceals. Campos and colleagues examined the trade-off between reservoir yield and evaporation losses as a function of morphology in semi-arid Brazil [9]. Two reservoirs with the same volume can lose different amounts if one is deep and narrow while the other is shallow and sprawling. Conversely, the same volume loss produces a larger level drop when the surface area is small. Volume, area and level must therefore be reported together.\n\nStorage also has to be judged against demand over time, not against one wet week. Kuria and Vogel modelled reservoir yield with uncertainty and emphasised that reliability depends on inflow variability, storage capacity and record length [10]. A reservoir built to carry a town through a dry season is expected to fall during months when demand exceeds inflow. That decline may be the system working as designed, even if rain is visible in part of the basin. Alarm requires a comparison with the operating rule, not with the weather outside one window.\n\nRecent catchment research adds a further caution about thresholds. Perry, Segura and Penna showed that soil moisture and streamflow responses diverged across headwater catchments with different subsurface structures [11]. Filling-and-spilling behaviour in one basin need not match rapid drainage in another. A universal runoff percentage is therefore a convenience, not a physical constant. The invented partition used below is a teaching device whose sensitivity must be tested, not a claim about every hillside.\n\nTaken together, the literature supports a sequence of questions rather than a single correlation. How representative is the gauge? How dry was the catchment before the rain? How much water did soil and vegetation retain? How large is the evaporating surface? What releases were obligatory, and what demand had to be met? A reservoir audit that skips any of these questions may still produce a number, but the number will not deserve much confidence.\n\nScale translation also has a temporal side. A monthly total can hide whether rain arrived as one violent storm, several moderate events or many small showers that wet the canopy and evaporated before reaching the soil. Intensity influences infiltration, erosion and the speed with which streams respond. Two months with identical areal rainfall may therefore deliver different inflows. The present ledger aggregates time deliberately, but a real investigation would inspect daily records before attributing the whole difference to spatial weighting or antecedent dryness.\n\nUncertainty should be reported as a range around the ledger rather than as a decorative warning. Gauge error, missing observations, evaporation method, seepage estimation and withdrawal metering all move the storage change by some amount. The useful question is whether plausible ranges overlap zero or remain firmly negative. In the invented case, the deficit sensitivity already shows a negative result across a wide span. A field audit would extend that treatment to every term and would identify which measurement most deserves improvement first."
+    },
+    {
+      "title": "Approach",
+      "text": "The dataset is an invented composite ledger for one fictional catchment and one thirty-day month. No real reservoir, gauge, operator or community was studied. Every input is stated here so that a reader can reproduce the arithmetic or substitute different values. The catchment area is 200 square kilometres. The reservoir surface averages 9.8 square kilometres during the month, shrinking from 10.0 to 9.6 square kilometres as storage falls.\n\nThree rain gauges divide the catchment by Thiessen-style area weights. The headwater gauge represents 20 square kilometres, or ten percent of the area, and records 120 millimetres. The middle gauge represents 80 square kilometres, or forty percent, and records 40 millimetres. The lower gauge represents 100 square kilometres, or fifty percent, and records 10 millimetres. The weights sum to one hundred percent, and the represented areas sum to the full 200 square kilometres.\n\nThe first calculation converts point readings into areal rainfall. Each reading is multiplied by its area weight, and the products are added. The headwater contribution is 12 millimetres, the middle contribution is 16 millimetres, and the lower contribution is 5 millimetres. Areal rainfall is therefore 33 millimetres. For comparison, the audit also computes the simple arithmetic mean of the three gauges and the headline practice of treating the headwater reading as if it covered the whole catchment.\n\nThe second calculation partitions the 33 millimetres of areal rain. The declared soil moisture deficit refill is 18 millimetres, reflecting a catchment emerging from a dry spell. Catchment evapotranspiration during the month takes 6 millimetres. Delayed subsurface storage, which may support later baseflow but does not reach the reservoir within the month, takes 4 millimetres. The remainder, 5 millimetres, becomes stream inflow. The four terms sum exactly to the areal rainfall, leaving no unexplained residual.\n\nDepth is converted to volume with one rule throughout. One millimetre over one square kilometre equals one thousand cubic metres. Over 200 square kilometres, one millimetre therefore equals 200,000 cubic metres, or 0.2 million cubic metres. Stream inflow of 5 millimetres consequently equals 1.0 million cubic metres. Direct rain on the reservoir uses the lower gauge reading of 10 millimetres over the mean surface of 9.8 square kilometres, giving about 0.10 million cubic metres.\n\nReservoir outputs are declared with the same explicitness. Evaporation is 5 millimetres per day for thirty days, or 150 millimetres over the mean surface, equal to 1.47 million cubic metres. Municipal withdrawal is 1.20 million cubic metres. Irrigation withdrawal is 0.90 million cubic metres. The environmental release downstream is 0.60 million cubic metres. Seepage through and under the dam is 0.10 million cubic metres. Total output is 4.27 million cubic metres.\n\nThe storage change is total input minus total output. Inputs are stream inflow plus direct rainfall on the lake. The level change is approximated by dividing the volume change by the mean surface area, which is appropriate for a small change over one month. This approximation is stated rather than hidden, and the sensitivity analysis shows that the conclusion does not depend on tiny refinements to the area. A shrinking surface would make a given volume loss produce a slightly larger level drop.\n\nThree counterfactuals test how fragile the result is. The soil deficit is varied from 10 to 26 millimetres while other terms are held fixed, with inflow floored at zero. The rainfall estimator is varied from Thiessen weighting to arithmetic mean to headwater-only. Finally, the audit solves backwards for break-even: the areal rainfall, and separately the headwater reading, that would make storage change exactly zero under the declared losses and outputs.\n\nThe educational framing follows the Brazilian national curriculum expectation that students build hypotheses, select evidence and compose arguments from systematised data [12]. That alignment matters because the puzzle is not only hydrological. It is also about how a claim is assembled from selected observations. The headwater gauge is real evidence inside the fiction, but it is incomplete evidence. The audit teaches the difference between a true measurement and a representative one.\n\nSeveral simplifications are acknowledged before the results are read. Rainfall is aggregated over a month, so storm intensity and infiltration excess are not modelled hour by hour. The soil deficit is uniform over the catchment, although real soils vary with depth, vegetation and slope. Evaporation is a single monthly depth rather than a daily energy-balance calculation. Withdrawals are fixed volumes rather than responses to falling storage. Each simplification is acceptable for a teaching ledger only because the sensitivity tests show which ones could change the verdict.\n\nQuality control in this approach means checking sums, units and signs. Area weights must sum to one. Partition terms must sum to areal rainfall. Inputs and outputs must both be volumes before they are subtracted. A negative storage change must correspond to a falling level. Break-even values must reproduce zero when substituted back into the ledger. These elementary checks catch many dramatic errors before any sophisticated model is invoked.\n\nThe audit also records what would count as a failure of its own explanation. If independently measured inflow exceeded the break-even volume while storage still fell, attention would shift to unrecorded withdrawals, leakage or sensor error. If a denser gauge network raised areal rainfall above the break-even depth, the spatial explanation would collapse. If evaporation proved far smaller and withdrawals were suspended, the output ledger would need revision. Stating those defeaters in advance keeps the model honest and prevents the arithmetic from becoming a rhetorical shield.\n\nRounding follows a simple rule. Inputs are given to two or three significant figures, intermediate products are kept unrounded where practical, and final volumes are reported to two decimal places in million cubic metres. Level change is reported to two decimal places in metres. Small differences in the last digit therefore carry no interpretive weight. The gap between input and output is several million cubic metres, far larger than any rounding choice made in presenting the ledger to readers.\n\nThe procedure can be summarised as a sequence of auditable steps. First, select the gauges and record the area each one represents. Second, compare point rainfall with the weighted areal estimate. Third, partition that estimate using declared criteria for soil refill, evapotranspiration, delayed storage and inflow. Fourth, place the resulting sample of monthly flows beside every reservoir output from its stated source. The method is intentionally elementary, because transparency matters more here than computational sophistication, and the analysis can be repeated from the data printed in the tables."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the distance between the wettest gauge and the catchment. The headwater reading is 120 millimetres, but it governs only one tenth of the area. Its weighted contribution is 12 millimetres, less than the 16 millimetres contributed by the middle gauge with a much smaller reading. The lower half of the catchment contributes only 5 millimetres. Areal rainfall of 33 millimetres is therefore not a compromise invented to save the argument; it is the direct consequence of where the rain fell.\n\nTreating the headwater gauge as the catchment average would overstate areal rainfall by a factor of about 3.6. In volume terms, 120 millimetres over 200 square kilometres implies 24.0 million cubic metres of rain, whereas the weighted 33 millimetres implies 6.6 million cubic metres. The difference, 17.4 million cubic metres, never fell on the fictional catchment at all. It is an artefact of spreading a local storm over dry ground. This is the spatial-validity problem in numerical form [3].\n\nEven the arithmetic mean of the three gauges misleads, although less dramatically. Averaging 120, 40 and 10 gives about 56.7 millimetres, because it silently grants the headwater gauge one third of the catchment instead of one tenth. That estimate exceeds the weighted value by 23.7 millimetres. As the sensitivity table shows, the error is large enough to flip the reservoir from falling to rising. Method choice is therefore not a technical garnish; it can reverse the public conclusion [1][2].\n\nThe second result concerns the soil. Of the 33 millimetres that actually fell as an areal average, 18 millimetres refill the declared moisture deficit. That is more than half of the month's rain, which sounds large until the preceding dry spell is remembered. A catchment that begins the month thirsty spends its first rain on recovery. Research on antecedent moisture shows why that starting state changes runoff response [4][11], and initial-abstraction studies warn that the loss term varies by place and event [5][6].\n\nAfter soil refill, evapotranspiration and delayed storage take another 10 millimetres. Stream inflow is left with 5 millimetres, a runoff ratio of about fifteen percent of areal rainfall. In volume, the streams deliver 1.0 million cubic metres to the reservoir during the month. Spread over thirty days, that is an average inflow of roughly 0.39 cubic metres per second. The figure is modest, but it is not zero; the river did respond to the rain. It simply did not respond enough.\n\nDirect rainfall on the lake adds only about 0.10 million cubic metres, because the reservoir surface is small compared with the catchment and the lower gauge was dry. Total input is therefore about 1.10 million cubic metres. Against that input stand outputs of 4.27 million cubic metres. Evaporation alone, at 1.47 million cubic metres, exceeds total input. This is the quiet arithmetic of a broad surface under a hot sky, consistent with evidence that reservoir evaporation can be a major loss term [7][8].\n\nMunicipal and irrigation withdrawals together remove 2.10 million cubic metres, almost twice the total input. The environmental release adds 0.60 million cubic metres, and seepage adds 0.10 million. None of these outflows is presented as wasteful or improper. Drinking water, crops and downstream ecosystems are legitimate claims. The audit merely insists that they appear in the same ledger as the rain. A reservoir cannot both supply a town and keep every drop that a distant gauge recorded.\n\nThe storage change is consequently negative 3.17 million cubic metres. Dividing by the mean surface area of 9.8 square kilometres gives a level drop of about 0.32 metres. A resident watching the shoreline would see exposed mud and a gauge board moving down, even though the headwater hills were wet. Both observations belong in the report. The error lies only in expecting the first observation to cancel the second without passing through area weights, soil deficit and outflows.\n\nBreak-even analysis sharpens the point. To balance outputs of 4.27 million cubic metres after direct lake rain of 0.10 million, stream inflow would need to be 4.17 million cubic metres. That volume equals 20.85 millimetres over the catchment. Adding back the declared losses of 28 millimetres gives required areal rainfall of 48.85 millimetres, about 48.9 millimetres. The actual areal rainfall was 33 millimetres, so the shortfall is about 15.9 millimetres, or roughly forty-eight percent more rain than fell.\n\nIf only the headwater gauge were allowed to change while the middle and lower gauges stayed fixed, the required reading becomes startling. The other gauges contribute 21 millimetres to the areal average. The headwater gauge must therefore contribute 27.85 millimetres through a weight of one tenth, which means a reading of about 279 millimetres. In other words, the wettest gauge would have needed well over twice its already dramatic total. A headline celebrating 120 millimetres was celebrating less than half of the break-even requirement.\n\nSensitivity to the soil deficit does not rescue the headline. If the deficit refill were only 10 millimetres instead of 18, inflow would rise to 13 millimetres, or 2.6 million cubic metres. Storage would still fall by 1.57 million cubic metres, and the level would drop by about 0.16 metres. If the deficit were 26 millimetres, inflow would be floored at zero in this simple partition and storage would fall by 4.17 million cubic metres. The sign of the result survives across the tested range.\n\nThe rainfall estimator, by contrast, can flip the sign, which is exactly why it must be scrutinised. Using the arithmetic mean of 56.7 millimetres and the same losses gives inflow of about 28.7 millimetres, or 5.73 million cubic metres. Storage would then rise by about 1.56 million cubic metres. Using the headwater reading alone gives an absurd rise of about 14.2 million cubic metres. The reservoir did not change in those counterfactuals; only the honesty of the spatial average changed.\n\nThese results also clarify what evidence would genuinely challenge the explanation. A measured inflow far above 1.0 million cubic metres would break the ledger. So would proof that withdrawals were much smaller, evaporation was negligible, or the level sensor had drifted. A dense gauge network showing heavy rain over the lower catchment would change the areal estimate itself. Each challenge names a measurable quantity. That is the difference between scepticism that improves an audit and suspicion that merely repeats the original puzzle.\n\nManagement implications follow without exaggeration. Operators should publish areal rainfall with its gauge map and weights, not only the largest point total. Monthly bulletins should show inflow, evaporation, withdrawals, releases and storage change in the same table. Journalists should ask for the break-even rainfall before writing that a reservoir fell despite the rain. Students should practise the unit conversion until millimetres, square kilometres and cubic metres stop sounding interchangeable.\n\nThere is also a communication lesson about salient places. Headwaters are photogenic, with dark clouds, swollen streams and waterfalls after storms. The dry lower catchment is less likely to be filmed. Yet in this ledger the lower half of the area controls the average. A camera pointed at the wettest hillside is a biased sampling device, just as a gauge network clustered there would be. Representativeness is a property of the whole observation system, including where attention is placed.\n\nLimitations remain important. A real catchment would need daily data, because one intense storm can generate runoff that the same monthly total spread gently would not. Soil deficit would vary across slopes and land uses. Groundwater might return delayed storage within the month in some geologies and withhold it for seasons in others [11]. Evaporation estimates would carry method uncertainty [8], and reservoir morphology would refine the level conversion [9]. The invented ledger is a scaffold for questions, not a substitute for field hydrology.\n\nEven with those limitations, the audit demonstrates a robust ordering of explanations. Spatial weighting reduces the rain by almost three quarters compared with the headline gauge. Soil and vegetation claims then reduce inflow to a small fraction of areal rain. Evaporation and legitimate withdrawals finally exceed that inflow several times over. No single step is exotic. Their combination is sufficient, and that sufficiency is the finding.\n\nA daily view would add texture without changing the central ordering. Suppose most headwater rain fell during the first week, while the lower catchment stayed dry and withdrawals continued evenly. Early inflow might briefly slow the decline, after which evaporation and demand would dominate the remaining weeks. Suppose instead that the rain arrived on the final day. Much of its runoff might enter storage after the monthly boundary, making the reported fall look even more paradoxical. Timing can move water between accounting periods, but it cannot create areal rain over ground that remained dry.\n\nThe same ledger can be read from the perspective of each water user. The town received its 1.20 million cubic metres, irrigation received 0.90 million, and the downstream river received 0.60 million. Those deliveries total 2.70 million cubic metres before evaporation and seepage are counted. Seen from the shoreline, they are losses. Seen from homes, fields and habitats, they are the purpose of storage. A fair report holds both views at once and asks whether the allocation was wise, rather than pretending that delivered water should also remain in the lake.\n\nDrought planning benefits from break-even language because it converts weather into a decision threshold. Managers can state in advance how much areal rain, over what period and with what antecedent deficit, would stabilise storage under current demand. When rain falls short of that threshold, restrictions or transfers can be debated before the shoreline exposes intakes and pumps. When rain exceeds it, the public can see why recovery is expected. The threshold does not remove political judgement, but it prevents each storm photograph from resetting expectations to zero."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with a reservoir falling while a headwater gauge reported 120 millimetres of rain. The invented composite ledger shows why that pairing is not a contradiction. Weighted by area, rainfall over the catchment was 33 millimetres, not 120. After soil deficit refill, evapotranspiration and delayed storage, stream inflow was 5 millimetres, or 1.0 million cubic metres. Reservoir outputs reached 4.27 million cubic metres, so storage fell by 3.17 million cubic metres and the level dropped by about 0.32 metres.\n\nThe break-even thresholds give the conclusion its practical edge. Areal rainfall would have needed to reach about 48.9 millimetres, roughly forty-eight percent more than the weighted total. If only the headwater gauge changed, it would have needed about 279 millimetres while the other gauges stayed dry. Sensitivity tests showed that a smaller soil deficit softened the fall without reversing it, whereas a careless rainfall average could invent a rise. Measurement geometry mattered more than any single loss term.\n\nThree questions therefore belong in every similar headline. What area does each gauge represent, and what is the areal rainfall? How dry was the catchment, and how much rain became inflow rather than soil refill or evapotranspiration? What left the reservoir through evaporation, withdrawals, releases and seepage during the same period? Those questions respect both the resident who saw rain and the operator who watched the level fall.\n\nThe broader contribution is a habit of accounting before accusation. A true gauge reading can still be an unrepresentative claim about a catchment [1][3]. A real inflow can still be smaller than evaporation from a broad lake surface [7]. A falling reservoir can still be supplying exactly the town, fields and river it was built to serve. Evidence becomes persuasive when its area, timing and competing claims are stated together.\n\nRain at the headwater gauge is good news, but it is not yet water in storage. Between the cloud and the shoreline stand a map, a dry soil, a hot surface and a list of legitimate demands. Counting each of them turns a mystery into arithmetic, and arithmetic is where a fair argument about water should start.\n\nFor students, the exercise offers a compact lesson in hypothesis testing. The first hypothesis, that heavy headwater rain should raise the reservoir, fails once area weights are applied. A second hypothesis, that dry soil absorbed the difference, helps but does not act alone. A third, that evaporation and withdrawals exceeded inflow, completes the account. Evidence did not merely decorate a conclusion reached in advance; each ledger line removed part of the mystery until the remaining fall was the expected outcome.\n\nA final caution protects the argument from being stretched beyond its design. The fictional catchment proves that a falling reservoir during headwater rain is possible without leakage, theft or instrument failure. It does not prove that any particular real reservoir is well managed. Real judgement still needs measured inflow, inspected infrastructure, metered withdrawals and a gauge network dense enough to describe the basin. What the ledger supplies is the order in which those facts should be assembled, and the thresholds against which a surprising month should be tested before blame is assigned to anyone.\n\nThat ordering, repeated month after month, would make reservoir news calmer, fairer and much harder to misread for everyone who depends on stored water."
+    }
+  ],
+  "slug": "reservoir-headwater-gauge-areal-rainfall-soil-deficit-break-even-audit",
+  "tables": [
+    {
+      "caption": "Invented thirty-day rainfall ledger for a 200 square kilometre catchment with three gauges of unequal area weight.",
+      "rows": [
+        [
+          "Gauge",
+          "Represented area",
+          "Area weight",
+          "Rainfall",
+          "Weighted contribution"
+        ],
+        [
+          "Headwater",
+          "20 km2",
+          "0.10",
+          "120 mm",
+          "12 mm"
+        ],
+        [
+          "Middle",
+          "80 km2",
+          "0.40",
+          "40 mm",
+          "16 mm"
+        ],
+        [
+          "Lower",
+          "100 km2",
+          "0.50",
+          "10 mm",
+          "5 mm"
+        ],
+        [
+          "Catchment areal rainfall",
+          "200 km2",
+          "1.00",
+          "33 mm weighted",
+          "33 mm"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Reservoir storage change under declared sensitivity scenarios; outputs held at 4.27 million cubic metres and direct lake rain at 0.10 million cubic metres unless the rainfall estimator changes inflow.",
+      "rows": [
+        [
+          "Scenario",
+          "Stream inflow",
+          "Storage change",
+          "Level change",
+          "Verdict"
+        ],
+        [
+          "Base case, deficit 18 mm",
+          "1.00 million m3",
+          "-3.17 million m3",
+          "-0.32 m",
+          "Falls"
+        ],
+        [
+          "Smaller deficit, 10 mm",
+          "2.60 million m3",
+          "-1.57 million m3",
+          "-0.16 m",
+          "Falls"
+        ],
+        [
+          "Larger deficit, 26 mm",
+          "0 million m3",
+          "-4.17 million m3",
+          "-0.43 m",
+          "Falls"
+        ],
+        [
+          "Arithmetic mean rain, 56.7 mm",
+          "5.73 million m3",
+          "+1.56 million m3",
+          "+0.16 m",
+          "Rises"
+        ],
+        [
+          "Headwater gauge only, 120 mm",
+          "18.40 million m3",
+          "+14.23 million m3",
+          "+1.45 m",
+          "Rises"
+        ],
+        [
+          "Break-even areal rain, 48.9 mm",
+          "4.17 million m3",
+          "0 million m3",
+          "0 m",
+          "Steady"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Rain at the Headwater Gauge, Less Water in the Reservoir: Areal Rainfall, Soil Deficit and the Break-Even Audit"
+}
