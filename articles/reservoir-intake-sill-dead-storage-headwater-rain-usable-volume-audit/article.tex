@@ -1,0 +1,248 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of General Knowledge (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-LIV8n08jY8vJ
+% Published: 29 December 2026, 21:06 UTC (GMT) (2026-12-29T21:06:41Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of General Knowledge \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={Rain in the Headwaters, Less Water at the Tap: An Intake-Sill and Dead-Storage Audit of Reservoir Usable Volume},pdfauthor={Dragonfly Journal of General Knowledge},
+  pdfsubject={Dragonfly Journal of General Knowledge},pdfkeywords={reservoir usable volume, intake sill, dead storage, headwater rainfall, reservoir sedimentation, evaporation loss}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF GENERAL KNOWLEDGE\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}Rain in the Headwaters, Less Water at the Tap: An Intake-Sill and Dead-Storage Audit of Reservoir Usable Volume\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 21:06 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS103 · General Knowledge\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+The objective of this theoretical article is to audit why a reservoir can fall during a month with rain in its headwaters, and why its reported percentage can overstate water available at the tap. The method builds a declared composite reservoir with 12.0 cubic hectometres of total capacity, 3.0 below the intake sill as dead storage, and 9.0 of usable live storage. A thirty-day water balance combines areal rainfall, soil abstraction, runoff, baseflow, withdrawals, environmental release, seepage, and evaporation from the reservoir surface. The results show inflow of 0.396 cubic hectometres against outflow of 1.068, so usable storage falls from 2.400 to 1.728 cubic hectometres despite 40 millimetres at the headwater gauge. Total storage still reads 39.4 percent at month end, while usable storage is only 19.2 percent of live capacity. Doubling areal rain reverses the balance, whereas sediment encroachment or a higher effective sill removes usable days without changing the rain. The conclusion is therefore that public reporting should separate total, dead, and usable storage, state days of usable supply, and treat intake elevation as part of the water account. This contribution offers a novel, original audit frame for reading reservoir news.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} reservoir usable volume, intake sill, dead storage, headwater rainfall, reservoir sedimentation, evaporation loss}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-LIV8n08jY8vJ} (\url{https://andradepsa.github.io/dragonfly-general-knowledge/articles/reservoir-intake-sill-dead-storage-headwater-rain-usable-volume-audit/})\\[3pt]
+\textbf{Published:} 29 December 2026, 21:06 UTC (GMT)\\[3pt]
+\textbf{How to cite:} Rain in the Headwaters, Less Water at the Tap: An Intake-Sill and Dead-Storage Audit of Reservoir Usable Volume. Dragonfly Journal of General Knowledge. Published 29 December 2026, 21:06 UTC (GMT). \texttt{Dragonfly-LIV8n08jY8vJ}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+Rain falls in the hills above a town. A gauge in the headwaters records 40 millimetres during the month. Residents then hear that the reservoir level fell again. The two statements sound contradictory, yet both can be true at once. Rain at one gauge is not the same as inflow at the dam. Inflow at the dam is not the same as water that an intake can withdraw. A percentage of total capacity is not the same as usable supply. This article separates those four quantities with a small, transparent audit.
+
+The puzzle matters because reservoirs are often reported as one percentage. A bulletin may say that storage stands at 45 percent. Readers naturally hear that almost half the water remains available. That reading fails when a large share sits below the intake sill. The lowest outlet or intake cannot withdraw that lower pool by gravity. Engineers call the inaccessible lower volume dead storage. The volume above the sill, up to full supply level, is live or usable storage. A reservoir can therefore look half full in total terms. It can still hold only one quarter of its usable capacity.
+
+Sedimentation makes the distinction sharper over time. In the Serido basin of the Brazilian semiarid region, erosion and reservoir sedimentation produced measurable storage losses across eight reservoirs \cite{ref1}. Earlier work in semiarid Brazil linked sediment deposition to lower water availability and higher shortage risk \cite{ref2}. An Italian overview likewise treated sedimentation rate and storage capacity loss as linked management variables \cite{ref3}. Those studies concern real basins with their own histories. The present audit borrows their warning, not their numbers. Capacity written on an old design plate may no longer describe usable water.
+
+The problem addressed here is a reporting and reasoning problem. It is not a claim about any named dam, town, or river. The research question is direct: how much headwater rain must become runoff before a falling reservoir stops falling? A second question follows from the first. How large is the gap between total percentage and usable percentage when dead storage is one quarter of capacity? A third question concerns repair. Which changes move usable days, and which changes only move the headline? The unknown is not whether rain fell somewhere upstream. The uncertain part is how much rain survived soil, distance, evaporation, and withdrawals.
+
+Three common explanations compete in public conversation. The first explanation blames the gauge and calls the rain illusory. The second explanation blames withdrawals and treats every other term as small. The third explanation blames evaporation from a wide, shallow surface. Each explanation can be partly right in a given month. None of them, alone, explains the intake sill. Even a correct water balance can mislead if it ends at total volume. The audit therefore keeps two ledgers side by side. One ledger tracks total stored water. The other ledger tracks water above the sill.
+
+The contribution of this article is a new framework for that double ledger. It joins a thirty-day water balance to an intake-sill threshold. It then converts usable volume into days of supply at stated withdrawal rates. The framework is deliberately modest in its mathematics. Addition, subtraction, ratios, and break-even algebra carry the whole argument. That modesty is a virtue for general readers and local reporters. A mayor, a teacher, or a water user can rebuild every number. No hidden simulation stands between the reader and the result. The original element is the combined test, not any single formula.
+
+The article proceeds in four moves after this introduction. The theoretical background defines dead storage, live storage, area curves, and losses. The approach states every invented input and every exclusion before computing anything. The development section reports the base month, break-even rain, and sensitivity cases. It also tests sediment encroachment, a lowered intake, and reporting repair. The conclusion returns to the opening puzzle. Rain in the headwaters and less water at the tap can describe the same month. The sill explains why the second statement deserves its own number.
+
+A school reader can test the logic with a kitchen jug. Mark a line near the bottom of the jug. Water below that line represents dead storage in the model. Water above the line represents usable storage for the household. Pouring in a little water raises the total amount. The usable amount rises only after the lower pool is filled. Taking water out with a short straw shows the same threshold. The straw cannot reach the lowest layer, however clear it looks. Real intakes are larger and more complex than straws. The threshold idea, however, survives the change of scale.
+
+Public argument often fails at exactly this threshold. One side points to clouds over the hills and expects relief. Another side points to taps, pumps, and irrigation channels. A third side points to the white ring left on exposed banks. Each side observes something real. The dispute persists because each side reports a different ledger. Rain depth, withdrawal volume, evaporation loss, and usable storage are not interchangeable. A shared ledger would not end disagreement about priorities. It would at least locate the disagreement in named quantities \cite{ref1}.
+
+The general-knowledge value of the case lies in transfer. The same threshold reasoning appears in fuel tanks with unusable bottom fuel. It appears in batteries whose displayed charge hides a reserve. It appears in grain silos where the lowest grain may spoil. It appears in budgets where total funds include money already committed. In each setting, a headline total can overstate what is available. The reservoir case is stronger than an analogy, though. Its threshold is physical, surveyed, and tied to public health. Learning to ask for the sill is therefore a civic skill.
+
+This article also refuses two tempting shortcuts. It does not treat invented numbers as measurements of a real place. It does not treat cited studies as proof of the composite outcome. The studies establish that sedimentation, evaporation, and capacity loss are real mechanisms \cite{ref2}\cite{ref3}. The composite case establishes how those mechanisms interact with a sill. Keeping those roles separate protects both science and arithmetic. A reader who accepts the mechanisms can still challenge the inputs. A reader who changes the inputs can rerun the audit immediately.
+
+\section{Theoretical Background}
+A reservoir is a shaped basin, not a rectangular tank. Its surface area usually grows as water level rises. Volume therefore grows faster than level near the top. Near the bottom, a small level change may represent little volume. Height, area, and storage curves capture that geometry for planning \cite{ref4}. The same geometry governs evaporation loss, because evaporation acts on surface area. A wide shallow reservoir can lose much water without a dramatic level fall. A narrow deep reservoir can show the opposite pattern. Level alone is thus an incomplete public indicator.
+
+Headwater storage also behaves differently from a single downstream gauge. Long-term simulation of headwater reservoirs shows storage dynamics that vary across place and season \cite{ref5}. Rain may fall on only part of a catchment. Dry soil may absorb the first portion before runoff begins. Small upstream ponds may retain water that never reaches the main dam. Travel time can push part of the inflow into the next accounting month. For these reasons, gauge depth must pass through several conversions. Areal rainfall comes first, then abstraction, then runoff, then arrival timing.
+
+Evaporation belongs inside the storage equation, not outside it. Height-area-storage models were developed partly to include evaporation loss in reservoir planning \cite{ref4}. The yield, evaporation, and spill relation has also been framed as a regulation problem \cite{ref6}. In semiarid settings, evaporation and seepage can jointly shape the water balance \cite{ref7}. These losses continue on days when nobody opens a tap. They also continue while rain is falling upstream. A month can therefore receive real inflow and still lose storage. The sign of the balance depends on all terms together.
+
+Sedimentation changes the basin itself. Deposited sediment occupies volume that once held water. It can raise the bed near the dam and near the intake. It can also spread across shallow margins and enlarge exposed area. Work in semiarid Brazil found storage capacity shrinking through silting, with yield effects following \cite{ref2}. The Serido assessment reported sedimentation rates from 0.12 to 8.12 percent per decade \cite{ref1}. Rates vary widely, so no single rate should be copied into another basin. The mechanism, however, is general. Yesterday's capacity curve can become today's overstatement.
+
+Remote sensing and bathymetry help update that curve. Characterisation of water-supply reservoirs in Northeast Brazil found official capacities above remotely estimated capacities for empty reservoirs \cite{ref8}. The difference was attributed to sediment transport and volume loss. A case study of Murera reservoir in Kenya also tied sedimentation to reduced storage capacity \cite{ref9}. Such evidence supports periodic resurvey rather than blind trust in design volume. It also warns against treating a percentage as timeless. The denominator itself may have moved since construction.
+
+Dead storage needs careful language. In design, dead storage may be reserved for sediment over the project life. In operation, water below the lowest intake is not normally withdrawable. Those two ideas overlap, but they are not identical. Sediment can fill part of the dead pool while water remains above it. Sediment can also encroach above the sill and reduce live storage. A floating intake or pump may recover some lower water at extra cost. Water quality near the bed may limit that recovery. The audit therefore treats the sill as an operational threshold, not a law of nature.
+
+Usable days translate volume into a human timescale. A cubic hectometre is precise, but it is not intuitive for most readers. Days of supply at a stated withdrawal rate are easier to judge. The conversion must declare whether evaporation and releases are included. Gross days divide usable volume by withdrawal plus release. Net days divide usable volume by the observed net depletion rate. The two measures answer different questions. Gross days show demand pressure. Net days show how long the recent balance could continue. Reporting both prevents a single dramatic number from doing too much work.
+
+Finally, percentages need named denominators. Total percentage divides stored water by total capacity. Usable percentage divides water above the sill by live capacity. Capacity-loss percentage divides lost capacity by original capacity. These ratios can move in different directions during sedimentation. Mixing them creates false reassurance or false alarm. The theoretical claim of this article is simple. A reservoir bulletin should publish the sill, the dead volume, and usable days. Without those three items, rain news and storage news will keep seeming to contradict each other \cite{ref3}.
+
+Area curves also explain why shorelines can mislead observers. When level falls across a flat margin, exposed mud expands quickly. The visual change may look catastrophic before volume loss is extreme. When level falls inside a steep gorge, the shoreline barely moves. Volume loss may still be large because depth is great. Photographs therefore need a level gauge and a dated curve. Without them, two honest photographs can support opposite impressions. The audit uses volume and usable days to avoid that trap. It treats shoreline appearance as context, never as measurement.
+
+Rainfall conversion deserves the same discipline as storage conversion. A gauge samples a point, while a catchment integrates an area. Convective storms can soak one ridge and miss the next valley. Orographic rain can favour high ground far from the dam. Radar and satellite estimates can widen coverage, with their own errors. Soil moisture decides how much early rain becomes runoff. Vegetation, crusting, roads, and burned slopes alter that decision. Headwater reservoirs add another layer of retention and delay \cite{ref5}. A single gauge number is a beginning, not an inflow forecast.
+
+Evaporation estimates also carry uncertainty that should be declared. Pan measurements need coefficients before they become lake evaporation. Wind, humidity, water temperature, and fetch all modify loss. Shallow margins warm faster than the deep central pool. Height-area-storage functions help planners include this loss systematically \cite{ref4}. Yield and spill analysis shows why evaporation interacts with reliability \cite{ref6}. Evaporation-seepage modelling in semiarid regions reinforces the joint treatment \cite{ref7}. The composite audit uses one mean rate for transparency. A real bulletin should publish the method behind its evaporation term.
+
+Sediment distribution is rarely uniform across a reservoir bed. Coarse material settles near inflows and builds deltas. Fine material travels farther and may reach the dam face. Density currents can carry sediment along the bed during floods. Drawdown can remobilise deposits and move them toward outlets. A single encroachment volume therefore hides spatial detail. Bathymetric survey turns that hidden detail into a new capacity curve \cite{ref8}\cite{ref9}. The audit compresses the survey result into one threshold shift. That compression is acceptable for teaching, not for engineering design.
+
+\section{Approach}
+The approach is a declared composite audit, not a field study. Every reservoir dimension, rainfall depth, and withdrawal rate below is invented. No real dam, catchment, gauge, or community was measured. The method uses a thirty-day accounting period and a single reservoir. The selection criteria favour round numbers that readers can verify by hand. The sample is one composite case with several sensitivity scenarios. This design tests reasoning and reporting, rather than estimating any real water supply.
+
+The protocol has five steps. Step one fixes total capacity, dead storage, and live storage. Step two converts headwater gauge rain into areal rain and runoff. Step three adds baseflow and subtracts withdrawals, release, seepage, and evaporation. Step four converts end storage into total percentage, usable percentage, and usable days. Step five repeats the balance under changed rain, demand, sediment, and intake assumptions. The analysis compares each scenario with the same base month. The review of sources supplies mechanisms and warnings, while arithmetic supplies the case results.
+
+The invented reservoir holds 12.0 cubic hectometres at full supply level. Dead storage below the intake sill equals 3.0 cubic hectometres. Live storage therefore equals 9.0 cubic hectometres. The month begins with 5.40 cubic hectometres stored in total. Usable storage at the start equals 5.40 minus 3.0, or 2.40. Total storage begins at 45.0 percent of total capacity. Usable storage begins at 26.7 percent of live capacity. That opening gap of 18.3 percentage points is the first audit finding.
+
+Rainfall inputs distinguish the gauge from the catchment. The headwater gauge records 40 millimetres in the month. Areal mean rainfall over the 80 square kilometre catchment is set at 28 millimetres. The lower areal value represents uneven storm coverage. Soil and surface abstraction absorb the first 18 millimetres. The remaining 10 millimetres are multiplied by a runoff coefficient of 0.42. Effective runoff depth is therefore 4.2 millimetres over the catchment. That depth produces 0.336 cubic hectometres of runoff inflow. Baseflow adds another 0.060 cubic hectometres during the month.
+
+Loss and demand inputs are stated as daily rates. Supply and irrigation withdrawals equal 0.021 cubic hectometres per day. Environmental release equals 0.004 cubic hectometres per day. Seepage equals 0.002 cubic hectometres per day. Mean surface area during the month is set at 1.72 square kilometres. Evaporation equals 5.0 millimetres per day over that area. Thirty days of evaporation therefore remove 0.258 cubic hectometres. Total outflow and loss equal 1.068 cubic hectometres for the month. Total inflow equals 0.396 cubic hectometres, leaving a net change of minus 0.672.
+
+Inclusion and exclusion rules keep the model honest. The data include only terms that change stored volume within thirty days. The source for each mechanism is cited, but no source supplies the invented inputs. Exclusion removes hydropower revenue, flood routing, and water-quality treatment costs. Exclusion also removes groundwater pumping that might substitute for reservoir supply. Those topics matter in real management, yet they would blur the sill test. Prediction of reservoir sedimentation can use measured hydrometeorological data in richer models \cite{ref10}. Reassessment of supply capacity under climate change and sediment deposition likewise needs local evidence \cite{ref11}. This audit claims less, so that its arithmetic can be checked completely.
+
+Three checks guard against internal inconsistency. First, usable storage can never exceed total storage in any scenario. Second, usable percentage uses live capacity, never total capacity, as denominator. Third, scenario changes alter one main assumption at a time, unless stated otherwise. Break-even rain is solved by setting net change to zero. Sensitivity cases then ask which lever can plausibly reach that break-even point. The procedure is replicable with a pocket calculator. Its limits are equally clear. Real basins need surveyed curves, gauged inflow, metered demand, and dated sediment data.
+
+A worked miniature check precedes the full month. If total storage equalled dead storage, usable storage would be zero. The reservoir would still contain 3.0 cubic hectometres of water. Its total percentage would read 25.0 percent. Its usable percentage would read zero, correctly signalling supply failure. If total storage equalled 12.0, usable storage would equal 9.0. Both percentages would then read 100 percent. The gap between percentages is largest in relative terms near the sill. That behaviour is exactly why low-storage bulletins need both numbers.
+
+Uncertainty is handled by scenario range rather than false precision. Rainfall coverage, abstraction, and runoff coefficient are varied together in the rain cases. Demand is varied separately through the withdrawal cut. Sediment and intake cases vary the threshold rather than the weather. This separation shows which uncertainty belongs to climate and which to infrastructure. A probabilistic forecast would need distributions for each input. The present audit avoids inventing those distributions. It reports break-even values that any local team can compare with observations.
+
+Rounding follows a fixed rule throughout the article. Volumes are shown to three decimal places in cubic hectometres. Percentages are shown to one decimal place. Days are shown to one decimal place when derived from rates. Small differences in the last digit do not change any conclusion. The base net loss remains near two thirds of a cubic hectometre. The reporting gap remains near twenty percentage points. The break-even gauge rain remains far above the observed value. Robustness to rounding is part of the audit design.
+
+The audit also records what would falsify its explanation. Gauged inflow far above the runoff estimate would break the conversion chain. Metered withdrawals far below the stated rate would break the demand term. A surveyed sill far below the assumed threshold would shrink dead storage. Each falsifier points to a measurement that a real operator can publish. That openness distinguishes an audit from a rhetorical device. The composite case invites replacement of every invented input with local evidence.
+
+\section{Development and Discussion}
+The base month shows the puzzle in full. Inflow reaches 0.396 cubic hectometres, while outflow and loss reach 1.068. Net storage change is therefore minus 0.672 cubic hectometres. Total storage falls from 5.400 to 4.728 cubic hectometres. Usable storage falls from 2.400 to 1.728 cubic hectometres. The total percentage falls from 45.0 to 39.4 percent. The usable percentage falls from 26.7 to 19.2 percent. Results show a 20.2 percentage point reporting gap at month end. Rain was real, inflow was real, and usable supply still declined.
+
+The level fall is smaller than the volume story suggests. Mean surface area near the operating range is about 1.76 square kilometres. Dividing the volume loss by that area gives a level fall near 0.38 metres. A resident watching the shoreline might call that a modest drop. The usable ledger tells a stricter story. Usable storage lost 28.0 percent of its starting value in one month. Gross usable days fell from 96.0 to 69.1 days at withdrawal plus release. Net days to the sill fell from about 107 to about 77 days. Evidence from the two ledgers points in the same direction, with different urgency.
+
+Break-even arithmetic explains how much rain was missing. Holding losses and demand fixed, inflow must equal 1.068 cubic hectometres. After baseflow, runoff must supply 1.008 cubic hectometres. Over 80 square kilometres, that runoff equals 12.6 millimetres of effective depth. With 18 millimetres of abstraction and a 0.42 coefficient, areal rain must reach 48.0 millimetres. If areal rain remains 70 percent of gauge rain, the gauge must record about 68.6 millimetres. The observed gauge value was 40 millimetres. The shortfall is therefore not a rounding error. It is a conversion chain with several loss points.
+
+Doubling areal rain changes the sign of the month. Areal rain rises from 28 to 56 millimetres in that scenario. Effective runoff depth becomes 15.96 millimetres after abstraction and coefficient. Runoff inflow rises to about 1.277 cubic hectometres. Adding baseflow and subtracting the same outflow gives a net gain near 0.269. Usable storage ends near 2.669 cubic hectometres, or 29.7 percent of live capacity. This finding protects the audit from a one-sided message. Enough rain, spread widely enough, does refill usable storage. The threshold is simply higher than the headline gauge suggests.
+
+Removing runoff shows the value of the rain that did arrive. With baseflow alone, net change becomes minus 1.008 cubic hectometres. Usable storage would end at 1.392 cubic hectometres, or 15.5 percent. The actual rain therefore preserved 0.336 cubic hectometres of usable storage. That preservation equals about 13.4 gross days at withdrawal plus release. Calling the rain useless would be wrong. Calling it sufficient would also be wrong. The audit replaces both slogans with a measured contribution. It also shows why residents can welcome rain and still face restrictions.
+
+Demand reduction helps, but within clear limits. Cutting supply and irrigation withdrawals by 20 percent saves 0.126 cubic hectometres. Usable storage then ends at 1.854 cubic hectometres, or 20.6 percent. The month still loses usable water, although more slowly. Halving evaporation would save 0.129 cubic hectometres, a similar amount. Such evaporation control is rarely available at reservoir scale, however. Demand restraint is usually more governable than surface loss. Neither lever alone reaches break-even in the base month. Combined restraint, lower release where lawful, and extra inflow would be needed.
+
+Sediment encroachment attacks the denominator and the threshold together. Suppose resurvey finds 0.6 cubic hectometres of sediment above the old dead pool. Effective dead storage becomes 3.6 cubic hectometres. Live capacity falls from 9.0 to 8.4 cubic hectometres. The same starting water volume then contains only 1.800 usable cubic hectometres. Usable percentage at the start becomes 21.4 percent, not 26.7 percent. After the same net loss, usable storage ends at 1.128 cubic hectometres. That ending value is 13.4 percent of reduced live capacity. No extra drought is required for that deterioration.
+
+This sediment case matches the warning from field literature. Storage loss through deposition reduced availability in semiarid Brazil \cite{ref2}. Serido reservoirs showed wide variation in sedimentation rate and lifespan \cite{ref1}. Italian reservoirs also required joint assessment of sedimentation and capacity loss \cite{ref3}. A Kenyan case linked sedimentation directly to storage capacity decline \cite{ref9}. The composite numbers here are invented, but the direction is documented. Sediment management techniques exist, from watershed control to flushing and dredging \cite{ref12}. Each technique carries cost, timing, and downstream sediment consequences. Ignoring sediment until the intake sucks air is the costliest option.
+
+Lowering the effective intake moves the threshold in the opposite direction. Suppose a floating intake or pump can safely recover 1.5 cubic hectometres below the sill. Effective dead storage falls to 1.5 cubic hectometres. Live capacity rises to 10.5 cubic hectometres for accounting purposes. Starting usable storage becomes 3.900 cubic hectometres, or 37.1 percent. Ending usable storage becomes 3.228 cubic hectometres, or 30.7 percent. The gain equals 60 gross days at withdrawal plus release. That gain is large, yet it is not free water. Pumping energy, turbidity, algae, metals, and ecological reserve rules may limit use.
+
+Reporting repair is cheaper than either dredging or pumping. A bulletin can publish total storage, dead storage, usable storage, and usable days. It can state the intake sill elevation and the date of the capacity curve. It can separate gauge rain, areal rain, estimated runoff, and measured inflow. It can also state whether percentages use total or live capacity. Those five disclosures would have prevented the opening contradiction. Readers would see 39.4 percent total beside 19.2 percent usable. They would also see 69 gross days rather than an abstract volume. Transparency does not create water, but it creates earlier and fairer decisions.
+
+The audit has limits that should not be hidden. A single runoff coefficient cannot represent storm intensity or antecedent moisture. Abstraction of 18 millimetres is a teaching assumption, not a soil survey. Evaporation is held constant while area changes only slightly. Sediment is treated as a threshold shift, not as a spatial deposit. Water quality below the sill is discussed but not modelled. Real operation also faces legal priorities, flood space, and dam safety rules. Those limits argue for local measurement before real decisions. They do not weaken the reporting lesson, because the sill gap appears under every scenario.
+
+A weekly view would sharpen the same lesson. Suppose most rain arrives in the final five days of the month. Early withdrawals and evaporation draw usable storage down first. Late runoff then replaces only part of that drawdown. A monthly bulletin issued before the storm would look alarming. A bulletin issued after the storm might claim recovery too early. Neither bulletin would be lying about its own date. Both would need the sill ledger to show remaining usable days. Timing therefore joins threshold and conversion as a third source of confusion. Daily usable storage, even estimated, beats monthly total percentage.
+
+Equity enters once restrictions are discussed. A town supply, a hospital, small farms, and a large irrigator do not face equal harm. Cutting every user by the same percentage sounds neutral. It may still leave essential services exposed while protecting discretionary use. Usable days should therefore be reported by priority class where law allows. Environmental release also protects downstream users and ecosystems. Treating release as waste would move scarcity rather than solve it. The composite audit keeps release visible for that reason. A fair restriction plan starts from the same ledger as the hydrology.
+
+Communication repair can be tested before the next dry season. A bulletin template can carry five fixed lines every week. Line one states total storage and total percentage. Line two states dead storage and the intake sill elevation. Line three states usable storage, usable percentage, and gross usable days. Line four states gauge rain, areal rain, and estimated inflow. Line five states the capacity-curve survey date. Readers can then track change without relearning the format. Journalists can quote the usable line without hunting through appendices.
+
+Investment choices also look different through the sill ledger. Watershed erosion control protects live capacity slowly and broadly \cite{ref1}\cite{ref12}. Dredging near the intake protects withdrawal quickly but may need repetition. A floating intake buys access to lower water without removing sediment. Demand efficiency buys days without touching the basin at all. Each option should be priced per usable day gained, not per total volume moved. That unit exposes projects that raise total storage while leaving the sill problem untouched. It also rewards maintenance that preserves the existing threshold. The cheapest cubic hectometre may be the one never lost to sediment.
+
+Climate variability strengthens the case for threshold reporting. Hotter months raise evaporation from the same surface area. Intense storms may raise runoff while also raising sediment delivery. Longer dry spells increase the value of every usable day. Supply capacity reassessment under climate change and sediment deposition points in this direction \cite{ref11}. Prediction tools for sedimentation can support earlier intervention \cite{ref10}. None of these tools replaces a clear public ledger. They feed it with better estimates. The sill remains the point where estimates become decisions.
+
+A neighbouring reservoir comparison would need the same care. Two dams can receive similar rain and report opposite movements. One may have a shallow sill and a narrow surface. The other may have a high sill, wide margins, and heavy sediment. Comparing only total percentages would rank them unfairly. Comparing usable days, evaporation area, and capacity-curve age would explain the difference. Regional bulletins should therefore standardise the sill ledger across dams. Standardisation also prevents selective reporting during politically sensitive droughts. The public can then see whether scarcity is climatic, structural, or managerial.
+
+\section{Conclusion}
+The objective was to explain falling usable storage during a month with headwater rain. The method joined a thirty-day water balance to an intake-sill threshold. It separated gauge rain, areal rain, runoff, total storage, dead storage, and usable storage. The results show inflow of 0.396 against outflow of 1.068 cubic hectometres. Usable storage fell from 2.400 to 1.728 cubic hectometres. Total storage still read 39.4 percent, while usable storage read only 19.2 percent. That gap is the central finding of the audit.
+
+The conclusion is therefore practical rather than paradoxical. Rain must survive catchment abstraction before it becomes runoff. Runoff must exceed withdrawals, release, seepage, and evaporation before storage rises. Stored water must sit above the intake sill before it becomes supply. Sedimentation can move that threshold and shrink live capacity over time \cite{ref1}\cite{ref2}. Height-area-storage relations and evaporation belong in the same public account \cite{ref4}. A bulletin that hides the sill will keep manufacturing surprise.
+
+This contribution advances reservoir reporting by adding usable days to the headline. The novel element is the combined sill, balance, and days test in one replicable frame. It extends familiar storage accounting toward decisions that residents actually face. Managers should publish the capacity-curve date and resurvey after major sediment events. They should state break-even rain beside observed rain during dry months. They should evaluate floating intakes only with quality and ecological safeguards. Sediment management should begin before encroachment reaches the intake \cite{ref12}.
+
+A final sentence can replace the misleading headline. The reservoir did not ignore the rain, and the rain did not fail to fall. The catchment kept part of the rain, the surface lost part of the storage, and the sill withheld the lower pool. Once those three facts are printed together, the month makes sense. Less water at the tap can honestly follow rain in the headwaters.
+
+Teachers can reuse the audit without specialist software. Students can change one input and defend the new result. They can argue whether demand cuts or intake recovery deserve priority. They can search for the sill and capacity date in a real bulletin. That search turns general knowledge into evidence practice. It also honours the hypotheses-and-evidence skill behind this theme. A claim about rain becomes a chain of conversions. Each link can be questioned, measured, or replaced.
+
+The final recommendation is modest enough to adopt immediately. Print total and usable percentages together, every time. Print dead storage and usable days beside them. Date the capacity curve and name the intake threshold. With those habits, the next headwater storm will still bring hope. It will no longer bring a false promise. The reservoir can fall, the rain can be real, and the public can understand both. That understanding is the usable storage this article aims to protect.
+
+Operators should also archive each weekly ledger without silent revision. Corrections can be appended with dates and reasons. That archive lets citizens check whether forecasts improved over time. It lets researchers separate weather surprise from accounting surprise. It protects honest managers when rain arrives but storage still falls. A visible record is part of water infrastructure, even though it holds no water.
+
+The sill ledger finally changes the question asked after rain. Instead of asking why the reservoir betrayed the storm, readers ask better questions. How much rain covered the catchment, and how much became runoff? How much water left through taps, release, seepage, and evaporation? How much remaining water sits above the intake? Those questions turn disappointment into diagnosis. Diagnosis is the first usable product of a dry month.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Declared composite thirty-day reservoir water balance with intake-sill dead storage; all inputs are invented. Source: Declared composite teaching model computed in this article; no real reservoir, catchment, gauge or community was measured.}\begin{tabularx}{\linewidth}{>{\hsize=0.952\hsize\raggedright\arraybackslash}X>{\hsize=0.848\hsize\raggedright\arraybackslash}X>{\hsize=1.200\hsize\raggedright\arraybackslash}X}\toprule Term & Volume (hm3) & Note \\ Starting total storage & 5.400 & 45.0 percent of total capacity \\ Starting usable storage & 2.400 & 26.7 percent of live capacity \\ Runoff inflow & 0.336 & 4.2 mm over 80 km2 catchment \\ Baseflow inflow & 0.060 & Declared composite input \\ Withdrawals & -0.630 & 0.021 hm3 per day for 30 days \\ Environmental release & -0.120 & 0.004 hm3 per day for 30 days \\ Seepage & -0.060 & 0.002 hm3 per day for 30 days \\ Evaporation & -0.258 & 5.0 mm per day over 1.72 km2 \\ Net change & -0.672 & Inflow 0.396 minus outflow 1.068 \\ Ending usable storage & 1.728 & 19.2 percent of live capacity \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Sensitivity of ending usable storage to rain, demand, sediment encroachment and intake recovery in the declared composite reservoir. Source: Declared composite scenarios computed in this article from the stated invented inputs; one main assumption changes per row.}\begin{tabularx}{\linewidth}{>{\hsize=1.068\hsize\raggedright\arraybackslash}X>{\hsize=0.809\hsize\raggedright\arraybackslash}X>{\hsize=0.809\hsize\raggedright\arraybackslash}X>{\hsize=1.314\hsize\raggedright\arraybackslash}X}\toprule Scenario & Ending usable (hm3) & Usable percent & Reading \\ Base month & 1.728 & 19.2 & Falls despite headwater rain \\ No runoff inflow & 1.392 & 15.5 & Rain preserved 0.336 hm3 \\ Double areal rain & 2.669 & 29.7 & Balance turns positive \\ Withdrawals cut 20 percent & 1.854 & 20.6 & Helps but does not break even \\ Sediment encroachment 0.6 hm3 & 1.128 & 13.4 & Threshold and capacity both worsen \\ Intake recovery 1.5 hm3 & 3.228 & 30.7 & Sixty extra gross days, with safeguards \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Usable storage = total storage - dead storage; start: 5.400 - 3.000 = 2.400 hm3\end{equation}
+\begin{equation}Runoff depth = (28 - 18) x 0.42 = 4.2 mm; runoff volume = 0.0042 x 80000000 = 336000 m3\end{equation}
+\begin{equation}Net change = (0.336 + 0.060) - (0.630 + 0.120 + 0.060 + 0.258) = -0.672 hm3\end{equation}
+\begin{equation}Ending usable percent = 1.728 / 9.000 x 100 = 19.2 percent\end{equation}
+\begin{equation}Break-even areal rain: (P - 18) x 0.42 = 12.6 mm, so P = 48.0 mm\end{equation}
+\begin{equation}Gross usable days at month end = 1.728 / (0.021 + 0.004) = 69.1 days\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants or personal data were involved; the reservoir, catchment, gauge and community are declared composite teaching constructions, and no real place or person was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every declared composite input and calculation is fully stated in the text, tables and equations of this article.
+\paragraph{Author Contributions} The author conceived the study, built the declared composite audit, performed all calculations and wrote the article.
+\paragraph{License} This article is published under the Creative Commons Attribution 4.0 International license (CC BY 4.0).
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Rabelo, Davi Rodrigues; Araújo, José Carlos de; Cavalcante, Andrea Almeida (2025). Impacts of erosion and sedimentation on reservoirs in the Seridó river basin: a hydrosedimentological assessment in the brazilian semiarid region. \textit{RBRH}. \url{https://doi.org/10.1590/2318-0331.302520250001}
+\bibitem{ref2} de Araújo, José Carlos; Güntner, Andreas; Bronstert, Axel (2006). Loss of reservoir volume by sediment deposition and its impact on water availability in semiarid Brazil. \textit{Hydrological Sciences Journal}. \url{https://doi.org/10.1623/hysj.51.1.157}
+\bibitem{ref3} Patro, Epari Ritesh; De Michele, Carlo; Granata, Gianluca; Biagini, Chiara (2022). Assessment of current reservoir sedimentation rate and storage capacity loss: An Italian overview. \textit{Journal of Environmental Management}. \url{https://doi.org/10.1016/j.jenvman.2022.115826}
+\bibitem{ref4} Adeloye, Adebayo; Wuni, Ibrahim; Dau, Quan; Soundharajan, B.-S.; Kasiviswanathan, K. (2019). Height--Area--Storage Functional Models for Evaporation-Loss Inclusion in Reservoir-Planning Analysis. \textit{Water}. \url{https://doi.org/10.3390/w11071413}
+\bibitem{ref5} van der Laan, E.; Hazenberg, P.; Weerts, A. H. (2024). Simulation of long-term storage dynamics of headwater reservoirs across the globe using public cloud computing infrastructure. \textit{Science of the Total Environment}. \url{https://doi.org/10.1016/j.scitotenv.2024.172678}
+\bibitem{ref6} Campos, José Nilson Bezerra (2010). Modeling the Yield--Evaporation--Spill in the Reservoir Storage Process: The Regulation Triangle Diagram. \textit{Water Resources Management}. \url{https://doi.org/10.1007/s11269-010-9616-x}
+\bibitem{ref7} Sivapragasam, C.; Vasudevan, G.; Maran, J.; Bose, C.; Kaza, S.; Ganesh, N. (2008). Modeling Evaporation-Seepage Losses for Reservoir Water Balance in Semi-arid Regions. \textit{Water Resources Management}. \url{https://doi.org/10.1007/s11269-008-9303-3}
+\bibitem{ref8} Nascimento, Vladimir Fonseca; Ribeiro Neto, Alfredo (2017). Characterization of reservoirs for water supply in Northeast Brazil using high resolution remote sensing. \textit{RBRH}. \url{https://doi.org/10.1590/2318-0331.0217170060}
+\bibitem{ref9} Iradukunda, Parfait; Bwambale, Erion (2021). Reservoir sedimentation and its effect on storage capacity -- A case study of Murera reservoir, Kenya. \textit{Cogent Engineering}. \url{https://doi.org/10.1080/23311916.2021.1917329}
+\bibitem{ref10} Lukas, P.; Melesse, A. M.; Kenea, T. T. (2024). Predicting reservoir sedimentation using multilayer perceptron - Artificial neural network model with measured and forecasted hydrometeorological data in Gibe-III reservoir, Omo-Gibe River basin, Ethiopia. \textit{Journal of Environmental Management}. \url{https://doi.org/10.1016/j.jenvman.2024.121018}
+\bibitem{ref11} Bekri, Eleni S.; Economou, Polychronis; Yannopoulos, Panayotis C.; Demetracopoulos, Alexander C. (2021). Reassessing Existing Reservoir Supply Capacity and Management Resilience under Climate Change and Sediment Deposition. \textit{Water}. \url{https://doi.org/10.3390/w13131819}
+\bibitem{ref12} Morris, Gregory L. (2016). Sediment Management Techniques. \textit{Extending the Life of Reservoirs: Sustainable Sediment Management for Dams and Run-of-River Hydropower}. \url{https://doi.org/10.1596/978-1-4648-0838-8_ch7}
+\end{thebibliography}
+\end{document}
