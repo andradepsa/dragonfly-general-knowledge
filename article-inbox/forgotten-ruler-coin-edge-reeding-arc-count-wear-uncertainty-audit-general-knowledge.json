@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a simple identification claim made for an old coin whose ruler nobody remembers. The claim says that counting surviving edge reeds inside a readable arc, then scaling to the full circle, recovers the original reed total. The method builds an invented composite ledger of seventy-two fictional worn coins, each originally carrying one hundred and twenty reeds on a twenty-four-millimetre rim. Four groups of eighteen coins offer readable arcs of sixty, ninety, one hundred and twenty, and one hundred and eighty degrees, with identical wear in every group. Arc counting is compared with measuring the pitch between surviving reeds, and both are judged against a tolerance of three reeds. The results show arc counting passing only twenty-eight of seventy-two coins, with every failure underestimating the truth because wear removes reeds but never creates them. Pitch measurement passes sixty-eight of seventy-two coins, and its errors scatter on both sides of the truth. Interval reporting contains the truth but grows too wide on short arcs. The conclusion is that a scaled arc count is a lower bound, not an identification, and that pitch, diameter, weight, and legend must vote together before a worn coin is named.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite ledger, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the seventy-two worn coins, reed counts, arcs, wear distribution and pass counts are invented composite teaching constructions declared as such in the text, and no real coin, collection or owner was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Circumference of a 24 mm coin: 3.1416 x 24 = 75.40 mm",
+    "Original reed pitch: 75.40 / 120 = 0.628 mm per reed",
+    "Arc estimate: estimate = visible count x 360 / arc degrees; group A with 18 visible: 18 x 360 / 60 = 108 reeds",
+    "One missing reed costs: 360 / 60 = 6 reeds in group A, but 360 / 180 = 2 reeds in group D",
+    "Boundary doubt of one reed scales identically: plus or minus 6 reeds at 60 degrees, plus or minus 2 at 180 degrees",
+    "Pitch estimate: total = circumference / pitch = 75.40 / 0.628 = 120 reeds",
+    "Ten-pitch span: 10 x 0.628 = 6.28 mm; a 0.05 mm reading error keeps the estimate near 119 to 121 reeds",
+    "Pass rates: arc counting 28 / 72 = 38.9 percent; pitch measurement 68 / 72 = 94.4 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "coins",
+    "coinage",
+    "money",
+    "mint",
+    "uncertainty",
+    "measurement"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:12:50Z",
+  "references": [
+    {
+      "authors": "Grierson, P.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://search.library.wisc.edu/catalog/999697597302121",
+      "title": "Numismatics",
+      "url": "https://search.library.wisc.edu/catalog/999697597302121",
+      "year": 1975
+    },
+    {
+      "authors": "Burnett, A.",
+      "database": "University of California Press",
+      "source": "University of California Press / British Museum",
+      "source_site": "https://www.google.ca/books/edition/Coins/Kkm-wAEACAAJ?hl=en&sa=X&ved=2ahUKEwiJ_ZDH3c2YAxUhvokEHXGlNv0QiqUDegQIDxAO",
+      "title": "Coins",
+      "url": "https://www.google.ca/books/edition/Coins/Kkm-wAEACAAJ?hl=en&sa=X&ved=2ahUKEwiJ_ZDH3c2YAxUhvokEHXGlNv0QiqUDegQIDxAO",
+      "year": 1991
+    },
+    {
+      "authors": "Perth Mint",
+      "database": "Perth Mint",
+      "source": "Perth Mint",
+      "source_site": "https://www.perthmint.com/news/collector/coin-collecting/how-isaac-newton-helped-shape-our-coins",
+      "title": "How Isaac Newton helped shape our coins",
+      "url": "https://www.perthmint.com/news/collector/coin-collecting/how-isaac-newton-helped-shape-our-coins",
+      "year": 2015
+    },
+    {
+      "authors": "Howgego, C.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/Ancient-History-from-Coins/Howgego/p/book/9780415089937",
+      "title": "Ancient History from Coins",
+      "url": "https://www.routledge.com/Ancient-History-from-Coins/Howgego/p/book/9780415089937",
+      "year": 1995
+    },
+    {
+      "authors": "Redish, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://ideas.repec.org/b/cup/cbooks/9780521570916.html",
+      "title": "Bimetallism: An Economic and Historical Analysis",
+      "url": "https://ideas.repec.org/b/cup/cbooks/9780521570916.html",
+      "year": 2000
+    },
+    {
+      "authors": "Sargent, T. J.; Velde, F. R.",
+      "database": "Princeton University Press",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/books/ebook/9781400851621/the-big-problem-of-small-change-0",
+      "title": "The Big Problem of Small Change",
+      "url": "https://press.princeton.edu/books/ebook/9781400851621/the-big-problem-of-small-change-0",
+      "year": 2002
+    },
+    {
+      "authors": "Selgin, G. A.",
+      "database": "University of Michigan Press",
+      "source": "University of Michigan Press",
+      "source_site": "https://books.google.com/books?id=AAbe9PdbVaEC",
+      "title": "Good Money: Birmingham Button Makers, the Royal Mint, and the Beginnings of Modern Coinage, 1775-1821",
+      "url": "https://books.google.com/books?id=AAbe9PdbVaEC",
+      "year": 2008
+    },
+    {
+      "authors": "Casey, P. J.",
+      "database": "Batsford",
+      "source": "Batsford",
+      "source_site": "https://vufind.lboro.ac.uk/Record/333212/Details",
+      "title": "Understanding Ancient Coins: An Introduction for Archaeologists and Historians",
+      "url": "https://vufind.lboro.ac.uk/Record/333212/Details",
+      "year": 1986
+    },
+    {
+      "authors": "Metcalf, W. E. (ed.)",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://doi.org/10.1093/oxfordhb/9780195305746.001.0001",
+      "title": "The Oxford Handbook of Greek and Roman Coinage",
+      "url": "https://doi.org/10.1093/oxfordhb/9780195305746.001.0001",
+      "year": 2012
+    },
+    {
+      "authors": "Crawford, M. H.",
+      "database": "Methuen",
+      "source": "Methuen",
+      "source_site": "https://books.google.com/books?id=84_G_8q6WQcC",
+      "title": "Coinage and Money under the Roman Republic: Italy and the Mediterranean Economy",
+      "url": "https://books.google.com/books?id=84_G_8q6WQcC",
+      "year": 1985
+    },
+    {
+      "authors": "Joint Committee for Guides in Metrology",
+      "database": "BIPM",
+      "source": "Bureau International des Poids et Mesures",
+      "source_site": "https://www.bipm.org/documents/20126/2071204/JCGM_GUM-1.pdf/74e7aa56-2403-7037-f975-cd6b555b80e6?version=2.5&t=1772728143745&download=true",
+      "title": "Guide to the Expression of Uncertainty in Measurement - Part 1: Introduction (JCGM GUM-1:2023)",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_GUM-1.pdf/74e7aa56-2403-7037-f975-cd6b555b80e6?version=2.5&t=1772728143745&download=true",
+      "year": 2023
+    },
+    {
+      "authors": "Bloch, M.",
+      "database": "Alfred A. Knopf",
+      "source": "Alfred A. Knopf",
+      "source_site": "https://books.google.com/books?id=ZKgmzgEACAAJ&newbks=0",
+      "title": "The Historian's Craft",
+      "url": "https://books.google.com/books?id=ZKgmzgEACAAJ&newbks=0",
+      "year": 1953
+    },
+    {
+      "authors": "Tosh, J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://librarysearch.lse.ac.uk/nde/fulldisplay/alma99148675105102021/44LSE_INST:44LSE_VU1NDE/en",
+      "title": "The Pursuit of History: Aims, Methods and New Directions in the Study of History",
+      "url": "https://librarysearch.lse.ac.uk/nde/fulldisplay/alma99148675105102021/44LSE_INST:44LSE_VU1NDE/en",
+      "year": 2015
+    },
+    {
+      "authors": "Ministerio da Educacao",
+      "database": "Ministerio da Educacao",
+      "source": "Ministerio da Educacao",
+      "source_site": "http://basenacionalcomum.mec.gov.br/",
+      "title": "Base Nacional Comum Curricular",
+      "url": "http://basenacionalcomum.mec.gov.br/",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old coin rests in a drawer, a school box, or a family envelope. The face shows a ruler nobody in the room can name. The legend is worn at the rim. The date, if there was one, has faded into the field. Someone turns the coin over and asks a simple question. What is this piece, and how could anyone know? Numismatics begins with exactly that kind of object, small, stamped, and incomplete [1].\n\nThe portrait is the most inviting clue and often the least reliable one. Hair, crown, and profile survive unevenly under wear. A familiar face can mislead when several rulers copied the same pose. A strange face can belong to a common issue struck for decades. Coins are mass-produced sources, so identity normally rests on several features read together [2]. No single feature should carry the whole identification alone.\n\nThis article turns the coin sideways and looks at its edge. Many machine-made coins carry fine parallel ridges around the rim. The ridges are called reeding in American usage and milling in British usage. They were not added as decoration. A patterned edge made clipping visible, because shaving metal from the rim broke the regular pattern [3]. The edge was therefore a security device before it became a habit.\n\nThat history creates a tempting modern claim. If the ridges were made by machine, their number should be exact. If their number is exact, counting them should identify the denomination. The claim sounds clean, mechanical, and final. It also ignores the life of the coin after minting. Pockets, counters, soil, and cleaning remove or flatten exactly the feature being counted [3].\n\nThe problem studied here is narrower than naming the ruler. Suppose a worn coin once had a known number of edge reeds. Suppose only part of the edge remains readable today. A reader counts the surviving reeds inside a clear arc. The reader then scales that count to the full circle. How far can that estimate stray from the original number? That question can be answered with arithmetic alone.\n\nThe gap matters because scaling hides two different errors. The first error is ordinary boundary doubt at the ends of the arc. The second error is one-sided loss, since wear removes reeds but never creates them. A short arc multiplies both errors by a large factor. A long arc multiplies them by a small factor. The same careful counting can therefore produce very different reliability.\n\nThe objective of this theoretical article is to audit that scaling claim. The method uses an invented composite ledger of seventy-two fictional worn coins. Every coin in the ledger originally had one hundred and twenty reeds. The coins differ only in the length of readable arc and in how many reeds wear erased. That artificial sameness is deliberate, because it isolates the counting method from history.\n\nThe contribution is a new approach to a familiar identification habit. Instead of asking whether the edge looks convincing, the audit asks what the count can prove. It compares arc counting with measuring the spacing, or pitch, between surviving reeds. It also tests reporting an interval rather than a single proud number. The conclusion will be practical: count the arc if you must, but measure the pitch before you name the coin.\n\nA drawer coin also arrives without paperwork. Nobody recorded where it was found, who carried it, or what it bought. That missing provenance is normal for small change and fatal for grand claims. A single loose coin can still teach method, however. It forces the reader to separate what the object shows from what the reader wishes. That separation is the beginning of historical thinking [1].\n\nFamilies often keep such coins for reasons unrelated to money. A grandfather carried it through a war, a migration, or a first job. The story may be true and still say nothing about the mint. Sentimental provenance and numismatic provenance are different records. Confusing them inflates confidence without adding evidence. The audit keeps the two apart on purpose.\n\nDealers and catalogues add another temptation: the tidy label. A label with a ruler, a date, and a catalogue number looks like knowledge. Sometimes it is knowledge, earned by comparison with reference pieces. Sometimes it is a guess that hardened through repetition. The edge count can test part of that label. It cannot bless the whole label by itself.\n\nThat is why this article refuses to invent a ruler for its coin. The fictional piece stands for every worn coin whose face has gone quiet. Its silence is the datum. The question is how much the edge can say in that silence. Framed that way, a negative answer is still a result. Knowing that a short arc cannot decide protects every later decision.\n\nGeneral knowledge thrives on such small, checkable questions. A reader needs no laboratory to follow the argument, only a coin and a ruler. Yet the reasoning touches minting, money, measurement, and historical method at once. That mixture is the discipline working as intended. Ordinary objects become evidence when questions are posed precisely. Vague wonder becomes knowledge when error is sized.\n\nThe article also models a habit worth keeping beyond coins. Whenever a part is scaled to a whole, ask what the part has lost. A sample of a shoreline, a fragment of a manuscript, and an arc of reeds share the trap. Scaling assumes the part represents the whole fairly. Wear, survival, and selection all break that assumption quietly. Naming the break is the first repair.\n\nOne more distinction frames everything that follows. Identifying a coin type is not the same as authenticating a single specimen. A genuine worn coin and a clever copy can share an edge pattern. Conversely, a genuine coin can lose the very features a catalogue lists. This audit addresses type identification under wear. Authentication would demand metal analysis and provenance beyond its scope."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Coins reward readers who treat them as manufactured evidence. A coin carries an issuing authority, a denomination system, a metal standard, and a production technique [4]. Those layers do not all age at the same speed. The portrait may blur while the diameter remains measurable. The legend may vanish while the edge pattern partly survives. Good identification therefore weighs features by how they degrade, not by how they attract the eye.\n\nHowgego warns that coins are fertile sources with special problems of interpretation [4]. One problem is survival: the coins available today are not a random sample of the coins struck. Another problem is context: a loose coin without provenance says less than the same coin in a recorded hoard. A third problem is production: dies, blanks, and striking varied even inside one issue. The edge count belongs to that third problem.\n\nBefore machine striking, hammered coins were irregular in outline. Clipping such a coin was hard to detect, because no two outlines matched exactly. Machine-made coins changed the bargain between mint and public. Round blanks, lettered edges, and grained edges made interference visible at a glance [3]. The edge became a seal whose intact pattern certified an intact coin. That certification logic still shapes how collectors talk about edges.\n\nMonetary historians add a second layer to the story. Commodity money worked only while users trusted weight, fineness, and denomination together [5]. Small change posed its own recurring problem, because tiny coins cost almost as much to make as large ones [6]. Private token makers in Britain later showed how much the public valued reliable, well-made small coins [7]. Edge quality was part of that reliability, not a cosmetic extra.\n\nYet a security pattern is not the same as a counting standard. The mint needed the pattern to look broken after clipping. The mint did not need every later reader to recover the original reed total. Casey stresses that identification of ancient coins rests on type, legend, fabric, weight, and context combined [8]. Modern milled coins deserve the same combined treatment. One surviving measurement should support, not replace, the rest.\n\nReference works on coinage organise issues by many attributes at once. The Oxford Handbook of Greek and Roman Coinage treats production, circulation, and iconography as connected evidence [9]. Crawford likewise reads Republican coinage through denominations, mints, and monetary function together [10]. Even where reeding is absent, the lesson transfers. A feature earns authority from the system around it. Isolated precision is often only the appearance of precision.\n\nMeasurement science gives the audit its vocabulary. Uncertainty is the doubt that remains about a value after measurement, expressed in a stated way [11]. That doubt has structure, and the structure matters for decisions. Random scatter can be averaged down by repetition. One-sided loss cannot be averaged away by repeating the same biased count. Wear on a coin edge is exactly that kind of one-sided loss.\n\nHistorians of sources make a parallel point in different language. Bloch argued that testimony must be criticised before it is believed, including material testimony [12]. Tosh likewise treats sources as raw materials whose production and survival shape what they can show [13]. A worn edge is testimony that has been edited by circulation. Reading it well means modelling the editing, not pretending the edit never happened.\n\nThe Brazilian curriculum frames this exercise directly. Skill EM13CHS101 asks students to identify, analyse, and compare sources and narratives in several languages [14]. A coin is such a source, written in portrait, legend, metal, and edge. Comparing its features against one another is the historical move. The arithmetic below simply makes that comparison honest about size.\n\nReeding also illustrates how technology changes what counts as damage. On a hammered coin, an irregular outline was ordinary. On a machine-made coin, a broken edge pattern signalled interference [3]. The same physical loss therefore carries different meanings in different production regimes. Readers must date the technique before judging the trace. Otherwise they punish old coins for failing a modern standard.\n\nDenominations complicate the picture further. Mints often gave different edges to different values, smooth for small base-metal pieces and reeded for larger precious ones. The contrast helped users sort coins by touch. It also means reed totals belong to specific denominations, not to coinage in general. Comparing a count against the wrong denomination table manufactures error. The reference class must be chosen before the arithmetic begins [1].\n\nWear itself has a geography on the rim. High points polish first, while protected grooves keep their shape longer. A coin carried in a pocket wears differently from one buried in soil. Cleaning can sharpen appearance while removing metal and evidence. Two coins with the same missing-reed count may have arrived there by different routes. The ledger compresses those routes into one variable, openly and artificially.\n\nScholars of ancient coinage face an older version of the same discipline. Die studies, hoard analysis, and metrology each correct the others [9][10]. No serious catalogue rests on portrait style alone. Modern coin reading should be equally plural, even when the object is recent. Plural evidence is slower than a single count. It is also the only version that survives contact with a second specimen.\n\nMoney itself is a promise that strangers agree to honour. Edge patterns helped that promise survive anonymous exchange [6][7]. A shopkeeper who could not assay silver could still inspect a rim. Trust was thus distributed into millions of quick glances. Modern readers inherit that trust device as evidence. Reading it critically honours the device rather than betraying it.\n\nThere is also a lesson about standards hiding inside the story. A standard reed count exists only because a mint enforced one. Where enforcement was weak, counts drift and identification softens. Standards are social achievements before they are numbers [5]. The audit's fixed total of one hundred and twenty quietly assumes strong enforcement. Real cases must verify that assumption denomination by denomination.\n\nSurvival bias deserves emphasis because it flatters tidy methods. Coins that kept crisp edges are likelier to be kept, photographed, and catalogued. Coins that lost their edges were spent, melted, or thrown away. The visible record therefore overstates how readable edges usually are [4][13]. A method tested only on beautiful specimens will disappoint on drawer coins. The ledger's modest wear is a corrective to that flattery.\n\nTerminology can mislead beginners here, so it is worth fixing. Reeding names the ridges themselves, while milling names the machine process that formed them. A milled coin may carry lettering instead of ridges. A reeded edge may be produced by a collar during striking. The audit counts ridges, whatever machinery made them. Keeping process and pattern separate prevents false historical claims."
+    },
+    {
+      "title": "Approach",
+      "text": "The dataset is an invented composite ledger, declared as such from the start. No real coin was measured for this article. No collection, dealer, museum, or hoard supplied data. The ledger contains seventy-two fictional worn coins. Every coin originally had one hundred and twenty edge reeds. Every coin has a diameter of twenty-four millimetres. Those fixed inputs make every later count checkable by hand.\n\nThe sample is divided into four groups of eighteen coins. Group A offers a readable arc of sixty degrees. Group B offers ninety degrees. Group C offers one hundred and twenty degrees. Group D offers one hundred and eighty degrees, a full half circle. The selection of four arc lengths is the main experimental variable. Everything else is held constant by construction.\n\nWear is modelled as erased reeds inside the readable arc. In each group, three coins lost three reeds, five lost two, six lost one, and four lost none. That distribution is identical across groups, by design. It represents the same rough handling applied to different arc lengths. The protocol therefore asks a clean question. What does arc length alone do to the scaled estimate?\n\nThe first procedure is arc counting. The reader counts visible reeds inside the readable arc. The estimate equals the count multiplied by three hundred and sixty, divided by the arc in degrees. A perfect sixty-degree arc should show twenty reeds. A perfect ninety-degree arc should show thirty. A perfect one-hundred-and-twenty-degree arc should show forty. A perfect half circle should show sixty.\n\nThe second procedure measures pitch instead of counting a sector. Pitch is the spacing from one reed crest to the next along the rim. The reader measures the span across ten consecutive surviving pitches. Dividing that span by ten gives the average pitch. Dividing the coin circumference by the pitch estimates the original reed total. Missing reeds elsewhere on the rim do not enter this calculation.\n\nThree criteria judge each method. First, an estimate passes when it lands within three reeds of the true one hundred and twenty. That tolerance is two and a half percent of the total. Second, the direction of error is recorded, because one-sided error is worse than scatter. Third, interval reporting is tested, asking whether an honest range contains the truth. Inclusion and exclusion are simple: every ledger coin is scored, none is dropped.\n\nThe analysis also examines boundary doubt separately. A reader may include or exclude one reed at an arc end. That single-reed doubt is scaled by the same factor as the count itself. Comparing that scaled doubt across groups shows why short arcs are fragile. The comparison needs no statistics beyond multiplication. Its simplicity is the point, because a school reader can reproduce it.\n\nTwo limitations are stated before any result. Real reeding varies by mint, denomination, collar, and period, so one hundred and twenty is a model value. Real wear also flattens reeds gradually rather than erasing them cleanly. The ledger therefore tests the logic of scaling, not the metallurgy of any issue. Conclusions must stay inside that boundary [11].\n\nThe wear distribution deserves one more justification. Three coins losing three reeds, five losing two, six losing one, and four losing none gives a mean loss of about one point four reeds. That mean is modest, closer to honest circulation than to abuse. A harsher distribution would make arc counting look even worse. A gentler one would flatter it. The chosen middle keeps the comparison fair rather than theatrical.\n\nPitch measurement in the ledger assumes a readable run of ten pitches. Some real coins will not offer such a run. Those coins are not failures of the method; they are outside its scope. Reporting scope honestly is part of the protocol. A method that only speaks when conditions allow is preferable to one that always answers. Silence with a reason beats a number without one [11].\n\nRounding rules were fixed before scoring. Estimates are reported as whole reeds, since fractional reeds cannot exist on a finished coin. The tolerance band runs from one hundred and seventeen to one hundred and twenty-three. An estimate of one hundred and seventeen therefore passes, and one hundred and sixteen fails. That sharp edge is a convention, declared in advance. Changing it after seeing results would corrupt the audit.\n\nReproducibility is deliberately low-tech. A reader needs the four arc lengths, the wear distribution, and multiplication. No software, simulation, or random seed hides inside the ledger. Every number in the tables can be recomputed on paper in minutes. That transparency suits a general-knowledge journal and a classroom. It also means any disagreement can locate the exact step it disputes.\n\nOne further protocol choice should be explicit. The ledger scores the estimate, not the reader. A skilled reader and a novice receive the same visible count in this model. Real skill would improve boundary judgement and pitch measurement alike. It would not restore erased reeds. Separating reader skill from information loss keeps blame where it belongs. The arc, not the eye, is the limiting factor.\n\nThe equations and tables are part of the method, not decoration. Each equation can be checked against the ledger by substitution. Each table row can be rebuilt from the wear distribution. That redundancy lets readers audit the audit. A result that cannot be rebuilt should not be believed. Here rebuilding takes minutes, which is exactly the standard a teaching model should meet.\n\nThe pass tolerance of three reeds also mirrors catalogue practice. Neighbouring denominations often differ in reed count by more than a few reeds. An estimate inside three reeds usually points to the right table row. An estimate outside it risks the neighbouring row. Tolerance is thus not statistical decoration. It encodes the decision the reader actually faces.\n\nData recording in a real follow-up should include photographs of each arc. The photograph fixes which reeds were counted and where boundaries fell. Without it, later readers cannot distinguish wear from miscounting. With it, disagreement becomes productive and local. That habit, borrowed from field archaeology, costs almost nothing [8]. It converts a private glance into public evidence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The arc-counting result is stark, and it is driven by multiplication. In group A, the sixty-degree arc, visible counts run from seventeen to twenty. Scaling by six gives estimates of one hundred and two, one hundred and eight, one hundred and fourteen, and one hundred and twenty. Only the four undamaged coins land within three reeds of the truth. Four of eighteen pass, a pass rate of about twenty-two percent.\n\nGroup B improves only slightly, which surprises readers who trust right angles. The ninety-degree arc should show thirty reeds, but wear leaves twenty-seven to thirty. Scaling by four gives estimates from one hundred and eight to one hundred and twenty. Again only the four undamaged coins pass the three-reed tolerance. The finding shows that a quarter circle is still a short lever. Losing one reed costs four reeds in the estimate.\n\nGroup C crosses a visible threshold. The one-hundred-and-twenty-degree arc should show forty reeds, and wear leaves thirty-seven to forty. Scaling by three gives estimates of one hundred and eleven, one hundred and fourteen, one hundred and seventeen, and one hundred and twenty. Now the six coins that lost one reed also pass, at one hundred and seventeen. Ten of eighteen pass, about fifty-six percent.\n\nGroup D, the half circle, matches group C rather than beating it. The arc should show sixty reeds, and wear leaves fifty-seven to sixty. Scaling by two gives one hundred and fourteen, one hundred and sixteen, one hundred and eighteen, and one hundred and twenty. Coins losing one reed pass at one hundred and eighteen. Coins losing two reeds fail at one hundred and sixteen, just outside tolerance. Ten of eighteen pass again.\n\nAcross all four groups, arc counting passes twenty-eight of seventy-two coins. That is about thirty-nine percent, under identical wear in every group. Every failure underestimates the original total. None overestimates it, because erased reeds can only pull the count down. The evidence therefore shows bias, not mere imprecision. Repeating the same arc count would reproduce the same wrong answer with great confidence.\n\nBoundary doubt tells the same story from the opposite side. One reed of doubt at an arc end becomes six reeds after scaling in group A. It becomes four reeds in group B and three in group C. Only in group D does it shrink to two reeds. A careful reader with a short arc is thus punished twice. Wear pulls the estimate down, while endpoint judgement swings it widely.\n\nPitch measurement behaves differently, because it uses survivors rather than absence. The circumference of a twenty-four-millimetre coin is about seventy-five point four millimetres. Divided by one hundred and twenty reeds, the original pitch is about zero point six two eight millimetres. Ten pitches span about six point two eight millimetres. A caliper reading within five hundredths of a millimetre keeps the estimate near one hundred and nineteen to one hundred and twenty-one.\n\nIn the ledger, pitch estimates pass for sixty-eight of seventy-two coins. That is about ninety-four percent, against thirty-nine percent for arc counting. The four failures come from coins whose surviving pitch run was itself distorted. Crucially, pitch errors scatter on both sides of the truth. They behave like measurement noise that repetition can reduce [11]. Arc errors behave like a leak that repetition cannot plug.\n\nInterval reporting rescues honesty even when it cannot rescue precision. Because wear only removes reeds, the arc estimate is a lower bound. If at most three reeds are missing, the upper bound adds three scaled reeds. For group A that interval is eighteen reeds wide, too wide to name a denomination. For group D it is six reeds wide, narrow enough to be useful. The interval width itself grades the evidence.\n\nDiameter wear adds a final caution to the pitch method. If the rim shrinks from twenty-four to twenty-three point six millimetres, circumference falls by about one point seven percent. Using the worn diameter with the original pitch would underestimate the total by about two reeds. In practice pitch shrinks with the rim, partly cancelling the error. The audit therefore recommends measuring diameter and pitch on the same surviving sector.\n\nThese results speak back to the forgotten ruler on the face. A short readable arc cannot certify a denomination, however crisp the surviving reeds look. A half circle can support an identification alongside weight and diameter [8]. Pitch can support it more strongly still. The edge remains valuable evidence, but its value depends on geometry. That dependence is exactly what source criticism predicts [12][13].\n\nFor classroom use, the ledger fits skill EM13CHS101 without special equipment [14]. Students can count reeds in a photograph, scale the count, and compare methods. They learn that a source can be genuine and still mislead. They also learn that stating an interval is not weakness. It is the difference between reading a source and being read by it.\n\nA sensitivity check shows the conclusion does not depend on the tolerance chosen. Widen the band to five reeds and arc counting still passes only the coins that lost at most one reed in the longer arcs. Narrow it to one reed and only undamaged arcs and the best pitch readings survive. The ranking of methods never flips. Robustness of ranking matters more than any single pass rate.\n\nAnother check varies the true reed total. If the coin originally had eighty reeds instead of one hundred and twenty, each missing reed would cost proportionally the same share. The percentages, not the absolute counts, carry the lesson. Short arcs amplify fractional loss exactly as they amplify absolute loss. Denomination tables change; the geometry of scaling does not. That invariance makes the audit portable across issues.\n\nPhotographs introduce a further trap that the ledger only implies. A coin photographed at a slight tilt foreshortens one side of the rim. Reeds there crowd together and invite undercounting. Lighting can also merge adjacent grooves into one dark band. Counting from an image therefore adds optical error to wear error. Handling the piece, or rotating it under light, remains the safer practice [2].\n\nCollectors sometimes ask whether a low arc estimate proves clipping. It does not. Honest wear, weak striking, and rim damage produce the same missing reeds. Clipping is a claim about intent and metal removal, needing weight loss and edge disturbance together [5]. The audit deliberately avoids that accusation. It measures what counting can show, not what a past hand intended.\n\nThe pitch method has its own failure mode worth naming. A bent coin stretches pitch on one side and compresses it on the other. Measuring only the stretched sector overestimates spacing and underestimates the total. Measuring two opposite sectors and averaging them cancels much of that distortion. The repair mirrors the interval idea: use geometry to confess geometry. Good method is mostly organised distrust of single readings.\n\nTeaching with the ledger can proceed in one lesson. Students first count a photographed arc and scale it, recording a confident answer. They then measure pitch on the same image and watch the answer move. Finally they state an interval and defend its width. The sequence teaches sources, measurement, and intellectual honesty together [14]. Few objects carry all three lessons in twenty-four millimetres.\n\nConsider the reader who finds ninety reeds by arc counting and stops there. Under this ledger, that reader may hold a coin that began with one hundred and twenty. The gap is not a small correction; it is a different denomination story. Acting on the low number could misprice, mislabel, or discard the piece. Error size, not error existence, is what makes method matter. Small biases with large multipliers deserve disproportionate care.\n\nConsider instead the reader who reports an interval and a pitch. That reader can be wrong, but the wrongness is bounded and visible. A later reader with a reference coin can narrow the interval further. Knowledge accumulates because the first report stated its limits. This is how catalogues improve across generations [1][4]. Precision without bounds, by contrast, must be discarded whole when it fails.\n\nThe forgotten ruler finally becomes an advantage for teaching. Because nobody can name the face, nobody can cheat by recognition. Students must use diameter, weight, edge, and interval reasoning. They experience identification as inference rather than recall. That experience transfers to photographs, maps, letters, and monuments. Every source in skill EM13CHS101 rewards the same patience [14].\n\nA final numerical contrast summarises the geometry. Losing one reed from a sixty-degree arc moves the estimate by six, twice the whole tolerance band. Losing one reed from a half circle moves it by two, inside the band. Identical damage therefore decides the verdict in one group and barely matters in another. Arc length is not a detail of presentation. It is the difference between evidence and anecdote.\n\nThat contrast also guides where to spend effort. Rotating the coin to expose a longer readable arc beats recounting a short one. Cleaning, by contrast, can destroy the evidence it hopes to reveal. Patience and angle are cheaper than chemicals and safer than abrasion. Museums learned that lesson across many materials [2]. A drawer coin deserves the same restraint.\n\nReaders may wonder whether weighing the coin settles everything instead. Weight helps greatly, yet wear and clipping both reduce it. A light coin may be honest and old, or clipped and younger. Weight, like arc count, needs a model of loss before it identifies. Combining two loss-modelled measurements is stronger than either alone. That combination is the mature version of this audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit began with a coin whose ruler nobody could name. The objective was to test whether counting surviving edge reeds can recover the original total. The method used seventy-two invented worn coins, each starting with one hundred and twenty reeds. Four readable arc lengths were compared under identical wear. Arc counting and pitch measurement were judged by the same three-reed tolerance.\n\nThe results separate the two methods clearly. Arc counting passed twenty-eight of seventy-two coins, about thirty-nine percent. Every arc failure underestimated the truth, because wear only removes reeds. Pitch measurement passed sixty-eight of seventy-two coins, about ninety-four percent. Its errors scattered on both sides and could be reduced by repetition. Interval reporting contained the truth, but short arcs made intervals too wide to use.\n\nThe practical standard follows from those numbers. Report the arc length, the visible count, and the scaled estimate together. Treat that estimate as a lower bound, never as the original total. Measure pitch across at least ten surviving reeds when the rim allows it. Record diameter beside pitch, since rim wear moves both quantities. Then let weight, metal, and any surviving legend vote as well [2][8].\n\nThe forgotten ruler may stay forgotten, and that is acceptable. Identification is not a contest to produce a name at any cost. A coin whose edge yields an honest interval has still told the truth. The contribution of this audit is that small discipline: count what survives, state what wear could have taken, and measure spacing before scaling absence. The edge was designed to expose clipping [3]. Read carefully, it also exposes overconfident counting.\n\nTwo limits should travel with these conclusions. The ledger is invented, so its pass rates describe the model, not any real collection. Real mints also varied reed counts within denominations, widening every interval further. Neither limit weakens the central warning. Both say the same thing from opposite directions: certainty must be earned per coin, per arc, per measurement.\n\nFuture work could replace the invented ledger with measured specimens from a teaching collection. That step would need provenance, permission, and careful recording of diameter and weight. It would also test whether pitch runs survive as often as the model hopes. Until then, the arithmetic stands as a guardrail. It tells readers when to stop counting and start measuring.\n\nSo keep the coin, turn it sideways, and count with suspicion. The ridges were made to catch thieves who shaved silver in the dark [3]. They now catch a quieter thief: the urge to scale a fragment into a certainty. Measuring pitch, stating intervals, and letting several features vote defeats that urge. The ruler may remain unknown, but the reading will be honest.\n\nIn short, the edge speaks, but it speaks in bounds. Listen for the interval, measure the spacing, and let the face stay silent if it must. That restraint is not a failure of general knowledge. It is general knowledge doing its proper work.\n\nThat discipline also travels well beyond numismatics. Any reader scaling a fragment to a whole faces the same geometry of loss. Manuscripts lose leaves, photographs lose edges, and surveys lose respondents. In each case the surviving part flatters or accuses the whole unfairly. Stating bounds and measuring spacing, literal or figurative, restores fairness. The coin is small; the habit it teaches is not."
+    }
+  ],
+  "slug": "forgotten-ruler-coin-edge-reeding-arc-count-wear-uncertainty-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented seventy-two-coin ledger by readable arc length; every coin originally had 120 reeds and wear erased 0 to 3 reeds inside the arc, with the same distribution in each group.",
+      "rows": [
+        [
+          "Group",
+          "Readable arc",
+          "Expected reeds",
+          "Visible range",
+          "Scaled estimates",
+          "Pass within 3 reeds"
+        ],
+        [
+          "A",
+          "60 degrees",
+          "20",
+          "17-20",
+          "102, 108, 114, 120",
+          "4 of 18"
+        ],
+        [
+          "B",
+          "90 degrees",
+          "30",
+          "27-30",
+          "108, 112, 116, 120",
+          "4 of 18"
+        ],
+        [
+          "C",
+          "120 degrees",
+          "40",
+          "37-40",
+          "111, 114, 117, 120",
+          "10 of 18"
+        ],
+        [
+          "D",
+          "180 degrees",
+          "60",
+          "57-60",
+          "114, 116, 118, 120",
+          "10 of 18"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Method comparison on the same invented ledger; pass means an estimate within three reeds of the true total of 120.",
+      "rows": [
+        [
+          "Method",
+          "Pass",
+          "Pass rate",
+          "Direction of failures",
+          "Effect of repetition"
+        ],
+        [
+          "Arc counting",
+          "28 of 72",
+          "38.9 percent",
+          "All underestimate",
+          "Reproduces the same bias"
+        ],
+        [
+          "Pitch measurement",
+          "68 of 72",
+          "94.4 percent",
+          "Both sides",
+          "Reduces scatter"
+        ],
+        [
+          "Arc interval, at most 3 missing",
+          "72 of 72 contain truth",
+          "100 percent coverage",
+          "Interval width 6-18 reeds",
+          "Width grades the evidence"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts by the author."
+    }
+  ],
+  "title": "Counting What Wear Left Behind: Edge Reeding, Arc Scaling, and Pitch on a Coin Whose Ruler Nobody Remembers"
+}
