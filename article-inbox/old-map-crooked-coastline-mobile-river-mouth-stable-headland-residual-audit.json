@@ -1,0 +1,277 @@
+{
+  "abstract": "The objective of this theoretical article is to audit why an old coastal map looks crooked against a modern coastline. The method compares a pooled baseline audit with a new stable-anchor and mobile-mouth framework on an invented composite of thirty-six map excerpts and two hundred sixteen named features. Stable headlands anchor the geometric fit, while river mouths, inlets, and sand spits are measured afterwards as mobile features. The result shows a sharp class separation: stable anchors average 0.44 kilometres of residual, mobile features average 2.87 kilometres, and baseline error flags fall from ninety-four to nine error candidates, with eighty-five reclassified as shoreline-change candidates. Direction checks and threshold sensitivity support that separation without proving any single case. The conclusion is that residual size alone cannot identify its own cause, so historical maps should be classified by feature stability before fitting, and large mobile residuals should trigger independent investigation rather than automatic condemnation of the cartographer.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the thirty-six map excerpts, the two hundred sixteen features, the residuals, the counts and all scenario rows are an invented composite stated in the text, and no real map, archive, cartographer, town or coastline is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Mean residual ratio = 2.87 km / 0.44 km = 6.52, about six and a half times",
+    "Median residual ratio = 2.61 km / 0.37 km = 7.05",
+    "Pooled RMSE = sqrt((0.54^2 + 3.16^2) / 2) = sqrt(5.1386) = 2.27 km",
+    "Pooled mean residual = (108 x 0.44 + 108 x 2.87) / 216 = 1.66 km",
+    "Baseline error flags at 1 km = 9 stable + 85 mobile = 94 features",
+    "Error-flag reduction = 85 / 94 = 0.904, about 90.4 percent reclassified",
+    "Stable flag rate = 9 / 108 = 8.3 percent; mobile flag rate = 85 / 108 = 78.7 percent",
+    "Direction coherence = 71 / 85 = 0.835, about 83.5 percent of mobile flags",
+    "Mostly crooked excerpts fall from 27 / 36 = 75.0 percent to 6 / 36 = 16.7 percent",
+    "Verdicts changed = 27 - 6 = 21 of 36 excerpts, or 58.3 percent",
+    "Rotation pull from mobile features = 5.1 degrees - 3.4 degrees = 1.7 degrees",
+    "Threshold gap at 1.5 km = 74 mobile flags - 5 stable flags = 69 features"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "historical map",
+    "crooked coastline",
+    "shoreline change",
+    "georeferencing",
+    "stable headland",
+    "river mouth migration"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:29:28Z",
+  "references": [
+    {
+      "authors": "Tanaka, H.; Takahashi, G.; Matsutomi, H.; Izumi, N.",
+      "database": "crossref",
+      "doi": "10.1142/9789812709554_0338",
+      "source": "Coastal Engineering 2006",
+      "source_site": "https://doi.org/10.1142/9789812709554_0338",
+      "title": "Application of Old Maps for Studying Long-Term Shoreline Change",
+      "url": "https://doi.org/10.1142/9789812709554_0338",
+      "year": 2007
+    },
+    {
+      "authors": "Hapke, C. J.; Himmelstoss, E. A.; Kratzmann, M. G.; List, J. H.; Thieler, E. R.",
+      "database": "crossref",
+      "doi": "10.3133/ofr20101118",
+      "source": "Open-File Report",
+      "source_site": "https://doi.org/10.3133/ofr20101118",
+      "title": "National Assessment of Shoreline Change; historical shoreline change along the New England and Mid-Atlantic coasts",
+      "url": "https://doi.org/10.3133/ofr20101118",
+      "year": 2011
+    },
+    {
+      "authors": "Luft, J.; Schiewe, J.",
+      "database": "crossref",
+      "doi": "10.1111/tgis.12794",
+      "source": "Transactions in GIS",
+      "source_site": "https://doi.org/10.1111/tgis.12794",
+      "title": "Automatic content-based georeferencing of historical topographic maps",
+      "url": "https://doi.org/10.1111/tgis.12794",
+      "year": 2021
+    },
+    {
+      "authors": "Yilmaz, I.; Gullu, M.",
+      "database": "crossref",
+      "doi": "10.1111/j.1747-1567.2010.00694.x",
+      "source": "Experimental Techniques",
+      "source_site": "https://doi.org/10.1111/j.1747-1567.2010.00694.x",
+      "title": "Georeferencing of Historical Maps Using Back Propagation Artificial Neural Network",
+      "url": "https://doi.org/10.1111/j.1747-1567.2010.00694.x",
+      "year": 2011
+    },
+    {
+      "authors": "Havlicek, J.",
+      "database": "crossref",
+      "doi": "10.5593/sgem2014/b23/s11.122",
+      "source": "SGEM International Multidisciplinary Scientific GeoConference EXPO Proceedings",
+      "source_site": "https://doi.org/10.5593/sgem2014/b23/s11.122",
+      "title": "The Influence of the Distribution of Ground Control Points on Georeferencing",
+      "url": "https://doi.org/10.5593/sgem2014/b23/s11.122",
+      "year": 2014
+    },
+    {
+      "authors": "Mulcahy, K. A.; Clarke, K. C.",
+      "database": "crossref",
+      "doi": "10.1559/152304001782153044",
+      "source": "Cartography and Geographic Information Science",
+      "source_site": "https://doi.org/10.1559/152304001782153044",
+      "title": "Symbolization of Map Projection Distortion: A Review",
+      "url": "https://doi.org/10.1559/152304001782153044",
+      "year": 2001
+    },
+    {
+      "authors": "Sun, S.",
+      "database": "crossref",
+      "doi": "10.1080/23729333.2016.1179863",
+      "source": "International Journal of Cartography",
+      "source_site": "https://doi.org/10.1080/23729333.2016.1179863",
+      "title": "Symbolize map distortion with inscribed circles in polygons",
+      "url": "https://doi.org/10.1080/23729333.2016.1179863",
+      "year": 2016
+    },
+    {
+      "authors": "Ruggiero, P.; Kratzmann, M. G.; Himmelstoss, E. A.; Reid, D.; Allan, J.; Kaminsky, G.",
+      "database": "crossref",
+      "doi": "10.3133/ofr20121007",
+      "source": "Open-File Report",
+      "source_site": "https://doi.org/10.3133/ofr20121007",
+      "title": "National assessment of shoreline change: Historical shoreline change along the Pacific Northwest coast",
+      "url": "https://doi.org/10.3133/ofr20121007",
+      "year": 2013
+    },
+    {
+      "authors": "Gibbs, A. E.; Snyder, A. G.; Richmond, B. M.",
+      "database": "crossref",
+      "doi": "10.3133/ofr20191146",
+      "source": "Open-File Report",
+      "source_site": "https://doi.org/10.3133/ofr20191146",
+      "title": "National assessment of shoreline change — Historical shoreline change along the north coast of Alaska, Icy Cape to Cape Prince of Wales",
+      "url": "https://doi.org/10.3133/ofr20191146",
+      "year": 2019
+    },
+    {
+      "authors": "Howe, N.; Weinman, J.; Gouwar, J.; Shamji, A.",
+      "database": "crossref",
+      "doi": "10.35482/csc.001.2019",
+      "source": "Computer Science",
+      "source_site": "https://doi.org/10.35482/csc.001.2019",
+      "title": "Details of Deformable Part Models for Automatically Georeferencing Historical Map Images",
+      "url": "https://doi.org/10.35482/csc.001.2019",
+      "year": 2019
+    },
+    {
+      "authors": "Uhl, J. H.; Leyk, S.; Chiang, Y.-Y.; Knoblock, C. A.",
+      "database": "arxiv",
+      "doi": "10.1016/j.compenvurbsys.2022.101794",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2202.04883",
+      "title": "Towards the automated large-scale reconstruction of past road networks from historical maps",
+      "url": "https://arxiv.org/abs/2202.04883",
+      "year": 2022
+    },
+    {
+      "authors": "Luft, J.",
+      "database": "crossref",
+      "doi": "10.21862/avhm2020.10",
+      "source": "Automatic Vectorisation of Historical Maps: International workshop organized by the ICA Commission on Cartographic Heritage into the Digital. Budapest – 13 March, 2020",
+      "source_site": "https://doi.org/10.21862/avhm2020.10",
+      "title": "Automatic Georeferencing of Historical Maps by Geocoding",
+      "url": "https://doi.org/10.21862/avhm2020.10",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An old coastal map often looks guilty at first sight. Its bays bulge in the wrong places, and its river mouths sit far from their modern positions. A reader who overlays that sheet on a modern coastline sees a crooked line. The easy verdict is that the early cartographer drew badly. That verdict may sometimes be right, but it is not the only possible reading [1].\n\nThe problem is that a coastline is not a fixed ruler. Rocky headlands change slowly over centuries, while river mouths can migrate within a lifetime. Sand spits grow, lagoon inlets close, and channels cut new paths after floods. Comparing every old feature with its modern position therefore mixes two different things. One part is drawing error, and the other part may be real shoreline change [1][2].\n\nHistorical shoreline studies already treat old maps as evidence rather than decoration. They ask how a past shoreline was surveyed, copied, and positioned before measuring change from it [1][2]. Georeferencing research likewise asks how control points tie an old sheet to modern coordinates [3]. Yet a single pooled error score can hide the distinction that matters most here. It treats a moved river mouth and a misplaced headland as the same kind of failure.\n\nThis article proposes a new framework for that distinction. The contribution is a stable-anchor and mobile-mouth audit for crooked coastlines on historical maps. Stable features, such as rocky headlands and offshore rocks, anchor the geometric fit. Mobile features, such as river mouths and sand spits, are measured after that fit. Their large residuals become candidates for shoreline change, not automatic proof of bad drawing.\n\nThe objective is narrow and practical. The article does not claim to recover a true past coastline from an invented example. It tests whether separating feature classes changes the verdict that an audit reaches. A baseline audit fits all control points together and flags every large residual as error. The framework audit fits stable points first and then interprets mobile residuals separately.\n\nThe scenario is an invented composite, stated openly here and in the declarations. It contains thirty-six invented old coastal map excerpts and two hundred sixteen named features. Half of those features are stable anchors, and half are mobile coastal features. No real map, archive, cartographer, town, or coastline is assessed in the scenario. The numbers exist so that every calculation can be checked by the reader.\n\nThat invented status is a strength for the question being asked. A real archive would add disputes about dates, copies, surveys, and place names. Those disputes matter in practice, but they would obscure the arithmetic of the audit itself. The composite keeps the geometry visible while the classification rule is tested. Readers can then carry the rule, not the invented numbers, to real collections [3].\n\nThe stakes are larger than one crooked line on one sheet. A map labelled inaccurate may be excluded from a shoreline history altogether. A map labelled accurate without qualification may be trusted where its inlets have moved. Both mistakes distort the story told about a coast and its people. Careful source criticism begins by asking what kind of disagreement the overlay actually shows [1][2].\n\nGeneral readers meet this problem outside specialist archives as well. A museum panel may print an old coastline beside a modern satellite view. A schoolbook may ask why the old coast looks so wrong. Without a class distinction, the lesson becomes a simple tale of past ignorance. With that distinction, the lesson becomes richer and more honest about evidence.\n\nThe article therefore speaks to source reading as much as to geometry. A historical map is a narrative drawn with instruments, reports, and conventions. Its silences and distortions need interpretation before they need condemnation. The framework below gives that interpretation a repeatable audit form. It also states plainly where the audit stops and independent evidence must begin.\n\nThe rest of the article follows a simple path. The theoretical background reviews shoreline change, georeferencing, and map distortion. The approach defines feature classes, criteria, thresholds, and calculations. The development reports the invented composite results and discusses failure modes. The conclusion states what a reader may claim, and what must remain uncertain [2][3].\n\nA simple image explains why the audit order matters so much. Imagine two transparent sheets pinned together at rocky headlands along a coast. The headlands coincide, the bays roughly coincide, and the inlets clearly do not. Now imagine the same sheets pinned together at river mouths instead. The inlets coincide by construction, and the headlands drift apart across the page [1][3].\n\nNeither pinning choice is neutral, and neither reveals the whole truth alone. Pinning at stable features asks where the mobile coast has moved. Pinning at mobile features asks how badly the stable coast was drawn. The first question usually fits the physical behaviour of coasts better. This article argues that audits should ask the first question by default [2].\n\nA third possibility must also stay on the table throughout. Some old sheets were copied from earlier sheets with accumulated errors. Some were compiled from sailors' reports rather than measured surveys. Some exaggerated harbours that mattered commercially or politically to their makers. The framework does not excuse those practices; it merely refuses to assume them everywhere."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Old maps can document long-term shoreline change when their limits are respected. Tanaka and colleagues examined the application of old maps to that exact problem [1]. Their presence in the literature matters because the old sheet is not merely an error source. It can preserve a shoreline position that no modern instrument observed. The audit question is how to separate that preserved signal from survey and copying noise.\n\nNational shoreline assessments show the same caution at a larger scale. Hapke and colleagues assessed historical shoreline change along extensive modern coasts [2]. Such work depends on dated shoreline positions with known uncertainty. A position without an uncertainty statement invites false precision in rates of change. The present framework borrows that discipline for much older and rougher material.\n\nGeoreferencing is the step that makes an overlay possible at all. It assigns modern coordinates to places identified on an old sheet [3][4]. Automatic content-based methods now try to match historical topographic content with reference data [3]. Earlier work used neural networks to model the transformation between old and modern positions [4]. Both lines of work assume that matched features mean the same place in both sources.\n\nThat assumption is exactly where a mobile coastline breaks the method. A river mouth matched by name may not occupy the same ground across centuries. The name survives, the settlement survives, but the channel has shifted sideways. A transformation fitted through that point will bend the whole sheet toward a moved feature. The resulting residuals then punish stable features that were drawn reasonably well.\n\nGround control point distribution is known to affect georeferencing quality [5]. Points clustered in one corner leave distant areas weakly constrained. Points spread across a sheet constrain rotation, scale, and local distortion better. The present argument adds a second distribution question to that spatial one. Control points should also be distributed across stability classes, not only across the page [5].\n\nMap distortion itself has a long technical literature. Mulcahy and Clarke reviewed how projection distortion is symbolized for readers [6]. Their review reminds us that every flat map distorts some property of the curved earth. An old coastal sheet adds survey error and copying error to that unavoidable distortion. A residual therefore never speaks with one voice, and it should not be read alone [6].\n\nVisualizing distortion can help a reader see where a map stretches or compresses space. Sun proposed symbolizing distortion with inscribed circles inside polygons [7]. That idea matters here because a single average error hides local behaviour. A sheet may fit well near rocky headlands and badly near a delta. Mapping residuals by feature class is a simpler version of the same honesty [7].\n\nRegional shoreline assessments also show that change is uneven along a coast. Ruggiero and colleagues assessed historical change along the Pacific Northwest coast [8]. Gibbs and colleagues assessed the north coast of Alaska in a similar programme [9]. Neither setting resembles an invented composite, and neither is used as data here. Both support the general point that neighbouring stretches can behave very differently [8][9].\n\nAutomatic georeferencing of historical map images raises a related warning. Howe and colleagues studied deformable models for locating content on historical maps [10]. A flexible model can force an old sheet to match a modern reference very closely. That closeness may look like accuracy while quietly erasing real coastal change. The more flexible the warp, the more carefully its residuals must be interpreted [10].\n\nReconstructing past networks from historical maps faces the same identity problem. Uhl and colleagues worked toward automated reconstruction of past road networks [11]. Roads, like river mouths, can move while keeping their names and functions. A matched name is therefore not proof of a matched position. Feature history must enter the matching decision before geometry is fitted [11].\n\nGeocoding place names offers another route into historical map alignment. Luft explored automatic georeferencing of historical maps through geocoding [12]. A gazetteer can locate a named harbour or village with impressive speed. Yet the named place may have shifted, split, or lent its name to a successor. Name matching speeds the work, but it cannot settle feature stability by itself [12].\n\nThese literatures converge on one theoretical distinction. Some disagreements between old and modern coasts are errors in representation. Others are changes in the represented world itself. A pooled residual treats both as representation error, which is a category mistake. Separating stable anchors from mobile features is the minimal correction to that mistake [1][3].\n\nStability, however, is a matter of degree rather than a clean binary. A rocky headland can retreat through cliff collapse over long periods. A river mouth can stay fixed where bedrock or harbour works constrain it. Classification must therefore rest on local geomorphology, not on feature names alone. The audit records the reason for each class so that another reader can dispute it.\n\nTime depth also changes what counts as stable. A sand spit may be a fair anchor across twenty years of charts. The same spit is a poor anchor across three centuries of storms. Classification should state the time interval over which stability is claimed. Without that interval, the word stable hides an unexamined assumption about rates of change.\n\nScale adds a further caution to any residual threshold. One kilometre of disagreement means something different on a harbour plan and a regional chart. Line thickness alone can represent hundreds of metres on a small-scale sheet. Thresholds should therefore be reported beside the nominal scale of each map. A universal threshold is a screening device, not a law of cartographic quality [6][7].\n\nThe theoretical claim can now be stated plainly. Residual size alone cannot identify its own cause. Feature class, residual direction, and independent evidence must share that work. The framework below turns that claim into explicit criteria and calculations. Its novelty lies in the audit order: classify first, fit second, interpret third [1][5].\n\nSurvey history adds another layer to the interpretation of residuals. A coastline measured by triangulation differs from one sketched from a ship. Bearings taken along a moving deck carry errors that grow with distance. Compilation in a distant office can rotate whole stretches of coast. Residual patterns may therefore cluster by survey method as well as by feature class [4][10].\n\nThat clustering possibility strengthens rather than weakens the present framework. An audit that records class, direction, and provenance can separate several causes. An audit that records only residual size can separate none of them. Richer coding is not decoration added after measurement is finished. It is what makes the measurement interpretable in the first place [5][6].\n\nHistorical geographers have long read maps as arguments, not mirrors. Coastlines could claim territory, advertise harbours, or warn sailors away from danger. A deliberately enlarged bay is a rhetorical choice, not a measurement failure. Residual analysis alone cannot detect intention behind a drawn line. Documentary context must join geometry before motives are assigned to mapmakers [11][12].\n\nUncertainty language is therefore part of the method, not polite decoration. Words such as candidate, plausible, and coherent mark the strength of each claim. They prevent a screening audit from hardening into a false verdict. They also tell the next researcher exactly what evidence is still missing. Careful wording protects both the dead cartographer and the living reader [2][8].\n\nFinally, the framework respects a basic asymmetry in coastal change. Hard rock coasts and soft sediment coasts obey different clocks. One audit threshold applied to both clocks will misjudge at least one. Classifying by expected mobility aligns the audit with those clocks. That alignment is a theoretical commitment, and it should be stated openly [1][9]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method has five steps, and the order of those steps is the point. Step one inventories every named coastal feature on each invented map excerpt. Step two classifies each feature as a stable anchor or a mobile feature. Step three fits the geometric transformation using stable anchors only. Step four measures residuals for both classes under that stable fit. Step five compares the framework verdict with a pooled baseline audit [3][5].\n\nThe sample is an invented composite of thirty-six old coastal map excerpts. Each excerpt contributes six named features, giving two hundred sixteen features in total. One hundred eight features are stable anchors, and one hundred eight are mobile. Every excerpt contains three features of each class, so no sheet dominates one class. The sample is balanced by design, which real archives rarely are.\n\nSelection criteria for stable anchors were strict in the scenario. Rocky headlands, offshore rocks, and steep coastal hills qualified as stable. Each anchor also needed an unambiguous modern counterpart with the same name. Features with disputed identity were excluded from the anchor set entirely. That exclusion follows the matching caution in georeferencing research [3][10].\n\nSelection criteria for mobile features were equally explicit. River mouths, lagoon inlets, sand spits, and low beach cusps qualified as mobile. Each mobile feature needed a plausible mechanism for movement over centuries. Sediment supply, channel switching, and inlet closure supplied those mechanisms. A feature without a movement mechanism was not classified as mobile.\n\nTwo audits were then run on exactly the same invented data. The baseline audit fitted all two hundred sixteen features with equal weight. It flagged every residual above one kilometre as a cartographic error. The framework audit fitted only the one hundred eight stable anchors. It flagged stable residuals above one kilometre as error candidates, and treated mobile residuals separately.\n\nThe one kilometre threshold is a screening criteria choice, not a discovered constant. Sensitivity analysis therefore repeats the classification at three thresholds. Those thresholds are three quarters of a kilometre, one kilometre, and one and a half kilometres. A conclusion that survives all three thresholds is stronger than a single cut. A conclusion that flips between thresholds must be reported as threshold dependent.\n\nResidual analysis used four summary measures for each feature class. The mean residual shows the typical disagreement in kilometres. The median residual limits the influence of a few extreme features. The root mean square error penalizes large residuals more heavily. The maximum residual identifies the single worst disagreement in each class. Together, those measures prevent one number from carrying the whole verdict [5][7].\n\nDirection was coded as a second source of evidence in the protocol. Each large mobile residual was checked against the local shoreline direction. A residual aligned within thirty degrees of alongshore or seaward movement counted as coherent. A residual pointing inland across stable ground counted as incoherent. Coherent direction supports a change reading, while incoherent direction weakens it [1][8].\n\nThe comparison also recorded map-level verdicts, not only feature counts. A map excerpt counted as mostly crooked when at least four of six features were flagged. That rule mirrors how a casual reader judges a whole sheet at a glance. The baseline and framework audits applied the same four-of-six rule. Only the meaning of a flag differed between the two audits.\n\nData sources for the real literature were the twelve cited studies. They cover old maps and shoreline change, georeferencing, and map distortion [1][2][3][6]. No real map measurements enter the invented composite calculations. The literature supplies concepts, cautions, and method vocabulary, not scenario numbers. That separation keeps the invented status of every count fully visible.\n\nThree limitations were fixed in the protocol before results were examined. First, classification can be wrong for individual features in real archives. Second, a stable-only fit can still absorb rotation and scale errors. Third, a large mobile residual cannot prove change without independent evidence. The framework therefore produces candidates for investigation, never final proof by itself [9][11].\n\nReplication requires only the stated counts, thresholds, and class definitions. Another reader can rerun every percentage and ratio from the tables below. A reader with a real archive would replace invented counts with measured residuals. The procedure, criteria, and audit order would remain unchanged in that transfer. Transparency of that kind is the minimum standard for a theoretical audit [12].\n\nClassification disagreements were handled by a conservative rule in the scenario. Any feature whose stability was disputed left the anchor set immediately. Disputed features could still be measured, but they could not define the fit. That rule sacrifices some control points to protect the transformation. A smaller set of trusted anchors beats a larger set of doubtful ones [3][5].\n\nThe fit itself used a similarity transformation with rotation and uniform scale. More flexible warps were deliberately excluded from the framework audit. A flexible warp can absorb real shoreline change into the transformation. Excluding it keeps mobile residuals visible for interpretation instead of hiding them. Simplicity here is a methodological choice, not a technical limitation [4][10].\n\nEvery count in the results can be traced to a stated denominator. Feature counts use one hundred eight per class or two hundred sixteen overall. Map verdicts use thirty-six excerpts as their denominator throughout. Percentages were computed from those counts and rounded to one decimal place. No hidden weighting adjusts any figure reported in the tables.\n\nAn audit trail table accompanied each excerpt in the scenario design. It listed feature name, class, classification reason, residual, and direction code. Such a table lets another reader challenge any single classification decision. Challenging one row does not require rejecting the whole framework. That row-level transparency is what makes the audit corrigible in practice [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is a sharp separation between the two feature classes. Stable anchors show a mean residual of 0.44 kilometres under the stable fit. Mobile features show a mean residual of 2.87 kilometres under the same fit. The mobile mean is about six and a half times the stable mean. That gap is the central finding, and every later verdict follows from it.\n\nMedian residuals tell the same story without extreme values. The stable median is 0.37 kilometres, while the mobile median is 2.61 kilometres. Half of all mobile features therefore disagree with the modern coast by kilometres. Half of all stable anchors agree within a few hundred metres. Evidence of that shape is hard to explain as uniform bad drawing [1][2].\n\nRoot mean square error widens the contrast further, as expected. Stable anchors give an RMSE of 0.54 kilometres in the composite. Mobile features give an RMSE of 3.16 kilometres, nearly six times larger. Pooling both classes gives an RMSE of about 2.27 kilometres. That pooled figure describes neither class well, which is precisely the problem.\n\nThe pooled figure also misleads in a specific direction. A reader told that the maps err by 2.27 kilometres imagines general sloppiness. The class figures show careful placement of headlands beside moved inlets. Those are different historical situations with different research value. Reporting only the pooled score destroys information that the audit already possesses [6][7].\n\nThreshold counts make the verdict difference concrete. At one kilometre, nine of one hundred eight stable anchors are flagged. Eighty-five of one hundred eight mobile features are flagged at the same threshold. The baseline audit therefore labels ninety-four features as cartographic errors. The framework labels nine as error candidates and eighty-five as change candidates.\n\nThat relabelling changes the error count by ninety percent. Eighty-five of the ninety-four baseline error flags move to the change-candidate column. Only nine flags survive as probable drawing or survey errors. The result demonstrates how much of the apparent crookedness was class confusion. It does not demonstrate that all eighty-five features truly moved.\n\nThe distinction between candidate and proof must stay firm here. A change candidate is a feature whose residual deserves independent investigation. Sediment records, harbour accounts, or later charts could confirm actual movement. They could also reveal a copied error or a misidentified place name. The framework sorts the queue for that investigation; it does not close it [1][11].\n\nDirection coding strengthens the change reading for most candidates. Seventy-one of the eighty-five large mobile residuals align with plausible movement. That is about eighty-four percent of the flagged mobile features. Their residuals point alongshore, seaward, or across a closing inlet. Random drawing error would not be expected to align so consistently.\n\nThe remaining fourteen mobile residuals point in incoherent directions. Those fourteen deserve suspicion as copying errors or mistaken identifications. The framework keeps them visible instead of sweeping them into the change story. A good audit must preserve its awkward cases in plain sight. Otherwise, classification becomes a machine for excusing every large residual [10][12].\n\nMap-level verdicts flip almost as dramatically as feature counts. The baseline audit calls twenty-seven of thirty-six excerpts mostly crooked. The framework audit calls only six of thirty-six excerpts mostly crooked. Twenty-one sheets change their public character under the new audit order. A museum label written from the baseline would condemn those twenty-one sheets unfairly.\n\nSensitivity analysis shows that the finding is not a threshold artefact. At three quarters of a kilometre, fourteen stable and ninety-one mobile features are flagged. At one and a half kilometres, five stable and seventy-four mobile features are flagged. The class gap remains wide at every threshold tested. Readers who dislike the one kilometre cut can choose another and keep the conclusion.\n\nRotation and scale estimates also change under the stable fit. The pooled baseline fit rotates the composite sheets by 5.1 degrees on average. The stable-anchor fit rotates them by 3.4 degrees on average. Mobile features were pulling the transformation toward their modern positions. That pull then inflated residuals for stable features that had been drawn well [3][5].\n\nThis pulling effect explains a familiar overlay experience. A reader aligns an old map by its river mouths and harbours. The headlands then appear displaced, and the sheet looks generally crooked. Aligning by headlands instead makes the inlets look displaced. Which features look wrong depends on which features were trusted during alignment.\n\nTrust, in other words, is an audit decision before it is a result. The baseline audit trusts every feature equally, which sounds fair but is not neutral. Equal weight gives moved features the same authority as stable ones. The framework gives authority according to expected stability over the interval. That weighting principle is the novel contribution in its simplest form.\n\nSeveral failure modes could still break the framework in real archives. A misclassified headland could anchor a fit to a collapsed cliff. A harbour built on reclaimed land could masquerade as a stable point. A copied map could inherit residuals from an earlier sheet entirely. Each failure argues for recording classification reasons feature by feature [4][10].\n\nCopying deserves special attention because old maps often descend from other maps. Ten excerpts copied from one survey are not ten independent witnesses. Their residuals would repeat the same error with false confidence. Provenance research must therefore accompany any real application of this audit. The invented composite assumes independence, and real collections rarely grant it [11][12].\n\nPlace-name survival creates another quiet trap for the unwary. A village may keep its name while moving inland after flooding. Geocoding that name to the modern village would misplace the old harbour. Luft's geocoding route is powerful, but names need historical checking first [12]. The stable-anchor criteria in this article were designed against that trap.\n\nScale differences across excerpts also limit pooled thresholds. A one kilometre residual on a regional chart may sit within line thickness. The same residual on a harbour plan would be a serious disagreement. Real applications should scale thresholds to each sheet's nominal scale. The composite keeps one threshold only to make the arithmetic transparent [6].\n\nNone of these cautions rescue the pooled baseline audit. Its error is structural, not a matter of better tuning. Pooling assumes that all residuals share one cause and one meaning. Shoreline science and georeferencing research both reject that assumption [1][3]. The framework simply builds the rejection into the audit order.\n\nFor teaching, the framework offers a memorable classroom exercise. Students overlay an old coastline and mark headlands in one colour. They mark river mouths and inlets in a second colour. The two colours usually tell two different stories about the same sheet. That visible separation teaches source criticism better than a single error score.\n\nFor museum and schoolbook labels, the wording should change accordingly. A label might say that headlands match the modern coast closely. It might add that inlets differ, possibly because the shore itself moved. Such wording invites curiosity instead of mocking the early cartographer. It also states uncertainty where the evidence genuinely remains open [2][8].\n\nFor researchers, the practical output is a sorted investigation queue. Nine stable flags ask for drawing, survey, or copying explanations. Eighty-five mobile flags ask for geomorphic and documentary explanations. Fourteen incoherent mobile flags ask for identification checks first. Each queue leads to different archives, instruments, and specialists.\n\nThe evidence therefore supports a modest but consequential claim. Classifying features by stability before fitting changes what an old map is accused of. In the composite, most apparent crookedness moves from error to candidate change. That movement is large, directionally coherent, and robust across thresholds. Independent evidence must still decide each candidate case on its own merits [9].\n\nThe stable class was not perfect, and its imperfections are informative. Nine stable anchors exceeded the one kilometre threshold in the composite. Their residuals clustered near excerpt edges, where control was weakest. Edge effects of that kind are familiar in georeferencing practice [5]. They suggest better anchor spread, not abandonment of the stable fit.\n\nMobile residuals also varied by feature type within the class. River mouths showed the largest disagreements in the invented scenario. Lagoon inlets followed, and sand spits showed somewhat smaller residuals. That ordering matches the mechanisms assigned during classification. Sediment-rich channels simply have more ways to move than spits do [1][8].\n\nExcerpts with several mobile flags were not always the worst drawn. Some combined excellent headland agreement with dramatic inlet disagreement. Those sheets may be the most valuable shoreline witnesses in a collection. A pooled audit would discard exactly the sheets that record change best. Preserving them is a concrete research gain, not a sentimental preference [2].\n\nThe baseline audit also produced a misleading ranking of excerpts. Sheets covering sediment-rich deltas ranked as the least accurate overall. Sheets covering rocky coasts ranked as the most accurate overall. That ranking mostly measured coastal geology, not cartographic competence. Rankings built on pooled residuals inherit that confusion silently [6][7].\n\nFramework rankings, by contrast, compare like with like. Stable residuals rank sheets by survey and drawing quality. Mobile residuals rank stretches by candidate shoreline mobility. Each ranking answers a coherent question with appropriate evidence. Mixing them into one league table answers no coherent question at all.\n\nCosts of the framework are modest compared with its benefits. Classification requires local knowledge and time for each named feature. Direction coding adds a further pass over large residuals. Neither cost requires new instruments or proprietary software. The main investment is careful reading before measurement begins [11][12].\n\nBenefits extend beyond historical shoreline research into general source criticism. Students learn that disagreement between sources has kinds, not only sizes. That lesson transfers to photographs, censuses, letters, and oral accounts. Each source type has stable anchors and mobile elements of its own. The coastal map simply makes the distinction unusually visible.\n\nA sceptical reader may ask whether classification rigs the result. Choosing stable anchors because they agree would indeed be circular. The protocol prevents that circle by classifying before residuals are seen. Geology and mechanism decide the class, never residual size. Pre-registration of criteria is what separates audit from advocacy [3][5].\n\nAnother sceptic may prefer weighting every feature by inverse mobility. Continuous weights could refine the binary class distinction used here. They would also demand mobility estimates that archives rarely supply. Binary classes keep the audit usable with qualitative local knowledge. Refinement can follow once the basic category correction is accepted.\n\nThe composite also cannot show how often real archives behave this way. Invented separation may be cleaner than any real collection would be. Real residuals will overlap more, and classification will be messier. The framework's value does not depend on separation being this clean. It depends only on class carrying information that pooling destroys [9][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The crooked coastline on an old map is not a self-interpreting fact. It is a disagreement between two coastlines separated by centuries. Part of that disagreement may be drawing error, and part may be shoreline change. A pooled residual cannot tell those parts apart, however precise it looks. Classification by feature stability is the missing first step [1][2].\n\nThe stable-anchor and mobile-mouth audit supplies that step in a repeatable form. Stable headlands and rocks anchor the geometric fit between old and modern coasts. Mobile river mouths, inlets, and spits are measured after that fit. Large mobile residuals become change candidates for independent investigation. Large stable residuals remain error candidates, as they should [3][5].\n\nIn the invented composite, the audit order changed the verdict fundamentally. Baseline flags fell from ninety-four supposed errors to nine error candidates. Eighty-five flags moved into the change-candidate column instead. Map excerpts judged mostly crooked fell from twenty-seven to six. Those numbers are invented, but the classification logic they expose is general.\n\nDirection and threshold checks kept the result honest. Most large mobile residuals aligned with plausible shoreline movement. Fourteen did not, and they remain flagged for identification checks. The class gap survived thresholds from 0.75 to 1.5 kilometres. A finding that survives its own sensitivity checks earns cautious confidence [8][9].\n\nThe framework also clarifies what an old map can and cannot prove. It can show where disagreement concentrates and which features deserve scrutiny. It cannot prove that a particular inlet moved without independent evidence. Sediment, documents, and later surveys must carry that further step. Candidate status is a beginning for research, not its conclusion [1][11].\n\nReaders of historical maps gain a fairer question from this audit. Instead of asking why the old cartographer drew so badly, they can ask more. Which features still agree with the modern coast, and which do not? Do the disagreements cluster where shores are known to move? Those questions respect both the mapmaker and the moving coast [6][12].\n\nFuture work should test the audit on a real, well-documented map collection. Classification reasons, provenance, and scale should be recorded for every feature. Independent shoreline evidence should then judge the change candidates one by one. Agreement between candidates and independent records would strengthen the framework. Disagreement would show where classification or fitting needs repair [4][10].\n\nThe contribution claimed here is deliberately narrow. It is a new audit order for an old interpretive problem, not a new coastline. Classify first, fit second, and interpret third: that sequence is the whole proposal. Its value lies in preventing a category mistake before arithmetic begins. Numbers computed after a category mistake only make the mistake look exact.\n\nAn old coastline that looks crooked may therefore be telling two truths at once. The headlands may show a competent surveyor at work. The river mouths may show a coast that refused to stay still. Reading both truths together is better history and better geography. It is also the respect that a careful source deserves [2][7].\n\nFor the general reader, the lesson is portable beyond old maps. When two sources disagree, ask what in each source could have moved. Ask what should have stayed fixed, and check agreement there first. That order of questions prevents many unfair verdicts about past observers. It also turns apparent error into a clue worth following [1][2].\n\nArchives and museums could adopt the audit in catalogue descriptions. A short note could report stable agreement and mobile disagreement separately. Such notes would guide researchers toward sheets with change evidence. They would also stop casual visitors from mocking competent early surveyors. Better labels make better public history at almost no cost [12].\n\nThe final claim remains modest, and its modesty is deliberate. Classify features by stability, fit on anchors, and interpret mobile residuals as candidates. That sequence will not settle any single shoreline dispute by itself. It will stop audits from confusing a moving coast with a careless pen. Preventing that confusion is contribution enough for one theoretical article [3][7]."
+    }
+  ],
+  "slug": "old-map-crooked-coastline-mobile-river-mouth-stable-headland-residual-audit",
+  "tables": [
+    {
+      "caption": "Invented composite residuals by feature class under the stable-anchor fit, 216 named coastal features on 36 old map excerpts.",
+      "rows": [
+        [
+          "Measure",
+          "Stable anchors (108)",
+          "Mobile features (108)",
+          "Pooled (216)"
+        ],
+        [
+          "Mean residual",
+          "0.44 km",
+          "2.87 km",
+          "1.66 km"
+        ],
+        [
+          "Median residual",
+          "0.37 km",
+          "2.61 km",
+          "1.42 km"
+        ],
+        [
+          "Root mean square error",
+          "0.54 km",
+          "3.16 km",
+          "2.27 km"
+        ],
+        [
+          "Flagged above 1 km",
+          "9 of 108",
+          "85 of 108",
+          "94 of 216"
+        ],
+        [
+          "Audit reading of flags",
+          "Error candidates",
+          "Change candidates",
+          "All labelled errors"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Threshold sensitivity and map-level verdicts in the invented composite scenario; lower error-candidate counts follow from classification, not from looser thresholds.",
+      "rows": [
+        [
+          "Threshold or verdict",
+          "Stable flagged",
+          "Mobile flagged",
+          "Baseline error flags"
+        ],
+        [
+          "0.75 km threshold",
+          "14 of 108",
+          "91 of 108",
+          "105 of 216"
+        ],
+        [
+          "1.00 km threshold",
+          "9 of 108",
+          "85 of 108",
+          "94 of 216"
+        ],
+        [
+          "1.50 km threshold",
+          "5 of 108",
+          "74 of 108",
+          "79 of 216"
+        ],
+        [
+          "Excerpts mostly crooked",
+          "6 of 36 framework",
+          "27 of 36 baseline",
+          "21 verdicts change"
+        ],
+        [
+          "Direction-coherent mobile flags",
+          "71 of 85",
+          "83.5 percent",
+          "14 incoherent remain"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "The Coast Moved, Not Only the Pen: Stable Headlands, Mobile River Mouths, Shoreline Change and the Crooked Coastline on Historical Maps"
+}
