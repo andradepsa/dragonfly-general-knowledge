@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this theoretical article is to audit the gap between medicine packs delivered by drone to a flood-isolated community and packs that remain usable through treatment. The method applies a new household storage audit to an invented composite of sixty planned packs, thirty refrigerated and thirty stable at room temperature, comparing arrival, condition at arrival, and usability through a seven-day course. The result is that fifty-seven packs arrive, a delivered rate of ninety-five percent, while only forty-three remain usable through the course, or seventy-one point seven percent, with loss concentrated in refrigerated packs sent to homes without power or a cool box. A storage-routing counterfactual recovers ten arrived but unusable packs. The conclusion is that flood delivery programmes should record storage capacity at handover and report course usability by storage class, because landing a pack is not the same as sustaining a treatment in a home where electricity, dry storage, and routine have all been disrupted by the same flood that blocked the road.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS202",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the sixty households, sixty medicine packs, storage states and all scenario rows are an invented composite stated in the text, and no real community, patient, clinician or service is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Delivered rate = 57 / 60 = 0.950, or 95.0 percent of planned packs",
+    "Usable at arrival rate = 55 / 60 = 0.917, or 91.7 percent of planned packs",
+    "Course-usable rate = 43 / 60 = 0.717, or 71.7 percent of planned packs",
+    "Delivered-to-usable gap = 95.0 - 71.7 = 23.3 percentage points",
+    "Arrived but not course-usable = 57 - 43 = 14 packs",
+    "Refrigerated course-usable rate = 16 / 30 = 0.533, or 53.3 percent",
+    "Room-temperature course-usable rate = 27 / 30 = 0.900, or 90.0 percent",
+    "Class gap = 90.0 - 53.3 = 36.7 percentage points",
+    "Refrigerated storage failures = 28 arrived - 16 usable = 12 households",
+    "Audit flags versus baseline flags = 17 - 3 = 14 additional households",
+    "Recovery counterfactual = (43 + 9 + 1) / 60 = 53 / 60 = 0.883, or 88.3 percent",
+    "Recovered share of arrived-but-unusable = 10 / 14 = 0.714, or 71.4 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "drone medicine delivery",
+    "flood isolation",
+    "household storage",
+    "power outage",
+    "usable dose",
+    "cold chain"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:48:59Z",
+  "references": [
+    {
+      "authors": "Eichleay, M.; Evens, E.; Stankevitz, K.; Parker, C.",
+      "database": "Europe PMC",
+      "doi": "10.9745/ghsp-d-19-00119",
+      "source": "Global Health: Science and Practice",
+      "source_site": "https://doi.org/10.9745/ghsp-d-19-00119",
+      "title": "Using the Unmanned Aerial Vehicle Delivery Decision Tool to Consider Transporting Medical Supplies via Drone",
+      "url": "https://doi.org/10.9745/ghsp-d-19-00119",
+      "year": 2019
+    },
+    {
+      "authors": "Alderman, K.; Turner, L. R.; Tong, S.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.envint.2012.06.003",
+      "source": "Environment International",
+      "source_site": "https://doi.org/10.1016/j.envint.2012.06.003",
+      "title": "Floods and human health: a systematic review",
+      "url": "https://doi.org/10.1016/j.envint.2012.06.003",
+      "year": 2012
+    },
+    {
+      "authors": "Nisingizwe, M. P.; Ndishimye, P.; Swaibu, K.; Nshimiyimana, L.; Karame, P.; Dushimiyimana, V.; Musabyimana, J. P.; Musanabaganwa, C.; Nsanzimana, S.; Law, M. R.",
+      "database": "Europe PMC",
+      "doi": "10.1016/s2214-109x(22)00048-1",
+      "source": "The Lancet Global Health",
+      "source_site": "https://doi.org/10.1016/s2214-109x(22)00048-1",
+      "title": "Effect of unmanned aerial vehicle (drone) delivery on blood product delivery time and wastage in Rwanda: a retrospective, cross-sectional study and time series analysis",
+      "url": "https://doi.org/10.1016/s2214-109x(22)00048-1",
+      "year": 2022
+    },
+    {
+      "authors": "Iyer, A.; Bookstein, A.; Kim, G.; Po, J.",
+      "database": "Europe PMC",
+      "doi": "10.1371/journal.pgph.0004997",
+      "source": "PLOS Global Public Health",
+      "source_site": "https://doi.org/10.1371/journal.pgph.0004997",
+      "title": "Community-based solutions for chronic disease management during natural disasters: A systematic review",
+      "url": "https://doi.org/10.1371/journal.pgph.0004997",
+      "year": 2025
+    },
+    {
+      "authors": "Ling, G.; Draghic, N.",
+      "database": "Europe PMC",
+      "doi": "10.1111/trf.15195",
+      "source": "Transfusion",
+      "source_site": "https://doi.org/10.1111/trf.15195",
+      "title": "Aerial drones for blood delivery",
+      "url": "https://doi.org/10.1111/trf.15195",
+      "year": 2019
+    },
+    {
+      "authors": "Haidari, L. A.; Brown, S. T.; Ferguson, M.; Bancroft, E.; Spiker, M.; Wilcox, A.; Ambikapathi, R.; Sampath, V.; Connor, D. L.; Lee, B. Y.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.vaccine.2016.06.022",
+      "source": "Vaccine",
+      "source_site": "https://doi.org/10.1016/j.vaccine.2016.06.022",
+      "title": "The economic and operational value of using drones to transport vaccines",
+      "url": "https://doi.org/10.1016/j.vaccine.2016.06.022",
+      "year": 2016
+    },
+    {
+      "authors": "Amukele, T. K.; Sokoll, L. J.; Pepper, D.; Howard, D. P.; Street, J.",
+      "database": "Europe PMC",
+      "doi": "10.1371/journal.pone.0134020",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/10.1371/journal.pone.0134020",
+      "title": "Can Unmanned Aerial Systems (Drones) Be Used for the Routine Transport of Chemistry, Hematology, and Coagulation Laboratory Specimens?",
+      "url": "https://doi.org/10.1371/journal.pone.0134020",
+      "year": 2015
+    },
+    {
+      "authors": "Heinemann, L.; Braune, K.; Carter, A.; Zayani, A.; Krämer, L. A.",
+      "database": "Europe PMC",
+      "doi": "10.1177/1932296819900258",
+      "source": "Journal of Diabetes Science and Technology",
+      "source_site": "https://doi.org/10.1177/1932296819900258",
+      "title": "Insulin Storage: A Critical Reappraisal",
+      "url": "https://doi.org/10.1177/1932296819900258",
+      "year": 2021
+    },
+    {
+      "authors": "Vlieland, N. D.; van den Bemt, B.; van Riet-Nales, D. A.; Bouvy, M. L.; Egberts, A.; Gardarsdottir, H.",
+      "database": "Europe PMC",
+      "doi": "10.1177/1078155217741767",
+      "source": "Journal of Oncology Pharmacy Practice",
+      "source_site": "https://doi.org/10.1177/1078155217741767",
+      "title": "Actual versus recommended storage temperatures of oral anticancer medicines at patients' homes",
+      "url": "https://doi.org/10.1177/1078155217741767",
+      "year": 2019
+    },
+    {
+      "authors": "Aleidi, F. A.; Alomair, S.; Alharbi, H.; AlSalamah, N.; AlEnazi, L.",
+      "database": "Europe PMC",
+      "doi": "10.7759/cureus.93213",
+      "source": "Cureus",
+      "source_site": "https://doi.org/10.7759/cureus.93213",
+      "title": "Stability of Refrigerated Medications at Room Temperature: Implications for Transport, Delivery, and Patient Safety",
+      "url": "https://doi.org/10.7759/cureus.93213",
+      "year": 2025
+    },
+    {
+      "authors": "Gairolla, J.; Gupta, P.; Dobhal, S.; Dua, R.; Taneja, K. K.; Negi, G.; Choudhury, R. K.; Kotwal, A.; Singh, M.",
+      "database": "Europe PMC",
+      "doi": "10.4103/jfmpc.jfmpc_975_24",
+      "source": "Journal of Family Medicine and Primary Care",
+      "source_site": "https://doi.org/10.4103/jfmpc.jfmpc_975_24",
+      "title": "Transporting medicines by drones in hilly terrain of Northern Himalayas in India",
+      "url": "https://doi.org/10.4103/jfmpc.jfmpc_975_24",
+      "year": 2025
+    },
+    {
+      "authors": "Miyata, J.; Tsuchiya, H.; Nonaka, F.; Aso, Y.; Sugahara, M.; Maeda, T.",
+      "database": "Europe PMC",
+      "doi": "10.1002/jgf2.768",
+      "source": "Journal of General and Family Medicine",
+      "source_site": "https://doi.org/10.1002/jgf2.768",
+      "title": "Demonstration of autonomous fixed-wing drone delivery of prescribed medications in remote islands in Japan",
+      "url": "https://doi.org/10.1002/jgf2.768",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A drone crossing flooded fields with a medicine pack is an easy image to celebrate. The road is under water, the bridge is closed, and yet a small aircraft arrives above a roof or a dry patch of ground. A photograph can show the pack descending, a hand reaching for it, and a dashboard can record another successful delivery. That record, however, answers only the easiest question in the chain. It says that an object travelled from one point to another. It does not say whether the medicine inside remained usable for the person who needed it, for as long as the treatment required [1].\n\nThis distinction matters most when the emergency that blocks the road also damages the home. Floodwater can cut electricity, spoil a refrigerator, wet cupboards, and force a family to sleep in one dry room. The same event that makes a drone useful can therefore destroy the storage conditions that the delivered medicine needs. A pack that requires refrigeration may arrive in perfect condition and then spend days in a warm, dark house. Counting that pack simply as delivered hides the second half of the problem [2].\n\nDecision tools for medical drone programmes rightly ask about distance, payload, weather, regulation, cost, and the value of faster transport [1]. Evidence from Rwanda shows that drone delivery can shorten blood product delivery times and reduce wastage in a national system [3]. Those gains are real, and nothing in this article disputes them. The question here begins after landing. In a flood-isolated community, the receiving household is not a hospital pharmacy with backup power. It is a home whose own infrastructure may have failed at exactly the wrong moment [2].\n\nChronic treatment makes the gap visible because a course lasts longer than a flight. A single dose taken soon after arrival may be fine even when storage later fails. A seven-day course, by contrast, must survive repeated openings, warm afternoons, uncertain electricity, and the search for a dry place to keep the pack. Community-based chronic disease care during disasters therefore depends on more than the arrival of supplies [4]. It depends on the conditions in which those supplies wait between doses [4].\n\nThe objective of this article is to audit the distance between delivered and usable in that setting. The contribution is a new framework, the household storage audit, which follows a medicine pack beyond the landing point. It separates arrival, condition at arrival, and usability through a stated course horizon. It also separates refrigerated packs from room-temperature packs, because pooling them can make a serious storage failure look like a modest overall loss. The framework is deliberately simple enough for a small relief team to apply with a paper form [1].\n\nTo make the audit concrete, the article uses an invented composite scenario. Sixty medicine packs are planned for sixty flood-isolated households, thirty refrigerated and thirty stable at room temperature. The scenario is not a report from a real community, and none of its counts describes a real patient or service. Its purpose is arithmetic and conceptual. It shows how a dashboard reporting ninety-five percent delivered can coexist with only about seventy-two percent usable through a seven-day course. That contrast is the central result developed below.\n\nThe argument proceeds in four steps. First, the theoretical background explains why transport success and treatment usability are different endpoints. Second, the approach defines the invented sample, the selection criteria, and the classification protocol. Third, the development compares the delivered baseline with the storage audit and tests a recovery route. Finally, the conclusion states what a delivery programme should record before it calls a flood response complete. Throughout, the novel point is narrow but consequential: the last metre is not the landing, it is the shelf, box, or refrigerator where the medicine waits [4].\n\nA reader might object that household storage is the family's responsibility once a pack has been handed over. In ordinary times that division of responsibility may be reasonable. In a flood it is less convincing, because the programme knows, or can easily ask, whether power and dry storage exist. If the answer is no, sending a refrigerated pack without a storage plan is a predictable partial failure. The audit therefore treats storage capacity as part of delivery design, not as private bad luck after a successful flight [2].\n\nThe flood setting also changes what a household can tell the delivery team. A request sent by phone may say only that medicine is running out. It may not say that the refrigerator stopped two days ago, that ice cannot be bought, or that the only dry shelf is already crowded with documents and food. Those details sound domestic, yet they decide whether a refrigerated course survives. A request form that ignores them collects the medical need and misses the storage need [4].\n\nThere is a wider lesson for general readers who meet drone delivery through headlines. A successful flight is visible, countable, and easy to photograph. Storage failure is slow, private, and rarely photographed. Public attention therefore rewards the part of the system that is already easiest to measure. The audit corrects that imbalance by giving the quiet days after landing the same numerical standing as the dramatic minutes in the air [5].\n\nNone of this requires doubting the value of the flight itself. When a road is cut, an aircraft may be the only way to move a pack at all. The audit simply refuses to let a necessary flight stand in for a sufficient treatment. Necessity and sufficiency are different claims, and a careful report should keep them apart [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Medical drone literature often begins with geography. Blood, vaccines, laboratory specimens, and medicines may be needed where roads are slow, absent, or temporarily impassable. Aerial transport can compress distance and bypass terrain that defeats a vehicle [5]. Reviews of blood delivery by drone emphasise speed, access, and the organisation needed to make flights routine rather than theatrical [5]. That framing is correct for the transport leg. It becomes incomplete only when the destination cannot preserve what the aircraft brings [5].\n\nVaccine drone studies add an operational lesson. The value of a flight depends on the whole supply system, including stock, scheduling, cold-chain equipment, and the cost of the alternative journey [6]. A model that counts only flight time can overstate the benefit if the receiving site cannot store the product. In the flood case, the receiving site is a household, so the equivalent equipment may be a working refrigerator, a cool box, ice, or access to a neighbour's powered home. Without one of those, the cold chain ends at the doorstep [6].\n\nLaboratory specimen transport shows a related point from the opposite direction. A sample carried by drone must remain analytically valid after the flight, not merely arrive quickly [7]. Temperature, vibration, delay, and handling can matter because the endpoint is a trustworthy result. Medicine delivery has the same structure. The endpoint is not the pack as an object. The endpoint is a dose that can still be used as intended at the scheduled time [7].\n\nStorage at home is already a weak point in ordinary care. Insulin storage has been critically reappraised because real domestic conditions often differ from the conditions assumed in guidance [8]. Refrigerators can be too cold in one place and too warm in another, and patients may not know the actual temperature. A flood intensifies that ordinary uncertainty. Power loss removes the refrigerator altogether, while heat, humidity, and displacement remove the stable routine that might otherwise protect the medicine [8].\n\nStudies of medicines kept at patients' homes confirm that actual storage temperatures can depart from recommended temperatures [9]. That finding matters here because it removes any excuse for treating the home as a controlled environment by default. Even without a disaster, the household is a variable storage site. With floodwater in the street and no electricity in the house, variability becomes a predictable hazard rather than a rare deviation [9].\n\nRefrigerated medicines also raise a time question. Stability at room temperature depends on the specific product, its label, and the duration and conditions of exposure [10]. A responsible audit must therefore avoid inventing a universal safe period for all refrigerated packs. In this article, usability is judged against the invented label conditions stated for the scenario, not against a general medical rule. Real programmes must follow the actual product information and professional guidance for each medicine [10].\n\nFlood health research supplies the wider context. Floods affect health through injury, infection, displacement, interrupted care, and damage to services and homes [2]. A medicine flight addresses one interruption while the others continue around it. The household may lack clean water, dry bedding, phone charge, or a safe place to store anything. Seeing the pack in isolation can therefore produce a false sense of resolution. The treatment problem sits inside a household problem [2].\n\nChronic disease management during natural disasters likewise requires continuity, not only rescue [4]. People need repeated doses, monitoring, food, and a route back to regular care. Community-based solutions are valued because local knowledge can identify who needs what and where support can realistically be kept [4]. That local knowledge is exactly what a storage audit needs. A neighbour with a generator, a school with a solar refrigerator, or a health post on high ground may be a better destination for a refrigerated pack than the patient's own flooded kitchen [4].\n\nThree concepts organise the framework. The first is endpoint separation: arrival, arrival condition, and course usability are recorded as different outcomes. The second is class separation: refrigerated and room-temperature packs are never pooled before their separate rates are shown. The third is storage routing: when household storage fails, the pack is routed to a powered or validated cool place, with the patient collecting doses or receiving smaller amounts. Together these concepts form a new framework for judging flood medicine delivery [1].\n\nEndpoint separation prevents a common reporting error. A programme can truthfully say that fifty-seven of sixty packs arrived and still mislead decision makers if fourteen arrived packs could not support the full course. The sentence is accurate and the impression is false. Separating endpoints forces the report to carry both facts at once. It also gives managers a place to intervene, because each endpoint has different causes and different remedies [3].\n\nClass separation prevents a second error. Room-temperature tablets may tolerate a dark house far better than a refrigerated pack, provided they stay dry. Pooling the two classes averages a resilient group with a fragile group. The pooled rate then looks acceptable while the fragile group fails at a high rate. In equity terms, pooling can hide precisely the patients whose treatment is most sensitive to infrastructure loss [9].\n\nStorage routing changes the unit of delivery. Instead of delivering a whole refrigerated course to an unpowered home, the programme can deliver to a community refrigerator and release doses daily. Alternatively, it can add a validated phase-change pouch, arrange ice replacement, or split the course into smaller deliveries. Each option has costs, and each must be checked against payload, timing, and product guidance. The audit does not prescribe one option. It makes the need for an option impossible to ignore [6].\n\nThe theory also warns against blaming households. A family that cannot refrigerate medicine during a flood has not failed the programme. The programme has failed to match the product to the receiving environment. That reversal is important for dignity as well as accuracy. The audit records storage capacity as a service condition, like road access or weather, rather than as a personal defect [4].\n\nSupply-chain thinking usually names a chain of custody from manufacturer to patient. The flood case suggests adding a chain of conditions after custody changes hands. Temperature, dryness, light, security, and access to the pack at dose time all belong to that second chain. A break in either chain can end treatment. Recording only custody is therefore a partial account of quality [10].\n\nBehavioural explanations are tempting when home storage fails, but they fit the flood case poorly. A patient cannot choose a refrigerator temperature when the grid is down. Advice to store medicine correctly has little force without electricity, ice, or a dry room. The relevant intervention is material rather than educational. That distinction keeps the audit focused on service design instead of household blame [8].\n\nCommunity infrastructure is the missing middle between hospital and home. Schools, places of worship, health posts, shops with generators, and houses on high ground can hold a shared refrigerator. Such places already anchor local life during emergencies. Formalising their storage role before a flood converts improvisation into a planned route. It also creates a record of who collected which dose and when [4].\n\nTrust is a final theoretical stake. Communities judge a relief programme by whether treatment actually continues, not by whether an aircraft was seen overhead. A household that receives a pack it cannot store may reasonably doubt the next promise. Reporting storage failure honestly, and then remedying it, protects trust better than a flawless delivery percentage that daily experience contradicts [4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is theoretical and uses an invented composite scenario, stated here in full so that every calculation can be rerun. The sample contains sixty planned medicine packs for sixty flood-isolated households. Thirty packs are refrigerated packs with invented label conditions requiring controlled cool storage through a seven-day course. Thirty packs are room-temperature packs that must be kept dry and intact. No real household, patient, medicine, or community is represented [2].\n\nThe selection criteria are deliberately plain. A pack enters the sample when a drone delivery is planned because road access is cut by floodwater. Each household receives one pack, so pack counts and household counts coincide. The course horizon is seven days from arrival for every pack. That fixed horizon is a method choice, not a clinical claim. It creates a common window in which storage success or failure can be compared across classes [10].\n\nStep one of the protocol records arrival. A pack counts as arrived when it reaches the correct household, regardless of later storage. Step two records condition at arrival. A pack counts as usable at arrival when it is intact, dry, in date, and within its stated transport conditions. Step three records course usability. A pack counts as usable through the course only when storage conditions remain acceptable for the full seven days under the scenario rules [8].\n\nThe data source for the scenario is invention, and that limitation is declared rather than disguised. Counts were chosen to be internally consistent and easy to audit, not to estimate a real prevalence. The analysis therefore proves a measurement point, not an epidemiological one. It shows what a delivered-only dashboard can hide under stated conditions. It does not show how often those conditions occur in any real flood [4].\n\nFor refrigerated packs, the scenario assigns three household storage states among those that arrive. Some homes have a working refrigerator because power remains or returns quickly. Some have no power but use a validated cool box with ice replacement through the course. The rest have neither power nor a cool box. Under the scenario rules, the first two states support course usability and the third does not. That rule is a classification device for the audit [10].\n\nFor room-temperature packs, the scenario assigns dry storage or flood-damp storage. A dry, intact pack supports course usability. A pack soaked or contaminated by floodwater does not, even if it arrived on time. This distinction keeps the audit from treating refrigeration as the only storage risk. Water damage is the parallel hazard for products that do not need a refrigerator [2].\n\nThe comparison baseline is the delivered dashboard. It reports arrived packs divided by planned packs and flags only non-arrival. The storage audit reports usable-through-course packs divided by planned packs, separately by class and then pooled. It flags non-arrival, arrival damage, and storage failure. Comparing the two reports on the same invented data shows how many households change status when the endpoint moves from landing to course completion [1].\n\nRecent field reports show why such a protocol must stay practical. Drone transport of medicines in hilly terrain requires attention to terrain, weather, and local operating constraints [11]. Autonomous delivery of prescribed medications to remote islands likewise depends on a chain of preparation, flight, receipt, and follow-up [12]. A storage audit that demanded laboratory equipment from a flooded household would fail that practicality test. The protocol therefore asks only four questions at handover [11].\n\nThose four questions are short enough for a paper form or a phone message. Is there electricity for a refrigerator today? Is there a cool box and a way to replace ice? Is there a dry place above floodwater for the pack? Is there a powered community place within safe reach if the home cannot store the medicine? The answers classify the household before the pack is left there. They also trigger storage routing while the drone team can still act [12].\n\nThe analysis uses counts, percentages, and percentage-point gaps. No statistical test is applied, because invented counts cannot support inference about a real population. Sensitivity is examined through a recovery counterfactual instead. That counterfactual asks how many storage failures would need to be routed to community refrigeration or protected by waterproof packaging for the course-usable rate to approach the delivered rate. The counterfactual is labelled as a scenario, not as a forecast [6].\n\nTwo safeguards govern interpretation. First, no product-specific storage advice is given, because real labels and professional guidance differ by medicine [10]. Second, a pack classified as not usable through the course is not automatically described as dangerous or wasted at the first dose. It may still have supported early doses before storage failed. The audit endpoint is stricter than first-dose use, and the text keeps that distinction visible [8].\n\nThe classification protocol includes a rule for uncertain answers. If a household cannot say whether power will return or ice can be replaced, the pack is classified as storage-at-risk rather than storage-safe. That conservative rule reflects the cost of being wrong. A false safe classification leaves a refrigerated course in a warm house. A false at-risk classification merely routes the pack to a safer place or adds protection [10].\n\nData recording is kept to one line per pack. The line carries storage class, arrival, arrival condition, storage state, course usability, failure cause, and remedy. Seven fields are enough to reproduce every rate in this article. A small team can complete the line at handover and close it after the course horizon. Simplicity is part of the method, because a perfect form that nobody completes measures nothing [11].\n\nThe protocol can also be run retrospectively on delivery records that already exist, provided storage state was noted at handover. Where that field is missing, the retrospective audit will show a blank rather than a rate. That blank is itself a finding. It tells the programme which question its forms failed to ask during the emergency [4]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result is a large gap between arrival and course usability. Of sixty planned packs, fifty-seven arrive at the correct household. The delivered baseline therefore reports ninety-five percent success and flags only three households. That figure would look reassuring in a situation report. It would also be the wrong figure for judging whether treatment can continue for seven days in flooded homes [1].\n\nCondition at arrival already removes two packs. Both are room-temperature packs damaged by floodwater after landing or during handover in the scenario. Fifty-five packs are therefore usable at arrival, or ninety-one point seven percent of those planned. The drop from arrival to arrival condition is small. The larger drop comes later, quietly, inside homes without power or dry storage [2].\n\nThrough the seven-day course, only forty-three of sixty planned packs remain usable. The course-usable rate is seventy-one point seven percent. The gap against the delivered baseline is twenty-three point three percentage points. Fourteen packs arrived but did not support the full course. A dashboard that flags only non-arrival misses all fourteen, even though each represents a household whose treatment plan needs another action [4].\n\nClass separation shows where the loss concentrates. Refrigerated packs arrive in twenty-eight of thirty cases, yet only sixteen support the full course. Their course-usable rate against planned packs is fifty-three point three percent. Room-temperature packs arrive in twenty-nine of thirty cases and twenty-seven support the course. Their rate is ninety percent. Pooling those classes into one seventy-one point seven percent figure hides a thirty-six point seven percentage point difference [9].\n\nThe refrigerated subgroup explains the mechanism. Among twenty-eight arrived refrigerated packs, ten households have a working refrigerator. Six have no power but maintain a validated cool box with ice replacement. Those sixteen households support the course. Twelve households have neither power nor a cool box, and their packs fail the storage criterion before day seven. The flight succeeded for those twelve. The storage environment did not [8].\n\nThis finding demonstrates why the receiving environment must be assessed before dispatch. If the programme had asked the four handover questions in advance, the twelve storage-failure households could have been identified as routing cases. Their packs could have gone to a community refrigerator, a powered neighbour, or a health post on high ground. The drone route would barely change. The destination logic would change completely [12].\n\nThe room-temperature subgroup shows a different failure mode. Twenty-seven arrived packs stay dry and support the course. Two become flood-damp and fail. The evidence here is not about temperature but about water, packaging, and the place where a pack waits. A waterproof outer pouch and a dry storage instruction address that risk more directly than any change to the aircraft [2].\n\nComparing endpoints also changes the meaning of wastage. In blood delivery systems, reduced wastage is a recognised benefit of faster, better targeted transport [3]. In the flood household case, a pack can avoid transport wastage and still become course wastage through storage failure. The audit therefore extends the wastage question beyond the supply hub. A pack that cannot be stored is not yet a saved treatment, however efficiently it flew [3].\n\nThe recovery counterfactual tests whether storage routing can close much of the gap. Suppose nine of the twelve refrigerated storage failures are routed to a community solar refrigerator or another powered place within safe reach. Suppose also that a waterproof pouch saves one of the two damp room-temperature packs. Course-usable packs then rise from forty-three to fifty-three. The rate becomes eighty-eight point three percent of planned packs [6].\n\nThat recovery still leaves seven packs not usable through the course. Three never arrived, three refrigerated packs could not be routed safely, and one room-temperature pack remained damp. The counterfactual therefore does not promise perfection. It shows that most of the delivered-versus-usable gap is addressable by storage design rather than by more flights. Ten of the fourteen arrived-but-not-usable packs are recovered in the scenario [4].\n\nA threshold view helps managers decide when to act. If any arrived pack lacks storage, the audit flags fourteen households for follow-up. If the programme flags only refrigerated storage failure, it flags twelve. If it flags only non-arrival, it flags three. Each threshold produces a different workload and a different picture of success. The evidence supports the widest flag during a flood, because every flagged household needs a concrete next step [1].\n\nThe next step differs by failure type, which is another reason to record causes separately. Non-arrival needs a repeat flight, a boat, or another route. Damp damage needs replacement and better packaging. Refrigerated storage failure needs a powered place, a cool box, ice, or smaller and more frequent deliveries. A single red mark on a dashboard cannot distinguish those remedies. The audit categories can [11].\n\nPayload planning must include storage protection when it is needed. A phase-change pouch or cool box adds mass and volume, and drone payload limits are real [11]. That constraint argues for triage, not for ignoring storage. Households with power need no extra mass. Households without power may need protection or routing. Asking the storage questions before loading the aircraft lets the team spend payload only where the receiving environment requires it [11].\n\nTiming also changes under the audit. A refrigerated pack delivered early to an unpowered home may spend longer in poor storage than a pack delivered later to a community refrigerator. Speed remains valuable when a dose is urgent [5]. For a multi-day course, however, the best arrival time is the one matched to storage capacity. Faster is not automatically better if the extra hours are spent warm and unmonitored [10].\n\nEquity is at stake in that timing decision. Households with generators, raised floors, or relatives on high ground can preserve medicine more easily. Poorer households in lower streets face deeper water and longer power loss. A delivered-only metric treats both groups as equally served once the pack lands. The storage audit shows that equal arrival can produce unequal treatment continuity [4].\n\nThe framework also protects honest reporting by field teams. A team that reports ninety-five percent delivered and seventy-one point seven percent course-usable is not confessing failure. It is locating the failure in the part of the system that needs help. That location may be electricity, ice supply, packaging, or community refrigeration. Without the second number, the team may be praised for flights while households quietly lose doses [2].\n\nSeveral limits bound the result. The counts are invented, so the percentages illustrate a measurement structure rather than estimate a real flood outcome. The seven-day horizon is fixed for comparability and will not fit every treatment. Storage rules are scenario rules, not product guidance. A real programme must replace every invented value with its own handover data and the actual label for each medicine [10].\n\nThose limits do not weaken the central demonstration. Even if a real flood produced a smaller gap, the delivered baseline would still be blind to storage failure by construction. The size of the gap is empirical. The existence of the blind spot is logical. That is why the audit should be adopted before the next flood, when forms, routing places, and packaging can be prepared calmly [1].\n\nPreparation is mostly ordinary work. Map powered community refrigerators on high ground before the rainy season. Agree who holds keys, who records doses, and how patients reach the place safely. Stock waterproof pouches and cool boxes where drones are loaded. Add the four storage questions to the request form. None of that requires a new aircraft. All of it decides whether the aircraft's work survives the week [12].\n\nThe audit flags also reveal a workload that the baseline conceals. Fourteen arrived packs need follow-up, compared with three non-arrivals. Follow-up may mean a phone call, a boat visit, a replacement pack, ice delivery, or a walk to a community refrigerator. Those tasks require people and time, and they should be budgeted before the flood season. A plan funded only for flights will discover the extra work at the worst moment [6].\n\nA further result concerns the order in which packs should be dispatched. Refrigerated packs for storage-safe homes can travel on the first available flight. Refrigerated packs for storage-failure homes should travel only when their routing place is confirmed. Room-temperature packs need dry packaging more than speed. Dispatch order thus becomes a matching exercise between product class and receiving environment, not a simple queue by request time [12].\n\nThe scenario also shows why a single percentage should never travel alone in a report. Ninety-five percent delivered sounds like near completion. Seventy-one point seven percent course-usable sounds like a system under strain. Both numbers describe the same sixty packs. Publishing them together, with the class split, lets readers see transport success and storage failure without either fact cancelling the other [3]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that delivered is a transport endpoint, not a treatment endpoint. In the invented flood scenario, ninety-five percent of packs arrive, but only seventy-one point seven percent remain usable through a seven-day course. The difference is concentrated in refrigerated packs sent to homes without power or a cool box. A programme that reports only arrival will miss that loss every time [1].\n\nThe contribution of this article is a practical audit that follows the pack into the household. It separates arrival, arrival condition, and course usability. It separates refrigerated from room-temperature packs. It records storage capacity at handover and routes packs to powered or dry places when the home cannot preserve them. Those steps turn a celebratory flight count into a continuity measure [4].\n\nFor managers, the immediate implication is a new minimum report. Every flood medicine delivery should state planned packs, arrived packs, packs usable at arrival, and packs usable through the stated course, by storage class. It should also state how many arrived packs failed for storage reasons and what remedy each failure received. Without those fields, success is being declared at the landing point [3].\n\nFor field teams, the implication is four questions asked before a pack is left in a flooded home. Power, cool box and ice, dry storage, and a reachable powered alternative decide the destination logic. When the answers are poor, routing to community refrigeration is not an extra kindness. It is part of completing the delivery [12].\n\nFuture work should replace the invented counts with real handover data collected during flood responses. Such data must respect privacy, product labels, and professional guidance for each medicine [10]. It should also compare storage routing with smaller repeated deliveries and validated cool packaging. The best option will vary by place, payload, distance, and the length of power loss [11].\n\nA drone can cross water that stops a road. It cannot refrigerate a kitchen, dry a cupboard, or restore electricity by landing. Recognising that limit does not diminish the technology. It directs attention to the household conditions that decide whether a delivered medicine becomes a completed course. The last metre of flood delivery is storage, and it should be audited as carefully as the flight [2].\n\nThat reporting discipline is the simplest reform proposed here. It costs no aircraft, no fuel, and no new medicine. It requires only that the form follow the pack for seven days and that the dashboard show what the form finds. Once storage failure is visible, routing, packaging, and community refrigeration become obvious investments rather than afterthoughts [6].\n\nFor households, the audit carries a message of fairness. A family that loses refrigerated medicine because the grid failed should not appear in records as successfully served. Naming the storage failure directs help toward the house, the street, or the shared refrigerator that needs support. Accurate counting is therefore also a form of respect [4].\n\nThe broader principle reaches beyond drones and floods. Any delivery system that ends its measurement at handover risks confusing movement with benefit. Medicines, food, documents, and equipment all have conditions that must hold after arrival. The household storage audit offers a template for asking, in each case, what must remain true after the delivery photograph is taken [10].\n\nThe next flood will again make some roads impassable and some homes unpowered at the same time. Planning for that coincidence is the work this article asks programmes to do. Ask the storage questions, map the powered places, pack for water as well as distance, and report course usability beside arrival. Then the drone's crossing will be matched by conditions that let the medicine finish its journey inside the home [2]."
+    }
+  ],
+  "slug": "drone-medicine-flood-delivery-household-storage-power-outage-usable-dose-audit",
+  "tables": [
+    {
+      "caption": "Invented composite delivery and course usability by storage class, sixty planned medicine packs in a flood-isolated community.",
+      "rows": [
+        [
+          "Group",
+          "Planned",
+          "Arrived",
+          "Usable at arrival",
+          "Usable through course"
+        ],
+        [
+          "Refrigerated packs",
+          "30",
+          "28 (93.3%)",
+          "28",
+          "16 (53.3% of planned)"
+        ],
+        [
+          "Room-temperature packs",
+          "30",
+          "29 (96.7%)",
+          "27",
+          "27 (90.0% of planned)"
+        ],
+        [
+          "All packs",
+          "60",
+          "57 (95.0%)",
+          "55 (91.7%)",
+          "43 (71.7%)"
+        ],
+        [
+          "Arrived but not course-usable",
+          "-",
+          "14",
+          "-",
+          "12 refrigerated storage, 2 damp"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Storage states, audit flags and recovery counterfactual in the invented composite scenario.",
+      "rows": [
+        [
+          "State or remedy",
+          "Households",
+          "Course-usable",
+          "Flagged for follow-up"
+        ],
+        [
+          "Refrigerated, working refrigerator",
+          "10",
+          "10",
+          "0"
+        ],
+        [
+          "Refrigerated, cool box with ice",
+          "6",
+          "6",
+          "0"
+        ],
+        [
+          "Refrigerated, no power or cool box",
+          "12",
+          "0",
+          "12"
+        ],
+        [
+          "Room-temperature, dry storage",
+          "27",
+          "27",
+          "0"
+        ],
+        [
+          "Room-temperature, flood-damp",
+          "2",
+          "0",
+          "2"
+        ],
+        [
+          "Recovery: routing plus waterproof pouch",
+          "10 recovered",
+          "53 of 60 total (88.3%)",
+          "7 remaining"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "Delivered Is Not Yet Usable: Household Storage, Power Loss and the Seven-Day Course after Drone Medicine Delivery to a Flood-Isolated Community"
+}
