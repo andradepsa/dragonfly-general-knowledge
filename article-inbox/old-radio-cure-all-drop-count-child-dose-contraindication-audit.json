@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this theoretical article is to audit dosage, child dose and contraindication omissions in an old radio cure-all spot built around twenty drops. The method applies a novel instruction completeness framework to an invented composite sixty-second transcript, coding claim seconds, testimonial seconds, brand mentions and eight instruction elements. The result is stark: ailment claims and testimonial occupy thirty-six seconds, while dosage instruction occupies six seconds and only three of eight instruction elements are present. The spot names an adult amount and frequency, but omits child dose, maximum duration, contraindication, combination caution and a stop-or-seek-care trigger. A rebalanced sixty-second counterfactual cuts the ailment list, shortens the testimonial and raises instruction time to twenty-four seconds, completing all eight elements without lengthening the spot. The conclusion is that a cure-all radio advertisement should be judged not only by what it promises, but also by whether a listener can decide who may take the remedy, how much, for how long, and when not to take it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite transcript, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the radio spot, bottle, announcer, testimonial, ailment list and all scenario rows are an invented composite stated in the text, and no real station, product, patient or service is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Claim-bearing seconds = 24 ailment seconds + 12 testimonial seconds = 36 seconds",
+    "Claim-bearing share = 36 / 60 = 0.600, or 60.0 percent of the spot",
+    "Instruction share = 6 / 60 = 0.100, or 10.0 percent of the spot",
+    "Claim-to-instruction ratio = 36 / 6 = 6.0, or six to one",
+    "Seconds per ailment claim = 24 / 9 = 2.67 seconds per named complaint",
+    "Instruction completeness = 3 / 8 = 0.375, or 37.5 percent of elements present",
+    "Missing instruction elements = 8 - 3 = 5 elements absent",
+    "Brand-to-dosage mention ratio = 5 brand mentions / 1 dosage mention = 5.0",
+    "Counterfactual claim-bearing share = (12 + 8) / 60 = 0.333, or 33.3 percent",
+    "Counterfactual instruction share = 24 / 60 = 0.400, or 40.0 percent",
+    "Counterfactual claim-to-instruction ratio = 20 / 24 = 0.83, or about five to six",
+    "Instruction time gain = 24 - 6 = 18 seconds within the same sixty-second spot"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "radio advertising",
+    "cure-all remedy",
+    "medication advertising",
+    "dosage instructions",
+    "contraindication warning",
+    "health claims"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:54:50Z",
+  "references": [
+    {
+      "authors": "Batista, A. M.; Carvalho, M. C.",
+      "database": "Europe PMC",
+      "doi": "10.1590/s1413-81232013000200027",
+      "source": "Ciencia & Saude Coletiva",
+      "source_site": "https://doi.org/10.1590/s1413-81232013000200027",
+      "title": "Evaluation of medication advertising broadcast on radio stations",
+      "url": "https://doi.org/10.1590/s1413-81232013000200027",
+      "year": 2013
+    },
+    {
+      "authors": "Garcia-Nieto, M. T.; Gonzalvez-Valles, J. E.; Vinaras-Abad, M.",
+      "database": "Europe PMC",
+      "doi": "10.3390/ijerph18136912",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph18136912",
+      "title": "Social Responsibility and Misleading Advertising of Health Products on the Radio. The Opinion of the Professionals",
+      "url": "https://doi.org/10.3390/ijerph18136912",
+      "year": 2021
+    },
+    {
+      "authors": "McCoul, E. D.",
+      "database": "Europe PMC",
+      "doi": "10.1002/lary.28366",
+      "source": "The Laryngoscope",
+      "source_site": "https://doi.org/10.1002/lary.28366",
+      "title": "Direct-To-Consumer Advertising of Over-the-Counter Sinonasal Remedies: A History of Mixed Messages",
+      "url": "https://doi.org/10.1002/lary.28366",
+      "year": 2020
+    },
+    {
+      "authors": "Foley, M.; Kelly, P.; Deluca, P.; Kimergard, A.",
+      "database": "Crossref",
+      "doi": "10.1007/s40290-018-0245-7",
+      "source": "Pharmaceutical Medicine",
+      "source_site": "https://doi.org/10.1007/s40290-018-0245-7",
+      "title": "Advertising of Over-the-Counter Codeine-Containing Medicines in the EU: Differences in the Regulation of Advertising Between Member States",
+      "url": "https://doi.org/10.1007/s40290-018-0245-7",
+      "year": 2018
+    },
+    {
+      "authors": "Huh, J.; Delorme, D. E.; Reid, L. N.",
+      "database": "Europe PMC",
+      "doi": "10.1080/10810730.2015.1033116",
+      "source": "Journal of Health Communication",
+      "source_site": "https://doi.org/10.1080/10810730.2015.1033116",
+      "title": "A Model of Consumer Response to Over-the-Counter Drug Advertising: Antecedents and Influencing Factors",
+      "url": "https://doi.org/10.1080/10810730.2015.1033116",
+      "year": 2016
+    },
+    {
+      "authors": "Lee, M.; Whitehill King, K.; Reid, L. N.",
+      "database": "Europe PMC",
+      "doi": "10.1080/10810730.2014.965367",
+      "source": "Journal of Health Communication",
+      "source_site": "https://doi.org/10.1080/10810730.2014.965367",
+      "title": "Factors influencing consumers' attitudinal and behavioral responses to direct-to-consumer and over-the-counter drug advertising",
+      "url": "https://doi.org/10.1080/10810730.2014.965367",
+      "year": 2015
+    },
+    {
+      "authors": "Radlinska, I.; Kemicer-Chmielewska, E.; Kozybska, M.; Flaga-Gieruszynska, K.; Karkiewicz, B.",
+      "database": "Europe PMC",
+      "doi": "10.26355/eurrev_202207_29205",
+      "source": "European Review for Medical and Pharmacological Sciences",
+      "source_site": "https://doi.org/10.26355/eurrev_202207_29205",
+      "title": "Over-the-counter (OTC) drug advertising: informative or harmful? - Analysis based on Polish research",
+      "url": "https://doi.org/10.26355/eurrev_202207_29205",
+      "year": 2022
+    },
+    {
+      "authors": "Wierzejska, R. E.; Wiosetek-Reske, A.; Siuba-Strzelinska, M.; Wojda, B.",
+      "database": "Europe PMC",
+      "doi": "10.3390/ijerph19138037",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/10.3390/ijerph19138037",
+      "title": "Health-Related Content of TV and Radio Advertising of Dietary Supplements-Analysis of Legal Aspects after Introduction of Self-Regulation for Advertising of These Products in Poland",
+      "url": "https://doi.org/10.3390/ijerph19138037",
+      "year": 2022
+    },
+    {
+      "authors": "Muela-Molina, C.; Perello-Oliver, S.; Garcia-Arranz, A.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.healthpol.2020.05.003",
+      "source": "Health Policy",
+      "source_site": "https://doi.org/10.1016/j.healthpol.2020.05.003",
+      "title": "Endorsers' presence in regulation and endorsements in dietary supplements' advertising on Spanish radio",
+      "url": "https://doi.org/10.1016/j.healthpol.2020.05.003",
+      "year": 2020
+    },
+    {
+      "authors": "Ju, I.; Park, J. S.",
+      "database": "Europe PMC",
+      "doi": "10.1080/07359683.2018.1434861",
+      "source": "Health Marketing Quarterly",
+      "source_site": "https://doi.org/10.1080/07359683.2018.1434861",
+      "title": "Effects of risk disclosure prominence in direct-to-consumer advertising (DTCA) of prescription drugs: An integrative cognitive process model",
+      "url": "https://doi.org/10.1080/07359683.2018.1434861",
+      "year": 2018
+    },
+    {
+      "authors": "Kelly, B. J.; Rupert, D. J.; Aikin, K. J.; Sullivan, H. W.; Johnson, M.; Bann, C. M.; Mack, N.; Southwell, B. G.; West, S.; Parvanta, S.; Rabre, A.; Peinado, S.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.sapharm.2020.07.028",
+      "source": "Research in Social and Administrative Pharmacy",
+      "source_site": "https://doi.org/10.1016/j.sapharm.2020.07.028",
+      "title": "Development and validation of prescription drug risk, efficacy, and benefit perception measures in the context of direct-to-consumer prescription drug advertising",
+      "url": "https://doi.org/10.1016/j.sapharm.2020.07.028",
+      "year": 2021
+    },
+    {
+      "authors": "Payne, J.; Rashed, A. N.; Wignell, A.; Tomlin, S.; Wan, M.",
+      "database": "Europe PMC",
+      "doi": "10.1093/ijpp/riaf065",
+      "source": "International Journal of Pharmacy Practice",
+      "source_site": "https://doi.org/10.1093/ijpp/riaf065",
+      "title": "Parents' and carers' preferences and understanding of dosage instructions on dispensed paediatric medicines: a cross-sectional survey",
+      "url": "https://doi.org/10.1093/ijpp/riaf065",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Imagine an old radio announcer, warm and certain, reading a remedy spot between songs. A jingle names the bottle. Nine complaints march past in one breath. A neighbour then swears that the drops restored her sleep, appetite and strength. Only near the end does the voice say that a grown person takes twenty drops in water, three times a day. The pharmacy name returns, the jingle closes, and the programme moves on. The problem is not simply that the promise sounds too large. The deeper question is whether the listener received enough instruction to use, refuse or postpone the remedy safely.\n\nRadio medication advertising has long deserved this kind of close listening. An evaluation of medication advertising broadcast on radio stations treated the spoken spot itself as an object of public-health scrutiny [1]. Later work on misleading advertising of health products on the radio asked professionals how responsibility should be assigned when broadcast claims mislead [2]. Those studies support a simple premise. A radio spot is not a harmless jingle around a bottle. It is a compressed set of claims, cues and instructions, delivered to people who may act before reading any label.\n\nThe cure-all form makes that compression visible. A history of direct-to-consumer advertising for over-the-counter sinonasal remedies describes a long record of mixed messages [3]. Mixed messages matter because benefit language can sound precise while boundary language remains vague. In the invented spot examined here, the ailment list is exact in count and rhythm. The dosage line is also exact for one imagined adult. Yet the child dose is absent. Contraindication is absent. A maximum duration is absent. Precision and omission therefore sit side by side.\n\nThis article asks a narrow question with wider use. When a sixty-second cure-all spot gives twenty drops as its only dosage rule, what decisions can a listener actually make from the broadcast alone? A parent cannot infer a child dose by halving an adult dose. A pregnant listener cannot infer safety from silence. An older listener taking another medicine cannot infer compatibility from a testimonial. Silence may mean that a warning was unnecessary, forgotten, squeezed out or never considered. The broadcast gives no way to distinguish those possibilities.\n\nThe contribution of this article is a novel instruction completeness framework for spoken remedy advertising. The framework is new in its pairing of two counts that are usually separated. First, it measures claim load in seconds, mentions and named ailments. Second, it measures instruction completeness against eight decision elements. The objective is not to judge a real product. The spot, bottle, announcer and testimonial are an invented composite, declared as such throughout. The aim is to make omission countable before anyone debates taste, nostalgia or advertising style.\n\nThe headline result can be stated before the detail. In the invented transcript, ailment claims and testimonial occupy thirty-six of sixty seconds. Dosage instruction occupies six seconds. Only three of eight instruction elements appear. A rebalanced version of the same sixty seconds completes all eight elements. It does so by naming fewer ailments and shortening the testimonial. That trade is the heart of the argument. Completeness does not require a longer spot. It requires a different allocation of the same minute.\n\nThe setting matters because radio listening is rarely solitary study. A spot can arrive while hands are wet, a child is crying or a bus is approaching. The listener may catch the jingle and the ailment list, then miss the dosage line entirely. Even a careful listener cannot rewind an old broadcast. That material condition separates radio from a leaflet. Evaluation of radio medication advertising therefore needs to ask what survives partial attention [1]. A complete instruction buried once, late and quickly, may fail in ordinary listening even when it exists on paper.\n\nThere is also a source-criticism reason to study such a spot. Advertisements are narratives about bodies, authority and trust. They tell listeners whose suffering counts, whose testimony proves relief and whose voice commands the dose. A cure-all list can make unlike complaints sound like one market. A neighbour testimonial can make one recovery sound typical. A confident announcer can make omission sound like certainty. Reading the spot as a source means separating those narrative moves. It also means asking what the source refuses to narrate, especially exceptions and stopping rules.\n\nA possible objection should be faced early. Perhaps the bottle label carried every warning, and perhaps the pharmacist explained the rest. That may be true in a real case. It does not settle the broadcast question. The spot creates the first frame through which label and pharmacist are later heard. If nine ailments and a recovery story arrive first, caution can sound like small print. Research on misleading radio health advertising supports attention to that sequence [2]. The audit therefore isolates the spot, not because other safeguards are worthless, but because their corrective burden should be visible.\n\nAnother objection is that the remedy might have been adult-only. If so, the spot could have said so plainly and repeatedly. Adult-only is itself an instruction element. It protects children by boundary rather than by dose conversion. The invented spot says a grown person, once, inside the dosage sentence. It never says keep away from children. It never says children must not take the drops. That distinction is central. A boundary whispered through grammar is weaker than a boundary spoken as a rule. The framework counts only the spoken rule.\n\nThe article proceeds in four moves. It first places the spot inside research on radio health advertising and consumer response. It then states a coding method that another analyst can repeat. Next, it reports the allocation, completeness and counterfactual results. Finally, it draws a practical rule for broadcasters and archivists. The rule is simple to state and hard to evade. If a minute can name nine ailments, it can name the people who should not take the remedy. Scarcity of time is real, but scarcity is managed by choices."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A spoken advertisement is a source that disappears while it persuades. Print can be reread, compared and carried to a pharmacy counter. An old radio spot, heard once in a kitchen or workshop, leaves memory rather than a page. Rhythm helps the brand survive that disappearance. A list of ailments also survives because each item cues the next. By contrast, a single dosage sentence has little redundancy. If the listener is distracted during those six seconds, the instruction is gone. The claim, repeated by jingle and testimonial, remains available for recall.\n\nThat asymmetry fits the longer history of remedy promotion. McCoul traced mixed messages in advertising for over-the-counter sinonasal remedies [3]. The point is not that every remedy claim is false. The point is that promotional forms can select the facts that travel best. Relief is narratable. A neighbour can describe it. A boundary condition is less narratable. It interrupts the story with exceptions, groups and stopping rules. A cure-all spot therefore faces a structural temptation. It can spend its minute widening the promise and narrowing the caution. Regulation of over-the-counter medicine advertising also varies across jurisdictions, which shows that promotional boundaries are chosen rather than natural [4].\n\nConsumer response research gives that temptation a mechanism. Huh, Delorme and Reid modelled consumer response to over-the-counter drug advertising through antecedents and influencing factors [5]. A listener does not receive a claim as a neutral proposition. Prior experience, perceived risk, trust and need can shape what is noticed. In a cure-all spot, the ailment list invites self-recognition. Almost every listener can find one familiar complaint in nine items. Once recognition occurs, the testimonial supplies a human proof. The dosage line then sounds like a practical detail, not a safety boundary.\n\nLee, Whitehill King and Reid examined attitudinal and behavioural responses to direct-to-consumer and over-the-counter drug advertising [6]. Their framing warns against treating exposure as harmless because no purchase has yet occurred. Attitude can form before a label is read. Intention can form before a pharmacist is consulted. In the present framework, that sequence matters. If the broadcast creates readiness to buy while withholding child dose and contraindication, later correction must compete with an already formed plan. The omission is therefore not a blank. It is a gap inside a persuasive sequence.\n\nRadlinska and colleagues asked whether over-the-counter drug advertising is informative or harmful, drawing on Polish research [7]. That either-or question is useful here because the invented spot is both. It informs the adult listener about amount and frequency. It also risks harm by presenting one adult rule beside nine ailments and no exceptions. Calling the spot merely informative hides the missing elements. Calling it merely harmful hides the real dosage information it does contain. An element-by-element audit preserves both truths. It shows exactly where information stops.\n\nLegal and self-regulatory content analyses add another layer. Wierzejska and colleagues analysed health-related content in television and radio advertising of dietary supplements after self-regulation in Poland [8]. Their work shows that broadcast health content can be coded against rules rather than impressions. The present article borrows that discipline without claiming a legal verdict. The invented spot is not placed in a named jurisdiction. No statute is applied to it. Instead, the coding asks whether decision elements are present, absent or ambiguous. That question can precede legal review and inform it.\n\nEndorsement is a separate pressure. Muela-Molina, Perello-Oliver and Garcia-Arranz studied endorsers in dietary supplement advertising on Spanish radio [9]. A testimonial voice is not identical to a celebrity endorser. Still, both borrow trust from a person rather than from evidence. In the invented spot, the neighbour's recovery story occupies twelve seconds. No warning voice answers her. No second speaker says who should not take the drops. The social proof is therefore uninterrupted. The framework counts that interruption deficit as part of claim load.\n\nRisk disclosure research clarifies why placement and prominence matter. Ju and Park developed an integrative cognitive process model of risk disclosure prominence in direct-to-consumer prescription drug advertising [10]. A warning whispered after a jingle is not equivalent to a warning spoken clearly before purchase intent hardens. In the invented spot, the problem is more basic. There is no contraindication disclosure to make prominent. Prominence analysis begins only after presence is established. The framework therefore treats absence as the first failure, speed as the second, and placement as the third.\n\nThree concepts organise the analysis. Claim load is the time and repetition devoted to ailments, testimonial and brand. Instruction completeness is the share of eight decision elements spoken in the spot. Boundary visibility is whether exceptions are named as clearly as benefits. A spot can have high claim load and low completeness. It can also have modest claims and complete instructions. The cure-all form tends toward the first pattern because universality is its selling idea. Every added ailment widens the market. Every added exception narrows it, at least rhetorically.\n\nThe universal claim creates a logical burden. If one bottle is offered for nine complaints, listeners may infer one rule for many bodies. Yet bodies differ by age, pregnancy, illness and other medicines. Dosage is where universality meets those differences. Twenty drops may be a clear adult instruction. It is not a child dose. It is not a duration limit. It is not a contraindication screen. The framework therefore refuses to treat a precise number as complete instruction. Precision about amount can coexist with vagueness about eligibility.\n\nClaim specificity adds a further twist. A vague promise to support wellbeing invites scepticism. A precise number, twenty drops, invites trust. Yet precision can be local rather than global. The number is exact while eligibility remains fuzzy. Listeners may transfer confidence from the exact part to the whole message. That transfer is one reason mixed messages persist in remedy advertising [3]. The spot sounds measured because it counts drops. It remains immeasurable where risk begins. An audit must therefore resist the halo of numeracy.\n\nDrop counting itself is not trivial. Drops vary with bottle neck, liquid thickness, angle and hand steadiness. A radio instruction cannot show the dropper. It cannot demonstrate level counting or dilution in water. It can only name a number and a frequency. That limitation strengthens the case for boundary language. If administration is already approximate, eligibility and duration should not also be approximate. The framework does not model drop volume. It notes that spoken dosage has physical uncertainty. Complete instruction should acknowledge checking, rather than implying laboratory precision at a kitchen table.\n\nAuthority in the spot is layered. The announcer has institutional polish. The neighbour has experiential warmth. The jingle has communal familiarity. None of these voices is a clinician, and none needs to be. Advertising may use many voices legitimately. The problem arises when every voice points toward purchase and none points toward pause. Professional concern about misleading radio health advertising reflects that imbalance [2]. A single cautionary voice would change the drama. It would tell listeners that refusal, delay and consultation are also respectable actions.\n\nRepetition theory also cuts both ways. Repetition can teach a warning if the warning is repeated. In the invented spot, repetition teaches brand and benefit instead. Five brand mentions create recognition at the pharmacy shelf. One dosage mention creates fragile recall at home. Zero warning mentions create no recall at all. The issue is not repetition itself. The issue is which content receives mnemonic support. A responsible spot could repeat a short boundary line in the closing jingle. That would use the form's strength for protection rather than only for sale.\n\nA further distinction separates efficacy uncertainty from instruction uncertainty. Efficacy uncertainty asks whether the drops relieve any named complaint. Instruction uncertainty asks whether the listener knows how to use or refuse them. A product could be effective and still be advertised incompletely. A product could be ineffective and still carry perfect warnings. The present framework judges the second uncertainty, not the first. That restraint is important for historical material. Surviving transcripts rarely prove clinical effect. They do prove what listeners were told, in what order, with what repetition and with what silence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of one invented composite transcript. The sample is a single sixty-second old radio cure-all spot, written for this article. No real station, brand, announcer, patient or product is represented. The data source is the transcript stated in this section, so any reader can rerun the coding. The procedure has four steps. First, segment the minute by function. Second, code claim load. Third, score eight instruction elements. Fourth, compare the original allocation with a rebalanced counterfactual of equal length.\n\nThe invented transcript has five segments. Seconds one to eight carry the jingle and first brand mention. Seconds nine to thirty-two carry nine ailments, from headache and back pain to poor sleep and weak appetite. Seconds thirty-three to forty-four carry the neighbour testimonial. Seconds forty-five to fifty carry the dosage line for a grown person. Seconds fifty-one to sixty carry the pharmacy invitation and closing jingle. The selection criteria are functional, not musical. A second is coded by what the words ask the listener to believe, feel or do.\n\nClaim coding follows explicit rules. An ailment claim is a named complaint presented as a reason to buy. The list contains nine such claims. Testimonial seconds are claim-bearing because recovery is asserted through a personal story. Brand mentions are counted separately from claim seconds. The brand is spoken five times across jingle, testimonial and closing invitation. Dosage is spoken once. Warning language is spoken zero times. These counts prevent a vague impression of balance. They show repetition where persuasion benefits and singularity where instruction needs support.\n\nInstruction completeness uses eight elements chosen before scoring. The elements are eligible user, amount, frequency, child dose, maximum duration, contraindication, combination caution and stop-or-seek-care trigger. Inclusion requires an explicit spoken statement in the spot. Exclusion applies to information that might appear on a bottle label. The research question concerns the broadcast alone. A label can correct a spot, but it cannot retroactively complete it. Ambiguous implication is coded as absent. Silence about children is not treated as a child dose of zero, because listeners may still improvise.\n\nThe eight elements are decision elements, not a prescribing guide. They do not say what dose any real person should take. They ask whether the advertisement gives enough structure for a listener to pause and check. Kelly and colleagues developed measures of prescription drug risk, efficacy and benefit perception in direct-to-consumer advertising [11]. That distinction supports the present separation of benefit perception from risk perception. A spot may raise perceived benefit through nine ailments. It may leave perceived risk untouched by naming no group who should avoid the product.\n\nThe counterfactual protocol holds total time constant at sixty seconds. It cuts the ailment list from nine to four. It shortens the testimonial from twelve seconds to eight. It reduces brand and pharmacy framing from eighteen seconds to sixteen. It expands instruction from six seconds to twenty-four. The added instruction names child dose as a label-and-pharmacist check, rather than inventing a numeric child dose. It also names contraindication, duration, combination caution and a seek-care trigger in generic terms. No new efficacy claim is added.\n\nAnalysis is arithmetic and comparative. Shares are calculated as segment seconds divided by sixty. Claim-to-instruction ratio is claim-bearing seconds divided by instruction seconds. Completeness is present elements divided by eight. Sensitivity checks ask what changes if only the testimonial is cut, or if the spot is shortened to thirty seconds. The review standard is reproducibility. Another coder should reach the same counts from the stated transcript and rules. Disagreement should focus on the eight elements, not on hidden data.\n\nLimitations are plain. One invented spot cannot estimate how common such omissions were. It cannot measure listener recall, purchase or harm. It cannot judge the chemistry of an imaginary bottle. Its value is diagnostic. It shows how a familiar advertising form allocates a scarce minute. Field research would need real transcripts, listener interviews and label comparison. Until then, the audit should be read as a framework demonstration, not as prevalence evidence.\n\nCoding examples clarify borderline decisions. The phrase grown person counts as eligible user because it names the intended taker. It does not count as child dose, because no child rule follows. It does not count as contraindication, because no excluded condition is named. The neighbour's recovery counts as testimonial claim, not as evidence of duration. Her story gives no start date, stop date or concurrent treatment. The pharmacy invitation counts as framing, not as instruction. It tells listeners where to buy, not how to decide. These distinctions keep the coding conservative and repeatable.\n\nThe eight elements fall into three clusters. The first cluster is administration: eligible user, amount and frequency. The second cluster is boundary: child dose, contraindication and combination caution. The third cluster is time: maximum duration and stop-or-seek-care trigger. The original spot completes the first cluster and misses the other two. That pattern is more informative than a single percentage. It shows a spot designed to start use, not to govern use over days. A coder can therefore report cluster completeness beside total completeness.\n\nCounterfactual wording was constrained to remain plausible on radio. The added lines are short, spoken at normal speed and free of invented numeric child dosing. One line directs parents to label and pharmacist before any child use. Another names pregnancy and other medicines as reasons to ask first. Another gives a maximum duration and a seek-care trigger. The exact medical content would depend on a real product and jurisdiction. Here the lines are placeholders for element presence. That restraint avoids turning a theoretical audit into unsafe prescribing advice.\n\nA second coder test is built into the design. Give another analyst the transcript, segment times and element definitions. Ask for present-or-absent coding without discussion. Agreement should be high because implication is excluded. Disagreement would likely concern eligible user. Some coders might treat grown person as too weak to count. If that element were removed, completeness would fall to two of eight, or twenty-five percent. The main conclusion would strengthen, not weaken. Reporting that sensitivity is part of the method.\n\nSegment timing was treated as exact for arithmetic clarity. Real broadcasts have pauses, music beds and overlapping voices. Those features could shift a boundary by a second or two. They would not change the main pattern unless instruction gained many seconds. A two-second error would move instruction share from ten percent to about thirteen percent. The claim-to-instruction ratio would remain above four to one. Completeness would remain three of eight. The method therefore separates robust findings from fragile ones. Allocation is approximate. Element absence is categorical."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is an allocation result. Ailment claims occupy twenty-four seconds and testimonial occupies twelve seconds. Together they take thirty-six seconds, or sixty percent of the spot. Brand and pharmacy framing takes eighteen seconds, or thirty percent. Dosage instruction takes six seconds, or ten percent. The claim-to-instruction ratio is therefore six to one. This finding shows that imbalance is not a matter of tone. It is built into the minute. For every second spent telling the listener how to take the drops, six seconds sell reasons to want them.\n\nThe ailment list intensifies that imbalance through density. Nine complaints in twenty-four seconds allow about two point seven seconds per complaint. Each item arrives before the previous one can be questioned. Headache, back pain, poor sleep and weak appetite do not share one obvious cause. Yet the rhythm places them in one commercial family. The evidence of the transcript is formal rather than clinical. It demonstrates how enumeration can imply common treatment without stating a mechanism. A listener who recognises one complaint may borrow confidence from the other eight.\n\nRepetition shows the same pattern at mention level. The brand name is spoken five times. The dosage rule is spoken once. Warning language is spoken zero times. A memory audit would therefore predict uneven recall, even before any listener is tested. The name has musical support at the opening and closing. The testimonial repeats the benefit in human form. The instruction has no refrain. This result aligns with concern about misleading health-product advertising on radio [2]. It also echoes the older call to evaluate medication spots as broadcast objects [1].\n\nInstruction completeness is three of eight elements, or thirty-seven point five percent. The present elements are eligible user, amount and frequency. The spot says a grown person, twenty drops, three times a day. The missing elements are child dose, maximum duration, contraindication, combination caution and stop-or-seek-care trigger. Five omissions in a sixty-second spot might sound like a small editing problem. In decision terms, they are the difference between a slogan and a usable rule. The listener knows how much an adult might pour. The listener does not know when pouring should not begin.\n\nThe child dose omission is the clearest boundary failure. Payne and colleagues studied parents' and carers' preferences and understanding of dosage instructions on dispensed paediatric medicines [12]. That research context is different from old radio advertising. Still, it underlines that child dosage is a comprehension problem in its own right. A parent hearing twenty drops for a grown person receives no safe conversion rule. Halving is an improvisation, not an instruction. The framework therefore counts a spoken child-dose check as completeness, even when the numeric dose belongs on a label.\n\nContraindication, duration and combination caution form a second cluster. Each asks whether this listener, at this moment, should pause. Pregnancy, chronic illness or another medicine can change the meaning of a simple drop count. Foley and colleagues showed that advertising regulation for over-the-counter codeine-containing medicines differed across European Union member states [4]. The invented spot is not about codeine and claims no jurisdiction. The comparison still matters. Regulation varies because societies draw the line between promotion and protection differently. An audit of omissions gives that debate a concrete transcript.\n\nTestimonial time deserves separate scrutiny. Twelve seconds of recovery story equal twice the dosage time. The neighbour does not mention age limits, other medicines or how long she took the drops. Her story therefore supplies outcome without conditions. Endorser research on Spanish radio supplements shows why borrowed trust needs regulatory attention [9]. Here the trust is intimate rather than famous. That intimacy may be stronger. A neighbour sounds like someone whose kitchen resembles the listener's kitchen. The framework treats that resemblance as persuasive force, not as evidence of safety.\n\nThe rebalanced counterfactual shows that completeness fits inside the same minute. Four ailments take twelve seconds. A shortened testimonial takes eight seconds. Claim-bearing time falls to twenty seconds, or thirty-three point three percent. Instruction rises to twenty-four seconds, or forty percent. Brand and pharmacy framing takes sixteen seconds. The claim-to-instruction ratio falls from six to one to about zero point eight three to one. All eight instruction elements are present. The spot remains recognisable as advertising. It simply stops pretending that nine ailments are free.\n\nSensitivity checks prevent an all-or-nothing reading. If only the testimonial were removed and its twelve seconds given to instruction, instruction would rise to eighteen seconds. Completeness could plausibly reach six of eight elements, depending on wording. If the spot were shortened to thirty seconds with the same proportions, instruction would fall to three seconds. That version could not carry eight elements intelligibly. The finding is therefore conditional. Longer spots can be complete, but length alone does not guarantee completeness. Allocation decides whether time serves claim or caution.\n\nFor broadcasters, the practical implication is a pre-air checklist. Count ailment claims. Count instruction elements. Require a child-dose statement or an explicit adult-only boundary. Require contraindication and seek-care language at normal speed. For regulators and self-regulatory bodies, the audit offers a coding sheet that complements legal rules [8]. For historians, it offers a way to compare spots without reducing them to nostalgia. For listeners, it names the questions that silence leaves open. The evidence here is a transparent invented case, and its limits should remain visible.\n\nAn adult-only reading deserves a fair test. Suppose the intended market truly was adults with minor complaints. Then child dose could be replaced by a clear adult-only boundary. The original spot still fails that test. It mentions a grown person once and never forbids child use. Parents in the audience are left to infer exclusion from grammar. Paediatric dosage research shows that carers need understandable instructions, not inference [12]. A boundary that must be inferred is not yet a public instruction. It is a private guess made under persuasive pressure.\n\nLabel correction also has a timing problem. The label is read, if at all, after travel, purchase and expectation. By then the testimonial has already supplied a story of relief. The ailment list has already supplied self-recognition. Caution must argue against a decision that feels nearly made. That sequence helps explain why advertising responses cannot be reduced to final purchase [6]. The audit's isolation of the spot is therefore justified. It measures the frame before correction begins. A complete label would reduce risk, but it would not erase the broadcast omission.\n\nThe pharmacist is another possible safeguard, and another possible bottleneck. A busy counter, a queue behind the buyer and embarrassment about symptoms can shorten questions. A listener may ask price rather than contraindication. A parent may not mention the child at home. None of this blames pharmacists. It recognises that safeguards have social conditions. Broadcast instruction should not outsource every boundary to a later conversation. The more complete the spot, the better the questions a buyer can bring. Omission weakens even the safeguard meant to repair it.\n\nEquity sharpens the point. Listeners differ in literacy, language confidence, hearing and access to care. A rapid ailment list rewards those who can sort claims quickly. A single dosage sentence penalises those who need repetition. Warning absence penalises those least able to consult a professional. Radio can reduce distance by reaching remote homes. It can also export risk into those homes if caution does not travel with the claim. The framework makes that distribution visible. Completeness is not only a regulatory virtue. It is an equity condition for broadcast health persuasion.\n\nThe framework can be falsified or refined with real archives. Code a sample of historical spots with the same eight elements. Compare claim load across decades, stations and product types. Test whether spots with more ailments have lower completeness. Interview listeners after controlled playback to measure recall of brand, dose and boundary. Compare transcript coding with label text where bottles survive. If high claim load routinely coexists with complete instruction, the cure-all tension is weaker than proposed. If omission clusters where ailments multiply, the framework gains empirical support.\n\nThere is a final interpretive caution. Nostalgia can make old advertising sound charming and therefore harmless. Charm is part of the mechanism, not an excuse from analysis. The jingle, neighbour and announcer create a warm social world. Boundaries would cool that world slightly. They would remind listeners that bodies differ and remedies have limits. That cooling is precisely the public-health function. A spot can remain warm while naming who should pause. The counterfactual proves the point within the same minute. Warmth and warning are competitors only when claim load is allowed to eat the clock.\n\nThe counterfactual also changes what a listener can repeat to another person. In the original, the repeatable units are brand, ailments and neighbourly recovery. Dosage may be repeated if it was heard clearly. Boundaries cannot be repeated because they were never spoken. In the rebalanced version, a listener can repeat a pause rule as easily as a promise. Ask first if pregnant. Ask first with other medicines. Do not improvise a child dose. Stop and seek care if symptoms persist. Those sentences travel through households. They turn one broadcast into safer second-hand advice."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit dosage, child dose and contraindication omissions in an old radio cure-all spot. The method coded an invented composite sixty-second transcript by claim seconds, testimonial seconds, brand mentions and eight instruction elements. The result was thirty-six claim-bearing seconds against six dosage seconds. Only three of eight instruction elements were present. Twenty drops, three times a day, answered amount and frequency for a grown person. It did not answer child dose, maximum duration, contraindication, combination caution or when to stop and seek care.\n\nThe novel contribution is the instruction completeness framework. It joins claim load to boundary visibility in one reproducible count. That pairing matters because a precise drop count can hide an imprecise eligibility rule. Radio medication advertising should therefore be judged by allocation as well as wording [1]. Misleading health-product promotion on radio is not only a matter of false sentences [2]. It can also arise from true fragments arranged so that caution never enters the minute. Risk disclosure must first exist before prominence can help [10].\n\nThe rebalanced counterfactual gives the conclusion its practical force. Four ailments, a shorter testimonial and twenty-four instruction seconds complete all eight elements. The spot does not become a lecture. It remains a sixty-second advertisement with brand, story and pharmacy invitation. What changes is the moral arithmetic of time. Fewer promises buy room for boundaries. A child-dose check, as paediatric dosage research reminds us, is not a decorative detail [12]. It is part of whether instruction can be understood and used.\n\nA cure-all spot should be heard as a decision script, not only as a jingle. Who may take it? How much? How often? For how long? Who should not take it? What should not be combined with it? When should the listener stop and seek care? If a broadcast cannot answer those questions, its twenty drops are not complete instruction. They are a number travelling without its boundaries.\n\nFor future archive work, the checklist is portable. Transcribe the spot. Segment the minute. Count ailments, testimonial seconds and brand mentions. Score the eight instruction elements without crediting implication. Report cluster completeness for administration, boundary and time. Then ask what reallocation would complete the spot without lengthening it. That procedure turns a familiar jingle into evidence about persuasion and protection. It also gives broadcasters a repair path that respects the form. Cut promises before cutting caution, because caution is where the listener's decision becomes safe enough to trust.\n\nThat is the standard this article proposes. Judge the cure-all spot by the decisions it enables after the jingle fades. A complete spot helps the right listener proceed and the wrong listener pause. An incomplete spot helps everyone proceed and leaves pause to chance. Twenty drops can be part of instruction. They cannot be the whole of it.\n\nThe broader lesson reaches beyond one imaginary bottle. Any spoken health claim can be audited by asking what the minute rewards. Does it reward recognition, story and brand recall alone? Or does it also reward pause, boundary and referral to a label or pharmacist? The answer is audible in seconds and countable in elements. That count does not replace clinical evidence or legal judgement. It prevents a charming form from hiding its omissions. In a cure-all spot, silence about children, contraindication and duration is not empty air. It is time given to promise instead of protection."
+    }
+  ],
+  "slug": "old-radio-cure-all-drop-count-child-dose-contraindication-audit",
+  "tables": [
+    {
+      "caption": "Invented composite sixty-second radio cure-all spot: original allocation and rebalanced counterfactual by segment function.",
+      "rows": [
+        [
+          "Segment",
+          "Original seconds",
+          "Original share",
+          "Counterfactual seconds",
+          "Counterfactual share"
+        ],
+        [
+          "Ailment claims",
+          "24",
+          "40.0%",
+          "12",
+          "20.0%"
+        ],
+        [
+          "Testimonial",
+          "12",
+          "20.0%",
+          "8",
+          "13.3%"
+        ],
+        [
+          "Dosage and instruction",
+          "6",
+          "10.0%",
+          "24",
+          "40.0%"
+        ],
+        [
+          "Brand and pharmacy framing",
+          "18",
+          "30.0%",
+          "16",
+          "26.7%"
+        ],
+        [
+          "Total spot",
+          "60",
+          "100.0%",
+          "60",
+          "100.0%"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Instruction completeness audit of the invented spot: eight decision elements, presence in the original and remedy in the counterfactual.",
+      "rows": [
+        [
+          "Instruction element",
+          "Original spot",
+          "Counterfactual remedy"
+        ],
+        [
+          "Eligible user",
+          "Present: grown person",
+          "Kept and repeated before dosage"
+        ],
+        [
+          "Amount",
+          "Present: twenty drops",
+          "Kept for the adult rule"
+        ],
+        [
+          "Frequency",
+          "Present: three times a day",
+          "Kept beside the amount"
+        ],
+        [
+          "Child dose",
+          "Absent",
+          "Spoken label and pharmacist check"
+        ],
+        [
+          "Maximum duration",
+          "Absent",
+          "Spoken duration limit"
+        ],
+        [
+          "Contraindication",
+          "Absent",
+          "Spoken group who should not take it"
+        ],
+        [
+          "Combination caution",
+          "Absent",
+          "Spoken caution with other medicines"
+        ],
+        [
+          "Stop or seek care",
+          "Absent",
+          "Spoken trigger to stop and seek care"
+        ],
+        [
+          "Completeness",
+          "3 of 8 (37.5%)",
+          "8 of 8 (100.0%)"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "Twenty Drops for Everything: Dosage, Child Dose and Contraindication Omissions in an Old Radio Cure-All Spot"
+}
