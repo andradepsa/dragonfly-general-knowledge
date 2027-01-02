@@ -1,0 +1,321 @@
+{
+  "abstract": "The objective of this theoretical article is to audit successive percentage headlines whose denominator is rebased after every step. A rise of twenty percent followed by a fall of twenty percent sounds like a return to the starting value. The method builds a declared invented composite ledger with a starting index of 1,000 units. Eight chains of percentage changes are recomputed by multiplying growth factors rather than adding headline percentages. The results show compounding asymmetry in every mixed chain: up twenty then down twenty ends at 960 units, a net fall of 4 percent. Up fifty then down fifty ends at 750 units, while doubling then halving returns exactly to 1,000 units. Adding the printed percentages understates two successive gains, overstates two successive falls, and falsely cancels equal rises and falls. The conclusion is that a percentage headline without its initial value, its rebased denominator and its final absolute value is incomplete evidence. This contribution offers a new approach for readers, editors and teachers: convert each percentage to a factor, multiply the factors, and print the starting and ending values beside every chained claim.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the TOP 17 pre-test and quality verification before delivery.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; every chain, factor, gap and recovery figure is fully derived in the text, tables and equations from the declared composite inputs.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the index, chains, thresholds and scenarios are invented composite teaching constructions declared as such in the text, and no real price, service, patient, market or newsroom was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license."
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Combined factor for successive changes r1 and r2: (1 + r1) x (1 + r2); up 20 then down 20: 1.20 x 0.80 = 0.96",
+    "Net percentage change = combined factor - 1; 0.96 - 1 = -0.04, a fall of 4 percent from 1,000 to 960 units",
+    "Equal opposite steps: (1 + r) x (1 - r) = 1 - r^2; r = 0.50 gives 1 - 0.25 = 0.75, so 1,000 becomes 750 units",
+    "Two gains of 20 percent: 1.20 x 1.20 = 1.44; net gain 44 percent, not the added headline sum of 40 percent",
+    "Two falls of 20 percent: 0.80 x 0.80 = 0.64; net fall 36 percent, not the added headline sum of 40 percent",
+    "Recovery rise after a fall f: f / (1 - f); f = 0.20 gives 0.20 / 0.80 = 0.25, a required rise of 25 percent",
+    "Doubling then halving: 2.00 x 0.50 = 1.00; net change 0 percent, although adding +100 and -50 gives +50 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "percentage headline",
+    "rebased denominator",
+    "compounding asymmetry",
+    "baseline risk",
+    "risk communication",
+    "numeracy"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:43:14Z",
+  "references": [
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "database": "sage journals",
+      "doi": "10.1111/j.1539-6053.2008.00033.x",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "title": "Helping doctors and patients make sense of health statistics",
+      "url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "year": 2007
+    },
+    {
+      "authors": "Akl, E. A.; Oxman, A. D.; Herrin, J.; Vist, G. E.; Terrenato, I.; Sperati, F.; Costiniuk, C.; Blank, D.; Schunemann, H.",
+      "database": "wiley",
+      "doi": "10.1002/14651858.CD006776.pub2",
+      "source": "Cochrane Database of Systematic Reviews",
+      "source_site": "https://doi.org/10.1002/14651858.CD006776.pub2",
+      "title": "Using alternative statistical formats for presenting risks and risk reductions",
+      "url": "https://doi.org/10.1002/14651858.CD006776.pub2",
+      "year": 2011
+    },
+    {
+      "authors": "Forrow, L.; Taylor, W. C.; Arnold, R. M.",
+      "database": "elsevier",
+      "doi": "10.1016/0002-9343(92)90100-p",
+      "source": "The American Journal of Medicine",
+      "source_site": "https://doi.org/10.1016/0002-9343(92)90100-p",
+      "title": "Absolutely relative: how research results are summarized can affect treatment decisions",
+      "url": "https://doi.org/10.1016/0002-9343(92)90100-p",
+      "year": 1992
+    },
+    {
+      "authors": "Bodemer, N.; Meder, B.; Gigerenzer, G.",
+      "database": "sage journals",
+      "doi": "10.1177/0272989X14526305",
+      "source": "Medical Decision Making",
+      "source_site": "https://doi.org/10.1177/0272989X14526305",
+      "title": "Communicating relative risk changes with baseline risk: presentation format and numeracy matter",
+      "url": "https://doi.org/10.1177/0272989X14526305",
+      "year": 2014
+    },
+    {
+      "authors": "Peters, E.; Vastfjall, D.; Slovic, P.; Mertz, C. K.; Mazzocco, K.; Dickert, S.",
+      "database": "sage journals",
+      "doi": "10.1111/j.1467-9280.2006.01720.x",
+      "source": "Psychological Science",
+      "source_site": "https://doi.org/10.1111/j.1467-9280.2006.01720.x",
+      "title": "Numeracy and decision making",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01720.x",
+      "year": 2006
+    },
+    {
+      "authors": "Reyna, V. F.; Nelson, W. L.; Han, P. K.; Dieckmann, N. F.",
+      "database": "pubmed",
+      "doi": "10.1037/a0017327",
+      "source": "Psychological Bulletin",
+      "source_site": "https://doi.org/10.1037/a0017327",
+      "title": "How numeracy influences risk comprehension and medical decision making",
+      "url": "https://doi.org/10.1037/a0017327",
+      "year": 2009
+    },
+    {
+      "authors": "Schwartz, L. M.; Woloshin, S.; Black, W. C.; Welch, H. G.",
+      "database": "pubmed",
+      "doi": "10.7326/0003-4819-127-11-199712010-00003",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/0003-4819-127-11-199712010-00003",
+      "title": "The role of numeracy in understanding the benefit of screening mammography",
+      "url": "https://doi.org/10.7326/0003-4819-127-11-199712010-00003",
+      "year": 1997
+    },
+    {
+      "authors": "Zipkin, D. A.; Umscheid, C. A.; Keating, N. L.; Allen, E.; Aung, K.; Beyth, R.; Kaatz, S.; Mann, D. M.; Sussman, J. B.; Korenstein, D.; Schardt, C.; Nagi, A.; Sloane, R.; Feldstein, D. A.",
+      "database": "pubmed",
+      "doi": "10.7326/M14-0295",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/M14-0295",
+      "title": "Evidence-based risk communication: a systematic review",
+      "url": "https://doi.org/10.7326/M14-0295",
+      "year": 2014
+    },
+    {
+      "authors": "Carthery-Goulart, M. T.; Anghinah, R.; Areza-Fegyveres, R.; Bahia, V. S.; Brucki, S. M. D.; Damin, A.; Formigoni, A. P.; Frota, N.; Guariglia, C.; Jacinto, A. F.; Kato, E. M.; Lima, E. P.; Mansur, L.; Moreira, D.; Nobrega, A.; Porto, C. S.; Senaha, M. L. H.; Silva, M. N. M.; Smid, J.; Souza-Talarico, J. N.; Radanovic, M.; Nitrini, R.",
+      "database": "scielo",
+      "doi": "10.1590/s0034-89102009005000031",
+      "source": "Revista de Saude Publica",
+      "source_site": "https://doi.org/10.1590/s0034-89102009005000031",
+      "title": "Performance of a Brazilian population on the test of functional health literacy in adults",
+      "url": "https://doi.org/10.1590/s0034-89102009005000031",
+      "year": 2009
+    },
+    {
+      "authors": "Garcia-Retamero, R.; Cokely, E. T.",
+      "database": "sage journals",
+      "doi": "10.1177/0018720817690634",
+      "source": "Human Factors",
+      "source_site": "https://doi.org/10.1177/0018720817690634",
+      "title": "Designing visual aids that promote risk literacy: a systematic review of health research and evidence-based design heuristics",
+      "url": "https://doi.org/10.1177/0018720817690634",
+      "year": 2017
+    },
+    {
+      "authors": "van der Bles, A. M.; van der Linden, S.; Freeman, A. L. J.; Mitchell, J.; Galvao, A. B.; Zaval, L.; Spiegelhalter, D. J.",
+      "database": "pubmed central",
+      "doi": "10.1098/rsos.181870",
+      "source": "Royal Society Open Science",
+      "source_site": "https://doi.org/10.1098/rsos.181870",
+      "title": "Communicating uncertainty about facts, numbers and science",
+      "url": "https://doi.org/10.1098/rsos.181870",
+      "year": 2019
+    },
+    {
+      "authors": "Blastland, M.; Freeman, A. L. J.; van der Linden, S.; Marteau, T. M.; Spiegelhalter, D.",
+      "database": "nature",
+      "doi": "10.1038/d41586-020-03189-1",
+      "source": "Nature",
+      "source_site": "https://doi.org/10.1038/d41586-020-03189-1",
+      "title": "Five rules for evidence communication",
+      "url": "https://doi.org/10.1038/d41586-020-03189-1",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A price rises by twenty percent in January. The same price falls by twenty percent in March. Many readers hear a round trip back to the original price. The arithmetic tells a quieter and less comforting story. Start with an index of 1,000 units. A twenty percent rise adds 200 units and reaches 1,200. A twenty percent fall then removes twenty percent of 1,200, which is 240 units. The final value is 960 units, not 1,000. The headline pair sounded balanced. The denominator moved between the two announcements, and that movement changed the size of the second step.\n\nThe catalogue theme behind this article is a percentage increase announced without the initial value. That omission is familiar in science communication, market reporting, school dashboards and public health news. A single percentage already hides its base. Successive percentages hide something more subtle. Each new percentage quietly adopts the previous result as its denominator. The reader who adds the printed numbers treats every step as if it shared one fixed base. That reader is solving a different problem from the one the numbers describe.\n\nResearch on statistical formats explains why this trap matters beyond arithmetic neatness. Relative changes are often perceived as larger and more persuasive than the absolute changes underneath them [1]. A systematic review of thirty-five studies found the same pattern across health professionals and consumers [2]. Earlier work with physicians showed that relative and absolute summaries of identical results could pull treatment inclinations in different directions [3]. Those findings concern single comparisons, yet chained headlines multiply the opportunity for misunderstanding. Two relative steps, each detached from its base, invite a simple addition that the underlying quantities never authorised.\n\nThe problem can be stated as a question. When a sequence of percentage headlines arrives month after month, what exactly has happened to the quantity being described? The gap is not a lack of percentages. Newsrooms and dashboards supply percentages generously. The unknown is the path of absolute values that those percentages produced. Without the starting value and each intermediate value, a reader cannot tell whether a service grew, shrank, recovered or merely oscillated. The challenge grows when equal rises and falls are described as cancelling out.\n\nThis article audits that specific failure. Its objective is to separate three operations that headlines often blur together. The first operation is adding percentages, which is valid only when they share the same denominator. The second operation is compounding growth factors, which is the correct way to chain successive relative changes. The third operation is recovering after a fall, which always requires a larger percentage rise than the fall that preceded it. Each operation is tested on invented composite chains whose inputs are declared openly.\n\nNo real price, clinic, school, market or newsroom is being judged here. Every chain in this article is a constructed teaching model. The starting index of 1,000 units was chosen because percentages of it are easy to inspect. A one percent step equals ten units at the start, although later steps depart from that convenient scale. That departure is precisely the phenomenon under audit. Readers can check every figure with a pocket calculator, and the tables preserve the intermediate values that headlines usually discard.\n\nThe contribution is a compact audit that any reader can repeat. Convert each announced percentage into a growth factor. Multiply the factors in order. Compare the product with the sum that intuition wanted to report. Then demand the starting value, the ending value and the absolute change in print. This novel framing treats the rebased denominator, rather than the percentage itself, as the object that needs disclosure. A percentage is a ratio wearing a percent sign. Chained ratios need their denominators tracked like entries in a ledger.\n\nThree audiences should care about the distinction. Editors decide whether a follow-up headline may say that a quantity has recovered. Teachers decide whether a classroom example about percentages accidentally teaches addition where multiplication belongs. Citizens decide whether a rent, a waiting list, an infection count or a savings balance has truly returned to an earlier level. In each setting, the cost of the error is practical. A budget planned around a phantom recovery will be short by the compounding gap. A treatment benefit chained across years can look larger or smaller than the absolute benefit patients receive.\n\nThe audit also refuses two opposite exaggerations. Percentages are not dishonest by nature, and relative change is often the right summary for comparing growth across different scales. The failure begins when the base disappears and when successive bases are treated as one. Nor is the correction complicated. It asks for three extra numbers and one multiplication habit. The sections that follow build the theory, state the method, work through the chains, and close with a disclosure rule for chained percentage claims.\n\nConsider how the same trap appears in ordinary reporting rhythms. A transport agency announces that bus ridership rose twelve percent after a fare cut. A year later it announces a twelve percent fall after a service reduction. Councillors may hear that ridership has returned to its earlier level. Starting from 1,000 daily riders in this invented illustration, the rise reaches 1,120 and the fall leaves about 986. Fourteen daily riders have vanished from the ledger while the language sounded neutral. Multiplied across routes and months, that residue becomes a planning error.\n\nThe stakes differ by domain, but the denominator habit is identical. A hospital reports waiting times down thirty percent, then up thirty percent during winter pressure. A retailer reports sales up forty percent in a promotion, then down forty percent when it ends. A school reports proficiency up fifteen percent, then down fifteen percent under a new test. Each pair invites a story of return. Each pair actually ends below its starting point, by nine, sixteen and about two percent respectively. The audit gives readers a way to hear those stories accurately."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A percentage change is a ratio between a change and a starting value. The change sits in the numerator. The starting value sits in the denominator. Deleting the denominator leaves a shape without a scale. Transparent communication therefore requires the reference class or base to remain visible [1]. Frequency formats help because they keep a countable group in view. Absolute risks help because they state how many people are affected. A chained percentage needs both habits at once, since its base changes after every step.\n\nBaseline risk research gives the clearest warning. Bodemer, Meder and Gigerenzer presented relative risk changes together with a baseline risk [4]. Participants understood the result better when the baseline arrived as a frequency rather than as a percentage. Many readers misread a relative reduction as an absolute reduction. That confusion is the single-step cousin of the chained-headline error. In both cases, a relative number is handled as if it were an absolute amount that could be added or subtracted directly.\n\nNumeracy shapes how easily readers can repair such presentations. Peters and colleagues found that people who transform probability numbers more fluently are less swayed by framing [5]. Reyna and colleagues reviewed evidence that low numeracy distorts perceptions of screening benefits and harms [6]. Schwartz and colleagues showed that accuracy in gauging a screening benefit rose steeply with numeracy score [7]. None of these studies tested chained headlines directly. Together they predict that asking readers to reconstruct hidden denominators is an unequal demand. The writer, not the reader, should carry that arithmetic burden.\n\nThe mathematics of chaining is elementary but unforgiving. A rise of twenty percent multiplies a quantity by 1.20. A fall of twenty percent multiplies it by 0.80. Successive changes compose by multiplication, so the combined factor is 1.20 times 0.80, which equals 0.96. The net change is therefore a fall of four percent. Addition would give zero, because twenty minus twenty cancels on paper. The two procedures answer different questions. Addition assumes both percentages were taken from the same original base. Multiplication respects the fact that the second percentage was taken from the new base.\n\nEqual rises and falls never cancel, except when both are zero. The general identity is simple: one plus r, multiplied by one minus r, equals one minus r squared. A symmetric pair with r equal to 0.10 leaves 0.99 of the start. With r equal to 0.20 it leaves 0.96. With r equal to 0.50 it leaves 0.75. The shortfall grows with the square of the step size. Small oscillations therefore look almost harmless, while dramatic swings conceal a large permanent loss behind balanced language.\n\nRecovery is asymmetric for the same reason. After a fall, the base is smaller, so each percentage point of recovery buys fewer absolute units. A fall of twenty percent, from 1,000 to 800, needs a rise of 200 units to return. Those 200 units are twenty-five percent of the reduced base of 800. A fall of fifty percent needs a rise of one hundred percent. A fall of eighty percent leaves 200 units and needs 800 more, which is a rise of four hundred percent. Headlines that celebrate a fifty percent rebound after a fifty percent crash are describing three quarters of the original value.\n\nOrder deserves a careful remark. Multiplication is commutative, so up fifty then down fifty ends at the same place as down fifty then up fifty. Both paths finish at 750 units from a 1,000 start. The lived experience differs, because one path visits 1,500 and the other visits 500. A household, a clinic or a firm may not survive the low visit even if the final value matches. Endpoint arithmetic alone cannot capture that path risk. A responsible chained report should therefore preserve intermediate values, not only the first and last.\n\nPercentage points add a neighbouring confusion. When a rate moves from four percent to five percent, it rises by one percentage point. It also rises by twenty-five percent relative to its starting rate. Both statements are correct, and they are not interchangeable. Chaining makes the distinction sharper. A sequence of percentage-point changes can be added, because points share the fixed scale of one hundred. A sequence of relative percentage changes cannot be added, because each one rebases. Confusing the two units converts a stable scale into a moving one without announcing the switch.\n\nLogarithmic change offers a symmetric alternative that specialists already use. The logarithm of the growth factor adds across steps and reverses sign when a move is undone. A rise from 1,000 to 1,200 has a log change near 0.182. The return from 1,200 to 1,000 has a log change near minus 0.182. Their sum is zero, as intuition wants. The price of that elegance is unfamiliarity for general readers. This article therefore keeps ordinary percentages and repairs them with disclosure, rather than replacing them with a format few headlines would adopt.\n\nRounding creates a second, quieter layer of uncertainty. A headline rise of twenty percent may have been rounded from anything between 19.5 and 20.5 percent. Chaining two rounded steps widens the interval for the final value. The audit below computes those bounds for one chain. A reader who is given only rounded percentages cannot reconstruct the endpoint exactly. That is another argument for printing absolute values, which anchor the chain even when percentages are rounded for display.\n\nThe theoretical claim can now be stated plainly. A successive percentage is not a step on a fixed ruler. It is a multiplier applied to whatever the previous step produced. Any summary that adds such multipliers' percentage parts, or that declares recovery from equal opposite steps, misstates the quantity. The remedy is disclosure of the ledger: start, each intermediate value, end, and the absolute change across the whole chain.\n\nA related distinction separates growth rates from shares. A share is bounded between zero and one hundred percent, because a part cannot exceed its whole. A growth rate has no such ceiling, since a quantity can double or triple. Headlines sometimes borrow the calm tone of shares for the volatile behaviour of growth rates. That borrowed calm makes a one hundred percent rise sound like a completed whole. In factor language it is merely a doubling, and a later halving undoes it exactly. Keeping the two concepts apart prevents a whole family of false cancellations.\n\nBase effects also distort comparisons between places. A small clinic that moves from ten to fifteen weekly appointments grows by fifty percent. A large clinic that moves from one thousand to one thousand and fifty grows by five percent. The large clinic added ten times as many appointments. Relative reporting crowns the small clinic, while absolute reporting crowns the large one. Neither ranking is wrong, yet each answers a different policy question. Chained reporting inside one place faces the same duality across time, with the earlier self playing the role of the smaller clinic.\n\nThe factor viewpoint resolves these tensions without discarding percentages. Factors multiply across time, divide for reversal, and convert back to percentages at the end. A factor of 1.44 is a forty-four percent gain, however it was assembled. A factor of 0.64 is a thirty-six percent fall, however alarming its steps sounded. Teaching readers to think in factors for one paragraph, then returning to percentages with absolute values attached, respects both accuracy and familiarity [5][6]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite model, built for audit rather than observation. No market series, patient cohort, school register or newsroom archive was sampled. The model starts every chain at an index of 1,000 units. Units are deliberately abstract so that the same arithmetic can stand for prices, counts, balances or rates. Eight chains were selected by explicit criteria. They had to include equal rises, equal falls, equal opposite steps in both orders, a doubling followed by a halving, three equal gains, and four small gains.\n\nThe procedure has five steps. First, each announced percentage is converted into a growth factor. A rise of twenty percent becomes 1.20 and a fall of twenty percent becomes 0.80. Second, the factors are multiplied in the announced order. Third, the product is applied to the starting index to obtain the final value. Fourth, the naive headline sum is computed by adding the signed percentages. Fifth, the gap between the compounded net change and the naive sum is recorded in percentage points. That gap is the audit's main measure of headline distortion.\n\nSelection of chains followed a simple inclusion rule. A chain entered the ledger if a plausible headline writer might summarise it by adding percentages or by declaring cancellation. Exclusion removed chains with zero or negative starting values. Percentage change from zero is undefined, and negative bases flip signs in ways that deserve a separate audit. The sample is therefore purposive, not representative. It is designed to expose mechanisms, not to estimate how often real headlines commit each error.\n\nTwo supporting analyses accompany the main ledger. The recovery analysis asks what rise is required to undo falls of ten, twenty, fifty and eighty percent. The rounding analysis asks where the endpoint could lie when each printed percentage was rounded to the nearest whole number. Both analyses use the same starting index. Both report absolute units alongside relative changes, following the evidence that absolute formats support more accurate judgement [8]. Brazilian evidence on functional health literacy underlines why such support matters for readers with limited schooling [9].\n\nAnalysis choices were fixed before the chains were computed. Net change is always measured against the original 1,000 units. Gaps are reported in percentage points, never as percentages of percentages. Intermediate values are shown to the nearest unit, except where a chain produces a fractional unit that is kept visible. The four-step chain of five percent gains ends at 1,215.51 units, and rounding it silently would hide part of the compounding effect. Comparison between chains uses the same denominator so that differences reflect the steps, not the scale.\n\nThe method also specifies what would count as a passing headline. A chained claim passes the audit when it prints the starting value, the ending value and the absolute change. It also passes when it reports the compounded net percentage instead of the added sum. It fails when equal opposite steps are described as cancelling. It fails when a rebound percentage is compared with an earlier fall without naming the reduced base. These criteria turn a vague plea for clarity into a checkable editorial rule.\n\nLimitations are declared with the model. Invented chains cannot show how frequently editors add percentages in practice. They cannot measure how many readers are misled, or whether a correction changes behaviour. The starting index of 1,000 flatters intuition, because early steps convert to round unit counts. Real quantities also carry measurement error, seasonal patterns and changing definitions. Those complications would widen, not narrow, the gap between a headline sum and the underlying path. The audit isolates the arithmetic core that remains after such noise is removed.\n\nReproducibility is deliberately trivial. Every number in the tables can be recomputed from the printed percentages and the starting index. No hidden data file, proprietary software or statistical model stands between the reader and the result. That transparency mirrors the communication standard the article recommends. A claim about percentages should itself be checkable in the open. The next section reports the ledger chain by chain, then examines recovery, rounding and threshold effects.\n\nA sensitivity check accompanied the main ledger. Each chain was recomputed from a starting index of 250 units and again from 4,000 units. The compounded net percentages and headline gaps were identical in every case. Only the absolute unit changes scaled with the start. That invariance is expected, because percentage chaining is scale free. It also confirms the central disclosure point. The percentage chain alone cannot tell a reader whether forty units or four thousand units are at stake. Scale must be printed separately, because arithmetic will never recover it from ratios.\n\nThe audit also recorded the intermediate extreme of each chain. Peaks and troughs were noted alongside endpoints, since organisations must survive the path and not only the destination. The large swing that visits 500 units poses a different operational problem from the swing that visits 1,500. Both end at 750, yet one may trigger loan covenants, staffing cuts or waiting-list breaches along the way. Recording extremes is a small addition to the ledger with large interpretive value. It prevents endpoint equality from masquerading as equal experience.\n\nOne further protocol detail protects the audit from its own rounding. Percentages in the ledger are exact inputs, not measurements rounded for display. The rounding analysis is kept separate so that exact compounding and display uncertainty are never confused. When a real headline rounds its percentages, the endpoint interval widens as computed earlier. When a real headline prints absolute values, that interval collapses to the stated endpoint. The protocol therefore models both the ideal case and the common display case. Readers can see which uncertainty comes from arithmetic and which comes from presentation."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the pair that motivated the audit. Up twenty percent takes the index from 1,000 to 1,200 units. Down twenty percent then removes 240 units, leaving 960. The compounded net change is a fall of four percent, or forty units. The naive headline sum is zero. The gap between the two summaries is four percentage points, and its direction is always against the reader who believed in cancellation. Evidence shows that relative formats already inflate perceived size [2]. Chaining adds a second distortion on top of that perception effect.\n\nTwo successive gains show the opposite sign of error. Up twenty and up twenty again reach 1,200 and then 1,440 units. The net gain is 440 units, or forty-four percent. Adding the headlines gives forty percent and understates the growth by four percentage points. The second gain was larger in absolute terms, adding 240 units rather than 200. A report that adds percentages therefore short-changes genuine compound growth. Investors and savers know this as compounding. Headline arithmetic that ignores it misstates both booms and recoveries.\n\nTwo successive falls reverse the flattery. Down twenty reaches 800 units, and down twenty again reaches 640. The net fall is 360 units, or thirty-six percent. Adding the headlines announces a forty percent collapse. That summary overstates the damage by four percentage points. The second fall removed 160 units, fewer than the 200 removed by the first. A shrinking base cushions later percentage falls in absolute terms. Alarm built on added percentages can therefore exceed the loss that actually occurred.\n\nThe fifty percent pair exposes the largest cancellation illusion in the ledger. Up fifty reaches 1,500 units. Down fifty then removes 750 units, leaving 750. The net result is a fall of twenty-five percent, although the headline sum is zero. Reversing the order visits 500 units first and then recovers to the same 750. The endpoint is identical, as multiplication requires. The path is not identical for anyone who had to operate at the low point. A clinic budget or a household balance experiences the trough, not only the endpoint.\n\nDoubling followed by halving is the instructive exception. Up one hundred percent reaches 2,000 units. Down fifty percent removes 1,000 units and returns exactly to 1,000. The headline sum, however, is plus fifty percent. Here addition invents growth where none occurred. The pair also proves that cancellation depends on factors, not on matching numerals. A factor of two is undone by a factor of one half. The percentages attached to those factors, one hundred and fifty, were never supposed to match.\n\nSmall repeated gains compound quietly. Three gains of ten percent reach 1,100, then 1,210, then 1,331 units. The net gain is 33.1 percent, while the added headline says thirty percent. Four gains of five percent reach 1,215.51 units, a net gain of about 21.55 percent against an added twenty percent. Neither gap looks dramatic in isolation. Across a decade of annual reporting, however, such gaps accumulate into budget-sized differences. Visual aids that keep part-to-whole relations visible can help readers track this drift [10].\n\nRecovery arithmetic sharpens the editorial stakes. Undoing a ten percent fall requires a rise of about 11.11 percent. Undoing a twenty percent fall requires twenty-five percent. Undoing a fifty percent fall requires one hundred percent. Undoing an eighty percent fall requires four hundred percent. A headline that reports a fifty percent rebound after a fifty percent crash has described a value still twenty-five percent below its start. Calling that a recovery is not a rounding choice. It is a denominator error with a confident tone.\n\nThresholds convert these gaps into decisions. Suppose a programme needs the index to stay at or above 1,000 units to keep funding. The up-twenty, down-twenty chain ends at 960 and fails the threshold. A reader using the headline sum expects exactly 1,000 and expects funding to continue. The forty-unit shortfall is small beside the starting index. It is decisive beside the threshold. Audits of chained percentages should therefore ask not only how large the gap is, but also which decision boundary it crosses.\n\nRounding widens the uncertainty around every chained endpoint. Take the up-twenty, down-twenty chain with percentages rounded to whole numbers. The true first step could lie between 19.5 and 20.5 percent. The true second step could lie between minus 20.5 and minus 19.5 percent. Multiplying the extreme factors gives an endpoint between about 950 and 970 units. The printed pair is compatible with a forty-to-fifty unit shortfall. Uncertainty communication research warns that numbers need their scale and limits stated together [11]. Absolute endpoints supply that anchor when percentages are rounded.\n\nThe findings also clarify when adding percentages is legitimate. Percentages taken from the same fixed base may be added. If two discounts are both calculated on the original price, their percentage points combine directly. Percentage-point changes on a fixed hundred scale may also be added. The error appears only when each percentage is rebased on the previous result. Editors should therefore ask one diagnostic question before summing. Of what, exactly, is each percentage a percentage? If the answer changes between steps, multiplication is required.\n\nA disclosure rule follows from the ledger. Every chained percentage claim should print four items. It should print the starting value and the ending value. It should print the absolute change across the whole chain. It should print the compounded net percentage, computed from factors. Where space allows, intermediate values should appear as well, because troughs and peaks carry practical meaning. Evidence communication guidance urges writers to inform rather than persuade and to pre-empt predictable misunderstandings [12]. The predictable misunderstanding here is addition, and the four printed items pre-empt it.\n\nCritics may object that readers rarely perform any arithmetic at all. That objection strengthens rather than weakens the case for disclosure. If readers will not reconstruct denominators, writers must not hide them. A second objection says that absolute values can also mislead when populations differ in size. That is true for comparisons across places, which is why relative and absolute figures belong together. The audit asks for both, not for a ban on percentages. A third objection notes that markets already report index levels. Where they do, the audit is satisfied, and the chained percentages become harmless decoration.\n\nThe composite model has clear limits. It does not estimate how often real headlines add successive percentages. It does not test whether the disclosure rule changes reader behaviour. Its chains are round numbers chosen for inspection, not samples drawn from an archive. Those limits bound the claim. What the ledger proves is arithmetic, and arithmetic does not need a sample. Whenever denominators rebase, addition misstates the endpoint, equal opposite steps leave a shortfall, and recovery demands a larger rise than the preceding fall.\n\nOne further consequence deserves emphasis. The direction of the addition error depends on the signs of the steps. Added gains understate growth, added falls overstate decline, and added opposite steps invent cancellation. A reader cannot apply a single correction factor to a headline sum. The only reliable repair is to recompute from factors or to read the absolute ledger. That is why the audit insists on printed starting and ending values. They convert a trust-me percentage into a checkable claim.\n\nThe sensitivity check confirms that scale changes the stakes without changing the percentages. From 250 units, the up-twenty, down-twenty chain ends at 240 units, losing ten. From 4,000 units, the same chain ends at 3,840 units, losing one hundred and sixty. The four percent shortfall is identical, while its practical meaning ranges from a rounding nuisance to a staffing decision. This is precisely why a chained percentage cannot travel alone. It carries the shape of the journey and discards its size. Absolute values restore the size that judgement requires [8].\n\nPath extremes add a second practical layer. The chain that falls fifty percent before rising fifty percent spends time at 500 units. Rent, payroll and loan payments do not pause while a recovery percentage is being earned. An organisation can fail at the trough of a chain whose endpoint looks merely disappointing. Conversely, the chain that rises first visits 1,500 units and may hire or borrow against a peak that later halves. Endpoint-only reporting hides both hazards. Printing intermediate values is therefore risk disclosure, not decorative detail.\n\nClassroom use follows naturally from the ledger. Students can predict each endpoint by adding percentages, then recompute by multiplying factors. The disagreement between prediction and result creates a memorable correction. Unlike a rule recited by a teacher, the forty missing units in the first chain demand an explanation. That explanation, the rebased denominator, is the concept the lesson exists to teach. Brazilian literacy evidence suggests such concrete anchors matter where schooling is uneven [9]. A ledger on the board keeps every denominator visible while the idea forms.\n\nA final check guards against a misreading of the whole exercise. Nothing here claims that percentages should disappear from headlines. Relative change remains the right language for comparing growth across unequal bases. The claim is narrower and stronger. When percentages arrive in succession, their denominators move, and the summary must move with them. Print the base, multiply the factors, and state the absolute endpoint. A reader given those three things can verify the story in seconds. A reader denied them is being asked for trust where arithmetic was available."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit successive percentage headlines whose denominator is rebased after every step. The method multiplied growth factors across a declared invented composite ledger starting at 1,000 units. The results show compounding asymmetry throughout the ledger. Up twenty then down twenty ends at 960 units, a net fall of four percent rather than a return to the start. Up fifty then down fifty ends at 750 units. Doubling then halving returns to 1,000 units, although adding its percentages invents fifty percent growth.\n\nThe conclusion is practical. A percentage headline without its initial value is incomplete, and a chain of such headlines is incomplete several times over. Each step adopts a new denominator, so the printed percentages cannot be added and equal rises and falls cannot cancel. Recovery after a fall always requires a larger percentage rise, because the rebound is calculated on a reduced base. These are not matters of interpretation. They follow from multiplication, and the tables preserve every intermediate value needed to verify them.\n\nThis contribution offers a new approach for editors, teachers and readers. Convert each percentage to a factor, multiply the factors, and print the starting value, the ending value and the absolute change beside the compounded net percentage. That habit aligns chained reporting with the wider evidence on absolute and relative formats [1][4]. It also follows the principle that evidence should inform rather than persuade [12]. A headline that survives this audit has earned its percentage. A headline that cannot state its denominator has not yet finished reporting.\n\nThree habits summarise the audit for everyday reading. First, ask of what each percentage is a percentage, and notice when the answer changes. Second, translate steps into factors whenever a second percentage follows a first. Third, refuse the word recovery until the ending value is compared with the original starting value in absolute units. Those habits take seconds with round numbers and minutes with real series. They protect budgets, treatment decisions, school reports and market stories alike. The denominator is small print only until it moves. Once it moves, it is the story.\n\nFuture work could test the disclosure rule on real headline archives. Coders could count how often successive percentages are summed, cancelled or called a recovery. Readers could be randomised to headline-only and ledger formats, measuring endpoint judgement in each group. Such studies would estimate frequency and behavioural effect, which this theoretical audit deliberately does not claim. Until then, the arithmetic stands on its own. Successive percentages multiply through rebased denominators, and any summary that forgets the base will eventually misstate the quantity it celebrates or mourns."
+    }
+  ],
+  "slug": "successive-percentage-headlines-rebased-denominator-compounding-asymmetry-audit",
+  "tables": [
+    {
+      "caption": "Declared invented composite chains from a starting index of 1,000 units. Net change is compounded from growth factors; the headline sum adds the printed percentages as a reader might.",
+      "rows": [
+        [
+          "Chain",
+          "Printed steps",
+          "Intermediate value",
+          "Final value",
+          "Compounded net change",
+          "Added headline sum",
+          "Gap in percentage points"
+        ],
+        [
+          "Up then down",
+          "plus 20, minus 20",
+          "1,200 units",
+          "960 units",
+          "minus 4 percent",
+          "0 percent",
+          "4.0"
+        ],
+        [
+          "Two gains",
+          "plus 20, plus 20",
+          "1,200 units",
+          "1,440 units",
+          "plus 44 percent",
+          "plus 40 percent",
+          "4.0"
+        ],
+        [
+          "Two falls",
+          "minus 20, minus 20",
+          "800 units",
+          "640 units",
+          "minus 36 percent",
+          "minus 40 percent",
+          "4.0"
+        ],
+        [
+          "Large swing down",
+          "plus 50, minus 50",
+          "1,500 units",
+          "750 units",
+          "minus 25 percent",
+          "0 percent",
+          "25.0"
+        ],
+        [
+          "Large swing up",
+          "minus 50, plus 50",
+          "500 units",
+          "750 units",
+          "minus 25 percent",
+          "0 percent",
+          "25.0"
+        ],
+        [
+          "Double then halve",
+          "plus 100, minus 50",
+          "2,000 units",
+          "1,000 units",
+          "0 percent",
+          "plus 50 percent",
+          "50.0"
+        ],
+        [
+          "Three gains",
+          "plus 10 three times",
+          "1,210 units after step two",
+          "1,331 units",
+          "plus 33.1 percent",
+          "plus 30 percent",
+          "3.1"
+        ],
+        [
+          "Four small gains",
+          "plus 5 four times",
+          "1,157.63 units after step three",
+          "1,215.51 units",
+          "plus 21.55 percent",
+          "plus 20 percent",
+          "1.55"
+        ]
+      ],
+      "source": "Author's exact calculation from the declared composite chains; no real price, service or newsroom was observed."
+    },
+    {
+      "caption": "Recovery audit on the same invented index. The required rise is computed on the reduced base after each fall, which is why it exceeds the fall that preceded it.",
+      "rows": [
+        [
+          "Fall announced",
+          "Value after fall",
+          "Units needed to return",
+          "Required rise on reduced base",
+          "Value after an equal rise",
+          "Shortfall after equal rise"
+        ],
+        [
+          "10 percent",
+          "900 units",
+          "100 units",
+          "11.11 percent",
+          "990 units",
+          "10 units"
+        ],
+        [
+          "20 percent",
+          "800 units",
+          "200 units",
+          "25 percent",
+          "960 units",
+          "40 units"
+        ],
+        [
+          "50 percent",
+          "500 units",
+          "500 units",
+          "100 percent",
+          "750 units",
+          "250 units"
+        ],
+        [
+          "80 percent",
+          "200 units",
+          "800 units",
+          "400 percent",
+          "360 units",
+          "640 units"
+        ]
+      ],
+      "source": "Author's exact calculation from the declared composite index of 1,000 units; no real recovery episode was observed."
+    }
+  ],
+  "title": "Up Twenty, Down Twenty, Still Short: Successive Percentage Headlines, Rebased Denominators and Compounding Asymmetry"
+}
