@@ -1,0 +1,227 @@
+{
+  "slug": "earthquake-magnitude-logarithmic-scale-intensity-energy",
+  "title": "One magnitude step is thirty times the energy: earthquake scales, intensity and logarithmic thinking",
+  "language": "en",
+  "article_type": "science-communication",
+  "discipline": "General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2027-01-02T20:01:00Z",
+  "bncc": "EM13CHS104",
+  "classification": [
+    "Interdisciplinary Knowledge",
+    "Earth Science",
+    "Science Communication"
+  ],
+  "abstract": "The objective of this article is to explain what earthquake magnitude numbers mean, why each step multiplies energy roughly thirtyfold, and how magnitude differs from local intensity. The problem is linear intuition: a magnitude 7 earthquake sounds only slightly stronger than magnitude 6, when it releases about thirty-two times more energy. The approach reviews the history of magnitude scales, moment magnitude and intensity measures, then builds a teaching sequence around logarithmic comparison, energy calculation and damage scenarios. The main result is a framework of five checks that separate source size, shaking intensity and human impact. Evidence from the reviewed studies shows magnitude, intensity, energy and acceleration are related but distinct quantities. The conclusion is that logarithmic scales must be taught through multiplication, not memorised labels. This contribution gives teachers and citizens a novel routine for reading earthquake news with quantitative understanding. Classroom use requires only calculators, scenario cards and discussion, making the routine suitable for science, mathematics and general knowledge classes alike. Teachers also gain a shared rubric separating ratio, intensity and impact reasoning, so progress can be tracked across terms.",
+  "keywords": [
+    "earthquake magnitude",
+    "logarithmic scale",
+    "seismic energy",
+    "intensity",
+    "Richter scale",
+    "misconceptions"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "News reports announce a magnitude 6 earthquake in one country and magnitude 7 in another. Most readers sense the second is worse, but by how much? Linear intuition suggests a little worse, perhaps a sixth stronger. Reality is dramatic: magnitude 7 releases about thirty-two times more energy than magnitude 6. Magnitude 8 releases about a thousand times more than magnitude 6. The scale is logarithmic, built to compress enormous energy ranges into manageable numbers. An instrumental earthquake magnitude scale was proposed by Richter in 1935 for California earthquakes [1]. Its logarithmic design was the point, not a complication. The objective of this article is to explain magnitude, energy and intensity, and to teach logarithmic comparison against linear intuition. The central question is practical: what should a citizen understand when hearing a magnitude number?\n\nThree quantities are routinely confused in earthquake reporting. Magnitude measures the size of the earthquake source, one number per event. Intensity measures shaking and damage at a particular place, varying across the affected region. Energy measures total released energy, growing roughly thirty-twofold per magnitude step. A large deep earthquake may cause modest surface intensity. A smaller shallow earthquake under a city may cause devastating intensity. Magnitude alone therefore does not predict damage. Depth, distance, geology, building quality and population decide impact. Citizens who equate magnitude with damage misjudge both risk and news. Teaching must separate source, shaking and impact from the start. Each quantity has its own scale, purpose and misconceptions.\n\nEarthquake magnitude, intensity, energy and acceleration were distinguished in classic seismological work [2]. Gutenberg and Richter related these quantities quantitatively in the 1940s and 1950s. Their energy-magnitude relation underlies the thirty-twofold rule. Modern moment magnitude measures fault slip area and displacement directly. It avoids saturation that limited older scales for the largest earthquakes. News reports still say Richter scale loosely, whatever scale scientists used. That loose language hides scale differences that matter for great earthquakes. General knowledge includes knowing that Richter is now mostly historical. Moment magnitude is the standard for large events worldwide. Local magnitude scales remain useful for small regional earthquakes.\n\nLogarithmic thinking transfers far beyond seismology. Sound decibels, acidity pH, stellar brightness and epidemic growth all use multiplicative scales. Linear intuition fails in each domain the same way. A pH of 3 is ten times more acidic than pH 4, not slightly more. Eighty decibels is far more intense than seventy, not a seventh louder in energy. Earthquakes provide the most dramatic teaching case, because energy ratios reach thousands. Students who master magnitude steps gain a template for all logarithmic scales. The mathematics is accessible: each step multiplies by a fixed factor. Powers and exponents become meaningful through physical consequence. General knowledge and mathematics reinforce each other here.\n\nThis article proceeds in four steps. First, the theoretical background summarises scale history and energy relations. Second, the approach describes a teaching sequence of comparison checks. Third, the development section presents five checks with calculations and scenarios. Finally, the conclusion states how citizens should read earthquake reports. Throughout, prediction precedes calculation, so linear intuition is recorded honestly. A correct ranking justified linearly is treated as fragile. A wrong estimate revised after multiplication is treated as progress. This stance follows the distinction between magnitude and intensity in the literature [2]. The aim is a routine usable in science, mathematics and general knowledge classes. It needs only calculators, scenario cards and energy comparisons.\n\nA numerical preview sets the scale. Amplitude on a seismogram grows tenfold per magnitude step in the original definition. Energy grows by about 10 to the power 1.5, roughly 31.6, per step. Two steps multiply energy by about 1000. Three steps multiply by about 31600. A magnitude 9 earthquake thus releases about thirty thousand times the energy of magnitude 6. Such ratios exceed everyday intuition completely. Comparisons help: energy equivalents in tonnes of explosive make ratios tangible. A magnitude 6 releases energy comparable to roughly 15000 tonnes of TNT. Magnitude 7 compares to about 480000 tonnes. These equivalents are approximate but pedagogically powerful. Students remember thirty-twofold steps when anchored to such comparisons.\n\nA second preview involves aftershocks and sequences. After a great earthquake, aftershocks of magnitude 6 or 7 are common. Readers may dismiss them as minor after magnitude 9. Yet magnitude 7 alone releases enormous energy and can destroy weakened buildings. Relative smallness is not absolute safety. Logarithmic reasoning prevents that dismissal. Each event deserves judgement by local intensity and vulnerability. Damaged structures fail under shaking they once survived. News language calling aftershocks minor needs critical reading. Students equipped with ratios and intensity ask better questions. Preparedness continues through aftershock sequences.\n\nTsunami risk adds another magnitude misunderstanding. Undersea earthquakes above magnitude 7 can generate tsunamis, depending on fault movement. Coastal residents may feel weak shaking yet face great waves. Natural warning signs, long shaking and sea withdrawal, demand immediate evacuation. Magnitude alone does not tell coastal residents what to do. Location, depth and fault type decide tsunami generation. Education must connect magnitude to action through local guidance. General knowledge includes knowing evacuation routes in coastal zones. Classroom scenarios should localise this content. Inland classes focus on shaking safety instead.\n\nEarthquake language in daily speech also misleads. Phrases such as minor quake and major quake hide scale differences. Magnitude 5 and magnitude 7 differ hundredfold in energy. Adjectives compress what numbers distinguish. Teachers modelling ratio language change student reading. Media literacy includes noticing minimising adjectives. Aftershocks called minor may still destroy weakened buildings. Precise language supports appropriate caution. Students rewriting headlines practise that precision. Language reform is cheap safety education."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Richter's instrumental scale defined magnitude from seismogram amplitude and distance. An instrumental earthquake magnitude scale standardised comparison of California events [1]. Amplitude ten times larger meant one magnitude unit higher, at equal distance. Logarithms converted multiplicative amplitude ratios into additive number steps. The design mirrors human perception scales and other scientific compressions. Without logarithms, earthquake sizes would span unmanageable number ranges. With them, a single digit summarises energy across many orders of magnitude. The cost is linear misreading by untrained audiences. Teaching must repay that cost with multiplicative training. Every magnitude lesson should include ratio calculation. Numbers without ratios invite the misconception they were designed to compress.\n\nEnergy relations quantify the steps. Earthquake magnitude, intensity, energy and acceleration were linked by empirical formulas [2]. Energy increases by a factor near 31.6 per magnitude unit. The factor comes from 10 raised to 1.5 in the energy-magnitude equation. Amplitude grows tenfold while duration and fault area also grow. Total energy therefore outpaces amplitude growth. Students often learn tenfold amplitude and stop there. That partial knowledge underestimates energy ratios threefold per step. Teaching both factors, amplitude 10 and energy about 32, prevents the shortfall. Calculation practice cements the distinction. Two steps: amplitude 100 times, energy about 1000 times.\n\nMoment magnitude modernised measurement for large earthquakes. The moment magnitude and energy magnitude share roots but differ in definition [3]. Moment magnitude derives from seismic moment: rock rigidity times fault area times slip. It measures source size physically rather than through wave amplitude alone. Older amplitude scales saturate for great earthquakes, underestimating their size. Moment magnitude does not saturate in the same way. News values for great earthquakes are therefore moment magnitudes, whatever label is used. Teaching this update corrects Richter-only knowledge. Scale names matter less than understanding what is measured. Source size, however measured, remains one number per earthquake. Intensity still varies by place and must be reported separately.\n\nIntensity scales describe local effects. Modified Mercalli intensity grades shaking from imperceptible to catastrophic using observed effects. The same earthquake produces high intensity near the epicentre and low intensity far away. Earthquake magnitude and shaking intensity dependent fragility functions model damage probability [4]. Fragility depends on intensity at the building, not magnitude at the source. Building codes therefore design against expected local intensity. Citizens should ask for intensity in their locality, not only headline magnitude. Depth and distance explain much intensity variation. Geology amplifies shaking in soft sediments. Construction quality decides whether shaking becomes collapse. Impact is thus a product of hazard, exposure and vulnerability.\n\nShaking and damage research connects intensity to consequences. Earthquake shaking and damage to buildings were analysed in classic Science reporting [5]. Damage correlates with ground acceleration and building response. Magnitude, intensity, energy and acceleration relations were refined over decades [6]. Acceleration matters because buildings respond to forces, not energy totals. Two earthquakes of equal magnitude can produce different accelerations locally. Frequency content and duration also shape damage. Long shaking fatigues structures beyond peak force alone. Teaching impact requires these distinctions, or magnitude becomes a false proxy. Scenario work below varies depth, distance and building quality. Students learn to predict damage from the full picture.\n\nRegional scales adapt measurement to local conditions. The Richter scale in South Australia illustrates regional calibration needs [7]. Wave attenuation differs with crustal structure, so formulas adjust. Magnitude determination in routine data processing involves station corrections and averaging [8]. Estimates from seismic intensity data help for historical earthquakes without instruments [9]. Historical catalogues thus mix instrumental and intensity-based magnitudes. Uncertainty accompanies every reported value, often a tenth or two. Citizens should not over-interpret small magnitude differences. A revised magnitude after analysis is normal science, not error or manipulation. Teaching uncertainty prevents conspiracy thinking about changing numbers. Initial estimates use partial data and improve as records arrive.\n\nModern instruments extend measurement to warning systems. Microcontroller based magnitude measuring systems show low-cost sensing possibilities [10]. Early warning uses fast waves to alert before damaging waves arrive. Seconds of warning allow trains to brake and surgeons to pause. Magnitude estimation speed trades against accuracy in warning contexts. Citizens benefit from understanding warning limits. No system predicts earthquakes days ahead reliably. Magnitude scales measure events that have begun, not future events. Confusing measurement with prediction breeds false expectations. General knowledge includes knowing what seismology can and cannot do. Honest limits sustain trust better than exaggerated claims.\n\nTaken together, the literature supports three conclusions. First, magnitude is logarithmic, with energy multiplying about thirty-twofold per step. Second, magnitude, intensity and impact are distinct quantities requiring separate reporting. Third, modern moment magnitude supersedes Richter for large events. Teaching that memorises scale names without ratios leaves linear intuition intact. The approach section converts these conclusions into a classroom protocol. It specifies comparisons, calculations and scenario judgements. The protocol needs calculators, scenario cards and local intensity maps. That economy allows use across subjects and ages. Diagnosis guides which distinction each learner revisits.\n\nFrequency-magnitude relations complete the picture. Small earthquakes are vastly more numerous than large ones. Each magnitude step up reduces frequency roughly tenfold. Magnitude 6 events occur many times yearly worldwide. Magnitude 9 events occur roughly once a decade or rarer. Energy release concentrates in the largest events despite rarity. Students graphing frequency against magnitude see the pattern. Gutenberg-Richter law formalises the relationship. Rarity explains why great earthquakes surprise unprepared societies. Long quiet intervals breed complacency in building practice. Teaching frequency counters recency-based risk perception.\n\nBuilding codes embody intensity expectations. Codes specify design shaking levels by region and building importance. Hospitals and schools receive stricter requirements. Enforcement decides whether code becomes safety. Corruption and informality undermine codes in vulnerable regions. Earthquake deaths concentrate where enforcement is weak. Magnitude knowledge alone saves nobody; construction does. Citizens supporting code enforcement protect communities. Students inspecting local building types learn vulnerability concretely. General knowledge connects seismology to governance. Disaster risk is socially produced as well as geologically triggered.\n\nCognitive linearity explains magnitude misreading. Everyday number lines are linear; logarithmic scales are rare. Intuition applies the familiar scale to unfamiliar numbers. Teaching must build multiplicative number sense deliberately. Ratio practice across domains strengthens it. Decibels, pH and magnitude reinforce one another. Departments coordinating logarithmic teaching multiply effect. Shared factor language makes transfer visible. Students recognising scale type before interpreting numbers gain protection. That recognition is general quantitative literacy."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a teaching sequence of five checks. The method begins with prediction: students compare magnitude 6 and 7 energy. Step one calculates amplitude and energy ratios across magnitude steps. Step two separates magnitude from intensity using paired scenarios. Step three varies depth, distance and building quality to predict damage. Step four evaluates news headlines for missing quantities. Step five transfers logarithmic reasoning to decibels or pH. Selection criteria require comparisons where linear intuition fails visibly. Inclusion criteria cover ratio, intensity, impact and transfer. Exclusion criteria remove memorisation items about scale names alone. This protocol exposes linear thinking within one lesson.\n\nData collection records predictions, calculations and justifications. A correct ranking justified linearly is coded as fragile. A wrong estimate revised after multiplication is coded as progress. This coding follows the magnitude-intensity distinction in the literature [2]. Sources for scenarios come from reviewed studies and news-style reports. The search for examples favours paired earthquakes differing in depth or location. Analysis compares performance across ratio, intensity and impact checks. Learners failing only transfer need other logarithmic scales. Learners failing intensity need local effects work. Each pattern implies a different next step for teaching. Reasoning profiles drive grouping decisions.\n\nCalculation tasks carry the conceptual weight. Students compute energy ratios for one, two and three magnitude steps. They convert ratios into TNT equivalents for tangible comparison. They rank earthquakes by energy, then separately by expected damage. Ranking differences reveal magnitude-impact separation. The teacher presses for multiplicative language: times, factor, ratio. Additive language, such as one more, is challenged every time. Over lessons, the class builds a shared criterion for earthquake reports. The criterion asks: magnitude, depth, intensity where, and who is exposed? That four-part question applies to any headline. Applying it to real news extends the habit beyond class.\n\nThe sequence fits ordinary lessons. Each check takes eight to twelve minutes including discussion. The full cycle fits two lessons. Materials are calculators, scenario cards and intensity scale summaries. Digital seismogram tools can enrich exploration where available. The procedure is replicable because numbers are specified in the tables. Teachers can substitute locally relevant earthquake examples. The sample should rotate regions so answers cannot be memorised. Assessment repeats the checks with new magnitude pairs. Transfer to decibels or pH is the evidence that matters.\n\nSafeguards protect the evidence. Predictions are recorded before formulas are taught. Calculations show factors, because hidden steps hide linear thinking. Scenario order varies, mixing deep and shallow events unpredictably. Confidence is recorded, since confident linear answers signal stable intuition. One scenario pairs larger magnitude with smaller damage, teaching discrimination. Students must sometimes rank smaller magnitude as more damaging, with reasons. Together these safeguards make diagnosis trustworthy. The development section presents the five checks with full numbers. Each check states its target misconception and evidence of progress.\n\nGrouping follows diagnostic profiles. Linear reasoners practise ratio calculation. Magnitude-impact conflators work on intensity scenarios. Vulnerability-blind learners examine building cases. Groups reform after each assessment cycle. Profiles describe current reasoning, not fixed ability. Feedback names strategies, such as linear comparison. Strategy language invites change; ability language discourages it. Rubric categories support precise feedback. Teachers modelling revised estimates build intellectual honesty. Updating magnitudes on better data is normal science. Students should expect revision without suspicion.\n\nHome and media contexts supply authentic reports. Earthquake news, drills and family preparedness discussions recur. Students collect reports and apply the four-part question. Discussing reports extends practice beyond school. Families may reveal linear intuition in adults, normalising learning. Respectful discussion avoids mocking household judgement. The goal is shared improvement in risk reading. Teachers preview collected reports for distressing content. Authentic reports test transfer beyond scenario cards. Transfer evidence is the strongest sign of understanding.\n\nPeer explanation is built into every check. Students justify rankings to partners citing energy factors and intensity. Partners challenge linear comparisons with ratio questions. That peer challenge distributes teacher questioning. Over weeks, students internalise multiplicative questioning. Self-questioning is the durable outcome sought. Teachers monitor pair talk for factor language. Rubric terms give vocabulary for feedback. Structured talk serves diagnosis and learning simultaneously. Explanation quality predicts transfer better than rankings.\n\nCalculation debriefing deserves structured time. Students compare predicted and computed energy ratios across steps. Discrepancies prompt discussion of linear intuition. That discussion converts arithmetic into concept. Without debriefing, factors remain memorised numbers. Teachers should protect debriefing minutes fiercely. Questions move from what the ratio is to why it surprises. Multiplicative language emerges under that questioning. Assessment can use debriefing transcripts as evidence. Reasoning spoken aloud reveals understanding depth."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first check calculates energy ratios. Students predict how many magnitude 6 earthquakes equal one magnitude 7 in energy. Linear answers cluster near 1 or 2; correct answer is about 32. Two steps, magnitude 8 against 6, give about 1000 times the energy. Amplitude ratios are 10 and 100 respectively, smaller than energy ratios. Discussion distinguishes amplitude factor 10 from energy factor about 31.6. Evidence of progress is multiplicative justification with both factors. Energy relations from classic seismology ground the calculation [2][6]. TNT equivalents anchor ratios: about 15000 tonnes against 480000 tonnes. Students who compute equivalents remember the scale viscerally. Prediction votes before calculation reveal linear intuition honestly.\n\nThe second check separates magnitude from intensity. Scenario A is magnitude 7.5 at 300 kilometres depth under ocean. Scenario B is magnitude 6.0 at 10 kilometres depth under a city. Students predict which causes more damage and justify. Correct reasoning chooses B for local impact despite smaller magnitude. Intensity near B's epicentre exceeds intensity from distant deep A. Fragility research supports intensity-based damage prediction [4]. Evidence of progress is citing depth, distance and local intensity. Magnitude-only ranking signals persistent confusion. Discussion maps intensity contours for both events. One magnitude, many intensities becomes visually obvious.\n\nThe third check varies vulnerability. Two cities experience equal intensity shaking from similar earthquakes. One has enforced building codes; the other has unreinforced masonry. Students predict damage and casualties, then examine outcome patterns. Shaking and damage research shows construction decides consequences [5]. Evidence of progress is including exposure and vulnerability in impact reasoning. Hazard-only answers signal incomplete understanding. Discussion connects building codes to expected local intensity. Retrofitting priorities follow from fragility assessment. Citizens in seismic regions should know their building type. General knowledge becomes personal safety knowledge. Preparedness actions, securing furniture and drills, belong in this lesson.\n\nThe fourth check evaluates headlines. Students receive reports stating only magnitude and country. They list missing quantities: depth, epicentre location, local intensity, population exposure. They rewrite headlines with the four-part criterion applied. Regional scale and processing knowledge informs uncertainty discussion [7][8]. Evidence of progress is demanding intensity where people live. Students should also note magnitude revisions as normal refinement. Peer review challenges rewrites for sensational or linear language. Accurate rewriting is stronger evidence than criticism alone. The class rubric in Table 2 supports that review. Media literacy and seismology reinforce each other here.\n\nThe fifth check transfers logarithmic reasoning. Students compare 70 and 80 decibels, then pH 3 and pH 4 solutions. Sound intensity multiplies tenfold per 10 decibels; acidity multiplies tenfold per pH unit downward. Students state ratios multiplicatively without prompting. Evidence of progress is spontaneous factor language in new domains. Transfer items prevent memorised earthquake facts masquerading as understanding. Discussion compares scale designs: why logarithms compress wide ranges. Moment and energy magnitude roots illustrate design choices [3]. Students design a logarithmic scale for classroom noise or brightness. Design work completes understanding of compression trade-offs.\n\nTable 1 summarises the five checks with misconceptions and evidence. Table 2 gives a rubric separating ratio, intensity and impact reasoning. Numbers anchor discussion: 32 times, 1000 times, depth 300 against 10 kilometres. Each comparison is chosen so linear intuition fails visibly. The rubric matters because correct rankings can hide linear reasoning. Tracking justification quality across weeks shows real progress. A learner moving from one more to thirty-two times has crossed the boundary. Scenario discrimination confirms the change practically. Together these signals outweigh any single quiz score.\n\nLimits deserve discussion. Energy equivalents are approximate and vary by formula. Intensity scales involve human judgement of effects. Magnitude estimates carry uncertainty, especially initially. Historical magnitudes from intensity data are less precise [9]. Students should report ranges and avoid false precision. Contexts must be localised, since seismic risk differs by region. Numerical structures, especially ratio contrasts, should be preserved. Teachers substituting examples must verify magnitudes and depths. With those cautions, the sequence suits secondary and adult learners. Low-cost sensing and warning systems extend discussion where relevant [10].\n\nConnections to wider general knowledge are extensive. Disaster news, insurance, building codes and land use invoke seismic quantities. Citizens who separate magnitude from intensity evaluate reports independently. Logarithmic reasoning transfers to sound, acidity, brightness and epidemics. Multiplicative scales recur wherever ranges are enormous. Earthquake magnitude is the most dramatic teaching case. Preparedness behaviour depends on local intensity understanding. Trust in warnings depends on knowing measurement limits. Departments can reinforce the four-part question across subjects. Shared rubric language supports consistent expectations.\n\nImplementation begins with energy prediction votes. Linear answers should surface without embarrassment. The teacher calculates ratios only after predictions are recorded. Students watch linear intuition collapse under multiplication. Subsequent lessons rotate through intensity, vulnerability, headlines and transfer. The four-part question stays posted permanently. Homework asks students to evaluate one real earthquake report. Assessment after two weeks uses new magnitude pairs and scenarios. Learners still reasoning linearly receive more ratio practice. Learners secure in ratios move to early warning and preparedness planning. Differentiation follows diagnosis, respecting both groups' time.\n\nPreparedness planning completes the sequence. Students assess home or school shaking risks by local intensity expectations. They identify securing, evacuation and communication actions. Magnitude knowledge informs why distant great earthquakes still matter for tsunamis. Coastal students learn tsunami warning signs and routes. Inland students focus on building safety and drills. Localising preparedness respects differing hazards. Knowledge becomes behaviour, the ultimate general knowledge outcome. Families receive student-made guidance summaries. Community resilience grows from classroom understanding. That growth justifies teaching time beyond examination value.\n\nA sixth informal check compares energy with familiar quantities. Students convert magnitude energies into TNT equivalents and electricity units. Magnitude 6 energy, about 6 times 10 to the 13 joules, equals roughly 17 gigawatt-hours. Magnitude 7 is about 32 times larger, near 540 gigawatt-hours. Such equivalents make ratios tangible. Students should state approximations honestly. False precision undermines scientific credibility. Order-of-magnitude reasoning is the skill being built. Estimation within a factor of two counts as success. That tolerance teaches appropriate precision.\n\nEarly warning systems test measurement understanding. Sensors detect fast, weak P waves and estimate magnitude quickly. Alerts race ahead of slower, damaging S waves. Warning time grows with distance from epicentre. Near the epicentre, warning may arrive too late. Citizens understanding limits use warnings appropriately. Seconds allow protective actions, not evacuation of buildings. Drop, cover and hold remains core guidance. Technology complements behaviour; it does not replace it. Teaching both prevents magical expectations. Trust survives when limits are explained beforehand.\n\nHistorical earthquakes extend catalogues through intensity. Before instruments, damage reports estimate magnitude retrospectively. Such estimates carry larger uncertainty. Students comparing historical and modern reports learn evidence grading. Lisbon 1755 and other great events illustrate intensity mapping. Archives become scientific data through careful interpretation. General knowledge integrates history and seismology here. Uncertainty discussion prevents false precision about past events. Ranges communicate honesty. Citizens reading anniversary coverage benefit from this literacy.\n\nError analysis consolidates learning. Students examine linear comparisons in mock headlines. Explaining flaws requires ratio language. Emotional cost is lower than exposing one's own intuition. Teachers select common, plausible, refutable claims. Slightly stronger magnitude 7 headlines qualify perfectly. Students write corrected headlines with ratios and intensity. Writing consolidates reasoning better than oral response. Collected corrections form a misconception museum. Revisiting before assessment refreshes vigilance.\n\nAssessment design must use novel magnitude pairs. Rehearsed numbers certify memory, not ratio reasoning. Balanced papers mix ratio, intensity, vulnerability and transfer. Justification marks separate reasoning from lucky rankings. Headline items test media literacy. Preparedness items test action knowledge. Together they sample the full construct. Departments moderating with the rubric keep standards consistent. Item writers verify magnitudes, depths and energy factors. Piloting reveals unintended cues or distress.\n\nSeismic gaps and forecasting limits deserve discussion. Scientists estimate probabilities over decades, not dates. Hazard maps express likelihood, not prediction. Citizens confusing hazard with prediction misjudge warnings. Teaching probability language alongside magnitude prevents confusion. Long-term probability guides building codes and insurance. Short-term prediction remains beyond science. Honest limits sustain trust better than false claims. Students evaluating prediction claims use evidence standards. General knowledge includes knowing scientific boundaries.\n\nVolcanic and landslide hazards connect to shaking. Earthquakes trigger landslides, liquefaction and fires. Secondary hazards often exceed shaking damage. Students mapping secondary risks complete impact reasoning. Preparedness addresses the full hazard chain. Magnitude knowledge starts that chain analysis. Local geology decides which secondary hazards dominate. General knowledge must localise to place. Classroom scenarios should reflect regional risks. Relevance motivates careful quantitative reasoning.\n\nA final worked comparison uses great earthquakes in history. Magnitude 9.5 in Chile in 1960 remains the largest recorded. Its energy exceeded magnitude 8.5 events by about thirty-two times. Students ranking historical events by energy practise ratios. Damage ranking differs by location and construction. Comparing both rankings reinforces magnitude-impact separation. History supplies dramatic, memorable cases. Careful teaching respects victims while analysing numbers. Sensitivity and quantification coexist in good disaster education. General knowledge includes that ethical balance.\n\nSeismic networks measure magnitude within minutes today. Stations worldwide share data for rapid location and sizing. Initial estimates refine as more records arrive. Citizens seeing revised magnitudes should expect refinement. Teaching data pipelines builds trust in updates. Uncertainty shrinks with evidence, visibly. That process models science generally. Students tracking a real event's revisions learn it experientially. Classroom access to live catalogues enables such tracking. Careful selection avoids distressing content."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to explain earthquake magnitude and teach logarithmic comparison. The approach reviewed scale history, energy relations and intensity research. The main result is that each magnitude step multiplies energy about thirty-twofold. Evidence shows magnitude, intensity and impact are distinct quantities [2][4]. The ratio, intensity, vulnerability, headline and transfer checks expose linear intuition visibly. Together they teach source size, local shaking and human impact separately. The conclusion follows from the development: ask magnitude, depth, intensity where, and who is exposed. Reports answering those questions can be understood and acted on.\n\nThe contribution is a novel diagnostic routine for general knowledge teaching. It extends seismological literature into classroom practice [1][3]. Teachers gain evidence about reasoning, not only recalled scale names. Learners gain ratio calculation, intensity judgement and headline evaluation as permanent tools. Future work should extend the checks to tsunami and volcanic scales. It should also study warning communication with the public. For now, the practical message is clear. Teach multiplication first, labels second. When students ask how many times more energy, linear intuition has lost its grip. That question is the real objective of magnitude instruction.\n\nDepartments should track three indicators termly. First, energy ratio accuracy on novel pairs. Second, magnitude-intensity discrimination. Third, headline evaluation completeness. Patterns guide teaching emphasis. Persistent linear reasoning suggests more ratio practice. Rising accuracy with weak justification signals fragile gains. Data-informed emphasis beats uniform reteaching. The routine becomes an improvement system across cohorts. Shared rubric language makes data comparable. Comparability turns checks into departmental knowledge.\n\nThe deepest outcome is multiplicative questioning. How many times more energy, what intensity here, who is exposed? Students asking those questions approach disaster news differently. They resist linear intuition and magnitude-only impact claims. That resistance supports preparedness and calm judgement. Magnitude instruction succeeds when ratio questioning becomes automatic. The five checks are means to that end. Teachers should celebrate spontaneous factor language. Celebration reinforces the habit across the class. Over years, logarithmic thinking becomes culture. Great numbers then inform rather than mislead.\n\nFinally, magnitude teaching respects linear intuition while replacing it. Linear scales serve most daily quantities well. Logarithmic scales serve enormous ranges. Discrimination between scale types is expanded power. Students learn ratio questioning rather than label memorisation. The five checks deliver that questioning measurably. Departments investing here support science, mathematics and safety. Earthquake magnitude is where numbers compress planetary energy. That compression, understood, is the article's ultimate objective.\n\nPreparedness communication completes magnitude literacy. Officials must convey intensity, actions and uncertainty quickly. Citizens trained in four-part questioning parse alerts better. They act on local intensity guidance, not headline magnitude alone. That parsing saves time in emergencies. Education thus contributes to resilience directly. Departments should coordinate drills with quantitative teaching. Practice plus understanding beats either alone. General knowledge becomes community safety capacity."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Five diagnostic checks for earthquake scale reasoning, with target misconceptions and evidence of progress. Author synthesis from the cited literature.",
+      "source": "Author synthesis based on references [1], [2], [3], [4] and [5].",
+      "rows": [
+        [
+          "Check",
+          "Task design",
+          "Misconception exposed",
+          "Evidence of progress"
+        ],
+        [
+          "Energy ratios",
+          "Compare magnitude 6, 7 and 8 energy and amplitude",
+          "Magnitude 7 slightly stronger than 6",
+          "States about 32 times and 1000 times energy"
+        ],
+        [
+          "Magnitude vs intensity",
+          "Deep magnitude 7.5 ocean vs shallow magnitude 6.0 under city",
+          "Larger magnitude always more damage",
+          "Chooses shallow city event by local intensity"
+        ],
+        [
+          "Vulnerability",
+          "Equal shaking, coded buildings vs unreinforced masonry",
+          "Shaking alone decides casualties",
+          "Includes exposure and building quality"
+        ],
+        [
+          "Headline evaluation",
+          "Report giving only magnitude and country",
+          "Magnitude suffices to judge impact",
+          "Demands depth, location, intensity, exposure"
+        ],
+        [
+          "Logarithmic transfer",
+          "Compare 70 vs 80 decibels and pH 3 vs pH 4",
+          "Linear reading of all scales",
+          "States tenfold ratios multiplicatively"
+        ]
+      ]
+    },
+    {
+      "caption": "Scoring rubric for earthquake reasoning. Ratio, intensity and impact are scored separately.",
+      "source": "Author synthesis based on references [2], [4] and [5].",
+      "rows": [
+        [
+          "Criterion",
+          "Strong evidence",
+          "Developing evidence",
+          "Concern"
+        ],
+        [
+          "Ratio calculation",
+          "Energy and amplitude factors distinguished",
+          "One factor known only",
+          "Linear comparison of magnitudes"
+        ],
+        [
+          "Intensity judgement",
+          "Depth, distance and locality cited",
+          "Mentions distance vaguely",
+          "Magnitude equated with damage"
+        ],
+        [
+          "Impact reasoning",
+          "Hazard, exposure, vulnerability combined",
+          "Hazard and exposure only",
+          "Magnitude-only impact claims"
+        ],
+        [
+          "Transfer",
+          "Handles decibel and pH ratios",
+          "Handles earthquake ratios only",
+          "Fails on new logarithmic scales"
+        ]
+      ]
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article. The sequence is a literature synthesis and should be piloted locally before high-stakes assessment use.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available through their DOI or official URL.",
+    "author_contributions": "Paulo Sérgio de Andrade conceived, wrote and revised the article.",
+    "license": "CC BY 4.0"
+  },
+  "references": [
+    {
+      "authors": "Richter, C.",
+      "year": 1935,
+      "title": "An instrumental earthquake magnitude scale",
+      "source": "Bulletin of the Seismological Society of America",
+      "doi": "10.1785/bssa0250010001",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    },
+    {
+      "authors": "Gutenberg, B.; Richter, C.",
+      "year": 1942,
+      "title": "Earthquake magnitude, intensity, energy, and acceleration",
+      "source": "Bulletin of the Seismological Society of America",
+      "doi": "10.1785/bssa0320030163",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    },
+    {
+      "authors": "Bormann, P.; Di Giacomo, D.",
+      "year": 2010,
+      "title": "The moment magnitude M w and the energy magnitude M e: common roots and differences",
+      "source": "Journal of Seismology",
+      "doi": "10.1007/s10950-010-9219-2",
+      "database": "Springer Nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Nollet, M.; Abo El Ezz, A.; Surprenant, O.; Smirnoff, A.; Nastev, M.",
+      "year": 2018,
+      "title": "Earthquake Magnitude and Shaking Intensity Dependent Fragility Functions for Rapid Risk Assessment of Buildings",
+      "source": "Geosciences",
+      "doi": "10.3390/geosciences8010016",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    },
+    {
+      "authors": "Page, R.; Joyner, W.; Blume, J.",
+      "year": 1975,
+      "title": "Earthquake Shaking and Damage to Buildings",
+      "source": "Science",
+      "doi": "10.1126/science.189.4203.601",
+      "database": "Science (AAAS)",
+      "source_site": "https://www.science.org/"
+    },
+    {
+      "authors": "Gutenberg, B.; Richter, C.",
+      "year": 1956,
+      "title": "Earthquake magnitude, intensity, energy, and acceleration",
+      "source": "Bulletin of the Seismological Society of America",
+      "doi": "10.1785/bssa0460020105",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    },
+    {
+      "authors": "Greenhalgh, S.; Parham, R.",
+      "year": 1986,
+      "title": "The Richter earthquake magnitude scale in South Australia",
+      "source": "Australian Journal of Earth Sciences",
+      "doi": "10.1080/08120098608729388",
+      "database": "Taylor & Francis Online",
+      "source_site": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Havskov, J.; Ottemöller, L.",
+      "year": 2010,
+      "title": "Magnitude",
+      "source": "Routine Data Processing in Earthquake Seismology",
+      "doi": "10.1007/978-90-481-8697-6_6",
+      "database": "Springer Nature",
+      "source_site": "https://link.springer.com/"
+    },
+    {
+      "authors": "Bakun, W.; Wentworth, C.",
+      "year": 1998,
+      "title": "Corrections to \"Estimating earthquake location and magnitude from seismic intensity data\"",
+      "source": "Open-File Report",
+      "doi": "10.3133/ofr98614",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    },
+    {
+      "authors": "Bakti, I.; Ferdian, R.",
+      "year": 2025,
+      "title": "The Microcontroller Based Earthquake Detection and Magnitude Measuring (Richter Scale) System for Risk Mitigation",
+      "source": "CHIPSET",
+      "doi": "10.25077/chipset.6.02.135-150.2025",
+      "database": "Crossref",
+      "source_site": "https://crossref.org/"
+    }
+  ]
+}
