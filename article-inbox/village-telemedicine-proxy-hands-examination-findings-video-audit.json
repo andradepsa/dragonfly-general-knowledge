@@ -1,0 +1,299 @@
+{
+  "abstract": "The objective of this theoretical article is to audit how examination knowledge is produced in an invented village telemedicine service where a distant physician sees by video and a local nurse supplies proxy hands. The method applies a novel proxy-hands framework to eighteen composite consultations containing one hundred and eight examination elements, classifying each element as direct video, proxy hands, device transmitted, or unavailable, and then testing a same-service counterfactual protocol. The result is that direct video supplies only 31.5 percent of elements, proxy hands supply 38.0 percent, devices supply 13.9 percent, and 16.7 percent remain unavailable, with at least one unavailable element in eleven of eighteen consultations. The counterfactual protocol reduces unavailable elements from eighteen to six and raises documentation completeness from 37.5 percent to 100.0 percent at a cost of seventy-two minutes. The conclusion is that telemedicine records should name the sensing channel, technique, limitation, and escalation action for every element, so borrowed touch and honest absence remain auditable.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS202",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite counts, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the village clinic, nurse, physician, patients, consultations and all scenario rows are an invented composite stated in the text, and no real clinic, clinician, patient, product or service is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Total elements = 18 consultations x 6 elements = 108 examination elements",
+    "Direct video share = 34 / 108 = 0.315, or 31.5 percent",
+    "Proxy hands share = 41 / 108 = 0.380, or 38.0 percent",
+    "Device transmitted share = 15 / 108 = 0.139, or 13.9 percent",
+    "Unavailable share = 18 / 108 = 0.167, or 16.7 percent",
+    "Non-direct elements = 108 - 34 = 74 elements",
+    "Rescue rate = (41 + 15) / 74 = 56 / 74 = 0.757, or 75.7 percent",
+    "Consultations with unavailable element = 11 / 18 = 0.611, or 61.1 percent",
+    "Counterfactual unavailable share = 6 / 108 = 0.056, or 5.6 percent",
+    "Relative reduction in unavailable elements = (18 - 6) / 18 = 0.667, or 66.7 percent",
+    "Added protocol time = 18 consultations x 4 minutes = 72 minutes",
+    "Time per rescued element = 72 minutes / 12 elements = 6 minutes per element",
+    "Original documentation completeness = 3 / 8 = 0.375, or 37.5 percent",
+    "Counterfactual documentation completeness = 8 / 8 = 1.000, or 100.0 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "telemedicine",
+    "virtual physical examination",
+    "proxy examination",
+    "rural primary care",
+    "documentation audit",
+    "escalation to in-person care"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:06:22Z",
+  "references": [
+    {
+      "authors": "Tong, S. Y. K.; Jackson, T. M.; Lau, A. Y. S.",
+      "database": "Europe PMC",
+      "doi": "10.1016/j.ijmedinf.2024.105561",
+      "source": "International Journal of Medical Informatics",
+      "source_site": "https://doi.org/10.1016/j.ijmedinf.2024.105561",
+      "title": "Virtual physical examination in teleconsultation: A scoping review",
+      "url": "https://doi.org/10.1016/j.ijmedinf.2024.105561",
+      "year": 2024
+    },
+    {
+      "authors": "Verma, N.; Buch, B.; Taralekar, R.; Acharya, S.",
+      "database": "Europe PMC",
+      "doi": "10.2196/42775",
+      "source": "JMIR Formative Research",
+      "source_site": "https://doi.org/10.2196/42775",
+      "title": "Diagnostic Concordance of Telemedicine as Compared With Face-to-Face Care in Primary Health Care Clinics in Rural India: Randomized Crossover Trial",
+      "url": "https://doi.org/10.2196/42775",
+      "year": 2023
+    },
+    {
+      "authors": "MacAskill, W.; Gill, P.; Woloszczuk, C.; Alam, K.; Wallis, K.; McGrail, M. R.; Kondalsamy-Chennakesavan, S.; Nasir, B. F.",
+      "database": "Europe PMC",
+      "doi": "10.1136/bmjopen-2024-097874",
+      "source": "BMJ Open",
+      "source_site": "https://doi.org/10.1136/bmjopen-2024-097874",
+      "title": "A systematic review of the scope and impact of rural primary healthcare innovations using digital health technology",
+      "url": "https://doi.org/10.1136/bmjopen-2024-097874",
+      "year": 2026
+    },
+    {
+      "authors": "McConnell, M.; Kumar, P.; Mullur, R.",
+      "database": "Europe PMC",
+      "doi": "10.4300/jgme-d-22-00635.1",
+      "source": "Journal of Graduate Medical Education",
+      "source_site": "https://doi.org/10.4300/jgme-d-22-00635.1",
+      "title": "The Virtual Visit: A Telehealth Curriculum for Internal Medicine Residents Featuring a Virtual Physical Examination",
+      "url": "https://doi.org/10.4300/jgme-d-22-00635.1",
+      "year": 2023
+    },
+    {
+      "authors": "Askanase, A. D.; Aranow, C.; Kim, M. Y.; Kamen, D. L.; Arriens, C.; Khalili, L.; Tang, W.; Barasch, J.; Dall'Era, M.; Mackay, M.",
+      "database": "Europe PMC",
+      "doi": "10.1136/lupus-2023-000952",
+      "source": "Lupus Science & Medicine",
+      "source_site": "https://doi.org/10.1136/lupus-2023-000952",
+      "title": "Protocol for virtual physical examination in an observational, longitudinal study evaluating virtual outcome measures in SLE",
+      "url": "https://doi.org/10.1136/lupus-2023-000952",
+      "year": 2023
+    },
+    {
+      "authors": "Abdul-Nabi, S. S.; Arabi, S.; Anan, H.; Sawaya, R. D.; Zaghal, A.; Tamim, H.; Al Semaani, J. M.; Hamdan, Z.; Makki, M.; Al-Hariri, M.; Mufarrij, A. J.",
+      "database": "Europe PMC",
+      "doi": "10.5811/westjem.62235",
+      "source": "The Western Journal of Emergency Medicine",
+      "source_site": "https://doi.org/10.5811/westjem.62235",
+      "title": "Standardized Exam of the Abdomen Protocol Through Telemedicine in the Emergency Department",
+      "url": "https://doi.org/10.5811/westjem.62235",
+      "year": 2026
+    },
+    {
+      "authors": "Glover, M. A.; Bradley, K. E.; Casey, P. M.; Cook, C.; Reinke, E. K.; Vinson, E. N.; Mather, R. C.; Riboh, J.; Lassiter, T.; Wittstein, J. R.",
+      "database": "Europe PMC",
+      "doi": "10.1177/1357633x251375155",
+      "source": "Journal of Telemedicine and Telecare",
+      "source_site": "https://doi.org/10.1177/1357633x251375155",
+      "title": "Telehealth physical examinations show comparable accuracy and results to clinical exams for MRI confirmed shoulder pathologies",
+      "url": "https://doi.org/10.1177/1357633x251375155",
+      "year": 2026
+    },
+    {
+      "authors": "Beraldo, R. A.; Zanesco, L.; da Cruz, P. H. S.; Gracitelli, M. E.; Assunção, J.; Checchia, C.; Andrade-Silva, F. B.; Malavolta, E. A.",
+      "database": "Europe PMC",
+      "doi": "10.7759/cureus.99527",
+      "source": "Cureus",
+      "source_site": "https://doi.org/10.7759/cureus.99527",
+      "title": "Diagnostic Accuracy of a Telemedicine-Based Shoulder Examination Compared With MRI in Rotator Cuff Syndrome: A Cross-Sectional Study",
+      "url": "https://doi.org/10.7759/cureus.99527",
+      "year": 2025
+    },
+    {
+      "authors": "Vincent, R.; Charron, M.; Lafrance, S.; Cormier, A. A.; Kairy, D.; Desmeules, F.",
+      "database": "Europe PMC",
+      "doi": "10.2196/52964",
+      "source": "Journal of Medical Internet Research",
+      "source_site": "https://doi.org/10.2196/52964",
+      "title": "Investigating the Use of Telemedicine by Health Care Providers to Diagnose and Manage Patients With Musculoskeletal Disorders: Systematic Review and Meta-Analysis",
+      "url": "https://doi.org/10.2196/52964",
+      "year": 2024
+    },
+    {
+      "authors": "Castillo-Rodenas, M.; Solanas Bacardit, N.; Farràs Company, C.; Miró Catalina, Q.; Solà Reguant, L.; Fuster-Casanovas, A.; López Seguí, F.; Vidal-Alaball, J.",
+      "database": "Europe PMC",
+      "doi": "10.2196/82133",
+      "source": "JMIR Pediatrics and Parenting",
+      "source_site": "https://doi.org/10.2196/82133",
+      "title": "Feasibility, Diagnostic Accuracy, and Satisfaction of an Acute Pediatric Video Interconsultation Model in Rural Primary Care in Catalonia: Prospective Observational Study",
+      "url": "https://doi.org/10.2196/82133",
+      "year": 2026
+    },
+    {
+      "authors": "Terhune, J.; Holtz, B.; Ford, S.; Mitchell, K. M.; Hornbogen, C.; Hirko, K. A.",
+      "database": "Europe PMC",
+      "doi": "10.1111/hex.70747",
+      "source": "Health Expectations",
+      "source_site": "https://doi.org/10.1111/hex.70747",
+      "title": "Barriers and Facilitators to Telehealth in Underserved Rural Communities: A Mixed-Methods Formative Evaluation",
+      "url": "https://doi.org/10.1111/hex.70747",
+      "year": 2026
+    },
+    {
+      "authors": "Jumhour, H.",
+      "database": "Europe PMC",
+      "doi": "10.1111/jep.70811",
+      "source": "Journal of Evaluation in Clinical Practice",
+      "source_site": "https://doi.org/10.1111/jep.70811",
+      "title": "Escalation From Telehealth to In-Person Care: A Systematic Review of Diagnostic Pathways and Implications for Clinical Decision-Making in Outpatient Settings",
+      "url": "https://doi.org/10.1111/jep.70811",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A video consultation can arrive in a village long before a hospital can. The screen lights, the distant physician greets the patient, and a local nurse stands beside the examination couch. For a family that would otherwise travel for hours, that arrival is not a small event. Yet arrival is not the same as examination. A camera carries faces, posture, breathing effort, gait, skin colour under room light, and the movement of a painful joint. It does not carry the resistance of an abdomen under fingers. It does not carry the warmth of a swollen knee, the texture of a rash, or the exact point where pressure reproduces pain. The central question of this article is therefore simple to state and easy to overlook. When the doctor can see but cannot touch, whose hands complete the examination, and how is that borrowed touch recorded?\n\nThis question matters because virtual examination is now a defined clinical skill rather than an improvised substitute. A scoping review of virtual physical examination in teleconsultation maps techniques that clinicians adapt for remote encounters [1]. Rural evidence also shows that telemedicine can agree with face-to-face care in primary health clinics, while still depending on local staff, equipment, and referral routes [2]. Reviews of digital innovation in rural primary care likewise separate the promise of access from the practical conditions that make access usable [3]. Those three ideas frame the present audit. Access can improve, agreement can be good, and examination can still contain a hidden division of labour. The division becomes risky only when the record writes every finding as if one pair of hands had produced it.\n\nThe scenario examined here is an invented composite, stated plainly so that no real patient, clinic, nurse, physician, or service is assessed. A village clinic holds eighteen video consultations with a distant hospital physician. A trained local nurse is present in every consultation. Each consultation requires six examination elements, giving one hundred and eight elements in total. The complaints are ordinary rather than dramatic. They include abdominal pain, knee pain, a skin lesion, breathlessness, back pain, a feverish child, shoulder stiffness, ankle swelling, and a persistent cough. No emergency resuscitation is included. The point is not to test whether telemedicine should exist. The point is to audit how examination knowledge is produced when sight, touch, devices, and absence are mixed in one encounter.\n\nFour channels produce the one hundred and eight elements. Thirty-four elements are seen directly by the distant physician through video. Forty-one elements come from the nurse acting as proxy hands and reporting what palpation, pressure, or guided movement feels like. Fifteen elements come from devices in the room, such as a blood pressure cuff, thermometer, pulse oximeter, or glucose meter. Eighteen elements remain unavailable or deferred because neither video, proxy touch, nor a device can supply them safely. The arithmetic already exposes the issue. Only 31.5 percent of the examination is directly seen by the physician who signs the plan. Another 38.0 percent depends on another professional's hands and words. A further 13.9 percent depends on devices. The remaining 16.7 percent is absent, even though the consultation itself took place.\n\nThat distribution is not an accusation against the nurse, the physician, or the technology. Proxy examination is often the reason rural telemedicine works at all. A skilled nurse may know the patient, the language of pain used locally, and the practical route to the pharmacy or ambulance. The problem begins when the clinical note flattens four different kinds of evidence into one confident voice. A note that says the abdomen is soft may hide whether the physician felt softness, the nurse reported softness, the patient winced on camera, or nobody pressed firmly enough to know. Those are different claims with different failure modes. A general reader, a student, or a later clinician cannot judge the claim unless the channel is named.\n\nThe contribution of this article is a new framework for naming that channel before judging the finding. The framework is called the proxy-hands audit. It asks five questions of every examination element. Who sensed it? Through what channel did it travel? What technique produced it? What limitation remained? What action followed from that limitation? The framework is deliberately modest. It does not require artificial intelligence, a robot, or a new platform. It requires a disciplined sentence in the record and a shared vocabulary between the room and the screen. Its novelty lies in treating borrowed touch as an auditable source, much as a laboratory result carries a method and a unit.\n\nThree claims follow from the invented composite. First, unavailable elements are common enough to deserve a named place in the record, not a silent gap. Eleven of the eighteen consultations contain at least one unavailable element. Second, proxy hands rescue most elements that video cannot carry, but rescue is not identity. The nurse's report is evidence, yet it is mediated evidence that needs technique and response to be interpretable. Third, a same-service counterfactual protocol can reduce unavailable elements from eighteen to six without pretending that touch has become video. The protocol adds a pre-visit kit check, a structured proxy script, a second camera angle for guided movement, and an explicit unavailable-element log. It costs four extra minutes per consultation in the scenario. That cost buys a clearer boundary between knowledge, mediation, and absence.\n\nThe article proceeds as a theoretical audit rather than a clinical trial. The theoretical background explains why examination channels differ and why rural telemedicine literature supports both optimism and caution. The approach defines the composite, the coding rules, the criteria for each channel, and the counterfactual protocol. The development and discussion section reports the counts, tests the framework against difficult elements, and considers consent, training, documentation, and escalation. The conclusion states the practical rule that follows. A video consultation should record not only what was found, but also whose senses found it and what no sense in the room could reach."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The physical examination is often taught as a sequence of inspection, palpation, percussion, and auscultation. That sequence can make the examination sound like a single act performed by a single clinician. In ordinary in-person care, the unity is mostly invisible. The same person looks, touches, listens, asks, and interprets. In telemedicine, the unity breaks into parts. Inspection may travel through a camera. Palpation may be delegated to a nurse, a family member, or the patient. Auscultation may require a digital stethoscope or may be absent. Percussion may be attempted by proxy hands while the distant clinician watches the patient's face. The examination still happens, but its authorship becomes plural. A theory of telemedicine quality must therefore begin with authorship, not only with bandwidth.\n\nVirtual examination research recognises this adaptation. Tong, Jackson, and Lau describe virtual physical examination as a set of techniques developed for teleconsultation, with strengths and limits that vary by body system [1]. Training literature makes the same point from the learner's side. McConnell, Kumar, and Mullur present a telehealth curriculum built around a virtual physical examination, implying that remote examination must be taught as its own craft [4]. That craft includes camera position, lighting, verbal guidance, patient-assisted manoeuvres, and explicit recognition of what cannot be assessed. The lesson for a village clinic is direct. A nurse beside the couch is not an accessory to the video call. The nurse is part of the examination instrument, and instruments require calibration, description, and limits.\n\nProtocolised remote examination shows how part of that calibration can be done. Askanase and colleagues describe a protocol for virtual physical examination in a longitudinal study of systemic lupus erythematosus outcome measures [5]. A protocol does not remove mediation. It makes mediation repeatable by specifying manoeuvres, order, and scoring before the encounter begins. A similar logic appears in emergency telemedicine. Abdul-Nabi and colleagues report a standardized examination of the abdomen protocol through telemedicine in an emergency department [6]. The abdomen is a revealing test case because tenderness, guarding, and rebound are not purely visual signs. A standard script can tell proxy hands where to press, how gradually to press, and what response to report. It cannot turn the nurse's fingers into the physician's fingers. It can, however, make the report comparable across patients and auditable afterwards.\n\nMusculoskeletal care offers a more favourable case for video, and the contrast is instructive. Glover and colleagues report that telehealth physical examinations showed comparable accuracy to clinical examinations for magnetic resonance imaging confirmed shoulder pathologies [7]. Beraldo and colleagues likewise examine diagnostic accuracy of a telemedicine-based shoulder examination compared with magnetic resonance imaging in rotator cuff syndrome [8]. Shoulders lend themselves to visible range of motion, posture, and guided movement tests. Even there, strength testing, palpation of specific structures, and pain behaviour require careful interpretation. A systematic review and meta-analysis by Vincent and colleagues on telemedicine for musculoskeletal disorders supports use while keeping diagnosis and management tied to condition and method [9]. The general principle is not that video examination is good or bad. The principle is that each element has a channel fitness that must be judged separately.\n\nRural primary care adds a second layer to channel fitness. Castillo-Rodenas and colleagues study feasibility, diagnostic accuracy, and satisfaction in an acute paediatric video interconsultation model in rural primary care [10]. A child who is feverish, frightened, or unable to describe pain changes the examination again. The parent may hold the child, the nurse may measure temperature, and the physician may watch breathing and alertness through a small screen. Each contribution is valuable. None should be silently converted into a direct finding. Rural telemedicine succeeds when the local team is treated as a clinical partner rather than as a camera stand. That partnership includes the right to say that an element could not be obtained, without that statement sounding like failure.\n\nAccess barriers also shape what an examination can mean. Terhune and colleagues examine barriers and facilitators to telehealth in underserved rural communities through a mixed-methods formative evaluation [11]. Connectivity, privacy, digital confidence, transport, cost, and trust can all decide whether a consultation happens and whether follow-up is possible. In the invented village clinic, the connection is assumed to work well enough for video. That assumption is generous. It isolates the examination problem from the connectivity problem. Even with a stable picture, touch remains mediated and some elements remain unavailable. Better bandwidth improves inspection. It does not supply palpation. A policy that counts completed video calls may therefore overstate completed examinations unless unavailable elements are counted too.\n\nEscalation is the safety valve that keeps honesty about absence from becoming therapeutic nihilism. Jumhour reviews escalation from telehealth to in-person care and its implications for clinical decision-making in outpatient settings [12]. Escalation is sometimes framed as telemedicine failing. In the proxy-hands framework, escalation is evidence that the boundary was recognised. If an abdomen cannot be assessed well enough, if breath sounds are needed and unavailable, or if a neurological sign cannot be tested safely, referral is the correct output of the examination. The failure would be to write a reassuring note that hides the missing element. A service that rewards only closed consultations may unintentionally punish the clinician who escalates appropriately. Counting unavailable elements protects that clinician by showing why escalation was reasonable.\n\nConsent and dignity belong in the same theory. Proxy touch is still touch. The patient should know who will press, lift, rotate, or expose a part of the body, and why the distant physician is asking for that manoeuvre. A family member may be present because the room is small or because the patient wants support. Privacy can be harder in a village clinic where staff and patients know one another outside the consultation. These social facts do not appear in a count of examination elements. They affect whether the patient relaxes during palpation, reports pain honestly, or accepts a sensitive examination at all. The audit therefore treats consent for proxy examination as a documentation element, not as a courtesy added after the clinical work.\n\nLanguage is another mediator. The nurse may translate the physician's instruction into local words for pressure, soreness, numbness, or dizziness. The patient may answer with a gesture rather than a number. The nurse then converts that gesture into a report for the screen. Each conversion can be faithful and still lose nuance. A structured script helps by asking for observable responses. It asks where the pain moved, whether the patient withdrew, whether breathing changed, and whether the same pressure on the other side produced the same response. Comparison with the unaffected side is especially valuable. It gives proxy touch a reference point inside the same body, rather than asking the nurse to produce an absolute adjective such as mild or severe without anchor.\n\nThe theory can now be stated compactly. A telemedicine examination is a distributed sensing system. Its quality depends on channel fitness, proxy technique, device reliability, patient response, documentation of authorship, and willingness to escalate when an element is unavailable. The proxy-hands audit turns that theory into countable categories. It does not rank nurses below physicians or video below touch. It ranks named evidence above unnamed evidence. That ranking is the contribution that the rest of the article tests on the invented composite.\n\nInter-rater agreement gives another reason to name the channel. Two clinicians can agree on a finding for different reasons, or disagree because they sensed different things. If the nurse reports warmth and the physician sees redness, agreement is stronger because two channels converge. If the nurse reports no tenderness while the patient guards on camera, disagreement is information rather than noise. The record should preserve that tension instead of forcing one adjective to win. Distributed examination therefore needs a small grammar of convergence and conflict. Direct, proxy, device, and unavailable are the nouns of that grammar. Technique, response, comparison, and limitation are its verbs and qualifiers. Without that grammar, later readers cannot tell whether agreement was independent confirmation or the same mediated report repeated in confident language [1][4]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite scenario. No real consultation was observed, recorded, or reanalysed. The composite was constructed to represent ordinary village telemedicine rather than a rare emergency. The clinic has one examination room, a stable video link, a local nurse, basic devices, and a distant physician. Eighteen consultations are included. Each consultation contains six examination elements that a reasonable clinician would want for the presenting complaint. The sample therefore contains one hundred and eight elements. The number is small enough to inspect element by element and large enough to show distribution across channels. It is a teaching sample, not a prevalence estimate for any real service.\n\nSelection criteria were fixed before counting. An element entered the sample only if it could influence diagnosis, triage, treatment, or follow-up. Decorative observations were excluded. Vital signs counted when they mattered to the complaint, not merely because a device was present. A repeated element counted once per consultation unless the repeat changed the decision. The source for each element was the invented consultation script. The script stated the complaint, the element required, who attempted it, what technique was used, what response occurred, and whether the result entered the plan. This protocol prevents the audit from inventing a channel after seeing whether the result looks favourable. Channel assignment follows the sensing route, not the confidence of the final note.\n\nFour channel categories were used. Direct video means the distant physician personally saw or heard the element through the link. Examples include gait, posture, respiratory effort, visible swelling, range of motion, facial response to movement, and speech. Proxy hands means the nurse touched, pressed, lifted, rotated, or guided the patient and reported the sensation or response. Examples include abdominal tenderness, knee warmth, ankle pitting, shoulder resistance, and pain on palpation. Device transmitted means a measurement device in the room produced a value that was read to the physician. Examples include temperature, blood pressure, oxygen saturation, pulse, and glucose. Unavailable or deferred means the element was clinically wanted but could not be obtained safely or interpretably in that consultation. Examples include breath sounds without a digital stethoscope, a detailed neurological test without suitable space, or palpation declined by the patient.\n\nThe analysis follows a fixed step sequence. Step one lists the six elements for each consultation. Step two assigns each element to one channel using the criteria above. Step three counts elements by channel and converts counts to percentages of one hundred and eight. Step four counts consultations containing at least one unavailable element. Step five compares the original documentation with an eight-element completeness standard. Step six applies a counterfactual protocol to the same one hundred and eight elements. Step seven recalculates channel counts, unavailable share, added time, and documentation completeness. This procedure is intentionally transparent. A reader can rerun the audit on another invented or real service by replacing the script and keeping the categories. The method is a review and classification protocol, not a substitute for diagnostic accuracy research [1].\n\nThe eight documentation elements were chosen to capture authorship and limits. They are the identity or role of the person who touched, the technique used, the patient response, comparison with the other side when relevant, device identity or reading source, limitation stated in plain language, escalation threshold, and consent for proxy examination. The original composite record contains three of these eight elements reliably. It names the nurse as present, records device values, and states the plan. It usually omits technique, comparison, limitation, escalation threshold, and explicit consent for proxy touch. The counterfactual record contains all eight. Completeness is therefore a count of present elements divided by eight. The measure is crude by design. It tests whether the record can be audited, not whether the prose is elegant.\n\nThe counterfactual protocol has four parts. First, a pre-visit kit check confirms thermometer, cuff sizes, pulse oximeter, torch, tape measure, gloves, and a charged backup light. Second, a structured proxy script gives the nurse exact manoeuvre wording, pressure progression, comparison side, and response options. Third, a second camera angle is prepared for gait, shoulder movement, and abdominal guarding so that the physician can see the whole body response. Fourth, an unavailable-element log must be completed before the consultation closes, with a reason and an action for each missing element. The protocol adds four minutes per consultation in the scenario. Across eighteen consultations, that is seventy-two additional minutes. The added time is counted as a cost, not hidden as efficiency.\n\nCounterfactual reclassification follows conservative rules. An unavailable element moves to proxy hands only if the script and kit plausibly supply the missing technique. It moves to device transmitted only if the kit check supplies a working device that was previously missing or uncalibrated in the script. It never moves to direct video merely because the camera angle improves, unless the element was visual and previously obscured. In the scenario, nine unavailable elements move to proxy hands and three move to device transmitted. Six remain unavailable. Those six include breath sounds without suitable equipment, a sensitive examination declined by the patient, and neurological elements that need in-person testing. The protocol is therefore not allowed to abolish absence. It can only reduce avoidable absence.\n\nSeveral comparisons guard against overclaiming. The audit compares channels within the same composite rather than comparing village telemedicine with an ideal hospital examination. It compares original documentation with the eight-element standard rather than with literary quality. It compares the counterfactual with the original on the same elements, so case mix cannot explain the change. It also separates rescued elements from identical elements. A proxy report that rescues an element is counted as obtained, but the discussion keeps its mediated status visible. That separation follows the caution in virtual examination and escalation literature [6][12]. Obtained does not mean unmediated, and unavailable does not mean unimportant.\n\nLimitations are declared before results. The composite is invented, so percentages describe the script rather than a population. The nurse is assumed trained and trusted, which may not hold everywhere. The video link is assumed stable, which removes a major rural barrier from the count [11]. Device accuracy is assumed adequate when a value is transmitted. Patient outcomes are not modelled. The audit cannot prove that better documentation improves diagnosis. It can show whether a record preserves the information a later clinician would need to judge the finding. That narrower claim is the one the results are allowed to support."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the channel distribution. Of one hundred and eight examination elements, thirty-four were direct video, forty-one were proxy hands, fifteen were device transmitted, and eighteen were unavailable or deferred. The corresponding shares are 31.5 percent, 38.0 percent, 13.9 percent, and 16.7 percent. The finding shows that the distant physician directly sensed less than one third of the examination that supported the plan. That statement is not a criticism of telemedicine. It is a description of distributed sensing. Evidence from virtual examination research supports separating techniques by what the remote clinician can actually perceive [1]. The audit adds a count to that separation. Once counted, the nurse's contribution becomes impossible to treat as background assistance. Proxy hands form the largest single channel in the composite.\n\nThe second result concerns rescue. Seventy-four elements were not directly visible or audible to the physician. Proxy hands and devices together supplied fifty-six of those seventy-four elements. The rescue rate is therefore 75.7 percent of non-direct elements. This demonstrates why village telemedicine can work despite distance. Local hands and basic devices convert many absent findings into usable evidence. The same result also shows the boundary of rescue. Eighteen elements remained unavailable. A service report that counts eighteen completed consultations without counting eighteen unavailable elements would tell only half the story. The consultation happened, the plan was made, and part of the examination still did not occur. Both facts belong in the record.\n\nThe third result is consultation-level exposure to absence. Eleven of eighteen consultations contained at least one unavailable element, or 61.1 percent. Absence is therefore not a rare defect in the composite. It is a normal feature that needs a routine response. Seven consultations ended with escalation, referral, or a timed in-person review because an unavailable element mattered to safety. That pattern aligns with escalation literature that treats movement to in-person care as part of telehealth decision-making rather than as an external failure [12]. The remaining consultations with unavailable elements closed with explicit safety-net advice in the counterfactual record. In the original record, the reason for not escalating was often implicit. Implicit reassurance is hard to audit later.\n\nAbdominal pain illustrates why technique wording matters. In one invented consultation, the nurse pressed the right lower abdomen and reported tenderness. The original note converted that report into a direct-sounding finding. The counterfactual note states who pressed, how pressure increased, whether the patient withdrew, whether coughing reproduced pain, and how the left side responded to the same pressure. The finding becomes more useful without becoming more certain than it should be. Standardized abdominal examination through telemedicine points in the same direction [6]. A protocol cannot transmit the sensation of guarding through a screen. It can discipline the sequence by which guarding is sought and reported. The proxy-hands audit adds authorship to that discipline.\n\nShoulder and knee elements show the opposite pattern. Visible range of motion, compensatory trunk movement, and facial response to abduction travel well by video. Those elements help explain why shoulder telehealth examination can perform comparably in selected studies [7][8]. Palpation of a specific tendon, warmth over a joint, and resistance during strength testing remain proxy or unavailable elements. A single joint therefore contains several channels at once. Coding the whole consultation as video examination hides that mixture. Coding each element separately reveals it. Musculoskeletal telemedicine evidence should be read with that granularity in mind [9]. Accuracy for a visible manoeuvre does not certify accuracy for a tactile sign in the same encounter.\n\nPaediatric fever shows the social side of the framework. Temperature is device transmitted. Alertness, breathing effort, and interaction with the parent are direct video. Capillary refill, ear examination, throat inspection, and hydration signs may require proxy technique, equipment, or deferral. Rural paediatric video interconsultation research shows that feasibility and satisfaction can coexist with careful limits [10]. In the composite, the parent holds the child while the nurse measures and reports. Consent, comfort, and the child's distress affect every channel. A note that lists findings without naming who held, who measured, and what could not be seen would be clinically thin. The audit treats those details as part of evidence quality.\n\nDocumentation completeness is the fourth result. The original record reliably contains three of eight documentation elements, or 37.5 percent. The nurse is mentioned, device values appear, and a plan is stated. It does not reliably state technique, comparison side, limitation, escalation threshold, or consent for proxy touch. The counterfactual record contains eight of eight elements, or 100.0 percent. The improvement is not mainly literary. It changes what a later reader can challenge. If tenderness was reported, the later reader can ask whether pressure was gradual and whether the other side was tested. If oxygen saturation was normal, the reader can see which device produced the value. If an element was unavailable, the reader can see the reason and the action. Named evidence can be corrected. Unnamed evidence can only be believed or doubted.\n\nThe counterfactual channel distribution is the fifth result. Direct video remains thirty-four elements. Proxy hands rise from forty-one to fifty. Device transmitted rises from fifteen to eighteen. Unavailable elements fall from eighteen to six. The unavailable share falls from 16.7 percent to 5.6 percent. The absolute reduction is twelve elements, and the relative reduction is 66.7 percent. The protocol does not claim to create touch at a distance. It removes avoidable absence caused by missing kit, vague manoeuvre wording, poor camera angle, and silent deferral. Six elements remain unavailable for reasons that should not be engineered away in the scenario. A declined sensitive examination remains declined. Breath sounds remain unavailable without suitable equipment. Certain neurological signs still need in-person testing.\n\nTime cost must be read beside that gain. Four extra minutes per consultation across eighteen consultations equals seventy-two minutes. Twelve unavailable elements are rescued, so the scenario cost is six minutes per rescued element. That ratio is not a universal price. It is a transparent trade-off inside the composite. A manager can ask whether seventy-two minutes of nurse and physician time is worth twelve clearer elements and complete limitation records. A clinician can ask whether the same minutes would be better spent on follow-up calls. The audit does not settle that value judgement. It prevents the judgement from being made with invisible costs and invisible absence. Rural digital health reviews repeatedly warn that access gains depend on workflow and local capacity, not only on technology [3][11].\n\nTraining implications follow directly. The nurse needs examination technique, script fluency, device checks, and authority to declare an element unavailable. The physician needs remote instruction skill, camera direction, and humility about mediated findings. Both need a shared vocabulary for pressure, resistance, warmth, swelling, and pain response. Curriculum literature on virtual examination supports teaching these skills explicitly rather than assuming in-person skill transfers unchanged [4]. Protocol literature supports rehearsal before live use [5]. In a village clinic, rehearsal can be brief and local. Two staff members can practise the abdominal script, shoulder sequence, and unavailable-element log on one another. The aim is not theatrical realism. The aim is to remove hesitation about wording when a real patient is waiting.\n\nEquity implications are equally concrete. A village patient should not receive a thinner record because the examination was distributed. The record should be thicker where mediation is greater. That principle reverses a common temptation. When resources are scarce, documentation is treated as luxury. In distributed examination, documentation is the mechanism that makes scarce resources safe. It shows which findings are direct, which are borrowed, which are measured, and which are missing. It also protects local staff. If a proxy report was accurate but the plan escalated anyway, the record shows good local work. If an element was unavailable because equipment was missing, the record assigns the problem to the system rather than to the nurse.\n\nSeveral objections should be answered. One objection says the framework adds bureaucracy to a busy clinic. The counterfactual answers with counted time rather than denial. Four minutes is real, and services may choose a shorter script for low-risk follow-up. Another objection says experienced clinicians already know these limits. Experience may guide the encounter, but the record is what travels to the next clinician, the auditor, the patient, and sometimes a court. A third objection says unavailable elements will alarm patients. Plain language can prevent alarm by pairing each missing element with an action, a time frame, and a warning sign. Honesty with a plan is usually less frightening than confidence without a basis.\n\nThe framework also has limits. It cannot judge whether the nurse's palpation was skilful. It cannot verify device calibration beyond recording the source. It cannot decide whether escalation thresholds were clinically correct. It cannot replace diagnostic accuracy studies for specific conditions. Those limits are acceptable because the claim is narrower. The audit shows whether examination authorship and absence are visible enough to be governed. Evidence from rural concordance research suggests telemedicine can agree with in-person care in defined settings [2]. The proxy-hands audit explains one condition under which agreement deserves trust. The channels behind the agreement must be named, especially when touch is borrowed and absence is present.\n\nA sensitivity check clarifies how dependent the result is on the nurse. If proxy hands were removed and no other change were made, forty-one obtained elements would become unavailable. Unavailable elements would rise from eighteen to fifty-nine, or 54.6 percent of the examination. Direct video and devices together would supply only forty-nine of one hundred and eight elements. That counterfactual is not a proposal to remove local staff. It is a measurement of their contribution. The village consultation is often described as a physician reaching a remote patient. The count shows a more accurate picture. A local professional reaches the patient physically, while a distant professional reaches the encounter visually and interpretively. Both reaches matter, and neither should absorb the credit or the responsibility of the other. Rural concordance and access literature becomes easier to interpret when that division is explicit [2][3].\n\nRepeatability is the final practical test. A second auditor given the same script, categories, and documentation standard should reach the same channel counts. Disagreement would most likely occur at the border between proxy report and direct observation of patient response. The rule used here assigns the element to the sensing route that produced the clinical sign, not to the route that displayed its effect. Tenderness produced by nurse pressure remains proxy even when withdrawal is seen on video. That rule keeps the count stable and prevents double counting. It also preserves a useful distinction for safety review. The physician may witness the reaction, but the pressure that caused it was applied by local hands under remote instruction [5][6]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The village video consultation should be judged as a distributed examination, not as a screen that magically contains a whole clinician. In the invented composite, direct video supplied 31.5 percent of elements, proxy hands supplied 38.0 percent, devices supplied 13.9 percent, and 16.7 percent remained unavailable. Those numbers give the central conclusion a practical form. Name the channel for every element. Record who touched, what technique was used, how the patient responded, what device measured, what limitation remained, and what action followed. Virtual examination guidance and escalation research both support that discipline [1][12].\n\nThe counterfactual protocol shows that avoidable absence can be reduced without denying real absence. Unavailable elements fell from eighteen to six, documentation completeness rose from 37.5 percent to 100.0 percent, and the cost was seventy-two minutes across eighteen consultations. The remaining six unavailable elements are not a defect in the framework. They are the framework working correctly. A declined examination, missing equipment, and a sign that needs in-person testing should remain visible until they are resolved. The contribution is a modest audit language for borrowed touch. Its rule can be written on one line in the clinic. The doctor may see, the nurse may feel, the device may measure, and the record must say which one did what.\n\nFor teaching, the framework can be used before any technology is purchased. Students can take a familiar examination, list its elements, and assign each element to a channel for a village video clinic. They will quickly discover that inspection travels, palpation borrows hands, measurement needs devices, and some signs must wait. That discovery is the beginning of safe telemedicine rather than an argument against it. For service design, the same list becomes a kit list, a training list, and an escalation list. For patients, it becomes a plain promise. The clinic will say what was seen, what was felt by local hands, what was measured, and what still needs to be checked in person. That promise respects both the reach of video and the reality of touch [10][11]."
+    }
+  ],
+  "slug": "village-telemedicine-proxy-hands-examination-findings-video-audit",
+  "tables": [
+    {
+      "caption": "Invented composite village telemedicine audit: examination elements by sensing channel, original and counterfactual.",
+      "rows": [
+        [
+          "Channel",
+          "Original elements",
+          "Original share",
+          "Counterfactual elements",
+          "Counterfactual share"
+        ],
+        [
+          "Direct video",
+          "34",
+          "31.5%",
+          "34",
+          "31.5%"
+        ],
+        [
+          "Proxy hands",
+          "41",
+          "38.0%",
+          "50",
+          "46.3%"
+        ],
+        [
+          "Device transmitted",
+          "15",
+          "13.9%",
+          "18",
+          "16.7%"
+        ],
+        [
+          "Unavailable or deferred",
+          "18",
+          "16.7%",
+          "6",
+          "5.6%"
+        ],
+        [
+          "All elements",
+          "108",
+          "100.0%",
+          "108",
+          "100.0%"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Documentation completeness audit: eight elements in the original record and the counterfactual record.",
+      "rows": [
+        [
+          "Documentation element",
+          "Original",
+          "Counterfactual"
+        ],
+        [
+          "Role of person who touched",
+          "Present",
+          "Present"
+        ],
+        [
+          "Technique used",
+          "Absent",
+          "Present"
+        ],
+        [
+          "Patient response",
+          "Partial",
+          "Present"
+        ],
+        [
+          "Comparison with other side",
+          "Absent",
+          "Present"
+        ],
+        [
+          "Device or reading source",
+          "Present",
+          "Present"
+        ],
+        [
+          "Limitation in plain language",
+          "Absent",
+          "Present"
+        ],
+        [
+          "Escalation threshold",
+          "Absent",
+          "Present"
+        ],
+        [
+          "Consent for proxy examination",
+          "Absent",
+          "Present"
+        ],
+        [
+          "Completeness",
+          "3 of 8 (37.5%)",
+          "8 of 8 (100.0%)"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; classification and calculations by the author."
+    }
+  ],
+  "title": "The Doctor Saw, but Whose Hands Felt? Proxy Examination Findings in a Village Video Consultation"
+}
