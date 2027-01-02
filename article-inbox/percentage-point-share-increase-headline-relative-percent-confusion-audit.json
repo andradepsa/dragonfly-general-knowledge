@@ -1,0 +1,263 @@
+{
+  "abstract": "The objective of this theoretical article is to audit a headline announcing that a coverage share rose by twenty percent without printing the initial share. The method builds an invented composite ledger of eighty fictional headlines in four groups of twenty, starting at ten, twenty-five, forty and sixty percent. Each headline reports the same true relative rise of twenty percent, so the final shares become twelve, thirty, forty-eight and seventy-two percent. The audit compares that reading with a percentage-point reading, which adds twenty points and predicts thirty, forty-five, sixty and eighty percent instead. The results show reconstruction errors of eighteen, fifteen, twelve and eight percentage points, so zero of eighty headlines pass a one-point reconstruction test under the point reading. The point reading also invents a crossing of a fifty percent target for the forty percent group, whose true final share stays at forty-eight percent. Printing the initial share and naming the unit restores all eighty reconstructions and the correct target judgment. The conclusion therefore recommends a novel contribution to headline practice: every percent rise of a share should carry its starting share, final share and unit name. That small repair separates relative growth from point movement and keeps public targets honest.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite headlines, inputs, counts, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the eighty headlines, coverage shares, target, counts and scenarios are invented composite teaching constructions declared as such in the text, and no real city, clinic, campaign or resident was examined.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "True final share = starting share x 1.20; group C: 40 x 1.20 = 48 percent",
+    "Point gain = final share - starting share; group C: 48 - 40 = 8 percentage points",
+    "Point-reading final = starting share + 20; group C: 40 + 20 = 60 percent",
+    "Reconstruction error = point-reading final - true final; group A: 30 - 12 = 18 points",
+    "Mean error = (18 + 15 + 12 + 8) / 4 = 53 / 4 = 13.25 percentage points",
+    "Extra people per thousand, group C = (48 - 40) x 10 = 80, against 20 x 10 = 200 promised by the point reading",
+    "Reverse fall from 48 to 40 percent = 8 / 48 = 0.1667, about 16.7 percent, not 20 percent"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "percentage points",
+    "relative percent change",
+    "starting share",
+    "coverage headline",
+    "target crossing",
+    "science communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:33:08Z",
+  "references": [
+    {
+      "authors": "Rossouw, J.",
+      "database": "scielo",
+      "source": "Tydskrif vir Geesteswetenskappe",
+      "source_site": "https://scielo.org.za/scielo.php?script=sci_abstract&pid=S0041-47512013000300015&lng=pt&nrm=iso&tlng=en",
+      "title": "A small note about a big difference: Percentage change compared to percentage point change",
+      "url": "https://scielo.org.za/scielo.php?script=sci_abstract&pid=S0041-47512013000300015&lng=pt&nrm=iso&tlng=en",
+      "year": 2013
+    },
+    {
+      "authors": "Gigerenzer, G.; Edwards, A.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.327.7417.741",
+      "title": "Simple tools for understanding risks: from innumeracy to insight",
+      "url": "https://doi.org/10.1136/bmj.327.7417.741",
+      "year": 2003
+    },
+    {
+      "authors": "Schwartz, L. M.; Woloshin, S.; Dvorin, E. L.; Welch, H. G.",
+      "database": "bmj",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.38985.564317.7C",
+      "title": "Ratio measures in leading medical journals: structured review of accessibility of underlying absolute risks",
+      "url": "https://doi.org/10.1136/bmj.38985.564317.7C",
+      "year": 2006
+    },
+    {
+      "authors": "Akl, E. A.; Oxman, A. D.; Herrin, J.; Vist, G. E.; Terrenato, I.; Sperati, F.; Costiniuk, C.; Blank, D.; Schunemann, H.",
+      "database": "wiley",
+      "source": "Cochrane Database of Systematic Reviews",
+      "source_site": "https://doi.org/10.1002/14651858.CD006776.pub2",
+      "title": "Using alternative statistical formats for presenting risks and risk reductions",
+      "url": "https://doi.org/10.1002/14651858.CD006776.pub2",
+      "year": 2011
+    },
+    {
+      "authors": "Bodemer, N.; Meder, B.; Gigerenzer, G.",
+      "database": "sage",
+      "source": "Medical Decision Making",
+      "source_site": "https://doi.org/10.1177/0272989X14526305",
+      "title": "Communicating relative risk changes with baseline risk: presentation format and numeracy matter",
+      "url": "https://doi.org/10.1177/0272989X14526305",
+      "year": 2014
+    },
+    {
+      "authors": "Gigerenzer, G.; Gaissmaier, W.; Kurz-Milcke, E.; Schwartz, L. M.; Woloshin, S.",
+      "database": "sage",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "title": "Helping doctors and patients make sense of health statistics",
+      "url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+      "year": 2007
+    },
+    {
+      "authors": "Nuovo, J.; Melnikow, J.; Chang, D.",
+      "database": "jama",
+      "source": "JAMA",
+      "source_site": "https://doi.org/10.1001/jama.287.21.2813",
+      "title": "Reporting number needed to treat and absolute risk reduction in randomized controlled trials",
+      "url": "https://doi.org/10.1001/jama.287.21.2813",
+      "year": 2002
+    },
+    {
+      "authors": "Woloshin, S.; Schwartz, L. M.",
+      "database": "pubmed",
+      "source": "Annals of Internal Medicine",
+      "source_site": "https://doi.org/10.7326/0003-4819-155-2-201107190-00004",
+      "title": "Communicating data about the benefits and harms of treatment: a randomized trial",
+      "url": "https://doi.org/10.7326/0003-4819-155-2-201107190-00004",
+      "year": 2011
+    },
+    {
+      "authors": "Peters, E.; Hart, P. S.; Fraenkel, L.",
+      "database": "sage",
+      "source": "Medical Decision Making",
+      "source_site": "https://doi.org/10.1177/0272989X10391672",
+      "title": "Informing patients: the influence of numeracy, framing, and format of side effect information on risk perceptions",
+      "url": "https://doi.org/10.1177/0272989X10391672",
+      "year": 2011
+    },
+    {
+      "authors": "Sinayev, A.; Peters, E.; Tusler, M.; Fraenkel, L.",
+      "database": "sage",
+      "source": "Medical Decision Making",
+      "source_site": "https://doi.org/10.1177/0272989X15584922",
+      "title": "Presenting numeric information with percentages and descriptive risk labels: a randomized trial",
+      "url": "https://doi.org/10.1177/0272989X15584922",
+      "year": 2015
+    },
+    {
+      "authors": "Stengard, E.; Juslin, P.; Hahn, U.; van den Berg, R.",
+      "database": "elsevier",
+      "source": "Cognition",
+      "source_site": "https://doi.org/10.1016/j.cognition.2022.105160",
+      "title": "On the generality and cognitive basis of base-rate neglect",
+      "url": "https://doi.org/10.1016/j.cognition.2022.105160",
+      "year": 2022
+    },
+    {
+      "authors": "Peters, E.; Han, P. K. J.; Lee, C. N.",
+      "database": "springer",
+      "source": "Journal of General Internal Medicine",
+      "source_site": "https://doi.org/10.1007/s11606-025-09520-8",
+      "title": "Communicating numeric risk information to patients",
+      "url": "https://doi.org/10.1007/s11606-025-09520-8",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A city announces that vaccination coverage rose by twenty percent during the autumn campaign. The sentence sounds complete, cheerful and ready for a poster near the clinic door. Yet one necessary number never appears anywhere in the announcement. Readers never learn whether coverage began near ten percent or near sixty percent. Without that starting share, nobody can reconstruct where coverage actually ended. A percentage increase without its initial value hides the size of the change itself.\n\nThe missing number matters even more when the changing quantity is already a percentage. A share can move in two different units that share similar names. Relative percent compares the movement with the starting share itself. Percentage points simply subtract the starting share from the final share. Rossouw warns that confusing percentage change with percentage point change distorts contracts, examinations and public reports [1]. One short headline can therefore carry two incompatible meanings at once.\n\nConsider a coverage share beginning at forty percent of eligible residents. A relative rise of twenty percent multiplies forty by one point two. The final share becomes forty-eight percent, a gain of eight percentage points. A point reading instead adds twenty directly and predicts sixty percent. Those two finals differ by twelve percentage points, although both readers saw identical words. Only one reader performed the operation the writer intended.\n\nGigerenzer and Edwards argue that confusing representations, rather than weak minds, produce much statistical misunderstanding [2]. A headline that omits the starting share is exactly such a representation. It asks readers to guess the denominator and also guess the unit. Careful readers may search the article body for the missing values. Casual readers often keep only the dramatic number from the headline. Public judgment then forms around a final share nobody actually measured.\n\nThe problem becomes sharper when a public target sits between the two readings. Suppose officials promised to reach fifty percent coverage before winter begins. The true final share of forty-eight percent misses that promise by two points. The point reading of sixty percent declares the promise comfortably fulfilled. A unit confusion thus changes accountability, not merely arithmetic taste. Budgets, staffing and outreach decisions could all follow the wrong verdict.\n\nSchwartz and colleagues found that ratio measures often appeared without accessible underlying absolute risks [3]. Their review covered leading medical journals rather than city press releases. Still, the underlying warning travels well across domains of public communication. A ratio alone cannot tell readers how large the underlying change was. The starting value supplies the scale that the ratio deliberately removes. Removing scale may suit comparison, but it cannot support reconstruction.\n\nThis article treats that reconstruction failure as an auditable claim. The question is not whether twenty percent sounds large or small. The question is whether a reader can recover the final share from the printed information. A headline passes only when that recovery lands within one percentage point. That strict test mirrors how targets, thresholds and eligibility rules actually operate. Near a threshold, a few invented points can reverse the official story.\n\nThe contribution of this article is a compact audit separating unit confusion from baseline omission. Earlier discussions often merge those two failures into one vague complaint. Here they receive separate counts, separate errors and separate repairs. A novel element is the target-crossing count under each reading of the same headline. That count shows when a wording flaw becomes a false public achievement. The audit also tests which added words repair every case.\n\nAll eighty headlines examined below are invented composite constructions, declared as such throughout. No real city, clinic, campaign or resident was studied for this article. The four starting shares were chosen to span low, middle and high coverage. Every group receives the same true relative rise of twenty percent. Holding the rise constant isolates the effect of the starting share alone. Any difference in error must then come from the baseline, not the headline number.\n\nThe article proceeds through theory, method, results and a practical repair rule. Theoretical background explains relative change, point change, numeracy and risk format research. The approach section defines the ledger, the pass test and the target test. Development and discussion report errors, false crossings, ceiling effects and reverse journeys. The conclusion states the smallest headline format that survives every test. Readers should finish able to audit any similar announcement in under a minute.\n\nCoverage is only one example of a share that headlines announce. Recycling rates, school attendance, bus ridership and broadband access behave identically. Each is a part divided by a whole, expressed out of one hundred. Each can rise relatively, move in points, or cross a public target. The arithmetic in this article therefore travels far beyond vaccination campaigns. Any editor handling a share can apply the same reconstruction test.\n\nA share also differs from an ordinary count in one important respect. Counts can grow without any natural ceiling above them. Shares stop at one hundred percent, where everybody is already included. That ceiling makes large relative rises impossible near the top. It also makes point gains shrink as success approaches completion. Honest reporting must change units as the ceiling draws near.\n\nReaders rarely perform these checks while scrolling through morning news. They absorb the headline number and attach a feeling of progress. That feeling later colours conversations, votes and trust in institutions. A false target crossing can therefore outlive its quiet correction. Corrections seldom travel as far as the original celebration did. Prevention inside the headline beats correction after public judgment forms.\n\nThe stakes justify treating one missing number as a serious defect. Nobody would accept a price rise announcement without the old price. Nobody would accept a temperature rise without the starting temperature either. Shares deserve the same completeness because decisions depend on their level. The starting share is not decoration for specialists and statisticians. It is the scale that gives the announced movement its meaning.\n\nAuditing the headline also protects the institution that issued it. Honest shortfalls invite help, funding and renewed outreach efforts. False successes invite complacency until the next measurement exposes them. The gap between celebration and reality then becomes the story. Printing both shares keeps attention on residents still needing coverage. Accuracy is therefore a practical asset, not merely a scholarly virtue."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A percentage point is the plain arithmetic difference between two percentages. Moving from forty percent to forty-eight percent is a gain of eight percentage points. Relative percent change divides that same gain by the starting share. Eight divided by forty equals zero point two, or twenty percent. Both statements describe one movement, but they answer different questions. Points describe distance travelled, while relative percent describes distance compared with the start [1].\n\nThe conversion between the two units depends entirely on the starting share. Point gain equals starting share multiplied by the relative rise. With a twenty percent relative rise, the multiplier is zero point two. A ten percent start therefore gains only two percentage points. A sixty percent start gains twelve percentage points under the identical headline. The headline number stays fixed while the real movement grows sixfold.\n\nThat dependence explains why small baselines make relative headlines sound dramatic. Akl and colleagues reviewed alternative statistical formats for presenting risks and risk reductions [4]. Their Cochrane review found relative reductions perceived as larger than absolute reductions. Participants also felt more persuaded by relative presentations of the same benefit. The review concerned health interventions, yet the format effect is general. A relative number without its base invites an inflated sense of movement.\n\nBodemer, Meder and Gigerenzer studied relative risk changes presented together with baseline risk [5]. They found that frequency formats for the baseline improved correct understanding. Percentage baselines produced more misunderstanding of the resulting treatment risk. Numeracy helped participants, but every group benefited from the clearer format. Their experiment shows that printing a baseline is necessary yet not sufficient. The baseline format and the unit name must also be unmistakable.\n\nGigerenzer and colleagues recommend absolute risks, natural frequencies and transparent reference classes [6]. Their guidance targets doctors and patients interpreting health statistics together. A coverage share already has a natural frequency translation per thousand residents. Ten percent means one hundred covered residents in every thousand eligible residents. Twelve percent means one hundred twenty covered residents in that same thousand. Counts make the extra twenty people visible instead of hiding them inside a ratio.\n\nNuovo, Melnikow and Chang examined reporting of absolute risk reduction in randomized trials [7]. They found explicit absolute measures in only a small minority of eligible articles. Relative measures travelled alone far more often than absolute measures did. That imbalance matters because decisions need absolute consequences, not only proportional ones. A clinic planning vaccine doses needs people counts, not merely growth rates. Headline writers face the same obligation when announcing coverage changes.\n\nWoloshin and Schwartz compared natural frequencies, percents and combined formats for treatment data [8]. Their randomized trial found percent formats slightly better for overall comprehension. Absolute differences, however, were understood far better in some frequency presentations. The lesson is not that one format always wins every contest. The lesson is that format choice changes which question readers answer correctly. Auditors should therefore test reconstruction, not assume comprehension from familiarity.\n\nPeters, Hart and Fraenkel studied numeracy, framing and format in side effect information [9]. Less numerate participants perceived percentage risks differently from frequency risks. Highly numerate participants showed more stable perceptions across both formats. A headline aimed at everyone cannot rely on expert repair work. The safest format carries the numbers needed for direct reconstruction. Extra arithmetic steps quietly exclude the readers with least numerical support.\n\nSinayev and colleagues tested percentages, frequencies and descriptive risk labels in a randomized trial [10]. Percentage plus a risk label produced the highest comprehension in their study. Labels helped readers interpret whether a number was large or small. A coverage headline can borrow that idea through target context. Saying forty-eight percent, still below the fifty percent target, anchors interpretation immediately. Context prevents a dramatic relative rise from masquerading as mission accomplished.\n\nBase rate neglect offers another lens on the same failure. Stengard and colleagues found that many participants underweight base rate information [11]. Their work concerned posterior probability judgments after diagnostic evidence. A missing starting share removes the base before judgment even begins. Readers then anchor on the salient twenty percent figure instead. The resulting error is predictable, directional and always upward for rising shares.\n\nPeters, Han and Lee summarize current best practices for communicating numeric risk [12]. They recommend numbers over words alone and reduced cognitive effort for readers. They also stress meaning, uncertainty and checking understanding through teach-back. A headline cannot perform teach-back with thousands of casual readers. It can, however, print the starting share, final share and unit together. That trio lets any reader verify the claim without specialist training.\n\nThree theoretical predictions follow for the audit below. First, point-reading error should shrink as the starting share grows larger. Second, false target crossings should appear only for groups near the threshold. Third, printing the starting share with the unit should repair reconstruction completely. Each prediction can fail cleanly against the invented ledger counts. Theory thus supplies expectations, while arithmetic supplies the verdict.\n\nAlgebra makes the first prediction unavoidable rather than merely plausible. Point-reading error equals twenty minus one fifth of the starting share. At a ten percent start, that formula gives eighteen points of error. At a sixty percent start, it gives eight points of error. Error reaches zero only when the starting share equals one hundred percent. At that ceiling, however, no relative rise remains possible at all.\n\nThe same algebra explains why relative headlines flatter low starting shares. A tiny base converts small point gains into impressive relative growth. Two points from a ten percent start already sound like twenty percent. Twelve points from a sixty percent start sound like the same twenty percent. Equal headlines can therefore describe movements differing sixfold in points. Comparison across places becomes meaningless until baselines are printed together.\n\nThresholds add a second theoretical layer beyond smooth error size. Public targets convert continuous shares into binary success or failure verdicts. Near a threshold, small errors acquire outsized political consequences. Far from any threshold, the same error may change little practically. Auditors should therefore examine distance to the nearest relevant threshold. Group C sits two points below its target, inside the danger zone.\n\nCommunication theory also predicts that repairs must be nearly effortless. Every extra calculation step loses some readers along the way [6][12]. Printing both shares removes calculation from the reconstruction task entirely. Readers compare two printed numbers instead of deriving one hidden number. That design respects limited attention without surrendering numerical precision. Simplicity and completeness stop being rivals once both shares appear.\n\nRounding deserves a brief theoretical note before the method begins. Whole-percent shares can hide movements smaller than one percentage point. The one-point reconstruction tolerance absorbs that ordinary rounding noise. Unit confusion errors in this ledger exceed tolerance by eightfold or more. Rounding therefore cannot explain away the failures counted below. The audit targets a structural wording flaw, not decimal presentation choices."
+    },
+    {
+      "title": "Approach",
+      "text": "The method uses an invented composite ledger of eighty fictional coverage headlines. Four groups contain twenty headlines each, distinguished only by starting share. Group A starts at ten percent coverage among eligible residents. Group B starts at twenty-five percent, and group C starts at forty percent. Group D starts at sixty percent, already above the public target. Every headline announces the same sentence about a twenty percent rise.\n\nSelection criteria kept the ledger deliberately narrow and fully checkable. Inclusion required one starting share, one relative rise and one final share. Exclusion removed rounding, sampling error, migration and changing eligibility rules. Those exclusions are stated openly rather than hidden inside the counts. The audit isolates wording and unit effects from field measurement problems. Real campaigns would need those extra layers before drawing policy conclusions.\n\nThe protocol follows five explicit steps for every headline in the ledger. Step one records the starting share as a percentage of eligible residents. Step two applies the true relative rise of twenty percent. Step three computes the point gain by subtracting start from final. Step four applies the mistaken point reading by adding twenty points. Step five compares both finals against the reconstruction and target tests.\n\nData sources for the ledger are the stated inputs themselves, not field records. Each group also receives a translation into covered residents per thousand. That translation multiplies every percentage share by ten residents. Group A moves from one hundred to one hundred twenty covered residents. Group D moves from six hundred to seven hundred twenty covered residents. Counts expose how one headline hides very different numbers of people.\n\nThe reconstruction test asks whether a reader recovers the true final share. Passing requires an answer within one percentage point of the truth. That tolerance allows harmless rounding while rejecting unit confusion. The point reading must therefore land close to twelve, thirty, forty-eight or seventy-two. Any larger gap counts as a failed reconstruction for that headline. Counts are reported out of eighty, never as vague proportions alone.\n\nThe target test asks whether coverage reached fifty percent after the rise. True finals decide the correct verdict for each group. Point-reading finals decide the verdict a confused reader would announce. A false crossing occurs when the point reading reaches fifty but truth does not. A missed crossing would require the opposite pattern, which cannot occur here. Adding twenty points always overshoots a twenty percent relative rise below one hundred.\n\nAnalysis compares four headline formats under identical underlying movements. Format one prints only the twenty percent rise, inviting the point reading. Format two adds the starting share and names the relative unit. Format three prints both starting and final shares beside the rise. Format four prints only the point gain, without either share value. Each format receives reconstruction counts and target verdict counts.\n\nThe comparison also checks two boundary behaviours of share arithmetic. A ceiling check asks whether a twenty percent relative rise remains possible near one hundred. Starting at ninety percent would predict one hundred eight percent, an impossible share. A reverse check asks what fall returns each final share to its start. Returning from twelve to ten is a fall of about sixteen point seven percent. Relative rises and falls are asymmetric, so headlines must name direction carefully.\n\nCriteria for a successful repair were fixed before counting the outcomes. A repair passes only if all eighty reconstructions land within one point. It must also produce the correct target verdict for every group. Brevity counts as a secondary virtue, never as a substitute for accuracy. A format that repairs most groups but fails near the target still fails. Public accountability is decided exactly at such threshold boundaries.\n\nLimitations of the approach deserve plain statement before the results. The ledger contains invented headlines, not observed reader behaviour. It proves what each reading implies, not how often readers choose it. Real comprehension rates would require surveys, interviews or controlled experiments. The audit nevertheless identifies the maximum damage wording alone can cause. Designers should remove that damage before measuring subtler reader effects.\n\nEach headline was also checked by hand against the two tables. Table one records starting share, true final, point gain and error. Table two records format-level pass counts and target verdict counts. Equations restate the same operations in symbolic and numeric form. Agreement among text, tables and equations guards against transcription slips. Any reader can recompute every cell from the four starting shares.\n\nCitation practice in the audit follows the format research it applies. Claims about reader perception rest on published experiments and reviews [4][5]. Claims about the invented ledger rest only on stated arithmetic inputs. Keeping those evidence types separate prevents invented counts from borrowing authority. The ledger demonstrates implications, while the literature supports plausibility. Neither source is asked to do the other source's work.\n\nSensitivity checks vary the relative rise beyond the headline twenty percent. A ten percent relative rise from forty percent reaches forty-four percent. Its point reading predicts fifty percent, again inventing a target crossing. A fifty percent relative rise from forty percent reaches sixty percent. Its point reading predicts ninety percent, an error of thirty points. Larger relative headlines therefore widen, rather than narrow, the confusion gap.\n\nAnother sensitivity check moves the target instead of the headline. With a thirty percent target, group B truly reaches the threshold exactly. Its point reading of forty-five percent still overstates the achievement margin. With a seventy percent target, only group D truly succeeds again. Point readings would add group C as a second false success. Threshold position changes which group suffers, never whether confusion harms.\n\nReproducibility requires nothing beyond the inputs printed in this section. A spreadsheet with four starting shares regenerates every count reported. Hand calculation reaches the same finals within a few minutes. No proprietary data, hidden code or unpublished survey stands behind the ledger. That openness is deliberate for a theoretical audit of public wording. Citizens should be able to repeat the check on tomorrow's headline."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a clean gradient of reconstruction error across the four groups. Group A truly moves from ten percent to twelve percent coverage. The point reading predicts thirty percent, overshooting truth by eighteen points. Group B truly moves from twenty-five percent to thirty percent coverage. Its point reading predicts forty-five percent, an error of fifteen points. Identical headlines therefore hide errors that differ by starting share alone [1][2].\n\nGroup C truly moves from forty percent to forty-eight percent coverage. The point reading predicts sixty percent, overshooting by twelve percentage points. Group D truly moves from sixty percent to seventy-two percent coverage. Its point reading predicts eighty percent, an error of eight points. Error shrinks as the starting share grows, exactly as theory predicted. Even the smallest error remains eight times the one-point tolerance.\n\nMean point-reading error across the four groups equals thirteen point two five points. That average comes from eighteen, fifteen, twelve and eight divided by four. No group passes the reconstruction test under the point reading. The count is zero of eighty headlines, not a marginal near miss. A reader using points is wrong everywhere, only wrong by different amounts. Wording that permits that reading cannot be called clear communication.\n\nTranslating shares into people makes the overstatement tangible for planners. Per thousand eligible residents, group A gains twenty newly covered people. The point reading promises two hundred newly covered people instead. That is an overstatement of one hundred eighty people per thousand. Group B gains fifty people while the point reading promises two hundred. Its overstatement reaches one hundred fifty people in every thousand residents.\n\nGroup C gains eighty newly covered people per thousand eligible residents. The point reading again promises two hundred, overstating by one hundred twenty. Group D gains one hundred twenty people, the largest true gain here. Its point reading overstates the gain by eighty people per thousand. A dose-ordering decision based on point readings would overshoot every group. Warehouses would fill with vaccine that the true movement never required.\n\nThe target test reveals the most consequential single failure in the ledger. True finals reach fifty percent only in group D, at seventy-two percent. That means twenty of eighty headlines describe a genuinely achieved target. Point-reading finals reach fifty percent in groups C and D together. A confused reader therefore counts forty of eighty headlines as target successes. Half of those celebrated successes never happened in the underlying movement.\n\nGroup C carries the entire false-crossing burden in this design. Its true final share of forty-eight percent misses the target narrowly. Its point reading of sixty percent clears the target with apparent comfort. Twenty headlines thus flip from honest shortfall to false achievement. Officials reading only headlines could cancel outreach two points too early. The residents still uncovered would bear the cost of that arithmetic illusion.\n\nFormat two repairs the ledger completely with very few added words. Printing the starting share and naming the relative unit enables exact reconstruction. Readers multiply forty percent by one point two and reach forty-eight. All eighty headlines pass the one-point reconstruction test under this format. Target verdicts also become correct for every group, including group C. Twenty successes are counted, and sixty honest shortfalls remain visible.\n\nFormat three, printing both shares, also repairs all eighty reconstructions. A headline stating forty to forty-eight percent leaves almost nothing to guess. Readers can subtract for points or divide for relative change. Both units become available without either one masquerading as the other. This format costs a few more characters than format two. It buys direct verification for readers who distrust mental multiplication.\n\nFormat four prints only the point gain, such as eight percentage points. That statement is true, precise and still insufficient for reconstruction. Without the starting share, readers cannot recover the final share. Zero of eighty headlines pass final-share reconstruction under format four. Target verdicts also remain unknowable from the gain alone. Knowing distance travelled never reveals whether the destination was reached.\n\nThe ceiling check exposes another reason to print the starting share. A share starting at ninety percent cannot rise twenty percent relatively. Multiplication predicts one hundred eight percent, beyond the possible maximum. The largest relative rise from ninety percent is about eleven point one percent. Headlines near saturation must therefore switch to point language quickly. Starting values warn editors before impossible claims reach the public.\n\nReverse journeys confirm the asymmetry between relative rises and falls. Returning from twelve percent to ten percent is a sixteen point seven percent fall. The same percentage fall returns thirty to twenty-five and seventy-two to sixty. A twenty percent rise is never undone by a twenty percent fall. Headlines announcing recovery must recompute from the new starting share. Copying the earlier number into the return story creates fresh errors.\n\nThese findings align with format research across several decades of studies. Relative presentations feel larger and persuade more strongly than absolute ones [4]. Baseline format changes whether readers compute the resulting risk correctly [5]. Absolute measures remain underreported even in leading scientific journals [3][7]. The invented ledger simply makes those tendencies countable headline by headline. Arithmetic turns a familiar warning into an exact failure count.\n\nNumeracy differences strengthen rather than weaken the case for repair. Less numerate readers rely more on salient numbers and verbal framing [9][12]. Labels and target context improve comprehension when percentages appear [10]. Base rates are underweighted even when they are printed somewhere [11]. Burying the starting share deep in an article therefore helps too little. The repair belongs inside the headline sentence itself, beside the dramatic number.\n\nA practical headline template follows directly from the successful formats. State the starting share, the final share and both change units. For group C, write that coverage rose from forty to forty-eight percent. Add that the gain equals eight points, or twenty percent relatively. Mention the fifty percent target and the remaining two-point shortfall. That single sentence prevents every error counted in this audit.\n\nEditors may object that such headlines feel longer and less punchy. The added words number roughly a dozen in the template above. Those words carry the denominator, the destination and the unit name. Removing them saves space by deleting the evidence for the claim. A shorter headline that invents target success is not economical communication. It merely transfers the cost to readers, planners and uncovered residents.\n\nTeachers can reuse the ledger as a classroom audit exercise. Students first reconstruct finals from the bare twenty percent headline. They then compare point readings against the four true final shares. Next they rewrite each headline using the repair template provided. Finally they judge target success before and after the rewrite. The exercise teaches units, baselines and accountability in one compact activity.\n\nLimitations remain important when translating these counts into policy advice. The ledger assumes every reader adopts the point reading under format one. Real audiences mix careful, casual and expert readers in unknown proportions. Some headlines also carry charts that quietly supply the missing shares. The audit therefore measures wording risk, not population misunderstanding rates. Field studies should estimate how often each reading actually occurs.\n\nEven with that limitation, the direction of risk is unambiguous. Point readings always overshoot rising shares below one hundred percent. They never undershoot, so errors flatter the announcing institution systematically. That one-sided flattery should concern editors more than random rounding noise. A format whose mistakes always praise the speaker invites justified suspicion. Printing both shares removes the suspicion along with the arithmetic trap.\n\nFalling shares create the mirror image of the same trap. Suppose coverage falls relatively by twenty percent from sixty percent. The true final share becomes forty-eight percent, a twelve-point loss. A point reading subtracts twenty and predicts forty percent instead. That reading exaggerates decline by eight percentage points. Opponents of a programme could exploit the same unit confusion downward.\n\nSymmetry matters because editors cannot repair only flattering mistakes. A rule that protects incumbents from exaggerated decline must also restrain celebration. Printing both shares disciplines praise and criticism with identical arithmetic. Readers then judge the movement from evidence rather than from framing. That neutrality is precisely what public statistics are supposed to provide. Unit clarity is a fairness device, not a partisan weapon.\n\nComparisons between two cities show another practical consequence of missing baselines. City A rises twenty percent relatively from a ten percent start. City B rises twenty percent relatively from a sixty percent start. Headlines declare equal progress, yet B gained six times more points. B also covered one hundred more people per thousand than A. Funding formulas rewarding headline growth would misallocate resources between them.\n\nTime comparisons inside one city can mislead in the opposite direction. Early gains from a low base produce spectacular relative headlines easily. Later gains near saturation produce modest relative numbers despite hard work. Teams may appear to slow down exactly when remaining residents are hardest to reach. Point gains and final shares reveal that difficulty more honestly. Managers should therefore track levels, points and relative change together.\n\nA final discussion point concerns trust after a correction is published. Readers who celebrated a false crossing may feel deliberately deceived. Even honest confusion can damage credibility once the true share emerges. Institutions then spend future announcements fighting accumulated scepticism. Preventing the error costs a dozen words in the original headline. Repairing trust afterwards costs far more than those dozen words."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit asked whether a twenty percent headline lets readers reconstruct a coverage share. The objective was reconstruction accuracy, not applause for a dramatic number. The method held the relative rise constant across four starting shares. Eighty invented headlines then faced reconstruction and target tests under competing readings. That design separated unit confusion from baseline omission with exact counts.\n\nThe results show zero successful reconstructions under the percentage-point reading. Errors ranged from eighteen points at the lowest start to eight at the highest. Twenty headlines falsely crossed the fifty percent target under that reading. Printing the starting share and naming the unit repaired all eighty cases. Printing both shares repaired them as well, with easier verification.\n\nThe contribution of this article is a novel, countable test for share headlines. It extends relative-versus-absolute research into target accountability for public announcements [4][5]. A new framework emerges from the counts: start, final, points, relative change, target. Each element answers a question that the bare headline leaves ambiguous. Together they make the claim checkable by any reader in seconds.\n\nThe conclusion therefore recommends one rule for every percent rise of a share. Never publish the relative number without its starting and final shares. Name percentage points explicitly whenever subtraction produced the reported gain. State the target verdict whenever a public threshold is nearby. Those habits cost a dozen words and prevent invented success.\n\nFuture work should measure how real readers divide between the two readings. Surveys could present bare and repaired headlines to comparable audience samples. Newsroom studies could count how often starting shares survive editing. Classroom trials could test whether the template improves student reconstruction. Until then, the arithmetic verdict stands on its own. A headline that cannot be reconstructed has not finished communicating.\n\nThe repair also travels across every share that public life announces. Recycling, attendance, ridership, broadband and coverage all obey identical arithmetic. Editors need no specialist software to apply the template proposed here. They need the starting share, final share, unit name and target. Those four items convert a slogan back into evidence. Evidence, unlike applause, can survive a reader with a pencil.\n\nOne sentence can carry the whole lesson for group C. Coverage rose from forty to forty-eight percent, gaining eight points. That gain equals twenty percent relatively, yet misses the fifty percent target. Nothing in that sentence is dramatic, hidden or difficult to verify. Its honesty is exactly what makes it useful for public decisions. Headlines should inform citizens before they congratulate institutions.\n\nReaders can apply the audit whenever a share headline appears. First, ask what share the movement started from before the announcement. Second, ask whether the reported number names points or relative percent. Third, reconstruct the final share and compare it with any target. Fourth, translate the gain into people per thousand residents. Those four questions expose every failure counted in the invented ledger.\n\nCitizens deserve numbers that remain true under their most natural reading. A technically correct relative figure can still mislead through omitted context. Completeness, not cleverness, should define good science communication for shares. The starting value, final value and unit name provide that completeness. With them printed, celebration and criticism can finally share one arithmetic."
+    }
+  ],
+  "slug": "percentage-point-share-increase-headline-relative-percent-confusion-audit",
+  "tables": [
+    {
+      "caption": "Invented eighty-headline ledger: one true relative rise of twenty percent applied to four starting coverage shares, twenty headlines per group.",
+      "rows": [
+        [
+          "Group",
+          "Starting share",
+          "True final share",
+          "Point gain",
+          "Point-reading final",
+          "Reconstruction error"
+        ],
+        [
+          "A",
+          "10 percent",
+          "12 percent",
+          "2 points",
+          "30 percent",
+          "18 points"
+        ],
+        [
+          "B",
+          "25 percent",
+          "30 percent",
+          "5 points",
+          "45 percent",
+          "15 points"
+        ],
+        [
+          "C",
+          "40 percent",
+          "48 percent",
+          "8 points",
+          "60 percent",
+          "12 points"
+        ],
+        [
+          "D",
+          "60 percent",
+          "72 percent",
+          "12 points",
+          "80 percent",
+          "8 points"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Pass counts out of eighty invented headlines by headline format; pass means reconstruction within one percentage point and correct fifty percent target verdict.",
+      "rows": [
+        [
+          "Headline format",
+          "Reconstruction pass",
+          "Judged target successes",
+          "True target successes",
+          "False crossings"
+        ],
+        [
+          "Relative rise only, point reading",
+          "0 of 80",
+          "40 of 80",
+          "20 of 80",
+          "20"
+        ],
+        [
+          "Rise plus starting share and unit",
+          "80 of 80",
+          "20 of 80",
+          "20 of 80",
+          "0"
+        ],
+        [
+          "Starting and final shares printed",
+          "80 of 80",
+          "20 of 80",
+          "20 of 80",
+          "0"
+        ],
+        [
+          "Point gain only, no shares",
+          "0 of 80",
+          "Unknown",
+          "20 of 80",
+          "Unknown"
+        ]
+      ],
+      "source": "Invented composite set stated in the text; counts by the author."
+    }
+  ],
+  "title": "Twenty Percent of What Share? Percentage Points, Relative Rise and a False Target Crossing in Coverage Headlines"
+}
