@@ -1,0 +1,232 @@
+{
+  "slug": "shoe-size-barleycorn-paris-point-mondopoint-conversion-rounding-audit",
+  "title": "Why Your Shoe Size Changes at the Border: Barleycorns, Paris Points and the Arithmetic of Conversion",
+  "abstract": "Objective: this study asks why one foot receives different shoe-size numbers in different countries, and how much of that disagreement is unavoidable arithmetic rather than careless labelling. Method: an analytical audit compares the barleycorn step behind United Kingdom sizes, the Paris point behind European sizes and the millimetre marking of Mondopoint, using the foot-length conversion convention of the international sizing standard. It enumerates rounding residuals, round-trip conversions and allowance sensitivity across adult foot lengths from 220 to 320 millimetres. Results: one barleycorn equals exactly 1.27 Paris points, so each whole United Kingdom size advances the European scale by 1.27 sizes, never by one. Half-size rounding alone can move the implied foot length by up to 2.12 millimetres on the British grid and 1.67 millimetres on the European grid. In a census of 31 European half sizes, converting to British half sizes and back shifted 7 labels by half a size, while the reverse journey shifted none of 25 British labels. The two-size toe allowance embedded in each system also differs, 16.93 against 13.33 millimetres. Conclusion: conversion charts are approximations by construction, and a measured foot length in millimetres, ideally with width, carries information that no converted label can preserve. This novel audit separates that mathematical floor of disagreement from the additional variation introduced by brands, lasts and feet themselves.",
+  "discipline": "General Knowledge",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "article_type": "research",
+  "bncc": "EM13CHS201",
+  "published_at": "2027-01-02T20:00:00Z",
+  "keywords": [
+    "shoe size",
+    "barleycorn",
+    "Paris point",
+    "Mondopoint",
+    "size conversion",
+    "foot length"
+  ],
+  "classification": [
+    "General Knowledge",
+    "Measurement systems",
+    "Everyday standards"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A traveller who wears a comfortable size 9 at home may be offered a 42, a 42.5 or a 43 abroad, and each shop assistant can defend the recommendation with a printed chart. The foot has not changed during the flight. What changed is the ruler hidden inside the number, together with the amount of empty space that the number silently assumes in front of the toes. Shoe size looks like a measurement, yet it behaves like a local dialect: fluent at home, approximate at the border, and occasionally misleading in both places.\n\nThe problem examined here is therefore not simply which chart is correct. The deeper question is whether any chart could be exact. If two systems climb in steps of different lengths, start from different origins and describe different objects, then a perfect one-to-one translation between their labels may be mathematically impossible. That possibility matters because consumers, retailers and even health professionals often treat a converted size as if it were the same physical fact written in another language. The gap between that expectation and the arithmetic underneath it is the subject of this audit.\n\nThree families of sizing dominate the discussion. British and North American sizes descend from the barleycorn, one third of an inch. Continental European sizes descend from the Paris point, two thirds of a centimetre. Mondopoint, by contrast, abandons the coded ladder and marks the foot length itself in millimetres, with width available as a second number [1][2]. These are not three names for one scale. They are three different decisions about what deserves to be counted: a traditional unit, a metric fraction, or the body measurement directly.\n\nThe international conversion standard is unusually candid about the difficulty. It provides adult technical and recommended marking tables based on foot length, while warning that the systems developed and were interpreted differently over many years without formalisation [1]. Its tables are presented as a guideline that can benefit the consumer, not as a physical identity. That honesty is easy to miss when a website reduces the whole matter to two dropdown menus and a single confident answer. A dropdown cannot display the residual millimetres that rounding has discarded.\n\nFit is not a trivial cosmetic issue either. A systematic search and narrative review found that between 63 and 72 percent of participants in the reviewed studies wore shoes that did not accommodate either the length or the width of their feet [3]. Incorrect fitting was associated in that literature with foot pain and disorders such as lesser toe deformity, corns and calluses [3]. Those figures do not prove that conversion charts caused the misfit, because most people buy within their home system. They do show that the margin for additional confusion is small. When a label already summarises a three-dimensional foot with one number, translation loss deserves to be measured rather than waved away.\n\nThe objective of this study is to separate three layers of disagreement that are usually blended together. The first layer is pure step arithmetic: 8.47 millimetres against 6.67 millimetres. The second layer is convention: how much toe allowance each formula builds in before it starts counting. The third layer is biological and industrial variation: feet differ in width and shape at the same length, and manufacturers build different lasts under the same nominal label. Only the first two layers can be settled exactly with algebra. The third explains why even a flawless conversion of labels cannot guarantee a comfortable shoe.\n\nThe contribution is a compact error budget for an everyday number. Instead of asking which single European size equals a British 9, the audit asks how many millimetres are gained or lost when labels are rounded, converted and converted back. It also asks why the journey can be stable in one direction and unstable in the other. That asymmetry turns out to be a general lesson about translating between coarse and fine grids, visible far beyond footwear, from clothing sizes to temperature bands and examination grades.\n\nFour findings preview the argument. First, the ratio between the two historic steps is exactly 1.27, a surprisingly clean number hidden inside two untidy traditions. Second, half sizes reduce but do not remove rounding residuals, which remain large enough to matter when toe room is measured in millimetres. Third, the familiar two-size allowance is not the same physical allowance in both systems, because two British sizes and two European sizes span different lengths. Fourth, Mondopoint avoids translation between codes, yet its usual 5 millimetre steps still quantise the foot, and length alone still says nothing about width.\n\nChildren's sizing offers a warning about how quickly a simple count can become a code. The British children's scale runs upward and then restarts for adults, so the same numeral can belong to two different feet depending on a suffix that a hurried buyer may overlook. Adult systems hide their offsets more politely, inside constants and allowances, but the principle is identical. A number without its scale definition is an incomplete measurement. The audit therefore treats every label as a pair: the printed value plus the rule that produced it. Only then can translation loss be counted honestly.\n\nThe rest of the article proceeds as follows. The theoretical background explains the units, the last, the allowance convention and the evidence that feet sharing a length do not share a shape. The method defines the formulas, grids, ranges and censuses used for every calculation. The results present the step ratio, the rounding budget, the round-trip asymmetry and the practical consequences for buyers and chart designers. The conclusion returns to the traveller in the shop, with a recommendation that fits on a luggage tag: carry millimetres, not just a number."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A shoe size began as a count along a last, the foot-shaped form around which a shoe is built. That origin explains much of the confusion. A last must be longer than the foot it serves, because toes need room to extend, flex and avoid striking the front of the shoe during walking. It must also embody a guess about width, instep height, heel shape and toe taper. When a size number counts the last, it indirectly describes a manufactured object. When Mondopoint marks the foot, it describes the body that the object is intended to fit [2]. Comparing the two without stating the allowance is like comparing a doorway with the person who must pass through it.\n\nThe barleycorn step is one third of an inch. With the inch defined as exactly 25.4 millimetres, one whole British or American size step equals 8.4667 millimetres, and a half size equals 4.2333 millimetres. The Paris point is two thirds of a centimetre, exactly 6.6667 millimetres, with a half size of 3.3333 millimetres. The conversion standard states these grading intervals directly: 6.67 millimetres for the European system and 8.47 millimetres for the United Kingdom system [1]. Already the central fact is visible. A European whole size is a shorter stride than a British whole size, so equal counts of sizes cannot cover equal distances.\n\nDividing the two steps gives the clean ratio at the heart of this audit. The barleycorn divided by the Paris point equals 25.4 divided by 20, which is exactly 1.27. Equivalently, 100 barleycorn steps and 127 Paris points span the same 846.67 millimetres. That exact meeting point lies far outside the human foot, however. Within the adult range, the grids meet only approximately, and every chart must choose where to hide the mismatch. Three British sizes cover 25.40 millimetres, while four European sizes cover 26.67 millimetres, a difference of 1.27 millimetres. The near miss is small enough to encourage folk rules and large enough to accumulate across a size run.\n\nOrigins matter as much as steps. A scale needs both a stride and a starting line. The European count begins at zero length in the conversion convention, while the British adult count is offset by the history of children's sizes and the restart of numbering for adults. The standard therefore writes adult size as a function of foot length with different constants for each system [1]. Those constants are not decorative. They encode the allowance between foot and shoe, taken empirically as two sizes in each system. Two British sizes add 16.93 millimetres; two European sizes add 13.33 millimetres. The phrase two sizes sounds identical, yet the physical allowance differs by 3.60 millimetres.\n\nThat allowance convention should not be confused with a universal law of comfort. Toe room depends on activity, toe shape, sock thickness, swelling, downhill walking, and whether the shoe is a stiff boot or a soft slipper. A runner, a dancer and a mountaineer may want different clearances for the same foot. The conversion formula freezes one empirical allowance so that tables can be printed. Real lasts depart from it. This is why a chart can be internally consistent and still fail for a particular model: the chart converts a convention, while the foot meets a specific piece of leather, mesh and foam.\n\nMondopoint cuts through part of this tangle. The Mondopoint standard specifies designation and marking based on defined measurements of the foot that the footwear is intended to fit, expressed in millimetres [2]. A marking such as 270, or 270/100 when width is included, states the intended foot length and width rather than a position on a national ladder. Conversion tables in the later standard still treat Mondopoint alongside European and United Kingdom systems, with foot length as the logical starting point [1]. The advantage is transparency. The limitation is quantisation: practical Mondopoint steps of 5 or 7.5 millimetres still round a continuous foot to a stocked category.\n\nLength, however, is only one dimension of fit. Analysis of about 1.2 million three-dimensional foot scans from North America, Europe and Asia found significant differences in mean foot measurements between regions and sexes, plus large dispersion within each group [4]. The authors concluded that at least three shoe widths per length class are required to provide a proper fit for 90 percent of customers [4]. A perfect length conversion therefore solves only the easiest part of the problem. Two feet of 270 millimetres may need different volumes, and a single converted label cannot say so.\n\nManufacturing adds another layer. Sizing and grading research using three-dimensional foot shapes shows that prediction error differs significantly across footwear styles, and that fit near the sole is easier to achieve than fit at the instep and ankle [5]. In other words, scaling a last up and down is not a neutral photocopying operation. A style that fits at one size may grade into a different compromise at another. The label travels smoothly along the shelf; the geometry underneath it changes in more complicated ways.\n\nRecommendation research reaches a similar conclusion from the retail side. A study combining classification with collaborative filtering reported that assigning size from foot length alone achieved only about 34 percent accuracy in its data, while hybrid methods using more measurements and user preference performed substantially better [6]. That result should be read carefully: accuracy there meant predicting the size a user selected for particular models, not measuring an abstract true size. Still, it exposes the weakness of length-only rules. Preference for a tight or loose fit is real information, and no conversion table knows it.\n\nEven the same nominal label can cover a startling range of feet. Estimating fit from more than 90,000 scans matched to women's running shoes labelled US size 9 medium width, researchers found large dispersion in optimal foot length and width, with only 60 percent of models fitting as a true US 9 medium [7]. Footprint research likewise found that women who all reported wearing size 38 had footprint lengths spanning 220 to 244 millimetres in one sample [8]. Such studies do not invalidate standards. They show the distance between a standardised label and the population of feet and products that gather under it.\n\nHistorical units survive because they are embedded in tooling, stock systems and customer memory, not because they are optimal. A manufacturer that changed its grading step would invalidate lasts, size runs, reorder points and the size that loyal customers ask for by name. Retailers would face returns from buyers whose familiar number suddenly meant a different length. This lock-in explains why a transparent millimetre system can exist for decades without displacing national labels. Standards solve the definition problem; they do not automatically solve the installed-base problem. Any realistic reform must therefore print both systems during a long transition, rather than demand an overnight change of habit.\n\nThe theoretical picture is therefore a stack of approximations. A continuous, asymmetric, load-bearing foot is reduced to a length. That length is rounded to a grid. The grid is translated to another grid with a different step and allowance. A manufacturer then interprets the translated label through a last, a style and a width offering. Each stage is reasonable in isolation. Together they explain why border crossing exposes uncertainty that was present all along. The method below measures the stages that arithmetic can isolate, so that the remaining uncertainty can be attributed honestly to feet and factories rather than to mystery."
+    },
+    {
+      "title": "Method",
+      "text": "This study is an analytical audit, not a survey of shoppers or a test of commercial shoes. Its data are the defining step lengths, the adult foot-length conversion formulas of the international standard, and complete enumerations of the relevant half-size grids over the adult range. The procedure was designed so that every number can be reproduced with a pocket calculator. No brand chart was treated as ground truth, because brands legitimately differ in lasts and allowances. The audit instead measures the disagreement that remains even before brand variation enters.\n\nThe first step fixes the units exactly. One inch is 25.4 millimetres, so the barleycorn step is 25.4 divided by 3, or 8.4667 millimetres. The Paris point is 20 divided by 3, or 6.6667 millimetres. Half-size steps are half those values. Mondopoint comparison steps are 5 and 7.5 millimetres, the practical grading intervals carried in conversion discussions [1]. Using exact fractions rather than rounded decimals matters for the ratio result: 8.4667 divided by 6.6667 might look approximate, while the fraction simplifies exactly to 1.27.\n\nThe second step states the adult conversion convention in terms of foot length L, measured in millimetres. The European size is 0.15 times L plus 2. The United Kingdom adult size is 3 times L divided by 25.4, minus 23. These formulas express the standard's approach of basing conversion on foot length and taking the difference between foot length and shoe or last length as empirically equivalent to two sizes in the respective system [1]. They are used here as a defined convention, not as a claim that every manufacturer follows them. Sensitivity analysis then asks what happens when the allowance assumption moves.\n\nThe third step derives the direct relation between the two labels by eliminating L. Substituting the British formula into the European formula gives European size equals 1.27 times British size plus 31.21. The slope is the step ratio; the intercept carries the origins and allowances. This single line explains why a chart cannot pair whole sizes one-to-one across the whole range. If British size rises by 10, European size rises by 12.7, so any pairing that looks tidy at one end must drift at the other.\n\nThe fourth step builds the rounding budget. For any grid with spacing s, rounding a continuous length to the nearest stocked label can err by at most s divided by 2. If foot lengths are treated as uniformly distributed within a grid cell, the root-mean-square rounding error is s divided by the square root of 12. That uniform assumption is a neutral benchmark, not a population claim. It allows whole sizes, half sizes and Mondopoint steps to be compared on one scale. Maximum error answers the worst case; root-mean-square error answers the typical magnitude under the benchmark.\n\nThe fifth step performs two complete round-trip censuses. In the first census, every European half size from 35 to 50 inclusive, 31 labels, is converted to its implied foot length, then to the nearest British half size, then back to foot length and the nearest European half size. In the second census, every British half size from 3 to 15 inclusive, 25 labels, makes the reverse journey. The inclusion criteria cover the ordinary adult range while excluding children's restart rules and extreme special-order sizes. A label is counted as shifted when the returning label differs from the starting label. Millimetre displacement is recorded before the final rounding, so that near misses are visible as well as outright shifts.\n\nThe sixth step examines allowance sensitivity. The embedded two-size allowances are converted to millimetres and compared. Then a 5 millimetre change in assumed toe room is expressed in European sizes, British sizes and Mondopoint steps. Five millimetres is a modest change: roughly the difference between a thin sock and a thick one, or between a morning fitting and an evening foot. Expressing it in label units shows whether allowance uncertainty is smaller or larger than the rounding residuals measured earlier.\n\nSeveral exclusions define the scope. Children's sizing is excluded because the British count restarts after the children's range and children's allowances follow different rules. United States labels are discussed only qualitatively, because men's, women's and children's offsets introduce additional conventions that would multiply tables without changing the step arithmetic. Width is treated through published evidence rather than modelled, since the conversion formulas audited here are length formulas. Brand-specific charts are excluded from the census for the reason already given: the aim is to find the floor of disagreement under a shared convention, not to rank manufacturers.\n\nThree limitations follow from those choices. First, the uniform benchmark for rounding error may not match the distribution of real feet near stocked sizes, especially where retailers stock whole sizes only. Second, the conversion convention is a guideline, and some national or brand practices interpret European size from last length rather than foot length, which can shift labels further. Third, comfort is not identical to length clearance; width, volume, stiffness and preference can dominate the millimetres counted here. These limitations do not weaken the exact results, which are properties of the grids. They caution against reading a grid residual as a complete prediction of fit.\n\nA worked example fixes the procedure before the census results are read. A European 42 implies a foot length of 266.67 millimetres under the convention, because 42 minus 2, divided by 0.15, equals 266.67. That length gives a continuous British size of 8.50, which rounds to the stocked half size 8.5 with almost no displacement. A European 43 implies 273.33 millimetres and a continuous British 9.28, which rounds to 9.5 and shifts the implied length upward by about 1.83 millimetres. Returning from British 9.5 gives a continuous European 43.28, which rounds to 43.5 rather than the starting 43. The example shows the census mechanism in miniature: nearest-label rounding at each step, with no arithmetic error anywhere.\n\nThe analysis criteria were set before inspecting outcomes. A result is called exact when it follows from the defining fractions without empirical input. A result is called conventional when it depends on the standard's two-size allowance. A result is called empirical when it comes from the cited fit literature. Keeping those categories separate is the main methodological safeguard. Much public confusion about shoe size comes from presenting a conventional or empirical number with the confidence of an exact one. The results section maintains the distinction in every claim."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first result is exact and surprisingly elegant. One barleycorn equals 1.27 Paris points, because 25.4 divided by 20 simplifies to 1.27. A whole British size therefore advances the European scale by 1.27 sizes under the foot-length convention. The direct relation, European size equals 1.27 times British size plus 31.21, shows the consequence across the adult range. British 3 corresponds to a continuous European 35.02, British 8 to 41.37, British 9 to 42.64 and British 13 to 47.72. The fractional parts wander because the slope is not one. Any chart that pairs British 8 with European 42 and British 9 with European 43 has quietly absorbed different residuals at the two rows.\n\nTable 1 in the evidence objects summarises the grids. The British whole-size step of 8.47 millimetres is the coarsest common ladder, while the European half-size step of 3.33 millimetres is the finest. That ordering already predicts the round-trip asymmetry found later. Translating from a fine grid to a coarse grid discards information; translating back cannot invent it. Translating from coarse to fine, by contrast, lands on a label that the coarse grid can usually recognise when it returns. The finding is familiar from currency conversion with rounded coin denominations, but shoe charts rarely state it.\n\nThe rounding budget quantifies the loss. Rounding to a British whole size can misstate the implied foot length by up to 4.23 millimetres, with a uniform-benchmark root-mean-square error of 2.44 millimetres. British half sizes halve those figures to 2.12 and 1.22 millimetres. European whole sizes allow up to 3.33 millimetres, root-mean-square 1.92; European half sizes allow up to 1.67, root-mean-square 0.96. Mondopoint steps of 5 millimetres allow up to 2.50, root-mean-square 1.44, while 7.5 millimetre steps allow up to 3.75, root-mean-square 2.17. Half sizes are therefore not a marketing nicety. They cut the maximum length error in half.\n\nThese residuals are large relative to the decisions shoppers actually make. A difference of 2 millimetres is about a quarter of a British whole size and nearly a third of a European whole size. It can be the difference between toes brushing the front on a downhill slope and toes clearing it. The audit does not claim that every foot sits at the worst point of a grid cell. It shows that the label alone cannot distinguish feet whose lengths differ by several millimetres, even when everyone follows the same convention honestly. Precision in the printed number exceeds precision in the underlying category.\n\nThe round-trip census makes the information loss concrete. Starting from 31 European half sizes between 35 and 50, converting each to the nearest British half size and back shifted 7 labels by half a European size. That is 22.6 percent of the census. The mean absolute millimetre displacement before final rounding was 1.05 millimetres, and the maximum was 2.10 millimetres. Examples include European 36 returning as 36.5, European 38.5 returning as 38, and European 50 returning as 50.5. No one made an arithmetic mistake in those journeys. Each rounding was to the nearest available label, yet the original label was not recovered.\n\nThe reverse census behaved differently. Starting from 25 British half sizes between 3 and 15, converting to the nearest European half size and back shifted none of the labels. Mean absolute displacement was 0.84 millimetres and the maximum was 1.60 millimetres, so the journey was not exact in millimetres. It was stable in labels because the returning value fell inside the original British half-size cell every time. The evidence demonstrates an asymmetry that a single conversion table hides: stability depends on direction. A British shopper converting to Europe and back keeps the label; a European shopper converting to Britain and back may not.\n\nThis asymmetry has a practical corollary for online retail. If a platform stores a customer's size in one system and displays it in another, the stored system should be the finer one, or better, the underlying millimetres should be stored. Storing only a converted British half size and later regenerating the European label can manufacture a half-size change that the customer never chose. The error is small, systematic and entirely avoidable. Databases should remember measurements, not translations of measurements.\n\nThe allowance result is conventional rather than exact, but its size is striking. Two British sizes equal 16.93 millimetres of allowance; two European sizes equal 13.33 millimetres. The difference is 3.60 millimetres, larger than the maximum half-size rounding error on either grid. In other words, the hidden assumption about empty space disagrees more than the rounding does. A chart built on the standard convention already contains that compromise. A brand using a different allowance, or a national practice interpreting European size from last length, can shift the pairing again by a comparable amount.\n\nSensitivity analysis shows how quickly allowance uncertainty dominates. A 5 millimetre change in assumed toe room equals 0.75 European sizes, 0.59 British sizes, or one full 5 millimetre Mondopoint step. Anyone who has fitted running shoes knows that 5 millimetres of clearance is a real choice, not a rounding detail. Yet conversion charts present the outcome as if clearance were fixed by nature. The finding indicates that asking how much room a shoe leaves is at least as important as asking what number is printed inside it. Two shoes with the same converted label and different allowances are different products for the toes.\n\nMondopoint emerges from the audit as the most honest label, with qualifications. It states the intended foot length in millimetres and can state width as well [2]. It avoids the 1.27 slope, the intercept and the two-size allowance translation. But a 5 millimetre Mondopoint step still rounds more coarsely than a European half size, and a 7.5 millimetre step rounds more coarsely than a British half size. Transparency is not the same as fineness. The best label would report the measured foot length and width in millimetres and the stocked category separately, so that rounding is visible rather than disguised.\n\nWidth evidence widens the conclusion. With at least three widths per length class needed to fit 90 percent of customers in the large scan analysis [4], a length-only conversion addresses a minority of the fit problem. The review finding that 63 to 72 percent of studied participants wore shoes failing length or width accommodation [3] cannot be blamed on conversion, but it sets the stakes. If most misfit already involves dimensions that labels omit, then adding translation error on the one dimension labels do carry is poor design. Millimetres plus width would not solve grading or style, yet it would stop pretending that one integer describes a foot.\n\nIndustrial evidence points the same way. Grading error varies by footwear style, with instep and ankle fit harder to predict than sole fit [5]. Length-only size assignment predicted selected size with only about 34 percent accuracy in the recommendation study, while richer measurements and preference improved performance [6]. Only 60 percent of models labelled US 9 medium fitted as a true US 9 medium in the scan-based estimate [7]. These empirical results reveal layers beyond arithmetic. They also protect the audit from overclaiming: even if every chart adopted Mondopoint tomorrow, lasts, styles and preferences would still produce surprises.\n\nFor the individual buyer, the results suggest a simple protocol. Measure both feet standing, in millimetres, late in the day, and record the longer foot. Note width if the retailer provides it. Convert with the formula or chart only to choose the first pair to try, then judge toe clearance, width and heel hold on the actual shoe. When ordering across systems, treat a converted half size as a range of roughly plus or minus 2 millimetres rather than a point. If between sizes, the activity decides: swelling and downhill movement argue for room, while a precise heel fit argues against simply sizing up.\n\nFor chart designers and retailers, the prescription is equally concrete. Publish the foot-length interval behind each label, not just the label pairing. State the allowance convention. Store customer measurements in millimetres and generate labels for display, never the reverse. Show Mondopoint alongside national sizes, including width where available. These steps cost little and convert a false certainty into usable information. The standard already calls its tables a guideline [1]; retail interfaces should inherit that honesty instead of laundering it into a single answer.\n\nThe same framework clarifies a common retail argument about whether a shoe runs large or small. That phrase can mean at least four different things: the last is longer than the convention, the width is generous, the toe box is tall, or the grading between sizes is unusually coarse. A converted label cannot distinguish those meanings, yet reviews and size guides often compress them into advice to order half a size down. Half a size is itself system-dependent, worth 4.23 millimetres on the British grid and 3.33 millimetres on the European grid. Advice stated in millimetres of length and width would travel across borders without that ambiguity. Advice stated in fractions of a local label inherits every distortion measured in this audit.\n\nThere is also a fairness dimension for shoppers whose feet sit between stocked categories. A person whose length falls near a grid boundary may be served well in one system and poorly in another, purely because the stocked rungs happen to land differently. Half sizes reduce that lottery, and width options reduce it further, but both raise inventory cost. Retailers decide how much fit precision to stock; consumers experience that decision as personal luck. Publishing the millimetre interval behind each label would at least make the lottery visible. A buyer could see that a label covers a 4.23 millimetre span and judge whether the span, rather than the foot, is the problem.\n\nA final comparison puts the whole budget in perspective. The exact step ratio contributes drift of 0.27 European sizes per British size. Half-size rounding contributes up to about 2.1 millimetres. The allowance convention contributes a 3.6 millimetre disagreement between systems. A modest 5 millimetre change in desired toe room outweighs all three. Brand and style variation can outweigh that again, as the empirical literature shows [5][6][7]. Shoe size disagreement is therefore not a scandal of incompetent charts. It is a stack of reasonable approximations, each visible once measured, and the measured foot remains the only common currency."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The traveller's changing shoe size is not a paradox once the hidden rulers are exposed. A British size climbs by barleycorns of 8.47 millimetres, a European size by Paris points of 6.67 millimetres, and the ratio between those steps is exactly 1.27. Because the slope is not one, whole sizes cannot march in pairs across the adult range. British 8 sits near a continuous European 41.37 and British 9 near 42.64, so every printed pairing chooses a rounding compromise. The compromise is unavoidable, but it should be acknowledged rather than presented as identity.\n\nRounding is the second source of disagreement. Half sizes halve the maximum error, yet British half-size rounding can still move the implied foot length by 2.12 millimetres and European half-size rounding by 1.67 millimetres. The round-trip census showed what that means for labels: 7 of 31 European half sizes changed after conversion to British half sizes and back, while none of 25 British half sizes changed on the reverse journey. Direction matters when a fine grid is translated through a coarse one. Systems that store measurements in millimetres avoid manufacturing such changes; systems that store converted labels invite them.\n\nAllowance is the third and larger source. The convention of two sizes of toe room means 16.93 millimetres on the British scale and 13.33 millimetres on the European scale, a disagreement of 3.60 millimetres before any brand chooses a last. A 5 millimetre change in desired clearance equals three quarters of a European size. Toe room is a genuine choice shaped by activity, socks, swelling and preference, so no universal chart can fix it silently. Asking how much room a particular shoe leaves is more informative than trusting the converted number alone.\n\nMondopoint points toward the remedy because it marks the intended foot length in millimetres and can add width. Its usual steps still round the foot, and length still omits volume, instep and shape. The wider evidence on widths, grading, recommendation accuracy and label dispersion shows that fit will never be one number. That is not a reason to keep a confusing number. It is a reason to label honestly: measured length, measured width, stocked category and allowance stated separately.\n\nThe practical conclusion fits the shop floor and the database alike. Buyers should carry their longer foot length in millimetres, convert only to select the first pair to try, and judge clearance and width on the shoe itself. Retailers should publish intervals and conventions, display Mondopoint beside national labels, and store millimetres rather than translations. Chart makers should remember that a guideline remains a guideline even when software renders it confidently.\n\nNone of this requires abandoning familiar labels. People remember their size, shops organise shelves by it, and manufacturers grade lasts around it. The proposal is additive: keep the local shorthand, but attach the measurement that makes it portable. A box printed with the national size, the Mondopoint length and width, and the foot-length interval would serve the loyal customer and the traveller at once. Online, the same fields would let a platform convert for display while storing the underlying millimetres. The cost is a few printed characters and a database column. The benefit is that a number finally carries its own definition with it.\n\nFuture work could extend the census in three directions. Brand charts could be audited against the convention to measure how far commercial practice drifts from the standard, model by model. Children's scales could be enumerated separately, including the restart of British numbering and growth allowance. Width grading could be modelled where manufacturers publish it, turning the length budget into a two-dimensional one. Each extension would add empirical layers to the exact foundation established here. The foundation itself needs no further data: different steps, different allowances and rounding already guarantee that conversion is approximation.\n\nA shoe size is a useful local shorthand, not a physical constant. Barleycorns, Paris points and millimetres each encode a history and a decision about what to count. Once those decisions are measured, the border crossing stops looking like incompetence and starts looking like arithmetic. The foot was the same all along; only the ruler changed. Carrying the measurement, rather than its translation, is the simplest way to keep the same size in every country."
+    }
+  ],
+  "equations": [
+    "s_{\\mathrm{UK}}=\\frac{25.4}{3}=8.4667\\ \\mathrm{mm},\\quad s_{\\mathrm{EU}}=\\frac{20}{3}=6.6667\\ \\mathrm{mm},\\quad \\frac{s_{\\mathrm{UK}}}{s_{\\mathrm{EU}}}=1.27",
+    "\\mathrm{EU}=0.15L+2,\\quad \\mathrm{UK}=\\frac{3L}{25.4}-23,\\quad \\mathrm{EU}=1.27\\,\\mathrm{UK}+31.21",
+    "|e|_{\\max}=\\frac{s}{2},\\quad e_{\\mathrm{rms}}=\\frac{s}{\\sqrt{12}}",
+    "a_{\\mathrm{UK}}=2\\times 8.4667=16.93\\ \\mathrm{mm},\\quad a_{\\mathrm{EU}}=2\\times 6.6667=13.33\\ \\mathrm{mm}"
+  ],
+  "tables": [
+    {
+      "caption": "Table 1. Grading steps and rounding budget by sizing grid",
+      "source": "Author calculations from the defining step lengths",
+      "rows": [
+        [
+          "Grid",
+          "Step (mm)",
+          "Maximum rounding error (mm)",
+          "Root-mean-square error (mm)"
+        ],
+        [
+          "UK whole size",
+          "8.47",
+          "4.23",
+          "2.44"
+        ],
+        [
+          "UK half size",
+          "4.23",
+          "2.12",
+          "1.22"
+        ],
+        [
+          "European whole size",
+          "6.67",
+          "3.33",
+          "1.92"
+        ],
+        [
+          "European half size",
+          "3.33",
+          "1.67",
+          "0.96"
+        ],
+        [
+          "Mondopoint 5 mm step",
+          "5.00",
+          "2.50",
+          "1.44"
+        ],
+        [
+          "Mondopoint 7.5 mm step",
+          "7.50",
+          "3.75",
+          "2.17"
+        ]
+      ]
+    },
+    {
+      "caption": "Table 2. Continuous European equivalents and round-trip census outcomes",
+      "source": "Author calculations from the foot-length conversion convention",
+      "rows": [
+        [
+          "Quantity",
+          "Value",
+          "Reading"
+        ],
+        [
+          "UK 3 continuous European equivalent",
+          "35.02",
+          "Near a whole size"
+        ],
+        [
+          "UK 8 continuous European equivalent",
+          "41.37",
+          "Between 41 and 41.5"
+        ],
+        [
+          "UK 9 continuous European equivalent",
+          "42.64",
+          "Between 42.5 and 43"
+        ],
+        [
+          "UK 13 continuous European equivalent",
+          "47.72",
+          "Fractional part drifts"
+        ],
+        [
+          "European to UK and back",
+          "7 of 31 labels shifted",
+          "Fine grid through coarse grid loses labels"
+        ],
+        [
+          "UK to European and back",
+          "0 of 25 labels shifted",
+          "Coarse grid labels survive the return"
+        ]
+      ]
+    }
+  ],
+  "references": [
+    {
+      "authors": "International Organization for Standardization",
+      "year": 2023,
+      "title": "ISO 19407:2023 Footwear - Sizing - Conversion of sizing systems",
+      "source": "International Organization for Standardization",
+      "database": "",
+      "source_site": "iso.org",
+      "url": "https://www.iso.org/standard/83106.html?browse=ics"
+    },
+    {
+      "authors": "International Organization for Standardization",
+      "year": 2019,
+      "title": "ISO 9407:2019 Footwear sizing - Mondopoint system of sizing and marking",
+      "source": "International Organization for Standardization",
+      "database": "",
+      "source_site": "",
+      "url": "https://cdn.standards.iteh.ai/samples/71594/33ad8e0566b14cfbba7667631336f74f/ISO-9407-2019.pdf"
+    },
+    {
+      "authors": "Buldt, Andrew K.; Menz, Hylton B.",
+      "year": 2018,
+      "title": "Incorrectly fitted footwear, foot pain and foot disorders: a systematic search and narrative review of the literature",
+      "source": "Journal of Foot and Ankle Research",
+      "database": "springer",
+      "source_site": "doi.org",
+      "doi": "10.1186/s13047-018-0284-z",
+      "url": "https://doi.org/10.1186/s13047-018-0284-z"
+    },
+    {
+      "authors": "Jurca, Ales; Zabkar, Jure; Dzeroski, Saso",
+      "year": 2019,
+      "title": "Analysis of 1.2 million foot scans from North America, Europe and Asia",
+      "source": "Scientific Reports",
+      "database": "nature",
+      "source_site": "doi.org",
+      "doi": "10.1038/s41598-019-55432-z",
+      "url": "https://doi.org/10.1038/s41598-019-55432-z"
+    },
+    {
+      "authors": "Luximon, Ameersing; Jiang, Lin; Luximon, Yan",
+      "year": 2020,
+      "title": "Sizing and grading methods with consideration of footwear styles",
+      "source": "International Journal of Industrial Ergonomics",
+      "database": "elsevier",
+      "source_site": "doi.org",
+      "doi": "10.1016/j.ergon.2020.102960",
+      "url": "https://doi.org/10.1016/j.ergon.2020.102960"
+    },
+    {
+      "authors": "Alcacer, Aleix; Epifanio, Irene; Valero, Jorge; Ballester, Alfredo",
+      "year": 2021,
+      "title": "Combining classification and user-based collaborative filtering for matching footwear size",
+      "source": "Mathematics",
+      "database": "",
+      "source_site": "doi.org",
+      "doi": "10.3390/math9070771",
+      "url": "https://doi.org/10.3390/math9070771"
+    },
+    {
+      "authors": "Jurca, Ales; Dzeroski, Saso",
+      "year": 2021,
+      "title": "Estimating footwear fit by using 3D foot scans of shoe shoppers",
+      "source": "Proceedings of 3DBODY.TECH 2021",
+      "database": "",
+      "source_site": "doi.org",
+      "doi": "10.15221/21.51",
+      "url": "https://doi.org/10.15221/21.51"
+    },
+    {
+      "authors": "Alonso-Montero, Carolina; Torres-Rubio, Anselem; Padros-Flores, Nuria; Navarro-Flores, Emmanuel; Segura-Heras, Jose Vicente",
+      "year": 2020,
+      "title": "Footprint curvature in Spanish women: implications for footwear fit",
+      "source": "International Journal of Environmental Research and Public Health",
+      "database": "",
+      "source_site": "doi.org",
+      "doi": "10.3390/ijerph17061876",
+      "url": "https://doi.org/10.3390/ijerph17061876"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants or personal data were involved; the study is an analytical audit of sizing standards and published research.",
+    "funding": "This research received no external funding.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All formulas, grid censuses and rounding calculations are reported in the article; no external dataset was used.",
+    "author_contributions": "The author designed the analysis, performed the calculations, interpreted the results and wrote the manuscript.",
+    "license": "CC BY 4.0"
+  }
+}
