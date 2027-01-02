@@ -1,0 +1,297 @@
+{
+  "abstract": "The objective of this theoretical article is to audit how a sixty-second old-style radio spot can promise relief for twelve ailments while leaving almost no time for evidence, dose limits or risk. The method builds an invented composite advertisement for a fictional remedy, transcribes its seven timed segments, and enters every promise in a second-by-second claim ledger that records voice, claim type, evidence offered and the denominator, comparator, duration or warning that is missing. The result is stark: benefit language occupies 45 of the 60 seconds, the testimonial alone takes 15 seconds, the product name is sung or spoken 7 times, and a hurried warning receives only 3 seconds, a benefit-to-risk time ratio of 15 to 1. None of the 24 claim units carries a denominator, a comparison group or a stated period of follow-up. A rewritten spot that keeps the same minute but names one use, one limit and one reason to seek care reverses the balance without becoming unintelligible. The contribution is a new framework for timing persuasion, and the conclusion is that listeners, teachers and archivists should judge such a source by its allocation of seconds before they judge it by its slogans, because time is the budget in which persuasion either makes room for proof or spends the whole minute avoiding it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS101",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite timings, word counts and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the remedy, station, voices, prices, timings and listener worksheet are an invented composite stated in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Claim density = 24 claim units / 60 seconds = 0.40 claims per second, one claim every 2.5 seconds",
+    "Benefit-to-risk time ratio = 45 seconds / 3 seconds = 15 to 1",
+    "Testimonial share = 15 / 60 = 25.0% of the spot; warning share = 3 / 60 = 5.0%",
+    "Mean speaking speed = 168 words / 60 seconds = 2.8 words per second; warning speed = 9 / 3 = 3.0 words per second",
+    "Product-name repetition interval = 60 seconds / 7 mentions = one mention every 8.6 seconds",
+    "Ailment-list rate = 12 indications / 12 seconds = 1.0 indication per second",
+    "Rewritten benefit-to-risk ratio = 25 seconds / 15 seconds = 1.7 to 1, about 9 times lower than 15 to 1"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "radio advertising",
+    "cure-all remedy",
+    "drug advertising history",
+    "health claims",
+    "testimonial",
+    "risk disclosure"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:33:02Z",
+  "references": [
+    {
+      "authors": "Donohue, J.",
+      "database": "europe pmc",
+      "doi": "10.1111/j.1468-0009.2006.00464.x",
+      "source": "The Milbank Quarterly",
+      "source_site": "https://doi.org/10.1111/j.1468-0009.2006.00464.x",
+      "title": "A history of drug advertising: the evolving roles of consumers and consumer protection",
+      "url": "https://doi.org/10.1111/j.1468-0009.2006.00464.x",
+      "year": 2006
+    },
+    {
+      "authors": "O'Hagan, L. A.; Runefelt, L.",
+      "database": "europe pmc",
+      "doi": "10.1093/jhmas/jrae033",
+      "source": "Journal of the History of Medicine and Allied Sciences",
+      "source_site": "https://doi.org/10.1093/jhmas/jrae033",
+      "title": "\"Nerves Need Nourishment\": Advertising Phospho-Energon Pills in Early Twentieth-Century Sweden",
+      "url": "https://doi.org/10.1093/jhmas/jrae033",
+      "year": 2026
+    },
+    {
+      "authors": "Long, M.",
+      "database": "europe pmc",
+      "doi": "10.1017/mdh.2024.26",
+      "source": "Medical History",
+      "source_site": "https://doi.org/10.1017/mdh.2024.26",
+      "title": "Immunity for sale: depictions of immunity in British newspaper advertising, 1890-1940",
+      "url": "https://doi.org/10.1017/mdh.2024.26",
+      "year": 2025
+    },
+    {
+      "authors": "Frosch, D. L.; Krueger, P. M.; Hornik, R. C.; Cronholm, P. F.; Barg, F. K.",
+      "database": "europe pmc",
+      "doi": "10.1370/afm.611",
+      "source": "Annals of Family Medicine",
+      "source_site": "https://doi.org/10.1370/afm.611",
+      "title": "Creating demand for prescription drugs: a content analysis of television direct-to-consumer advertising",
+      "url": "https://doi.org/10.1370/afm.611",
+      "year": 2007
+    },
+    {
+      "authors": "Ross, J. S.; Kravitz, R. L.",
+      "database": "europe pmc",
+      "doi": "10.1007/s11606-013-2424-2",
+      "source": "Journal of General Internal Medicine",
+      "source_site": "https://doi.org/10.1007/s11606-013-2424-2",
+      "title": "Direct-to-consumer television advertising: time to turn off the tube?",
+      "url": "https://doi.org/10.1007/s11606-013-2424-2",
+      "year": 2013
+    },
+    {
+      "authors": "Wilkes, M. S.; Bell, R. A.; Kravitz, R. L.",
+      "database": "europe pmc",
+      "doi": "10.1377/hlthaff.19.2.110",
+      "source": "Health Affairs",
+      "source_site": "https://doi.org/10.1377/hlthaff.19.2.110",
+      "title": "Direct-to-consumer prescription drug advertising: trends, impact, and implications",
+      "url": "https://doi.org/10.1377/hlthaff.19.2.110",
+      "year": 2000
+    },
+    {
+      "authors": "Donohue, J. M.; Cevasco, M.; Rosenthal, M. B.",
+      "database": "europe pmc",
+      "doi": "10.1056/nejmsa070502",
+      "source": "The New England Journal of Medicine",
+      "source_site": "https://doi.org/10.1056/nejmsa070502",
+      "title": "A decade of direct-to-consumer advertising of prescription drugs",
+      "url": "https://doi.org/10.1056/nejmsa070502",
+      "year": 2007
+    },
+    {
+      "authors": "Applbaum, K.",
+      "database": "europe pmc",
+      "doi": "10.1371/journal.pmed.0030189",
+      "source": "PLoS Medicine",
+      "source_site": "https://doi.org/10.1371/journal.pmed.0030189",
+      "title": "Pharmaceutical marketing and the invention of the medical consumer",
+      "url": "https://doi.org/10.1371/journal.pmed.0030189",
+      "year": 2006
+    },
+    {
+      "authors": "Mintzes, B.; Barer, M. L.; Kravitz, R. L.; Kazanjian, A.; Bassett, K.; Lexchin, J.; Evans, R. G.; Pan, R.; Marion, S. A.",
+      "database": "europe pmc",
+      "doi": "10.1136/bmj.324.7332.278",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.324.7332.278",
+      "title": "Influence of direct to consumer pharmaceutical advertising and patients' requests on prescribing decisions: two site cross sectional survey",
+      "url": "https://doi.org/10.1136/bmj.324.7332.278",
+      "year": 2002
+    },
+    {
+      "authors": "Greene, J. A.; Watkins, E. S.",
+      "database": "europe pmc",
+      "doi": "10.1056/nejmp1507924",
+      "source": "The New England Journal of Medicine",
+      "source_site": "https://doi.org/10.1056/nejmp1507924",
+      "title": "The Vernacular of Risk--Rethinking Direct-to-Consumer Advertising of Pharmaceuticals",
+      "url": "https://doi.org/10.1056/nejmp1507924",
+      "year": 2015
+    },
+    {
+      "authors": "Muela-Molina, C.; Perelló-Oliver, S.; García-Arranz, A.",
+      "database": "europe pmc",
+      "doi": "10.1016/j.healthpol.2020.05.003",
+      "source": "Health Policy",
+      "source_site": "https://doi.org/10.1016/j.healthpol.2020.05.003",
+      "title": "Endorsers' presence in regulation and endorsements in dietary supplements' advertising on Spanish radio",
+      "url": "https://doi.org/10.1016/j.healthpol.2020.05.003",
+      "year": 2020
+    },
+    {
+      "authors": "Ventola, C. L.",
+      "database": "europe pmc",
+      "source": "P&T",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278148/",
+      "title": "Direct-to-Consumer Pharmaceutical Advertising: Therapeutic or Toxic?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278148/",
+      "year": 2011
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A spoon, a song and a list of suffering make up the whole minute. The invented composite spot studied here opens with three bright notes and a name sung twice, then a warm announcer asks whether the listener wakes tired, eats without appetite, sleeps badly, aches in the back, coughs at night or feels the nerves worn thin by work. Before the question can settle, a neighbourly woman says that she could not climb her own stairs in March and was hanging washing in the yard three days after her first bottle. A deeper voice adds that thousands of families keep the same bottle on the kitchen shelf. Only near the end does anyone mention how much to take, and the warning about children, pregnancy and persistent symptoms is squeezed into the final three seconds under the returning tune [1][2].\n\nNothing in that minute is presented as a real recording. The remedy, called Vigorina Drops in this article, the station, the voices, the price and every timing are an invented composite, declared as such so that the audit can be rerun without pretending to recover a lost broadcast. The invention is deliberate rather than evasive. Old radio advertisements for cure-all remedies survive unevenly in scripts, newspaper listings, regulatory files and memory, and a composite lets one minute carry, in legible form, devices that historians of drug advertising find spread across many sources: the expanding list of indications, the grateful user, the borrowed authority, the guarantee and the shrinking caution [1][3]. What the composite cannot do is prove that any particular historical advertiser used exactly these words, and the article makes no such claim.\n\nThe question is therefore narrower and, for a general reader, more useful. When a health promise is heard rather than read, what does the clock reveal that a transcript hides? A printed advertisement can be scanned backwards; a radio spot cannot. The listener receives the ailment list before the dose, the recovery story before any warning, and the price before any reason to doubt. Sequence is not decoration in such a source. It is the order in which belief is invited, and the second-by-second ledger proposed here treats that order as evidence about the advertisement itself, in the same spirit in which content analyses of later drug advertising count what television spots choose to show and omit [4][5].\n\nThree habits make the cure-all minute persuasive before it is informative. First, breadth imitates strength: twelve named discomforts suggest a remedy that understands the whole body, although breadth without separate evidence for each use is a warning sign rather than a virtue [6][7]. Second, a single vivid recovery imitates proof, although one selected user supplies neither the number who tried the product nor the number who improved without it [5][8]. Third, familiarity imitates safety: a name repeated seven times in a minute feels known, and what feels known can be mistaken for what has been tested. Studies of direct-to-consumer advertising repeatedly separate these effects, showing that exposure can move requests and expectations even when the underlying information remains thin [9][10].\n\nThis article audits the minute as a budget. Every second spent singing the name is a second not spent stating who should avoid the product. Every second given to a neighbour's stairs is a second not given to the people for whom stairs remained difficult. The ledger therefore asks four plain questions of each segment: who is speaking, what exactly is promised, what evidence is offered in the same breath, and what would a careful listener still need to know? Those questions travel well beyond one fictional bottle. They apply to supplement endorsements on modern radio, where the endorser's presence itself can do persuasive work that regulation struggles to separate from information [11], and to any short health message in which confidence arrives faster than qualification [12].\n\nThe argument proceeds in four steps. The theoretical background places the cure-all spot between patent-medicine promotion, broadcast sponsorship and modern direct-to-consumer drug advertising. The approach defines the composite, the claim unit and the ledger rules. The development and discussion report the timing audit, test a rewritten minute under the same sixty-second constraint, and examine what the ledger can and cannot teach. The conclusion returns to the kitchen shelf: a bottle heard about seven times in a minute has been made familiar, not proven, and source criticism begins by noticing the difference.\n\nThe contribution of this article is a new framework for reading short broadcast health promises as allocations of time rather than as collections of sentences. Earlier content analyses counted themes, portrayals and disclosures in drug advertising, and those counts remain indispensable [4][5][6]. The ledger proposed here extends that work by attaching every claim to the second in which a listener hears it, the voice that carries it and the evidence element missing at that moment. That attachment changes the object of criticism. A warning is no longer simply present or absent; it is early or late, calm or hurried, repeated or sung over. A testimonial is no longer merely anecdotal; it is a quarter of the minute, placed before any caution can qualify it. For students meeting an old advertisement as a historical source, that difference is the difference between summarising a slogan and interrogating a performance [1][3].\n\nA second contribution is practical. Teachers, archivists and curious listeners rarely have a laboratory, a regulatory file or a clinical trial at hand when an old spot is played in a classroom or shared online. They do have a clock, a transcript and the ability to count. The ledger needs nothing more. In under ten minutes, a class can time the ailment list, mark each claim unit, code the missing denominator or comparator and compare the result with a rewritten minute. The exercise teaches a transferable suspicion: not the lazy conclusion that every advertisement lies, but the disciplined habit of asking what a message spent its scarce seconds doing, and what it therefore had no time to prove [10][11]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Drug advertising did not begin with the broadcast microphone, and its oldest habits were already formed in print. Histories of drug promotion trace a long negotiation among sellers, physicians, regulators and consumers over who may speak about a remedy and what counts as a reason to buy it [1]. In the patent-medicine era, proprietary names, testimonials, almanacs, trade cards and newspaper notices turned vague discomfort into a market: tired nerves, weak blood, sluggish digestion and low spirits could each be named, pictured and attached to a bottle. The Swedish Phospho-Energon campaign studied by O'Hagan and Runefelt shows how a phrase such as nerves needing nourishment could translate an everyday feeling into a purchasable deficiency [2]. British newspaper advertising between 1890 and 1940 likewise sold immunity as something a product could supply, long before a reader could check the claim against a controlled trial [3].\n\nRadio changed the economics and the intimacy of that pitch. A printed notice waits on the page; a broadcast voice enters the kitchen at a scheduled hour, often inside entertainment the household already trusts. The announcer's warmth, the singer's refrain and the neighbour's testimony arrive as company rather than as a document. That matters for source criticism because the persuasive unit is no longer only a sentence. It is a voice, a pause, a tune and a place in the programme. Later research on dietary-supplement endorsements on Spanish radio shows that the endorser's presence remains a regulatory problem precisely because listeners may hear a recommendation where the law sees an advertisement [11]. The fictional spot in this article compresses that problem into one minute: three voices, none of them identified as paid, and only one of them sounding like a neighbour.\n\nModern direct-to-consumer advertising inherited the older devices while adding a formal language of risk. Wilkes, Bell and Kravitz described the growth of prescription-drug promotion aimed directly at patients and asked how its benefits and harms should be weighed [6]. Donohue, Cevasco and Rosenthal later reviewed a decade of such advertising and its effects on prescribing, spending and patient requests [7]. The continuity is instructive. A cure-all list and a modern condition-awareness segment both begin by teaching the listener to recognise a problem in terms a product can answer. Applbaum's account of pharmaceutical marketing and the invention of the medical consumer makes the same point from the other side: marketing does not merely find consumers, it helps form the kind of person who interprets ordinary suffering as a reason to request a named treatment [8].\n\nThe evidence offered inside advertisements has been counted before, and the counts are rarely flattering. Frosch and colleagues analysed television direct-to-consumer spots and found that they often portrayed medicines as restoring a lost life while giving limited information about causes, alternatives or the likelihood of benefit [4]. Ross and Kravitz asked whether direct-to-consumer television advertising had reached the point where turning it off deserved consideration, given the imbalance between emotional appeal and usable information [5]. Ventola's review weighed the therapeutic and toxic sides of the practice, including patient education on one side and inappropriate requests, cost and misunderstanding on the other [12]. A second-by-second ledger extends that content-analytic tradition to the resource broadcasters actually sell: time.\n\nRisk language deserves separate attention because it can be present and still be functionally absent. Greene and Watkins argue that the vernacular of risk in drug advertising deserves rethinking, since formal disclosure may use words that satisfy a rule while leaving listeners without a usable sense of probability or severity [10]. In a sixty-second spot the problem is audible. A warning spoken at nearly twice the speed of the testimonial, under music, in the final three seconds, is not equivalent to a warning given fifteen calm seconds in the middle. Counting its mere presence would flatter the advertisement. Timing it exposes the hierarchy the advertiser chose.\n\nFinally, the listener is not a passive vessel, and the ledger should not imply otherwise. Mintzes and colleagues found that patients who requested advertised medicines influenced prescribing decisions, which shows agency as well as vulnerability [9]. A household in the age of the cure-all spot also compared prices, asked pharmacists, listened to relatives and sometimes ignored the radio altogether. The claim here is not that sixty seconds compelled anyone to buy. It is that the minute was engineered so that the easiest beliefs to form were the broadest ones, while the beliefs that required denominators, comparisons and cautions were given no time in which to form at all. That engineering is what the audit measures.\n\nBroadcast sponsorship adds a further layer that print-centred histories can understate. When a remedy paid for music, serial drama or household advice, the advertisement borrowed the trust accumulated by the programme around it, and the boundary between entertainment and endorsement thinned. The fictional spot reproduces that thinning in miniature: the jingle sounds like programme music, the neighbour sounds like a character and the deep announcer sounds like the station itself. None of the three voices announces a commercial interest. Modern rules for endorsements exist because that ambiguity persists; Muela-Molina and colleagues show that even where regulation names the endorser's role, supplement advertising on Spanish radio can leave listeners unsure whether they heard advice or a paid claim [11]. The ledger codes voice precisely to make that ambiguity auditable rather than atmospheric.\n\nThere is also a cognitive reason to time the minute. Listeners cannot reread a broadcast, pause a live announcer or inspect a footnote while the next programme begins. Working memory must hold the ailment list, the staircase story and the price while the warning arrives at the end, under music, at 3.0 words per second. Greene and Watkins' critique of risk vernacular implies that disclosure designed for a document may fail in a medium governed by sequence and speed [10]. Frosch and colleagues' television findings point the same way: vivid restoration is remembered as a picture, while probability, alternatives and limits require a different kind of attention that the spot does not schedule [4]. A second-by-second audit therefore measures not only what the advertiser said, but what the medium made easy or difficult to retain.\n\nNone of this requires romanticising an earlier, supposedly innocent audience or condemning a modern one. Households compared remedies, doubted announcers, asked pharmacists and sometimes bought for reasons of price, habit or desperation that no ledger can recover. Mintzes and colleagues' finding that requests shaped prescribing reminds us that audiences act on advertising within institutions, not in a vacuum [9]. The theoretical claim is modest: form allocates opportunity. A minute that gives breadth, story and repetition forty-five seconds, and risk three, has made some beliefs cheap and others expensive. Source criticism should record that price list before debating whether any single claim was true [1][7][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The material is an invented composite sixty-second radio spot for Vigorina Drops, a fictional remedy sold in an invented 100-millilitre bottle at an invented price, announced by an invented station. No archive, recording or historical advertiser is quoted. The composite was written to contain, in one auditable minute, the devices named in the theoretical background: a sung brand refrain, a list of twelve ailments, a neighbour testimonial with a three-day recovery, an appeal to thousands of unnamed families, a price and guarantee, a vague dose and a hurried final warning [1][2][3]. Declaring the invention matters because the article's numbers describe the composite exactly and historical broadcasts only by analogy.\n\nThe spot is divided into seven timed segments. Seconds 0 to 5 carry the jingle and the product name sung twice. Seconds 5 to 17 list twelve discomforts: tiredness, poor appetite, broken sleep, backache, night cough, nervous strain, headache, indigestion, weak nerves, low spirits, aching joints and sluggish mornings. Seconds 17 to 32 give the neighbour's testimonial, from stairs she could not climb to washing hung in the yard. Seconds 32 to 42 use a deeper announcer voice for thousands of families, the kitchen shelf and the promise that the bottle works while the household sleeps. Seconds 42 to 52 state the price, the bottle size, the pharmacy and a money-back guarantee. Seconds 52 to 57 give the dose as a spoonful when needed. Seconds 57 to 60 rush the warning about children, pregnancy and symptoms that persist.\n\nA claim unit is the smallest statement a listener could believe, doubt or repeat. Each named ailment counts as one indication claim, so the list contributes 12 units. Efficacy verbs such as restores, settles and strengthens contribute 3 units. The testimonial contributes 2 outcome units, climbing stairs and hanging washing. Social proof contributes 2 units, thousands of families and the kitchen shelf. The guarantee, the overnight promise, the dose instruction, the price statement and the warning contribute 1 unit each. The total is 24 claim units in 60 seconds, or one claim every 2.5 seconds. That density is the first audit result, before any judgement about truth: the listener is asked to absorb a new believable statement roughly every two and a half seconds, with no pause built in for checking [4][5].\n\nEach unit is entered in the ledger under five headings: the second at which it begins, the voice that speaks it, its claim type, the evidence offered in the same segment and the missing element a careful listener would need. Missing elements are coded with four labels. Denominator means the number of users from which successes were drawn. Comparator means what happened without the product or with another remedy. Duration means how long any benefit or harm was followed. Risk means who should avoid the product and what could go wrong. These labels follow the information gaps identified in content analyses of drug advertising, where benefit portrayal is common and quantitative context is scarce [4][7][12].\n\nWord counts were fixed when the composite was written so that speaking speed could be audited rather than guessed. The full minute contains 168 words, an average of 2.8 words per second. The jingle uses 14 words in 5 seconds, the ailment list 34 words in 12 seconds, the testimonial 42 words in 15 seconds, the authority segment 30 words in 10 seconds, the price segment 26 words in 10 seconds, the dose 13 words in 5 seconds and the warning 9 words in 3 seconds. The warning therefore runs at 3.0 words per second while carrying the only safety information in the spot, and it competes with the returning tune. Speed alone does not prove incomprehension, but Greene and Watkins' warning about the vernacular of risk supports treating hurried disclosure as a different object from calm disclosure [10].\n\nTwo comparisons complete the approach. First, a rewritten sixty-second spot keeps the same product, price and minute but changes the allocation: one named use instead of twelve, a stated limit, a calm fifteen-second warning and an explicit reason to seek care. Second, an invented listener worksheet of 36 statements, drawn from the two spots, is sorted into claim, evidence and unknown; the worksheet is a teaching device stated in the text, not a survey of real listeners. Both comparisons are theoretical instruments. They test whether the original imbalance was forced by the minute or chosen within it, which is the question regulators and educators face when endorsement and information share the same broadcast breath [11].\n\nThe procedure followed a fixed protocol so that another reader can repeat the analysis and dispute it step by step. The first step was selection of the source form: a sixty-second radio spot, because one minute is short enough to time exactly and long enough to contain jingle, list, testimonial, authority, price, dose and warning. The second step was construction of the invented composite under stated inclusion criteria: every device had to be attested in the literature on drug or supplement advertising, and every device had to be audible rather than visual, so that the audit would test broadcast form and not print layout [1][4][11]. Exclusion criteria removed any real brand, any real station, any dosage advice for a real product and any claim that the composite reproduces a specific historical broadcast.\n\nThe third step was transcription and timing. Each segment received a start second, an end second, a word count and a speaking speed, producing the data table reported in this article. The fourth step was coding: each claim unit was classified by type, and the analysis recorded which of the four evidence elements, denominator, comparator, duration and risk, were present or missing in the same segment. The fifth step was comparison. The original spot was compared with a rewritten spot of identical length, and the thirty-six-statement worksheet was used to compare sorting by transcript alone with sorting by ledger. This method is a review of form, not a clinical review of efficacy, and its sample is one constructed minute examined in full rather than a survey of many broadcasts.\n\nTwo coding decisions deserve explicit statement because they affect the totals. The guarantee counts as one claim unit, although its conditions are unstated, because a listener could repeat it as a reason to buy. The warning also counts as one claim unit, although it names three groups, because it is delivered as a single hurried breath and functions as one disclosure event. A different coder could split the warning into three units and raise the total from 24 to 26, which would strengthen rather than weaken the density finding. What the protocol forbids is silent adjustment: any recount must state its criteria, show its data and compare like with like, which is the same discipline the article asks of advertisers [6][10][12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The ledger's first finding is that breadth is bought with other people's time. The twelve-ailment list occupies seconds 5 to 17, one fifth of the minute, and delivers an indication every second. No ailment receives a cause, a severity, a duration or a boundary. Tiredness that follows a night shift and tiredness that signals anaemia are sung into the same basket. Headache, night cough and aching joints are placed side by side as if one spoon could address their different mechanisms. Historians of proprietary medicines would recognise the manoeuvre: naming many loosely defined states widens the market while keeping each promise too vague to fail [1][2]. The ledger makes the cost visible. Twelve seconds spent widening the promise are twelve seconds not spent narrowing it to the people, if any, for whom evidence exists.\n\nThe testimonial is the longest single segment, 15 seconds and 42 words, a quarter of the whole spot. Its power is narrative rather than numerical. A staircase, a yard and washing on a line give the listener a before and an after that can be pictured, while the denominator remains invisible. If three neighbours recovered and ninety-seven did not, the spot would sound identical. If the woman improved because an infection passed, because she rested, or because March ended, the spot would still sound identical. Frosch and colleagues found the same structure in modern television advertising, where a restored life is portrayed more fully than the probability of restoration [4]. The ledger therefore codes the testimonial as two outcome claims with denominator, comparator and duration all missing. It is the most memorable evidence in the minute and, by the audit's rules, the least informative.\n\nAuthority arrives by timbre rather than by credential. In seconds 32 to 42 the voice deepens, the music thins and thousands of families are said to keep the bottle on the kitchen shelf. No family is named, no town is given, no count is sourced and no speaker is identified as a physician, pharmacist or paid announcer. The segment contributes 2 social-proof claim units and the overnight promise, yet offers no evidence unit at all. This is the broadcast cousin of the endorser problem in supplement radio advertising, where presence itself can be heard as recommendation [11]. A transcript would show the words thousands of families and might look like a statistic. The ledger shows that the statistic has no denominator, no date and no speaker accountable for it.\n\nAgainst these 45 seconds of benefit language, risk receives 3 seconds. The benefit-to-risk time ratio is 15 to 1. The warning's 9 words must cover children, pregnancy and persistent symptoms while the jingle returns, so each protected group receives roughly one second of hurried speech. The dose segment is scarcely stronger: a spoonful when needed, in seconds 52 to 57, states neither spoon size, maximum frequency, duration of use nor what to do if symptoms worsen. A listener who obeyed the spot exactly would know the price to the coin and the bottle size to the millilitre, but not the largest safe amount. That asymmetry is the audit in miniature. Commercial facts are precise because precision helps the sale. Safety facts are vague because precision would slow it [6][12].\n\nRepetition completes the design. The product name is sung twice in the opening, spoken by the neighbour, repeated by the deep voice, attached to the price, attached to the dose and sung again under the warning: 7 mentions in 60 seconds, once every 8.6 seconds on average. No other noun in the spot is repeated as often, and no caution is repeated at all. Familiarity is therefore manufactured on a schedule. Donohue, Cevasco and Rosenthal's review of direct-to-consumer advertising shows why that schedule matters beyond the minute itself, since repeated exposure can shape later requests in a consulting room [7]. Mintzes and colleagues likewise found that advertised-medicine requests entered prescribing decisions [9]. The ledger cannot prove that any listener bought Vigorina Drops, because the product is fictional. It can show that the minute was built so that the name would be the easiest thing to remember and the warning the hardest.\n\nThe rewritten spot tests whether the minute forced these choices. It keeps 60 seconds, the same fictional bottle and the same price, but spends them differently. Five seconds name the product once, without a refrain. Ten seconds state one use, temporary relief of occasional indigestion after meals, and state plainly that the drops do not treat cough, backache or low spirits. Fifteen seconds give the neighbour's experience with its denominator attached: in the invented wording, most users in a stated group noticed no change, and her improvement is presented as one account rather than as the expected result. Fifteen seconds, spoken calmly in the middle of the spot, carry the warning: not for children, not in pregnancy, stop and seek care for pain that persists, vomiting or blood. Ten seconds give the dose with spoon size, maximum frequency and a three-day limit. The final five seconds repeat the price and the single use. Benefit language falls from 45 seconds to 25, risk rises from 3 seconds to 15, and the benefit-to-risk ratio falls from 15 to 1 to about 1.7 to 1.\n\nThe rewrite is not offered as a model advertisement or as regulatory advice. It is a controlled comparison showing that the original allocation was a choice. Nothing in the physics of radio required twelve ailments, a denominator-free testimonial or a three-second warning. The same minute can carry a narrower promise and a usable caution, at the cost of the very breadth that made the cure-all attractive. That cost explains the original design better than any accusation of individual dishonesty. A seller who narrows the promise shrinks the audience; a seller who widens it must spend the minute widening, leaving proof and risk to share the scraps. Applbaum's medical consumer is formed in exactly that trade, learning to hear many discomforts as one purchasable problem [8].\n\nThe invented listener worksheet sharpens the teaching point. Of its 36 statements, 24 are claim units from the original spot, 6 are evidence or limit statements available only in the rewrite and 6 are unknowns that neither spot can settle, such as how many users were harmed. Sorted with the transcript alone, the worksheet's hardest errors, in this theoretical exercise, are the social-proof statements, because thousands of families looks like data. Sorted with the ledger, the same statements are exposed by their missing denominator and unaccountable voice. The exercise mirrors the source-criticism skill named in the curriculum behind this article: comparing sources and narratives means asking not only what a source says, but what its form allows it to hide [3][10].\n\nThree limits bound the argument. First, the composite is invented, so its timings prove something about a constructed minute and only suggest what to measure in archival scripts or recordings. A real archive audit would need station logs, scripts, sponsorship records and, where they survive, regulatory correspondence, because a spot heard inside a trusted programme carried meanings no transcript captures [1][11]. Second, time allocation is not comprehension. Some listeners may have discounted the testimonial, consulted a pharmacist or treated the jingle as mere noise; the ledger measures the offer, not the uptake, just as content analyses of television advertising measure portrayal rather than belief [4][5]. Third, the rewrite's calmer balance does not make its single claim true. Evidence for efficacy would still require studies the spot cannot contain, which is why the ledger codes even the rewritten testimonial as an account, not as proof [7][12].\n\nThose limits strengthen rather than weaken the central use of the ledger. It is a first-pass instrument for a general reader facing any short health promise, old or new: time the benefit, time the risk, count the ailments, ask for the denominator and notice whose voice is doing the persuading. A minute that spends 45 seconds promising, 15 seconds storytelling, 7 mentions naming and 3 seconds warning has already told the listener what it values. Source criticism begins by believing that allocation, even when one doubts every word inside it.\n\nA further pattern appears when the ledger is read vertically, by voice rather than by segment. The singing voice contributes only the name, twice at the start and once under the warning, yet it frames everything between as a tune the household might hum while cooking. The neighbour contributes the only first-person experience and the only concrete domestic detail, the staircase and the washing, but she is given no surname, no street and no date beyond a month. The deep announcer contributes the largest numbers, thousands of families, and the firmest commercial facts, price and bottle size, while remaining the least accountable speaker in the minute. Each voice is thus assigned the kind of statement it can make most persuasively and least verifiably: music for memory, intimacy for outcome, resonance for scale. That division of labour is familiar from endorsement research, where the person delivering a health claim can matter as much as the claim's content [11], and from television content analysis, where portrayal often substitutes for probability [4].\n\nThe price segment deserves the same vertical reading. Ten seconds state the cost, the 100-millilitre bottle, the pharmacy and the guarantee with a precision no health statement in the spot attempts. A listener learns exactly what money changes hands, but not what quantity of any ingredient the spoon contains, how many spoonfuls the bottle holds at the stated dose, or what returning an empty bottle under the guarantee would require. Commercial precision and therapeutic vagueness are not accidental neighbours. Precision helps a transaction; vagueness protects a promise. Wilkes, Bell and Kravitz raised the analogous imbalance for modern prescription-drug advertising, where brand and condition are vivid while comparative benefit and harm remain comparatively abstract [6]. Ventola's balance sheet of therapeutic and toxic effects likewise depends on whether patients receive usable information or mainly a name to request [12].\n\nConsider, finally, what an archivist should preserve if a real spot of this kind were found. The audio alone would not be enough, and neither would a script. The ledger argues for keeping the programme context, the sponsorship announcement, the time of day, the station's reach, the price of the bottle beside a week's wages and any regulatory correspondence about the claims. Without that context, a later listener hears a charming tune and a neighbour's staircase. With it, the same minute becomes evidence about how suffering was named, how trust was rented and how caution was scheduled into the last three seconds. Long's study of immunity in British newspaper advertising and O'Hagan and Runefelt's Swedish pill campaign both show that promotional language, preserved with its setting, can reveal the categories through which a period understood its own body [2][3]. The ledger adds the clock to that preservation checklist."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The sixty-second cure-all spot fails its audit not because every sentence in it is false, but because its seconds are spent in a revealing order. Twelve ailments receive 12 seconds, a neighbour's recovery receives 15, thousands of unnamed families receive 10, the price receives 10, the dose receives 5 and the warning receives 3. Benefit language outweighs risk language by 15 to 1, the product name returns 7 times, and none of the 24 claim units carries a denominator, a comparator or a follow-up period. A listener could repeat the name, the price and the staircase story after one hearing, yet could not state who should avoid the bottle or how much was too much [4][6].\n\nThe rewritten minute shows that this imbalance was chosen, not imposed by radio. Keeping the same sixty seconds, one named use, a denominator attached to the testimonial, a calm fifteen-second warning and a bounded dose reduce the benefit-to-risk ratio to about 1.7 to 1. The price of that honesty is breadth: eleven ailments must be surrendered, and with them the fantasy that one spoon answers the whole household. Histories of drug advertising suggest that sellers have rarely surrendered breadth willingly, from proprietary-medicine notices to modern direct-to-consumer campaigns [1][7][8]. Regulation, education and source criticism exist partly because the minute, left to itself, will spend its time selling.\n\nFor the general reader, the ledger leaves a portable habit. When a health promise arrives by voice, time it before trusting it. Count the conditions it claims, ask how many users stand behind the story, notice whether authority is a credential or merely a deeper voice, and check whether the warning is calm enough to use. Endorsers on modern radio and risk language in modern drug advertising pose the same problem in new dress [10][11]. The old spot's tune has faded, but its budget is still audible wherever confidence is given forty-five seconds and caution is given three.\n\nThis article's contribution is deliberately small and, for that reason, reusable. It offers a new framework, the second-by-second claim ledger, and applies it to one invented minute in full view of the reader. It does not recover a lost broadcast, estimate historical sales or judge the efficacy of any real remedy. What it establishes is that allocation is evidence: forty-five seconds of benefit, fifteen seconds of testimonial, seven name mentions and three seconds of warning describe a hierarchy of persuasion that a transcript alone conceals. Extending content analysis from counted themes to timed voices is the advance claimed here, and it is an advance any classroom can test with a clock and a pencil [4][5][11].\n\nThe habit travels forward as easily as it travels back. A supplement endorsement heard between songs, a condition-awareness segment inside a podcast and a sixty-second video promising relief for a list of modern discomforts all spend a finite budget of attention. Timing that budget will not settle whether a product works; only adequate studies can do that, and their absence should be named plainly [7][12]. Timing will settle whether the message made room for the questions that matter: how many, compared with what, for how long, and at what risk. A spot that cannot spare calm seconds for those questions has answered them in the only way its form allows, by spending the minute elsewhere."
+    }
+  ],
+  "slug": "old-radio-cure-all-spot-second-by-second-claim-ledger-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite sixty-second radio spot: timed segments, words, claim units and the evidence element missing from each segment.",
+      "rows": [
+        [
+          "Segment",
+          "Seconds",
+          "Words",
+          "Claim units",
+          "Missing element"
+        ],
+        [
+          "Jingle and name sung twice",
+          "0-5 (5 s)",
+          "14",
+          "1",
+          "Evidence"
+        ],
+        [
+          "Twelve-ailment list",
+          "5-17 (12 s)",
+          "34",
+          "12",
+          "Denominator, comparator"
+        ],
+        [
+          "Neighbour testimonial",
+          "17-32 (15 s)",
+          "42",
+          "2",
+          "Denominator, comparator, duration"
+        ],
+        [
+          "Thousands of families, overnight promise",
+          "32-42 (10 s)",
+          "30",
+          "3",
+          "Denominator, accountable speaker"
+        ],
+        [
+          "Price, bottle, pharmacy, guarantee",
+          "42-52 (10 s)",
+          "26",
+          "3",
+          "Conditions of guarantee"
+        ],
+        [
+          "Dose: a spoonful when needed",
+          "52-57 (5 s)",
+          "13",
+          "2",
+          "Spoon size, maximum, duration"
+        ],
+        [
+          "Hurried warning under jingle",
+          "57-60 (3 s)",
+          "9",
+          "1",
+          "Calm risk detail"
+        ]
+      ],
+      "source": "Invented composite spot, timings and word counts stated in the text; calculations by the author."
+    },
+    {
+      "caption": "Original invented spot against the rewritten sixty-second spot: how the same minute is reallocated between promise, story, dose and risk.",
+      "rows": [
+        [
+          "Measure",
+          "Original spot",
+          "Rewritten spot",
+          "Difference"
+        ],
+        [
+          "Named ailments",
+          "12",
+          "1",
+          "11 surrendered"
+        ],
+        [
+          "Benefit language",
+          "45 s",
+          "25 s",
+          "20 s released"
+        ],
+        [
+          "Risk warning",
+          "3 s, hurried",
+          "15 s, calm",
+          "12 s gained"
+        ],
+        [
+          "Benefit-to-risk time ratio",
+          "15 to 1",
+          "about 1.7 to 1",
+          "about 9 times lower"
+        ],
+        [
+          "Product-name mentions",
+          "7",
+          "3",
+          "4 fewer"
+        ],
+        [
+          "Claim units with a denominator",
+          "0 of 24",
+          "1 testimonial with denominator",
+          "1 repaired"
+        ]
+      ],
+      "source": "Invented composite and rewritten spot stated in the text; calculations by the author."
+    }
+  ],
+  "title": "Sixty Seconds, Twelve Ailments: A Second-by-Second Claim Ledger for an Old Radio Cure-All Remedy Spot"
+}
