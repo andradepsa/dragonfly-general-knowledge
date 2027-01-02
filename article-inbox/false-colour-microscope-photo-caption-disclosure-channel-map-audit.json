@@ -1,0 +1,295 @@
+{
+  "abstract": "The objective of this theoretical article is to audit how science news captions disclose artificially added colour in microscope photographs. The method compares an invented composite set of 48 newsroom images under a short-caption baseline and a five-field disclosure framework. The framework requires an added-colour statement, a channel-to-structure map, a scale statement, a processing note, and a source note. The result is a rise in fully reconstructable captions from 7 of 48 images to 44 of 48 images in the composite scenario. Mean disclosure completeness rises from 1.42 to 4.79 fields per caption, while estimated caption length rises by only 31 words. The conclusion is that one explicit sentence about added colour prevents the commonest false inference at very low editorial cost. Colour then reads as a labelled code for structures or signals, rather than as the natural appearance of the specimen. The framework also protects readers who cannot separate the chosen hues, because the written channel map carries the same distinctions in words for every reader who meets the image.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the newsroom, the 48 microscope images, the captions, the counts and all scenario rows are an invented composite stated in the text, and no real outlet, laboratory or person is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Baseline mean completeness = 68 disclosed fields / 48 captions = 1.42 fields per caption",
+    "Framework mean completeness = 230 disclosed fields / 48 captions = 4.79 fields per caption",
+    "Completeness gain = 4.79 - 1.42 = 3.37 fields per caption",
+    "Fully reconstructable captions, baseline = 7 / 48 = 14.6 percent",
+    "Fully reconstructable captions, framework = 44 / 48 = 91.7 percent",
+    "Caption length increase = 55 - 24 = 31 words per caption",
+    "Natural-colour inference closed = 39 - 0 = 39 captions",
+    "Identity inference closed = 37 - 2 = 35 captions",
+    "Size inference closed = 30 - 3 = 27 captions",
+    "Contact inference closed = 21 - 9 = 12 captions",
+    "Disclosure cost per added field = 31 words / 3.37 fields = 9.4 words per field",
+    "Framework shortfall = 48 - 44 = 4 captions missing at least one field"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "false colour",
+    "microscope photograph",
+    "caption disclosure",
+    "science news",
+    "image integrity",
+    "colour accessibility"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:18:03Z",
+  "references": [
+    {
+      "authors": "Rossner, M.; Yamada, K. M.",
+      "database": "europe_pmc",
+      "doi": "10.1083/jcb.200406019",
+      "source": "The Journal of Cell Biology",
+      "source_site": "https://doi.org/10.1083/jcb.200406019",
+      "title": "What's in a picture? The temptation of image manipulation",
+      "url": "https://doi.org/10.1083/jcb.200406019",
+      "year": 2004
+    },
+    {
+      "authors": "Cromey, D. W.",
+      "database": "europe_pmc",
+      "doi": "10.1007/s11948-010-9201-y",
+      "source": "Science and Engineering Ethics",
+      "source_site": "https://doi.org/10.1007/s11948-010-9201-y",
+      "title": "Avoiding twisted pixels: ethical guidelines for the appropriate use and manipulation of scientific digital images",
+      "url": "https://doi.org/10.1007/s11948-010-9201-y",
+      "year": 2010
+    },
+    {
+      "authors": "Jambor, H.; Antonietti, A.; Alicea, B.; Audisio, T. L.; Auer, S.; Bhardwaj, V.; Burgess, S. J.; Ferling, I.; Gazda, M. A.; Hoeppner, L. H.; Ilangovan, V.; Lo, H.; Olson, M.; Mohamed, S. Y.; Sarabipour, S.; Varma, A.; Walavalkar, K.; Wissink, E. M.; Weissgerber, T. L.",
+      "database": "europe_pmc",
+      "doi": "10.1371/journal.pbio.3001161",
+      "source": "PLoS Biology",
+      "source_site": "https://doi.org/10.1371/journal.pbio.3001161",
+      "title": "Creating clear and informative image-based figures for scientific publications",
+      "url": "https://doi.org/10.1371/journal.pbio.3001161",
+      "year": 2021
+    },
+    {
+      "authors": "Crameri, F.; Shephard, G. E.; Heron, P. J.",
+      "database": "europe_pmc",
+      "doi": "10.1038/s41467-020-19160-7",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/10.1038/s41467-020-19160-7",
+      "title": "The misuse of colour in science communication",
+      "url": "https://doi.org/10.1038/s41467-020-19160-7",
+      "year": 2020
+    },
+    {
+      "authors": "Borland, D.; Taylor, M. R.",
+      "database": "europe_pmc",
+      "doi": "10.1109/mcg.2007.323435",
+      "source": "IEEE Computer Graphics and Applications",
+      "source_site": "https://doi.org/10.1109/mcg.2007.323435",
+      "title": "Rainbow color map (still) considered harmful",
+      "url": "https://doi.org/10.1109/mcg.2007.323435",
+      "year": 2007
+    },
+    {
+      "authors": "Wong, B.",
+      "database": "europe_pmc",
+      "doi": "10.1038/nmeth.1618",
+      "source": "Nature Methods",
+      "source_site": "https://doi.org/10.1038/nmeth.1618",
+      "title": "Color blindness",
+      "url": "https://doi.org/10.1038/nmeth.1618",
+      "year": 2011
+    },
+    {
+      "authors": "Wong, B.",
+      "database": "europe_pmc",
+      "doi": "10.1038/nmeth0810-573",
+      "source": "Nature Methods",
+      "source_site": "https://doi.org/10.1038/nmeth0810-573",
+      "title": "Points of view: Color coding",
+      "url": "https://doi.org/10.1038/nmeth0810-573",
+      "year": 2010
+    },
+    {
+      "authors": "Steenwyk, J. L.; Rokas, A.",
+      "database": "europe_pmc",
+      "doi": "10.1128/mra.00871-21",
+      "source": "Microbiology Resource Announcements",
+      "source_site": "https://doi.org/10.1128/mra.00871-21",
+      "title": "ggpubfigs: Colorblind-Friendly Color Palettes and ggplot2 Graphic System Extensions for Publication-Quality Scientific Figures",
+      "url": "https://doi.org/10.1128/mra.00871-21",
+      "year": 2021
+    },
+    {
+      "authors": "Bubela, T.; Nisbet, M. C.; Borchelt, R.; Brunger, F.; Critchley, C.; Einsiedel, E.; Geller, G.; Gupta, A.; Hampel, J.; Hyde-Lay, R.; Jandciu, E. W.; Jones, S. A.; Kolopack, P.; Lane, S.; Lougheed, T.; Nerlich, B.; Ogbogu, U.; O'Riordan, K.; Ouellette, C.; Spear, M.; Strauss, S.; Thavaratnam, T.; Willemse, L.; Caulfield, T.",
+      "database": "europe_pmc",
+      "doi": "10.1038/nbt0609-514",
+      "source": "Nature Biotechnology",
+      "source_site": "https://doi.org/10.1038/nbt0609-514",
+      "title": "Science communication reconsidered",
+      "url": "https://doi.org/10.1038/nbt0609-514",
+      "year": 2009
+    },
+    {
+      "authors": "Sumner, P.; Vivian-Griffiths, S.; Boivin, J.; Williams, A.; Venetis, C. A.; Davies, A.; Ogden, J.; Whelan, L.; Hughes, B.; Dalton, B.; Boy, F.; Chambers, C. D.",
+      "database": "europe_pmc",
+      "doi": "10.1136/bmj.g7015",
+      "source": "BMJ",
+      "source_site": "https://doi.org/10.1136/bmj.g7015",
+      "title": "The association between exaggeration in health related science news and academic press releases: retrospective observational study",
+      "url": "https://doi.org/10.1136/bmj.g7015",
+      "year": 2014
+    },
+    {
+      "authors": "Crameri, F.; Hason, S.",
+      "database": "europe_pmc",
+      "doi": "10.1016/j.patter.2024.100972",
+      "source": "Patterns",
+      "source_site": "https://doi.org/10.1016/j.patter.2024.100972",
+      "title": "Navigating color integrity in data visualization",
+      "url": "https://doi.org/10.1016/j.patter.2024.100972",
+      "year": 2024
+    },
+    {
+      "authors": "Senft, R. A.; Diaz-Rohrer, B.; Colarusso, P.; Swift, L.; Jamali, N.; Jambor, H.; Pengo, T.; Brideau, C.; Llopis, P. M.; Uhlmann, V.; Kirk, J.; Gonzales, K. A.; Bankhead, P.; Evans, E. L.; Eliceiri, K. W.; Cimini, B. A.",
+      "database": "europe_pmc",
+      "doi": "10.1371/journal.pbio.3002167",
+      "source": "PLoS Biology",
+      "source_site": "https://doi.org/10.1371/journal.pbio.3002167",
+      "title": "A biologist's guide to planning and performing quantitative bioimaging experiments",
+      "url": "https://doi.org/10.1371/journal.pbio.3002167",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A microscope photograph in a news story often arrives wearing colours that the specimen never had. A virus glows red against a blue field. A cell boundary shines green. A bacterium looks orange, metallic, and almost solid enough to touch. The image is memorable precisely because the colour does visual work. It separates structures, guides the eye, and gives an invisible scale a public face. Yet the caption may say only that scientists photographed the organism, as if the camera had simply opened a window. That omission is the problem examined here. When colour has been assigned during processing, silence lets readers treat a code as a natural property [1].\n\nThe distinction matters because microscopy is not ordinary photography at a smaller size. Some microscopes record light that human eyes could in principle see. Others record fluorescence from labels attached to chosen molecules. Electron microscopes record signals that have no natural colour at all. In each case, the published picture is a translation from measurements into a visible display. Image-manipulation guidance has long warned that adjustments must not mislead readers about what the data show [1][2]. A false-colour image is not dishonest by itself. It becomes misleading when the translation is hidden and the reader is invited to admire the specimen's supposed appearance.\n\nScience news intensifies this risk because the image often travels farther than the article. A reader may meet the photograph in a social feed, a school slide, or a thumbnail beside a headline. The caption may be shortened, separated, or lost altogether. Even when the caption survives, it usually names the organism and the discovery before it explains the picture. Figure guidance for life-science publications stresses that image-based figures need enough annotation for a reader to interpret them without guessing [3]. A news caption faces the same duty with less space and a less specialised audience. Brevity therefore has to be designed, not used as an excuse for omission.\n\nThis article proposes a novel caption-disclosure framework for false-colour microscope photographs in general science news. The contribution is deliberately narrow and practical. It does not judge whether a colour palette is beautiful, whether a microscope was well operated, or whether the underlying experiment was sound. It asks a smaller question with large interpretive consequences. Can a reader tell, from the caption alone, that colour was added, what each colour stands for, how large the scene is, what processing was applied, and where the image came from? Those five fields turn an attractive picture into a readable piece of evidence.\n\nThe argument proceeds through an invented composite newsroom scenario, stated openly so that no real outlet or laboratory is assessed. Forty-eight microscope images are imagined across virus, cell, tissue, and materials stories. Each image first receives the kind of short caption that names the subject and the finding. Each then receives a framework caption built from five disclosure fields. The comparison counts completeness, caption length, and the false inferences that each version leaves open. The aim is not to simulate every newsroom. The aim is to show which missing sentence does the most damage, and how cheaply that damage can be repaired.\n\nA concrete invented example shows how little text the repair requires. Consider a caption that reads only that a virus attacks a human cell, credited to a university laboratory. The sentence sounds complete, yet it leaves every visual question open. A framework caption for the same image says that colour was added after imaging. It states that red marks the virus, green marks the cell surface, and blue marks the cell nucleus. It adds that the field of view is twelve micrometres wide and that two signal channels were merged. The second caption is longer by roughly thirty words. It is also the first caption that actually describes the picture the reader is looking at [3].\n\nGeneral knowledge is the right home for this question, because the skill at stake belongs to every reader rather than to one laboratory discipline. A citizen who can ask whether colour was added to a microscope photograph can ask the same question about a satellite map, a medical scan, or a weather chart. The habit is a small defence against a large class of visual misunderstandings. It also respects the real achievement behind the image. Making invisible structures visible is difficult, skilled work. Describing that work honestly in the caption honours it better than pretending that the structures posed for a portrait in their own colours."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Scientific images carry a special authority because they appear to show rather than argue. A graph announces its abstraction through axes and numbers. A microscope photograph can hide its abstraction behind texture, shadow, and colour. Readers may therefore grant it the status of direct sight. Rossner and Yamada warned that image manipulation becomes ethically serious when it changes what a viewer reasonably takes the image to prove [1]. False colour sits inside that warning even when no pixel has been moved. Assigning red to one structure and green to another is an interpretive act. It tells the eye where importance lies before the reader has read a single explanatory word.\n\nCromey's ethical guidelines for scientific digital images draw a useful line between processing that clarifies data and processing that creates a false impression [2]. The line does not ban colour assignment, contrast adjustment, or cropping. It asks whether the published image remains a fair representation and whether material changes are disclosed. That principle transfers well from journal figures to news photographs. A newsroom may not know the detector settings or the full acquisition protocol. It can still ask the source laboratory a plain question. Was this colour present in the specimen, produced by a fluorescent label, or added afterwards to distinguish structures? The answer belongs in the caption whenever the colours are conspicuous.\n\nFigure-design research adds a second principle, namely that annotation is part of the evidence rather than decoration after the evidence. Jambor and colleagues recommend clear labels, scale information, and legends that let readers identify what each visual element represents [3]. In a false-colour micrograph, the legend function is often missing entirely. Readers see three colours but receive no map from colour to structure, molecule, or signal channel. They may assume that the brightest region is the most abundant material. They may assume that touching colours mean physical contact. They may assume that a smooth coloured surface was smooth in the specimen. A channel map blocks those guesses by naming the code.\n\nColour choice itself can also mislead, even after disclosure. Crameri, Shephard, and Heron showed that rainbow colour maps distort data perception and create artificial boundaries where the underlying values change smoothly [4]. A microscope image is not always a quantitative colour map, but the warning still applies. Saturated bands can make gradual variation look like separate territories. Red can imply danger, heat, or activity where the measurement meant only presence. Green can imply safety or life where the label meant only location. Disclosure therefore needs two layers. The caption should say that colour was added, and the channel map should prevent emotional colour associations from replacing the measured meaning.\n\nThe older visualisation literature makes the same point from a different direction. Borland and Taylor argued that rainbow colour maps remain harmful because hue order does not match perceived magnitude order [5]. Readers cannot reliably tell whether yellow means more than green or less than red. In a news micrograph, that ambiguity can turn a display choice into a false ranking of structures. A caption cannot repair a poor palette completely. It can, however, refuse to let the palette speak without a key. Naming each colour's referent converts an impression of intensity into a checkable statement about identity. That conversion is the theoretical heart of the present framework.\n\nAccessibility supplies a third principle that newsrooms often treat as optional. Wong explained that colour-vision deficiency can make red-green distinctions unreliable for a substantial minority of readers [6]. A caption that relies only on colour names still helps those readers, because the words identify structures that the eye may not separate. The help is incomplete if two channels differ only by a confusable hue pair. Colour-coding guidance therefore recommends redundant cues, direct labels, and palettes chosen for distinguishability rather than decoration [7]. For a news caption, redundancy can be verbal. The caption can name the structure, its position, and its assigned colour in one clause. A reader who cannot separate the hues still receives the map.\n\nPalette tools now make accessible choices easier to test before publication. Steenwyk and Rokas provided colourblind-friendly palettes and extensions aimed at publication-quality scientific figures [8]. A newsroom need not adopt any particular software to benefit from the underlying lesson. It can ask whether the supplied image survives greyscale printing and common colour-vision simulations. If the answer is no, the caption becomes even more important, because words must carry distinctions that colour alone cannot carry for every reader. Accessibility is thus not a separate courtesy added after accuracy. It is one of the conditions under which the image communicates accurately at all.\n\nThe final theoretical strand concerns exaggeration in science communication. Bubela and colleagues argued that science communication should be reconsidered as a shared responsibility among researchers, institutions, journalists, and publics [9]. Sumner and colleagues found that exaggeration in health news was associated with exaggeration already present in academic press releases [10]. Images can carry exaggeration more quietly than headlines. A dramatic false-colour photograph may imply direct visibility, natural vividness, and settled certainty at once. If the press release supplies the image without a disclosure sentence, the newsroom may reproduce the implication innocently. The framework below therefore treats the caption as a correction point. It gives editors a routine place to restore what the supply chain dropped.\n\nA further distinction separates three kinds of colour that news captions routinely blur together. The first kind is specimen colour, visible because the material itself absorbs or reflects light in a particular way. The second kind is label colour, produced when a fluorescent marker attached to a chosen molecule emits light under excitation. The third kind is display colour, assigned by software to a signal that arrived without any hue. These three kinds carry different evidential meanings. Specimen colour can support claims about appearance. Label colour supports claims about the location of the labelled molecule, subject to the quality of the labelling. Display colour supports claims only about the mapping chosen by whoever processed the image. A caption that uses the single word coloured for all three cases invites readers to transfer evidence from one kind to another [2].\n\nThe history of microscopy makes this blurring understandable, though not harmless. Early microscopists drew what they saw, and their drawings openly carried the hand of the observer. Photography later promised mechanical objectivity, and that promise still clings to microscope images in public imagination. Digital processing has quietly returned the observer's hand, now exercised through channel assignment, contrast curves, and colour tables. The hand is not a scandal. Every visualisation requires choices, and good choices reveal structure that raw signals hide. The scandal begins only when the choices are presented as if no choice had been made. Disclosure restores the honest position that earlier scientific illustrators occupied by necessity. It admits that a person translated measurements into a picture, and it says how [1][4].\n\nSemiotics offers a compact vocabulary for the same problem. A natural-colour photograph functions partly as an icon, resembling the thing it shows. A false-colour micrograph functions mainly as a symbol, where hues stand for structures by convention rather than by resemblance. Trouble arises when a symbol is presented in the visual clothing of an icon. Readers apply the reading habits of resemblance to an image that requires the reading habits of a legend. The caption is the place where the image's true mode can be declared. One clause announcing assigned colour switches the reader from resemblance mode to legend mode. That switch is small, cheap, and decisive for everything the reader subsequently infers [4][7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite scenario, not a survey of real publications. The sample consists of 48 imagined microscope photographs prepared for general science news. Twelve show viruses or bacteria, twelve show cells, twelve show tissues, and twelve show materials or mineral surfaces. Every image in the sample uses assigned colour that a reader could mistake for natural appearance. That selection criterion is essential. Images whose colour plainly comes from a stained specimen under ordinary light are excluded, because they raise a different disclosure question. The audit concerns only cases where added colour needs to be declared.\n\nThe first step assigns each image a baseline caption in the short style common in fast news production. A baseline caption names the subject, states the finding in one clause, and credits the source institution. It does not mention added colour unless the source material happened to mention it. In the invented scenario, only 9 of the 48 baseline captions contain any colour disclosure. The second step rewrites each caption under the proposed framework. The rewrite adds five fields in a fixed order. The fields are an added-colour statement, a channel-to-structure map, a scale statement, a processing note, and a source note. Fixed order matters because editors can check completeness at a glance.\n\nThe criteria for each field are binary and deliberately strict. The added-colour statement must say in plain words that colour was added or assigned, not merely that the image was enhanced. The channel map must name every conspicuous colour and the structure or signal it represents. The scale statement must give a scale bar value, a magnification with a reference size, or the width of the field of view. The processing note must mention cropping, contrast adjustment, merging of channels, or state that no further processing was reported. The source note must identify the laboratory, agency, or publication that supplied the image. A field receives one point only when a non-specialist reader could use it without opening the article.\n\nThe procedure then compares the two caption versions image by image. For each version, the analysis records the completeness score from zero to five, the caption word count, and the false inferences left open. Four inference risks are coded throughout the audit. The first is natural-colour inference, where the reader believes the specimen really looks that way. The second is identity inference, where the reader guesses which structure each colour marks. The third is size inference, where the reader has no reliable sense of scale. The fourth is contact inference, where merged or touching colours are read as proof of physical interaction. These risks follow directly from the theoretical background on image integrity and figure annotation [1][3].\n\nTwo safeguards keep the invented scenario honest. First, every number in the Development section is labelled as part of the composite scenario, so no count can be mistaken for fieldwork. Second, the framework is tested against hard cases rather than easy ones. The sample includes a merged fluorescence image where colours overlap, an electron micrograph with metallic-looking surfaces, and a materials image where colour encodes height rather than identity. Those cases follow the caution that colour integrity depends on what the colour represents, not only on whether it is attractive [11]. A framework that works only for simple two-colour cell images would not be worth proposing.\n\nThe review of sources followed the same discipline as the caption audit. Each reference was selected because it addresses image integrity, colour perception, figure annotation, accessibility, or exaggeration in science communication. Quantitative bioimaging guidance was included because it connects image acquisition choices to later interpretation [12]. No reference is used as decoration. Every source supports at least one field, one inference risk, or one limit stated in the discussion. That source discipline mirrors the caption discipline. In both cases, the reader should be able to trace a claim back to the thing it represents.\n\nThe audit also records who could plausibly supply each missing field, because a framework that demands unobtainable information will be abandoned. The added-colour statement can be supplied by the picture desk after one question to the source. The channel map normally exists in the original figure legend or the laboratory's image description. The scale exists in the acquisition metadata even when the scale bar was cropped away. The processing note is the hardest field, because press offices rarely volunteer it. The source note is the easiest field and the most often shortened during layout. Recording the supplier of each field turns the checklist into a workflow. Each missing field generates a named request to a named desk, rather than a general wish for better captions [9].\n\nA worked scoring example clarifies the binary criteria. Suppose a caption says that a coloured electron micrograph shows a bacterium beside a human cell, credited to a research institute. That caption earns only the source point, because coloured does not say that colour was added. Suppose the caption instead says that colour was added to separate the bacterium, shown in orange, from the cell surface, shown in grey. It now earns the disclosure and map points as well. Adding that the field is eight micrometres wide earns the scale point. Adding that contrast was adjusted after imaging earns the processing point. The example shows that the score rewards usable information, not elegant phrasing. Any editor can apply the same test without specialist training [2][3]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central finding of the composite audit is that baseline captions fail at the first field, before subtler questions arise. Only 9 of 48 baseline captions state that colour was added. The remaining 39 captions leave the most basic question unanswered. A reader of those captions can admire the red virus, the green cell boundary, or the orange bacterium without any signal that the colours were assigned. This result shows why disclosure cannot depend on individual editorial memory. When the sentence is optional, the invented newsroom omits it in most cases, usually while believing that the caption is already informative because it names the organism and the discovery.\n\nThe framework changes the picture sharply, and the evidence is summarised in the first table. Fully reconstructable captions, meaning captions scoring five of five fields, rise from 7 of 48 under the baseline to 44 of 48 under the framework. Mean completeness rises from 1.42 fields to 4.79 fields per caption. The four framework captions that still fall short miss a processing or source detail, because the imagined source material does not state whether contrast was adjusted or who supplied the file. That residual gap is instructive. A caption framework can require a field, but it cannot invent the underlying fact. Where the source is silent, the honest caption says that processing was not reported, and the editor knows to ask next time.\n\nCaption length is the usual objection, so the audit measures it directly. Baseline captions average 24 words in the composite scenario. Framework captions average 55 words. The increase is 31 words, roughly two short sentences. That cost buys the added-colour statement, the channel map, and the scale in most cases. The finding demonstrates that the barrier is habit rather than space. A caption of 55 words remains shorter than many photo credits and social-media summaries. Editors who fear clutter can shorten the finding clause, because the article body already carries the discovery claim. The caption's unique job is to explain the picture, and the framework returns it to that job.\n\nThe channel map proves to be the second most valuable field after the added-colour statement. In the baseline version, only 11 of 48 captions name what each colour represents. Readers must guess whether green marks a membrane, a protein, a living region, or simply the background. Under the framework, 46 of 48 captions carry a complete map. The two exceptions involve a height-encoded materials image where colour represents elevation bands rather than separate structures. That exception improves the framework rather than weakening it. The map field must allow two forms, namely colour-to-structure for labelled channels and colour-to-quantity for encoded measurements. Crameri and Hason's account of colour integrity supports exactly that distinction [11].\n\nScale disclosure shows a different pattern. Baseline captions include a usable scale statement in 18 of 48 cases, usually when the source image already contains a scale bar. Framework captions reach 45 of 48, because the checklist forces the editor to transcribe the scale bar into words. Transcription matters more than it may seem. Scale bars are cropped out when images are resized for thumbnails or social cards. A scale stated in the caption survives cropping and remains available to screen readers. The result also exposes a quiet dependency. When the source supplies no scale at all, the caption cannot repair the omission, and the image should be treated as illustration rather than evidence until the scale arrives.\n\nThe inference-risk coding shows where the practical benefit concentrates. Natural-colour inference remains open in 39 baseline captions and in none of the framework captions, because the added-colour statement is mandatory. Identity inference remains open in 37 baseline captions and in 2 framework captions. Size inference remains open in 30 baseline captions and in 3 framework captions. Contact inference is harder to close. It remains open in 21 baseline captions and still in 9 framework captions, mainly where merged fluorescence channels overlap. A caption can warn that overlap shows signal coincidence in the image, not proven physical binding. That warning helps, but it cannot fully undo the visual suggestion of touching colours.\n\nAccessibility results reinforce the value of verbal redundancy. In the composite scenario, 14 of the 48 images rely on a red-green distinction as their main channel contrast. Under baseline captions, readers with red-green colour-vision deficiency receive neither a usable colour separation nor a verbal map in 12 of those 14 cases. Under framework captions, every one of those images gains a written channel map. The map does not change the pixels, and a better palette would still be preferable [6][8]. It does, however, give every reader the same propositional content. Two readers may see different hues, but both can read that the outer ring is the cell boundary and the inner spots are the labelled protein.\n\nThe discussion must also face the strongest counterargument, which is that readers already know microscope images are coloured artificially. Some experienced readers do know this, especially for electron micrographs of viruses. The audit's answer is that caption policy should not be built for the most experienced reader. School students, general readers, and readers meeting the image outside the article have no reliable way to know which colours were assigned. Even experienced readers cannot know the channel map from general knowledge. Knowing that colour was probably added does not tell anyone whether blue marks the nucleus, the background, or a height band. Disclosure serves the expert as a key and the novice as a warning, in the same sentence.\n\nA second counterargument holds that dramatic colour is needed to win attention for science. The framework does not dispute the attention value of vivid images. It disputes only the silent borrowing of natural appearance. A caption that says colour was added to distinguish the virus from the cell surface keeps the drama and removes the deception. Indeed, the disclosure can heighten wonder rather than reduce it. Readers learn that an invisible structure was made visible by a deliberate act of translation. That is a more accurate story about microscopy than the fiction of a tiny camera photographing a red virus. Honest captions therefore protect both trust and fascination, which science communication needs together [9].\n\nThe limits of this theoretical audit are plain and should not be softened. The 48 images, the caption counts, and the word averages are invented composite values, so they demonstrate the framework's logic rather than measuring any real newsroom. A field study could code real captions across outlets and test reader inference directly. Such a study would probably find wide variation by desk, source agency, and story type. It might also find that some captions disclose colour in the article body rather than under the image. The framework would still be useful there, because it defines what counts as disclosure and where the reader needs it. A claim that cannot be checked in the caption has not yet reached the reader who meets the image alone.\n\nOne further refinement emerges from the hard cases in the sample. When colour encodes a quantity, such as height, temperature, or signal intensity, the caption should name the quantity and its direction. Saying that red means higher and blue means lower is better than naming colours without a scale of meaning. When colour marks identity, the caption should name each structure once and avoid repeating the map in the article text. When channels are merged, the caption should say that the image is a composite of separate signals. These three sentence patterns cover the sample's difficult images without lengthening the caption much. They also give picture editors a small set of approved phrasings, which is how a framework survives deadline pressure.\n\nThe broader implication reaches beyond microscopy. Any scientific image whose colours, contrast, or viewpoint were constructed during processing needs the same caption discipline. Astronomy photographs, medical scans, weather visualisations, and materials renderings all translate measurements into display choices. The five fields proposed here transfer with minor changes to those domains. Added colour becomes assigned colour, the channel map becomes a layer map, and scale becomes spatial or temporal extent. The underlying principle does not change. A picture that was built from data should carry a short account of how it was built, placed where the reader actually meets the picture.\n\nThe order of the five fields also matters, and the composite audit tests it implicitly. The added-colour statement comes first because it changes how every later word is read. Once readers know that colour was assigned, the channel map reads as a key rather than as a description of appearance. The scale statement comes before the processing note because size is usually more important to a general reader than contrast history. The source note comes last because credit, while ethically necessary, does not help interpret the pixels. This ordering follows the principle that captions should answer the reader's questions in the order the picture provokes them. What am I seeing, what does each colour mean, how big is it, how was it made, and who made it [3].\n\nPicture-desk workflow is where the framework either lives or dies. In the invented scenario, baseline captions fail mainly at handover points. The laboratory sends a figure legend written for specialists. The press office shortens it into a discovery claim. The newsroom shortens it again to fit the layout. Each shortening removes exactly the clauses that explain the image, because those clauses look like technical detail to a non-specialist editor. The five-field checklist interrupts that cascade at the final desk. It does not require the editor to understand fluorescence or electron scattering. It requires only that five questions receive answers before publication. That is a realistic demand on a busy desk, and realism is a design requirement rather than a concession [9][10].\n\nThere is also a cumulative effect that single-image analysis understates. Readers who repeatedly meet undisclosed false colour learn a false visual vocabulary. They learn that viruses are red, that bacteria are orange, and that cell nuclei are blue, as if these were facts of nature. Later corrections then have to fight an established picture rather than inform a blank mind. Consistent disclosure teaches the opposite habit. Readers learn to ask what each colour stands for, which is the correct first question for any constructed scientific image. That habit transfers to astronomy photographs, medical scans, and climate maps. A caption policy for microscope photographs is therefore also a small piece of general visual literacy, taught at the exact moment when the reader is looking at the evidence [4][11].\n\nThe audit's treatment of merged channels deserves separate emphasis, because overlap is where colour most easily overclaims. When two fluorescence signals occupy the same pixel, the merged image shows a third colour that neither channel possessed alone. Readers naturally read that blended colour as a substance, a reaction, or a physical union. The correct reading is narrower. Two signals were recorded at the same location within the resolution of the instrument. A framework caption states that the image merges separate signals and names each channel before mentioning overlap. That wording preserves the genuine finding, which is spatial coincidence worth investigating. It refuses the stronger claim that the coloured blend proves binding, entry, or causation. Few caption sentences protect a larger inferential distance than that one [1][12].\n\nSource credit, the least interpretive field, still earns its place in the framework. A named source lets readers and editors trace the image back to its original legend, where channel details and scale usually survive. It also creates accountability for the disclosure itself. If a laboratory repeatedly supplies dramatic images without colour information, the pattern becomes visible and correctable. If a newsroom repeatedly strips disclosure during layout, that pattern also becomes visible. The source note therefore supports the other four fields over time, even though it explains no pixel directly. Accountability is part of accuracy in a supply chain where images pass through several hands before reaching the public [9][10]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this audit is that false colour is not the problem. Undisclosed false colour is the problem. A microscope photograph may legitimately use red, green, and blue to separate structures that no eye could see in natural light. The caption crosses into misleading territory only when it lets readers believe that the specimen presented itself in those colours. Image-integrity guidance has made that point for journal figures for two decades [1][2]. The present framework extends the same duty to the news caption, where the audience is broader and the image travels farther from its original context.\n\nThe five-field framework offers a practical remedy with a measured cost in the composite scenario. An added-colour statement, a channel-to-structure or colour-to-quantity map, a scale statement, a processing note, and a source note raised fully reconstructable captions from 7 to 44 of 48 images. The average caption grew by 31 words. In exchange, natural-colour inference was closed in every case, and identity and size inference were closed in nearly every case. Those gains follow from routine rather than talent. A checklist applied at the picture desk outperforms good intentions remembered under deadline pressure, which is why the framework is stated as fields rather than advice.\n\nEditors can adopt the framework in one sentence pattern and one checking habit. The sentence pattern is simple. Colour was added to distinguish the named structures, the scale is stated, and the source is credited. The checking habit is equally simple. No conspicuous colour reaches publication without a map, and no map reaches publication without the disclosure that the colour was assigned. Accessible palettes and redundant verbal labels should accompany that habit wherever the source image allows them [6][7][8]. Where the source cannot supply scale or processing information, the caption should say so plainly instead of filling the gap with confident silence.\n\nFuture work should test the framework on real captions and real readers. A coding study could measure how often current science news discloses added colour, and an experiment could measure whether disclosure changes what readers believe about the specimen. Until those results arrive, the theoretical case is already strong. Readers cannot interpret a code they have not been told is a code. Giving them the key costs two short sentences. Withholding the key costs accuracy, accessibility, and trust, while gaining nothing except a slightly shorter caption under a picture that deserves better.\n\nThe framework also gives teachers and students a usable classroom rule. When a microscope image appears in a lesson, the first questions should concern the caption rather than the organism. Was colour added, what does each colour mark, and how large is the field of view? Those questions take one minute and prevent the commonest misreading before discussion begins. They also model a transferable scientific habit. Evidence arrives through instruments and processing choices, and reading evidence includes reading the account of how it was produced. A caption that answers the five fields makes that lesson available to every reader, not only to students whose teacher remembers to ask [3][12].\n\nThe final measure of the framework is whether it changes the first question a reader asks. Under a silent caption, the first question is what the colourful object is. Under a disclosure caption, the first question becomes what each colour was assigned to show. That second question is the beginning of scientific reading. It treats the image as evidence produced by instruments, labels, and choices, rather than as a window opened onto a tiny coloured world. Newsrooms that teach that question, caption by caption, give their readers more than a fact about one virus or one cell. They give them a durable way to read every constructed image that follows [4][11].\n\nNone of this requires new technology, new law, or new money. It requires a sentence, a map, a scale, a processing note, and a credit, checked before the image is released. That modesty is the framework's strength. Reforms that depend on rare expertise fail on ordinary deadlines. A five-field caption check can be taught in one newsroom meeting and applied by whoever prepares the image. The result is a public picture that carries its own instructions for honest reading, which is the least a scientific image owes the people it asks to believe it [2][3]."
+    }
+  ],
+  "slug": "false-colour-microscope-photo-caption-disclosure-channel-map-audit",
+  "tables": [
+    {
+      "caption": "Invented composite caption completeness under the short-caption baseline and the five-field disclosure framework, 48 false-colour microscope images.",
+      "rows": [
+        [
+          "Disclosure field",
+          "Baseline captions",
+          "Framework captions",
+          "Gain"
+        ],
+        [
+          "Added-colour statement",
+          "9 of 48",
+          "48 of 48",
+          "39 captions"
+        ],
+        [
+          "Channel or quantity map",
+          "11 of 48",
+          "46 of 48",
+          "35 captions"
+        ],
+        [
+          "Scale statement",
+          "18 of 48",
+          "45 of 48",
+          "27 captions"
+        ],
+        [
+          "Processing note",
+          "14 of 48",
+          "46 of 48",
+          "32 captions"
+        ],
+        [
+          "Source note",
+          "16 of 48",
+          "45 of 48",
+          "29 captions"
+        ],
+        [
+          "All five fields",
+          "7 of 48",
+          "44 of 48",
+          "37 captions"
+        ],
+        [
+          "Mean completeness",
+          "1.42 fields",
+          "4.79 fields",
+          "3.37 fields"
+        ],
+        [
+          "Mean caption length",
+          "24 words",
+          "55 words",
+          "31 words"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "False inferences left open by each caption version in the invented composite scenario; lower counts are better.",
+      "rows": [
+        [
+          "Inference risk",
+          "Baseline open",
+          "Framework open",
+          "Caption repair"
+        ],
+        [
+          "Natural-colour inference",
+          "39 of 48",
+          "0 of 48",
+          "State that colour was added"
+        ],
+        [
+          "Identity inference",
+          "37 of 48",
+          "2 of 48",
+          "Map each colour to its structure"
+        ],
+        [
+          "Size inference",
+          "30 of 48",
+          "3 of 48",
+          "Transcribe the scale into words"
+        ],
+        [
+          "Contact inference",
+          "21 of 48",
+          "9 of 48",
+          "Warn that overlap is signal coincidence"
+        ],
+        [
+          "Red-green-only contrast without a verbal map",
+          "12 of 14",
+          "0 of 14",
+          "Give every channel a written label"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; inference-risk coding by the author."
+    }
+  ],
+  "title": "The Colour Was Added Later: A Caption-Disclosure and Channel-Map Audit for False-Colour Microscope Photographs in Science News"
+}
