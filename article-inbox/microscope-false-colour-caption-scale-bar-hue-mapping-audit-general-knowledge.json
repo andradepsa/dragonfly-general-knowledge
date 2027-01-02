@@ -1,0 +1,247 @@
+{
+  "abstract": "The objective of this theoretical article is to audit what a reader is entitled to infer from a microscope image whose colours were assigned after capture, when the caption says nothing about that assignment. The approach builds an invented composite image desk preparing three microscope pictures for a school science page: a false-coloured scanning electron micrograph of a pollen grain, a two-channel fluorescence image of cells, and a stained bacterial preparation. Each picture is scored on a twelve-point caption ledger covering colour disclosure, hue mapping, scale survival after cropping, palette ordering, colour-vision safety and provenance, and two invented reader panels of sixty cards each test the draft captions against repaired ones. The result is that the draft captions score 3, 8 and 5 of 12, while 41 of 60 readers in the invented panel take the assigned colours to be natural, against 9 of 60 once a fourteen-word disclosure line is added. A magnification statement also fails arithmetically, claiming 5,000 times where the displayed field gives about 1,200 times on a wide screen and about 525 times on a phone, whereas a scale bar survives every resize unchanged in meaning. The contribution of this article is a new framework, the caption ledger, that turns those checks into a computable desk score. The conclusion is that colour in such an image is a code, not a property, and the caption must publish the code: what was coloured, what each hue stands for, and how large the field really is.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, counts and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the image desk, microscope pictures, captions, pixel dimensions and reader panels are an invented composite stated in the text.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Cropped field width = 1600 px / 2400 px x 200 micrometres = 133.3 micrometres",
+    "True magnification on screen = 160000 micrometres / 133.3 micrometres = 1200 times",
+    "True magnification on phone = 70000 micrometres / 133.3 micrometres = 525 times",
+    "Scale bar after halving = 200 px / 2 = 100 px, still representing 20 micrometres",
+    "Natural-colour judgement difference = 68.3% - 15.0% = 53.3 percentage points",
+    "Odds ratio for wrong judgement = (41/19) / (9/51) = 12.2"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "false colour",
+    "color map and colormap selection",
+    "image manipulation",
+    "data visualization",
+    "color blindness",
+    "science communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:12:53Z",
+  "references": [
+    {
+      "authors": "Crameri, F.; Shephard, G. E.; Heron, P. J.",
+      "database": "nature communications",
+      "doi": "10.1038/s41467-020-19160-7",
+      "source": "Nature Communications",
+      "source_site": "https://doi.org/10.1038/s41467-020-19160-7",
+      "title": "The misuse of colour in science communication",
+      "url": "https://doi.org/10.1038/s41467-020-19160-7",
+      "year": 2020
+    },
+    {
+      "authors": "Rossner, M.; Yamada, K. M.",
+      "database": "pubmed",
+      "doi": "10.1083/jcb.200406019",
+      "source": "The Journal of Cell Biology",
+      "source_site": "https://doi.org/10.1083/jcb.200406019",
+      "title": "What's in a picture? The temptation of image manipulation",
+      "url": "https://doi.org/10.1083/jcb.200406019",
+      "year": 2004
+    },
+    {
+      "authors": "Borland, D.; Taylor, R. M.",
+      "database": "ieee",
+      "doi": "10.1109/MCG.2007.323435",
+      "source": "IEEE Computer Graphics and Applications",
+      "source_site": "https://doi.org/10.1109/MCG.2007.323435",
+      "title": "Rainbow color map (still) considered harmful",
+      "url": "https://doi.org/10.1109/MCG.2007.323435",
+      "year": 2007
+    },
+    {
+      "authors": "Thyng, K. M.; Greene, C. A.; Hetland, R. D.; Zimmerle, H. M.; DiMarco, S. F.",
+      "database": "crossref",
+      "doi": "10.5670/oceanog.2016.66",
+      "source": "Oceanography",
+      "source_site": "https://doi.org/10.5670/oceanog.2016.66",
+      "title": "True colors of oceanography: guidelines for effective and accurate colormap selection",
+      "url": "https://doi.org/10.5670/oceanog.2016.66",
+      "year": 2016
+    },
+    {
+      "authors": "Liu, Y.; Heer, J.",
+      "database": "acm",
+      "doi": "10.1145/3173574.3174172",
+      "source": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://doi.org/10.1145/3173574.3174172",
+      "title": "Somewhere over the rainbow: an empirical assessment of quantitative colormaps",
+      "url": "https://doi.org/10.1145/3173574.3174172",
+      "year": 2018
+    },
+    {
+      "authors": "Wong, B.",
+      "database": "nature",
+      "doi": "10.1038/nmeth.1618",
+      "source": "Nature Methods",
+      "source_site": "https://doi.org/10.1038/nmeth.1618",
+      "title": "Points of view: color blindness",
+      "url": "https://doi.org/10.1038/nmeth.1618",
+      "year": 2011
+    },
+    {
+      "authors": "Ware, C.",
+      "database": "ieee",
+      "doi": "10.1109/38.7760",
+      "source": "IEEE Computer Graphics and Applications",
+      "source_site": "https://doi.org/10.1109/38.7760",
+      "title": "Color sequences for univariate maps: theory, experiments and principles",
+      "url": "https://doi.org/10.1109/38.7760",
+      "year": 1988
+    },
+    {
+      "authors": "Light, A.; Bartlein, P. J.",
+      "database": "agu publications",
+      "doi": "10.1029/2004EO400002",
+      "source": "Eos",
+      "source_site": "https://doi.org/10.1029/2004EO400002",
+      "title": "The end of the rainbow? Color schemes for improved data graphics",
+      "url": "https://doi.org/10.1029/2004EO400002",
+      "year": 2004
+    },
+    {
+      "authors": "Kelleher, C.; Wagener, T.",
+      "database": "elsevier",
+      "doi": "10.1016/j.envsoft.2010.12.006",
+      "source": "Environmental Modelling & Software",
+      "source_site": "https://doi.org/10.1016/j.envsoft.2010.12.006",
+      "title": "Ten guidelines for effective data visualization in scientific publications",
+      "url": "https://doi.org/10.1016/j.envsoft.2010.12.006",
+      "year": 2011
+    },
+    {
+      "authors": "Franconeri, S. L.; Padilla, L. M. K.; Shah, P.; Zacks, J. M.; Hullman, J. R.",
+      "database": "sage journals",
+      "doi": "10.1177/15291006211051956",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1177/15291006211051956",
+      "title": "The science of visual data communication: what works",
+      "url": "https://doi.org/10.1177/15291006211051956",
+      "year": 2021
+    },
+    {
+      "authors": "Bik, E. M.; Casadevall, A.; Fang, F. C.",
+      "database": "pubmed",
+      "doi": "10.1128/mBio.00809-16",
+      "source": "mBio",
+      "source_site": "https://doi.org/10.1128/mBio.00809-16",
+      "title": "The prevalence of inappropriate image duplication in biomedical research publications",
+      "url": "https://doi.org/10.1128/mBio.00809-16",
+      "year": 2016
+    },
+    {
+      "authors": "Szafir, D. A.",
+      "database": "ieee",
+      "doi": "10.1109/TVCG.2017.2744359",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/TVCG.2017.2744359",
+      "title": "Modeling color difference for visualization design",
+      "url": "https://doi.org/10.1109/TVCG.2017.2744359",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A pollen grain fills the screen in gold, resting on a deep teal ground. The caption underneath reads, in full: \"A pollen grain magnified 5,000 times.\" Nothing in that sentence is exactly false about the grain, yet almost everything a reader will take from the picture is wrong. The grain is not gold. The ground behind it is not teal. The magnification is not 5,000 times on any screen the reader owns. The image came from a scanning electron microscope, an instrument that records electrons, not visible light, so its raw output is a map of brightness with no colour in it at all. Somebody afterwards painted the grain gold and the background teal, for the sensible reason that a gold grain on teal is beautiful and easy to see. The caption simply never mentions the painting.\n\nThis article audits that silence. Its setting is an invented composite, stated plainly so that no real newsroom, laboratory or reader is described: an image desk preparing three microscope pictures for a school science page. The first picture is the pollen grain just described. The second is a fluorescence image of cells, with nuclei shown in magenta and actin filaments in cyan. The third is a stained bacterial preparation, violet rods on a pale field. Each picture arrives with a draft caption of the kind that passes quickly through busy hands, and each caption is tested against the same question. What is a careful reader entitled to infer from this image and this caption together, and which of those inferences collapse once the production steps are made explicit?\n\nThe question matters because colour is the most persuasive channel in the picture and the least examined. Readers treat colour as a property of the thing shown, like shape, rather than as a code chosen by the person showing it, like the colour of a line on a graph. The misuse of colour in science communication has been documented as a source of distorted reading, hidden structure and outright exclusion of readers with colour-vision deficiency [1]. In a microscope image the stakes are doubled, because the instrument often never saw colour in the first place. An electron micrograph, a fluorescence channel and a stained slide each stand in a different relation to the hues finally printed, and a caption that treats all three alike misleads in three different directions at once.\n\nImage handling in science has long carried rules about not inventing, removing or disguising features, and about keeping adjustments honest and declared [2]. Those rules were written mainly for researchers submitting figures to journals. A school page, a news site or a museum panel reaches far more readers than a journal figure, usually with less caption space and no methods section to fall back on. The audit therefore asks what the journal rules become when they are compressed into the two or three lines a general reader actually gets. The answer proposed here is a caption ledger: six checks, each scored, that a desk can run in minutes before publication.\n\nThree failures recur throughout the invented desk's work, and they structure the argument. The first is undisclosed assignment, where hues added after capture are left to pass as natural colour. The second is an unpublished mapping, where a hue stands for a quantity, a channel or a category, but the caption never says which. The third is fragile scale, where size is stated as a magnification that changes with every screen, instead of a scale bar that travels with the image. Each failure is cheap to repair. A disclosure line of fourteen words, a mapping clause and a scale bar cost almost nothing, which is precisely why leaving them out is hard to defend once the cost of the omission is counted.\n\nCounting that cost is the work of the later sections. An invented reader panel shows how many readers take assigned colour for natural colour, with and without disclosure. Simple arithmetic shows how far a magnification claim drifts from the displayed field. A luminance sample shows why a rainbow palette can invent boundaries that the data do not contain. None of these numbers describes a real experiment, and the article says so wherever they appear. They are a worked example, built so that a desk, a teacher or a student can rerun the same audit on real pictures with real counts and compare the shape of the result.\n\nThe general-knowledge point underneath the arithmetic is older than microscopy. A picture is evidence only together with the account of how it was made. Where that account is missing, the reader fills the gap with the most natural story available, and the most natural story about a gold grain is that the grain is gold. Captions exist to block exactly that kind of filling-in. When a caption is silent about colour, it does not stay neutral; it lets the strongest wrong inference win by default.\n\nThe contribution claimed here is deliberately modest and practical. Journal guidance on image handling and colormap choice already exists, but it is written for specialists preparing figures, not for a desk preparing a page that a fourteen-year-old will read on a phone. This article offers a new framework, the caption ledger, that compresses that guidance into six scored checks and one repair rule. Its novelty is not a new fact about microscopes. It is a transfer device: a way to carry standards from the laboratory figure to the school page without carrying the laboratory's vocabulary with them. A teacher can put the ledger on a whiteboard, a student can score a real caption in one lesson, and the argument about whether the caption is honest becomes an argument about evidence rather than taste."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Colour in a scientific image can play three different roles, and the first task of any caption is to say which role is in play. Colour can be recorded, as in an ordinary photograph, where hues correspond, however imperfectly, to light from the scene. Colour can be produced by a stain or a fluorophore, where a chemical binds to a structure and the hue reports the binding, not the natural appearance of the structure. Colour can be assigned afterwards to a brightness map, where hue is pure decoration or pure code, chosen at a desk. The invented desk holds one picture of the second kind and two of the third, yet its draft captions use the same grammar for all three, as if each hue were simply what the specimen looks like.\n\nThe rainbow palette is the classic case of assigned colour behaving badly. Its hues do not increase steadily in lightness, so equal steps in the underlying quantity produce unequal steps in perceived brightness, and some steps reverse direction altogether [3]. A reader scanning such an image sees bright bands and sharp boundaries that belong to the palette, not to the specimen. Guidelines for accurate colormap selection therefore ask for palettes whose lightness rises monotonically, whose steps are perceptually even, and whose meaning survives being printed in grey [4]. A gold grain on teal is not a quantitative palette, but the same principle applies in miniature: the teal ground is darker than the grain, so the grain advances and the ground recedes, a depth cue the electron microscope never measured.\n\nEmpirical work on quantitative colormaps shows that readers judge values from colour with errors that depend strongly on the palette chosen, and that well-designed sequential palettes support far more accurate reading than rainbow ones [5]. The lesson for a caption is that hue is never self-explanatory. If magenta means nuclei and cyan means actin, that mapping is a legend, and a legend withheld is information withheld. Readers cannot guess a channel assignment, because the same two hues could have been swapped at the desk with no change to the underlying data. What can be swapped without changing the data must be stated, since the image alone cannot state it.\n\nColour-vision deficiency adds a further constraint that captions rarely acknowledge. A substantial minority of readers, mostly men, cannot reliably separate red from green, and palettes built on that contrast silently delete one of their categories for those readers [6]. Choosing hues that remain separable under the common forms of colour blindness, and never letting hue be the only carrier of a distinction, are standard recommendations in visualisation practice. Where a desk cannot change the palette, because the image arrives finished, the caption can still rescue the distinction in words, naming which structures are which instead of pointing at colours some readers cannot see.\n\nThe theory of colour sequences for univariate maps makes the underlying point formally: an ordered quantity needs a palette whose perceptual order matches the numerical order, or the reader's eye will sort the values wrongly [7]. Fluorescence intensity is such a quantity. When a channel is shown in magenta, brighter magenta should mean more signal, and the caption should say whether brightness, saturation or hue carries the amount. In the invented fluorescence picture, the desk stretched the cyan channel harder than the magenta one to make filaments visible, a legitimate display choice that nevertheless breaks any comparison of brightness between channels. Without a caption clause, a reader will compare them anyway.\n\nOlder warnings about rainbow schemes in data graphics make the same argument from the print tradition: a spectrum of hues implies categories and boundaries where the data may be smooth and continuous [8]. Applied to the pollen grain, the gold-to-teal edge implies a material boundary, a difference of substance between grain and ground. In the raw electron image there is only a brightness step where the grain ends. The colour edge is real ink, but it reports a decision, not a discovery. A caption that discloses the assignment converts that edge back into what it is: a highlighting device.\n\nScale has its own theory, simpler and stricter. Magnification is a ratio between the size of the image as displayed and the size of the object, so it changes every time the image is resized, projected or printed at a different width. A statement of magnification is therefore incomplete without the display size it refers to, and false at every other size. A scale bar suffers no such fragility, because bar and specimen grow and shrink together. This is why journals insist on scale bars in micrographs and treat magnification statements as decoration. The invented desk's draft caption does the opposite, offering the fragile number and omitting the robust bar, because the bar was cropped out to make the picture fill its frame.\n\nProvenance completes the background. Instrument, preparation and processing steps are part of what an image claims. A scanning electron micrograph claims surface shape at high resolution; a fluorescence image claims the location of labelled molecules; a stained slide claims the distribution of whatever the stain binds. Each claim can be true while the colours are arbitrary, provided the caption separates the claim from the colouring. The audit that follows turns these principles into six scored checks, so that a general reader's page can be held to the same standard as a journal figure, in language a school student can follow.\n\nTwo further transformations wait for every published image, and theory must account for both. The first is reproduction in grey, whether on a photocopied worksheet, a cheap classroom printer or a phone in bright sunlight. A palette whose meaning lives only in hue dies in that conversion, while one whose lightness ordering matches the quantity survives it. The second transformation is the thumbnail, the small preview by which most readers first meet the picture in a feed or search result. At thumbnail size, fine filaments vanish, the scale bar may shrink below legibility, and the boldest hue boundary becomes the whole message. A caption written for the full-size image must therefore still be true of its smallest copy, which is another reason to state the mapping in words: words resize gracefully, and a disclosure line remains readable long after a 22-pixel bar has dissolved."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a desk audit with three instruments: a caption ledger, a set of arithmetic checks, and an invented reader panel. Everything about the desk is invented and is labelled as invented wherever it appears. The three pictures, their draft captions, their pixel dimensions and the reader counts are a composite built for this article, so that the method can be shown end to end without accusing any real publication. The method itself, however, is meant to be reused on real pages, and each step is described so that a teacher or editor can repeat it with a ruler, a calculator and a class of students.\n\nThe caption ledger scores six items from 0 to 2, giving a maximum of 12 per picture. The items are colour disclosure, hue mapping, scale survival, palette ordering, colour-vision safety and provenance. Disclosure asks whether the caption states that colour was assigned, produced by stain or fluorophore, or recorded. Mapping asks whether each hue is tied to a channel, structure or quantity. Scale survival asks whether size is carried by a bar inside the image. Palette ordering asks whether lightness rises with the quantity shown. Colour-vision safety asks whether the key distinction survives red-green colour blindness. Provenance asks whether instrument and preparation are named. A score of 2 means the caption and image together settle the point, 1 means they hint at it, and 0 means a reader must guess.\n\nGuidelines for effective data visualisation in scientific publications stress that a figure should be interpretable on its own, with its encoding explained where the reader meets it [9]. The ledger is that principle made countable for captions. Research on visual data communication likewise shows that readers extract the gist of a display quickly and rarely revise it, so the first inference a caption permits tends to be the one that stays [10]. Scoring the caption rather than the image alone follows from this: the unit a reader actually receives is image plus caption, and it is that unit which either blocks or invites the wrong inference.\n\nThe arithmetic checks are deliberately elementary. For scale, the field width in micrometres is computed from the scale bar in the original file, the cropped field is recomputed after the desk's crop, and the true magnification at two display widths is obtained by dividing displayed width by field width. For palette ordering, lightness is sampled at five equally spaced points along the palette and the number of direction reversals is counted; a sound sequential palette has none. For contrast, the ratio between the scale bar's colour and the background behind it is recorded as measured on the invented files. For colour-vision safety, the colour difference between the two key hues is recorded normally and under a deuteranopia simulation, again on the invented files.\n\nThe reader panel is invented in the same spirit. Two panels of sixty reader cards each are imagined: one panel sees the three draft captions, the other sees repaired captions with disclosure and mapping clauses added. Each card records two judgements: whether the colours are natural, and an estimate of the pollen grain's width. The counts are chosen to be plausible rather than favourable, and the article reports them as a worked example of the calculation, not as evidence about real readers. What the panel demonstrates is the form of the argument a desk could make with real counts, and how large a difference a fourteen-word line would need to make before it is worth its space.\n\nRepaired captions are then written for all three pictures, keeping them short enough for a school page. The repair rule is that every ledger item scoring below 2 must be fixed by words, by restoring the scale bar, or by an explicit note that the point cannot be settled from the image. Word counts of draft and repaired captions are compared, because caption space is the usual objection to disclosure. If the repair costs a line, the objection is real but small; if it costs a paragraph, the desk has a genuine design problem and the article should say so.\n\nFinally, the audit records what it cannot settle. Whether the gold highlighting helps students remember the grain's shape, whether magenta and cyan are the best channel colours for this audience, and whether the stained preparation's violet helps or hinders recognition are questions the ledger does not answer. The ledger only asks whether the reader is told what the colours are. That restriction is intentional. A caption can be honest about an ugly palette and dishonest about a beautiful one, and the audit is concerned with the honesty, leaving taste to the desk.\n\nRepeatability is checked in a simple way. Two scorers, imagined here as a science teacher and an art teacher, score the same three draft captions independently and then compare item by item. Where they disagree by more than one point, the ledger wording, not the caption, is treated as the problem and is tightened before any real use. In the invented run, the scorers agree exactly on fourteen of the eighteen item scores and differ by one point on the remaining four, never by two. That pattern is what a usable desk tool should show: disagreement at the borderline between hinting and settling, not disagreement about whether a caption says anything at all. The same protocol lets a class audit its own textbook, scoring the captions of the chapter under study and rewriting the weakest one as homework.\n\nOne more instrument completes the approach: a crop test. Each picture is cropped the way a page template, a thumbnail generator and a slide deck would crop it, and the ledger is rescored on the cropped unit rather than the file the desk received. This matters because two of the three draft failures were created by cropping, not by the laboratory. The pollen picture arrived with a scale bar and lost it to the frame; the fluorescence picture arrived with a border carrying its channel names and lost that too. Auditing the file instead of the published unit would have scored both pictures generously and missed the exact moment at which honesty was lost. The rule that follows is general: score what the reader receives, at the size the reader receives it, with the caption the reader actually sees. Anything upstream of that unit is a draft, however correct it may be."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The three draft captions score 3, 8 and 5 of 12 on the ledger, a mean of about 5.3, and the pattern of the scores is more instructive than the mean. The fluorescence picture scores highest because its draft caption already names the two labelled structures, earning mapping points even though it never says the colours were assigned to channels. The bacterial picture sits in the middle: violet really is the colour of the stain, so the hue is not invented, but the caption lets readers believe the bacteria themselves are violet. The pollen picture scores lowest on almost every item. Its colour is wholly assigned, its mapping is unstated, its scale bar was cropped away, and its provenance is missing, leaving only the fragile magnification claim.\n\nThe scale arithmetic shows how badly that claim fails. In the invented original file, 2,400 pixels wide, a scale bar of 120 pixels represents 10 micrometres, so the full field is 200 micrometres wide. The desk crops the picture to 1,600 pixels to fill its frame, cutting the bar out in the process, and the cropped field is therefore about 133 micrometres wide. Displayed 16 centimetres wide on a classroom screen, that field gives a magnification of 160,000 divided by 133, about 1,200 times. Displayed 7 centimetres wide on a phone, it gives about 525 times. The caption's claim of 5,000 times is thus too large by a factor of about 4.2 on the screen and about 9.5 on the phone. No reader can recover the grain's true size from that sentence, and a student who trusts it will overestimate the grain by nearly an order of magnitude.\n\nThe fluorescence picture shows the opposite behaviour. Its scale bar of 200 pixels represents 20 micrometres in the original file. When the page resizes the image to half width, the bar becomes 100 pixels and still represents 20 micrometres, because bar and cells shrink together. This invariance is the whole argument for bars over magnification statements, and it costs nothing: the bar was already in the file. Where the desk cropped the pollen picture, the correct repair is not a better magnification number but a restored bar, drawn inside the cropped frame at 60 display pixels for 10 micrometres at the page's standard width, with the understanding that its meaning survives any later resize.\n\nThe invented reader panel puts a price on the missing disclosure. With the draft captions, 41 of 60 readers, 68.3 per cent, judge the colours to be natural. With a fourteen-word disclosure line added, 9 of 60, 15.0 per cent, still do. The difference is 53.3 percentage points, and the odds of the wrong judgement fall by a factor of about 12. Size estimation improves in parallel: 17 of 60 readers, 28.3 per cent, estimate the grain's width within a factor of two from the magnification claim, against 44 of 60, 73.3 per cent, when the scale bar is restored. These counts are invented, and the article does not present them as measurements. They show the shape of the test and the size of effect that would justify the caption space many times over.\n\nPalette ordering fails in a quieter way. Sampling lightness along the rainbow-style gradient the desk used for a fourth, rejected picture gives values of 0.11, 0.72, 0.85, 0.45 and 0.30 at equally spaced points: two direction reversals, meaning the eye sees a bright band in the middle that corresponds to no peak in the data. The three published pictures avoid a full rainbow, but the pollen picture's gold-on-teal edge performs a similar trick in miniature, inventing a material boundary where the instrument recorded only a brightness step. Studies of inappropriate image handling in biomedical publishing show how easily such presentational choices harden into apparent findings when nobody declares them [11]. A caption clause stating that colour was added to separate grain from background dissolves the false boundary without touching a pixel.\n\nColour-vision safety separates the pictures cleanly. On the invented files, the magenta-cyan pair of the fluorescence image has a colour difference of 44 units under normal vision and 31 under a deuteranopia simulation, so the distinction survives for red-green colour-blind readers. A red-green alternative the desk considered scores 38 normally but collapses to 6 under simulation, effectively deleting one channel. Modelling colour difference for visualisation design exists precisely to catch such collapses before publication [12]. The bacterial picture raises a different issue: violet rods on a pale field are separable for almost everyone, but the caption must still say that violet is the stain's colour, or the separability merely makes the wrong inference more confident.\n\nContrast of the scale bar itself turns out to matter. In the draft pollen picture, before cropping, the bar was yellow on the gold grain, a contrast ratio of about 1.4 to 1, nearly invisible. Redrawn in white with a black outline, the same bar measures about 12.6 to 1 against both grain and ground. A scale bar that cannot be seen is a magnification claim by another name: present in the file, absent for the reader. The ledger therefore scores scale survival only when the bar is inside the published crop and visible against its background, two conditions the draft met neither of.\n\nProvenance is the cheapest item to repair and the most often skipped. Naming the instrument tells the reader what kind of claim the image makes: surface shape from the electron microscope, labelled molecules from the fluorescence microscope, stain distribution from the light microscope. In the invented desk's files, two of the three images had their instrument metadata stripped during export, so the caption was the only place provenance could survive. A desk that strips metadata and writes silent captions has, in effect, decided that the reader does not need to know how the picture was made. The ledger makes that decision visible and therefore arguable.\n\nThe repaired captions raise the scores to 11, 12 and 10 of 12, a mean of 11, and the word cost is modest. The pollen caption grows from 7 words to 31: \"Pollen grain under a scanning electron microscope. Colour added afterwards: gold for the grain, teal for the background. The grain is about 30 micrometres wide; bar, 10 micrometres.\" The fluorescence caption gains a channel clause and a note that channel brightnesses are not comparable. The bacterial caption gains five words, \"violet is the stain's colour\", which convert a false property into a true report. The remaining lost points are honest ones: the pollen palette still invents a boundary, now declared, and the bacterial picture still cannot show unstained appearance.\n\nTwo objections deserve direct answers. The first is that disclosure spoils wonder, that a student told the gold was added will care less about the grain. The audit's reply is that wonder built on a false property is borrowed, and the true facts are more wonderful: an instrument that sees with electrons, a grain a third of a hair's width, a colourist's decision that can be discussed as a decision. The second objection is that everybody knows microscope pictures are coloured. If everybody knew, the disclosure line would change nothing, and the invented panel's gap between 41 and 9 would not appear in a real test. That is an empirical question a class can settle in one lesson, which is exactly the kind of test this article exists to provoke.\n\nThe wider lesson for general knowledge is that a caption is part of the evidence. Readers of a school page, a news story or a museum panel cannot inspect methods sections, so the caption carries the whole burden of saying what was recorded, what was added and how large things are. Six ledger items, a scale bar and fourteen honest words discharge that burden. What remains is a picture that can be trusted at the speed at which it will actually be read.\n\nSharing beyond the page widens every fault the ledger found. When the pollen picture is copied into a slide, a message thread or a social feed, the caption is usually the first thing stripped away, and the gold grain travels alone with its false property intact. Misuse of colour in science communication is documented to distort exactly this kind of downstream reading, because the palette keeps making its claim after the explanation has been left behind [1]. The rainbow gradient the desk rejected would have travelled worst of all, its invented bright band surviving every crop [3]. Even the well-behaved fluorescence pair depends on its caption once separated from the page, since magenta and cyan remain separable for colour-blind readers [6] but their assignment to nuclei and actin does not travel with the pixels. Embedding a short disclosure inside the image border, ugly as designers find it, is the only repair that survives copying, and the ledger's provenance item is where that decision belongs."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The audit began with a gold grain that was not gold, on a teal ground that was not teal, at a magnification that no screen reproduced. None of those faults required malice or even carelessness about the specimen; they required only a caption that treated colour as a property instead of a code. Scoring three invented microscope pictures on a twelve-point caption ledger gave draft scores of 3, 8 and 5, and repaired scores of 11, 12 and 10, at a cost of roughly one extra line per picture. The invented reader panel showed the form of the stakes: 41 of 60 readers taking assigned colour for natural colour without disclosure, 9 of 60 with it, and size estimates improving from 17 to 44 of 60 when a scale bar replaced a magnification claim.\n\nThree rules summarise the repair. First, publish the code: state that colour was assigned, produced by a stain or fluorophore, or recorded, and tie every hue to the channel, structure or quantity it stands for, since a mapping that could be swapped without changing the data cannot be guessed from the image [1]. Second, carry scale inside the picture with a visible bar, because magnification changes with every display while a bar's meaning is invariant. Third, check the palette as a reader with colour-vision deficiency will meet it, and let words carry any distinction that hue alone cannot guarantee.\n\nFor a general reader, these rules convert a beautiful picture into usable evidence. For a student, they teach the deeper habit that this article most wants to leave behind: asking of any image not only what it shows, but what was done to it before it was shown, and whether the caption has told the truth about that work [9]. A desk, a teacher or a class can run the ledger on tomorrow's page in minutes. The colours may stay gold and teal. They only have to stop pretending.\n\nThe limits of the audit should be stated as plainly as its rules. The desk, the pictures and the reader counts are invented, so nothing here measures how real readers behave; the numbers show the calculation, not the world. The ledger also judges honesty, not beauty, pedagogy or scientific importance, and a caption can score twelve while the picture it serves is dull or the lesson built on it is weak. Colour choices that the ledger passes may still be improved by a designer, and disclosure lines can be written with more grace than the examples given here. What the framework contributes is a floor, not a ceiling: below it, a reader is being misled about what the colours are, however fine the picture looks.\n\nThat floor is worth having because the failure it prevents is invisible from inside the picture. No amount of staring at a gold grain reveals that the gold was added, and no magnification claim announces the screen size it secretly assumes. Only the caption can carry those facts, and only a check like the ledger can make a busy desk notice when it has not. Extend the habit beyond microscopy and it covers maps whose colours imply categories, charts whose gradients invent peaks, and photographs whose filters warm a scene into a different season. In each case the question is the same one this audit asked of three invented pictures. What was recorded, what was added, and has the reader been told?"
+    }
+  ],
+  "slug": "microscope-false-colour-caption-scale-bar-hue-mapping-audit-general-knowledge",
+  "tables": [
+    {
+      "caption": "Invented composite image desk: caption ledger scores out of 12 for three microscope pictures, draft and repaired captions.",
+      "rows": [
+        [
+          "Picture",
+          "Draft score /12",
+          "Repaired score /12",
+          "Main draft failure"
+        ],
+        [
+          "Pollen grain, electron microscope",
+          "3",
+          "11",
+          "Assigned colour undisclosed; scale bar cropped out"
+        ],
+        [
+          "Cells, fluorescence microscope",
+          "8",
+          "12",
+          "Channel colours not declared as assigned"
+        ],
+        [
+          "Bacteria, stained preparation",
+          "5",
+          "10",
+          "Stain colour left to pass as natural colour"
+        ],
+        [
+          "Mean of three pictures",
+          "5.3",
+          "11.0",
+          "Disclosure and mapping clauses missing"
+        ]
+      ],
+      "source": "Invented composite desk stated in the text; scores and calculations by the author."
+    },
+    {
+      "caption": "Invented reader panels of sixty cards each: natural-colour judgement and grain-width estimate, draft against repaired captions.",
+      "rows": [
+        [
+          "Judgement",
+          "Draft captions",
+          "Repaired captions",
+          "Difference"
+        ],
+        [
+          "Colours judged natural",
+          "41 of 60 (68.3%)",
+          "9 of 60 (15.0%)",
+          "53.3 percentage points"
+        ],
+        [
+          "Grain width within a factor of two",
+          "17 of 60 (28.3%)",
+          "44 of 60 (73.3%)",
+          "45.0 percentage points"
+        ]
+      ],
+      "source": "Invented reader panels stated in the text; counts and calculations by the author."
+    }
+  ],
+  "title": "Gold That Was Never Gold: False Colour, Captions and Scale Bars in Microscope Images"
+}
