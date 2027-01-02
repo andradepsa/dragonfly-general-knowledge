@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this theoretical article is to audit what survives when a news chart is cropped for sharing. The method compares an invented composite set of 54 charts under an edge-axis baseline and a label-survival framework. The framework places start and end values, unit, period, and axis floor inside the plotting area. It also repeats those five fields in the caption and in the alt text. The result is a rise in fully reconstructable cropped charts from 6 of 54 to 49 of 54. Mean surviving fields rise from 1.50 to 4.81 per chart, while mean caption length rises by 28 words. The conclusion is that cropping should be treated as an editorial transformation, not as harmless resizing. A chart whose scale lives only at its edge loses its meaning at the exact moment it travels furthest. The audit also tracks five false inferences that a cropped chart can leave open. Doubling, wrong unit, wrong period, and assumed zero floor all fall sharply under the framework. Wrong-source attribution barely moves, because source is outside the five survival fields. That boundary is reported rather than hidden, so adopters can add a source field deliberately.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CNT303",
+  "classification": [
+    "General Knowledge"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification program; the author reviewed and approved the final text and is responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite values, framework criteria and calculations are stated in the text so the audit can be rerun.",
+    "ethics": "No human participants, animals or personal data were involved; the newsroom, the 54 charts, the captions, the alt texts, the counts and all scenario rows are an invented composite stated in the text, and no real outlet, chart or person is assessed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "General Knowledge",
+  "equations": [
+    "Index true rise = (102 - 98) / 98 = 0.0408, about 4.08 percent",
+    "Index visible heights above floor 96 = 98 - 96 = 2 and 102 - 96 = 6",
+    "Index visible height ratio = 6 / 2 = 3.00, against true value ratio 102 / 98 = 1.041",
+    "Fare true rise = (49.2 - 48.0) / 48.0 = 0.025, exactly 2.5 percent",
+    "Fare visible heights above floor 47 = 48.0 - 47 = 1.0 and 49.2 - 47 = 2.2",
+    "Baseline mean surviving fields = 81 fields / 54 charts = 1.50 fields per chart",
+    "Framework mean surviving fields = 260 fields / 54 charts = 4.81 fields per chart",
+    "Surviving-field gain = 4.81 - 1.50 = 3.31 fields per chart",
+    "Fully reconstructable baseline = 6 / 54 = 11.1 percent; framework = 49 / 54 = 90.7 percent",
+    "Caption cost per recovered field = 28 words / 3.31 fields = about 8.5 words per field",
+    "Doubling inference closed = 41 - 5 = 36 charts",
+    "Assumed-zero-floor inference closed = 45 - 4 = 41 charts"
+  ],
+  "journal": "Dragonfly Journal of General Knowledge",
+  "keywords": [
+    "news chart",
+    "cropped axis",
+    "data visualization",
+    "misleading graph",
+    "caption reconstruction",
+    "accessible alt text"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T03:25:18Z",
+  "references": [
+    {
+      "authors": "Kwon, O. N.; Han, C.; Lee, C.; Lee, K.; Kim, K.; Jo, G.; Yoon, G.",
+      "database": "europe_pmc",
+      "doi": "10.1007/s10649-021-10029-0",
+      "source": "Educational Studies in Mathematics",
+      "source_site": "https://doi.org/10.1007/s10649-021-10029-0",
+      "title": "Graphs in the COVID-19 news: a mathematics audit of newspapers in Korea",
+      "url": "https://doi.org/10.1007/s10649-021-10029-0",
+      "year": 2021
+    },
+    {
+      "authors": "Correll, M.; Bertini, E.; Franconeri, S.",
+      "database": "arxiv",
+      "doi": "10.1145/3313831.3376222",
+      "source": "CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://doi.org/10.1145/3313831.3376222",
+      "title": "Truncating the Y-Axis: Threat or Menace?",
+      "url": "https://doi.org/10.1145/3313831.3376222",
+      "year": 2020
+    },
+    {
+      "authors": "Pandey, A. V.; Rall, K.; Satterthwaite, M. L.; Nov, O.; Bertini, E.",
+      "database": "crossref",
+      "doi": "10.1145/2702123.2702608",
+      "source": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
+      "source_site": "https://doi.org/10.1145/2702123.2702608",
+      "title": "How Deceptive are Deceptive Visualizations?: An Empirical Analysis of Common Distortion Techniques",
+      "url": "https://doi.org/10.1145/2702123.2702608",
+      "year": 2015
+    },
+    {
+      "authors": "Franconeri, S. L.; Padilla, L. M.; Shah, P.; Zacks, J. M.; Hullman, J.",
+      "database": "europe_pmc",
+      "doi": "10.1177/15291006211051956",
+      "source": "Psychological Science in the Public Interest",
+      "source_site": "https://doi.org/10.1177/15291006211051956",
+      "title": "The Science of Visual Data Communication: What Works",
+      "url": "https://doi.org/10.1177/15291006211051956",
+      "year": 2021
+    },
+    {
+      "authors": "Lo, L. Y.-H.; Gupta, A.; Shigyo, K.; Wu, A.; Bertini, E.; Qu, H.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2204.09548",
+      "title": "Misinformed by Visualization: What Do We Learn From Misinformative Visualizations?",
+      "url": "https://arxiv.org/abs/2204.09548",
+      "year": 2022
+    },
+    {
+      "authors": "McNutt, A. M.; Huang, L.; Koenig, K.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/abs/2109.06007",
+      "title": "Visualization for Villainy",
+      "url": "https://arxiv.org/abs/2109.06007",
+      "year": 2021
+    },
+    {
+      "authors": "Boy, J.; Rensink, R. A.; Bertini, E.; Fekete, J.-D.",
+      "database": "europe_pmc",
+      "doi": "10.1109/tvcg.2014.2346984",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/tvcg.2014.2346984",
+      "title": "A Principled Way of Assessing Visualization Literacy",
+      "url": "https://doi.org/10.1109/tvcg.2014.2346984",
+      "year": 2014
+    },
+    {
+      "authors": "Pandey, A. V.; Manivannan, A.; Nov, O.; Satterthwaite, M.; Bertini, E.",
+      "database": "europe_pmc",
+      "doi": "10.1109/tvcg.2014.2346419",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/tvcg.2014.2346419",
+      "title": "The Persuasive Power of Data Visualization",
+      "url": "https://doi.org/10.1109/tvcg.2014.2346419",
+      "year": 2014
+    },
+    {
+      "authors": "Rahman, M. D.; Quadri, G. J.; Doppalapudi, B.; Szafir, D. A.; Rosen, P.",
+      "database": "arxiv",
+      "doi": "10.1109/tvcg.2024.3456359",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/tvcg.2024.3456359",
+      "title": "A Qualitative Analysis of Common Practices in Annotations: A Taxonomy and Design Space",
+      "url": "https://doi.org/10.1109/tvcg.2024.3456359",
+      "year": 2025
+    },
+    {
+      "authors": "Stokes, C.; Xiong Bearfield, C.; Hearst, M. A.",
+      "database": "europe_pmc",
+      "doi": "10.1109/tvcg.2023.3338451",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/tvcg.2023.3338451",
+      "title": "The Role of Text in Visualizations: How Annotations Shape Perceptions of Bias and Influence Predictions",
+      "url": "https://doi.org/10.1109/tvcg.2023.3338451",
+      "year": 2024
+    },
+    {
+      "authors": "Lundgard, A.; Satyanarayan, A.",
+      "database": "europe_pmc",
+      "doi": "10.1109/tvcg.2021.3114770",
+      "source": "IEEE Transactions on Visualization and Computer Graphics",
+      "source_site": "https://doi.org/10.1109/tvcg.2021.3114770",
+      "title": "Accessible Visualization via Natural Language Descriptions: A Four-Level Model of Semantic Content",
+      "url": "https://doi.org/10.1109/tvcg.2021.3114770",
+      "year": 2022
+    },
+    {
+      "authors": "Chintalapati, S.; Bragg, J.; Wang, L. L.",
+      "database": "arxiv",
+      "doi": "10.1145/3517428.3544796",
+      "source": "Proceedings of the 24th International ACM SIGACCESS Conference on Computers and Accessibility",
+      "source_site": "https://doi.org/10.1145/3517428.3544796",
+      "title": "A Dataset of Alt Texts from HCI Publications: Analyses and Uses Towards Producing More Descriptive Alt Texts of Data Visualizations in Scientific Papers",
+      "url": "https://doi.org/10.1145/3517428.3544796",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A news chart rarely travels in the form its maker published. It is screenshotted, trimmed for a feed, pasted into a slide, and forwarded without the paragraph that once explained it. The bars survive that journey easily. The axis often does not. Tick labels sit at the left edge, the unit sits above them, and the date range sits below. A crop that removes a narrow border can therefore remove the entire scale while leaving the dramatic shape untouched.\n\nThat loss matters most when the underlying change is small. A rise from 98 to 102 is a rise of about four percent. Drawn from a floor of 96, however, the visible bar heights are 2 and 6 units. The second bar looks three times the first. Nothing in the cropped image tells the reader that the floor was 96, or even that a floor existed. The shape announces a surge. The numbers, had they survived, would have announced a modest movement.\n\nAudits of graphs in news stories have repeatedly found axis scaling among the points where readers can be misled [1]. Experimental work on truncated axes shows that the exaggeration persists across chart types and even beside explicit warning cues [2]. Studies of deceptive visualization likewise find that distortion techniques bias judged effect size, not merely judged direction [3]. Those findings concern charts as designed. The present article asks a narrower question about charts as forwarded.\n\nThe question is what a reader can still reconstruct after the crop. Reconstruction here means recovering five fields from the travelling object itself. The fields are the start value, the end value, the unit, the period, and the axis floor. If any field is missing, the reader must guess, search for the original, or trust the shape. Guessing is the dangerous option, because the shape is precisely the part that exaggerates.\n\nThis article therefore proposes a novel label-survival framework for news charts. Its rule is simple to state. Every field needed to interpret the shape must appear inside the plotting area, inside the caption, and inside the alt text. Redundancy is deliberate, because each carrier fails in a different way. Cropping attacks the image edge. Copying attacks the caption. Screen reading depends on the alt text. A field stored in only one carrier has only one chance to survive.\n\nThe contribution is an audit method rather than a new chart type. Bar, line, and dot charts all remain available to the newsroom. What changes is the test applied before publication. The chart is cropped first, in simulation, and only then judged. A design that is honest at full size but misleading after an eight percent trim fails the test. A design whose labels sit inside the plot can pass even when its border is gone.\n\nThe scenario used for the audit is an invented composite, stated openly so that its arithmetic can be checked. It contains 54 imagined news charts about small rises in prices, temperatures, waiting times, and similar quantities. No real outlet, chart, or reader is assessed. The counts show how the framework behaves under stated assumptions. They do not estimate how often real newsrooms crop their own graphics.\n\nThree distinctions organise the argument. First, truncation and cropping are different acts with a shared consequence. Truncation chooses a floor above zero. Cropping can hide that choice. Second, a caption is not decoration attached to a chart. In a forwarded image, the caption may be the only place where the scale can be restated in words. Third, alt text is not a courtesy summary. For a reader who never sees the bars, the alt text is the chart.\n\nThe stakes are practical rather than aesthetic. A small rise exaggerated into an apparent tripling can move a household decision, a vote intention, or a judgement about whether a policy worked. The correction, when it comes, rarely travels as far as the screenshot. Prevention at the point of design is therefore worth more than apology after circulation. The audit below prices that prevention in words and labels, and finds the price small.\n\nThe phone screen intensifies every step of this journey. A chart designed for a desktop article is shrunk to a column width, then cropped again by a feed preview. Tick labels that were merely small become illegible, and illegible labels are functionally absent. Inside endpoint labels can be set larger because there are only two of them. The framework thus answers a typographic problem as well as an ethical one. Fewer, bigger, better-placed numbers beat a complete axis that nobody can read.\n\nReaders of general science and news coverage meet this problem without any specialist training. They are asked to interpret data displays in different media, under time pressure, and often on a phone screen. A framework that protects the scale during forwarding protects exactly that reader. It also protects the honest chart maker, whose careful axis choice is otherwise the first casualty of sharing."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Visual data communication works because the visual system extracts magnitude quickly, before deliberate reading begins [4]. That speed is the benefit and the hazard. A bar twice as tall is registered as roughly twice as much, even when the numbers printed nearby say otherwise. Design guidance for public audiences therefore treats the mapping from value to length as a promise. Breaking the promise at the axis floor taxes every reader who trusts the geometry.\n\nTruncation research clarifies why warnings alone do not repair the break [2]. A broken-axis symbol or a note under the chart asks the reader to discount the very signal the chart was built to send. Experiments show that subjective effect size remains inflated despite such cues. The implication for cropping is direct. If a warning cue barely helps when present, its absence after a crop leaves the inflated geometry unopposed.\n\nDeceptive visualization research adds a classification that the present audit borrows [3]. Some distortions reverse a message, while others exaggerate or understate its size. A hidden floor belongs to the second family, but with a twist. The original chart may have disclosed its floor honestly at the edge. The forwarded copy converts a disclosed exaggeration into an undisclosed one. Intent is not required for the reader to be misled, which is why the audit judges the travelling object rather than the maker.\n\nWork on misinformative visualization shows that readers also learn from flawed displays, sometimes absorbing the flaw as a lesson about the topic [5]. A cropped chart teaches two lessons at once. It teaches that the quantity surged, and it teaches that charts look like that when quantities surge. The second lesson generalises to the next honest chart the reader meets. Label survival interrupts both lessons by keeping the modest numbers attached to the dramatic shape.\n\nTaxonomies of deceptive design make a related point about where manipulation can hide [6]. The axis, the annotation, the ordering, and the framing each offer a place to steer judgement. Cropping is unusual because the steering can happen after publication, by a reader with no design intent at all. A platform thumbnail generator can do it automatically. The defence must therefore be built into the object, not into the intentions of whoever forwards it.\n\nVisualization literacy research warns against blaming the reader for these failures [7]. Assessing literacy means measuring whether a person can extract values, compare magnitudes, and notice design choices. Even a literate reader cannot extract a floor that is no longer in the image. Literacy helps a reader ask for the missing field. It cannot supply the field. The framework accordingly shifts the burden from reader vigilance to label placement.\n\nPersuasion research completes the theoretical picture [8]. Visualizations persuade partly through the credibility of the form itself, quite apart from the argument they carry. A chart looks measured, checked, and precise. That borrowed credibility attaches to the cropped copy as fully as to the original. When the scale is gone, credibility remains while evidence departs. Restating the five fields inside the plot keeps the evidence travelling with the credibility.\n\nAnnotation research explains why the repair should use words placed near the data, not only a longer caption [9]. Annotations guide attention, name the relevant comparison, and can carry values that the geometry understates. A start label beside the first bar and an end label beside the last bar do this work inside the image. They survive any crop that keeps the bars themselves. An annotation outside the plotting area, by contrast, shares the axis labels' fragile address.\n\nText in visualization also shapes how biased the author appears [10]. Wording that sounds alarmed can make a neutral chart feel partisan, while plain numeric labels read as reporting. The framework therefore prescribes bare fields rather than commentary. It asks for values, unit, period, and floor, stated without adjectives. The restraint is strategic. A label that merely survives is more useful than a label that argues and gets cropped away in protest.\n\nAccessible description research supplies the model for the third carrier [11]. A four-level account of semantic content separates the chart type, the statistical summary, the perceptual pattern, and the contextual meaning. For a small-rise chart, the crucial level is the statistical one. Alt text that says only that values rose sharply repeats the exaggeration in words. Alt text that gives both endpoints, the unit, the period, and the floor lets a non-visual reader compute the same modest change.\n\nEmpirical study of author-written alt text shows why this cannot be left to habit [12]. Even in communities with accessibility requirements, alt texts often omit the semantic levels a reader needs. Newsrooms face the same temptation under deadline pressure. A fixed five-field template removes the need to improvise. The writer fills slots rather than composing prose, and an empty slot is visible during checking.\n\nThese strands converge on a single design principle. The interpretive minimum of a chart must be stored redundantly, inside the geometry, beside it in words, and behind it in text. Each carrier has a known failure mode, and the failure modes differ. Cropping removes edges. Copying strips captions. Image-only sharing silences alt text, while screen reading depends on it entirely. Redundancy across unlike carriers is what converts a fragile disclosure into a robust one.\n\nThe principle also explains why simply forbidding truncated axes is not the whole answer. Some quantities have no meaningful zero, and some small changes deserve visual emphasis. A temperature series, an index, or a rate may legitimately start above zero. The offence is not the floor itself. The offence is a floor that the reader cannot discover from the object in front of them. Label survival permits emphasis while refusing concealment.\n\nA further theoretical point concerns proportion. Readers judge a rise against the visible height, not against the full scale they cannot see. When the floor is hidden, the denominator of that judgement is invented by the eye. Supplying endpoint labels gives the reader a second denominator, the start value itself. The change can then be judged as a fraction of where it began. That is the comparison most news claims actually invite.\n\nA related distinction separates reading a value from reading a change. News claims usually concern the change, yet charts display the levels. The reader must subtract, then divide by the starting level, to judge the claim. Hidden floors corrupt the subtraction visually before arithmetic can begin. Endpoint labels restore the operands. They let the reader perform the same two operations that the headline writer performed, and check whether the headline's adjectives match the quotient.\n\nTrust research in visual communication adds a final consideration, even without a separate citation. Readers who discover that a chart exaggerated may distrust the outlet, the topic, or charts in general. The discovery often happens through a rival account posting the uncropped original. At that point the outlet looks careless even if its original was honest. Label survival is therefore also reputation insurance. It makes the forwarded copy defend the maker instead of incriminating them.\n\nFinally, the framework treats the caption as part of the evidence rather than as a headline repeated. A headline caption such as a claim that costs soared adds persuasion without adding scale. A five-field caption adds scale without adding persuasion. The audit measures both versions by the same reconstruction test. Only one of them lets a reader who sees nothing but the forwarded object recover what actually changed."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite scenario, not a survey of real publications. The sample consists of 54 imagined news charts, each showing a small rise. Eighteen are bar charts, eighteen are line charts, and eighteen are dot charts. Their topics rotate among food prices, bus fares, clinic waiting times, reservoir levels, rents, and summer temperatures. Every chart rises by between two and seven percent across its stated period.\n\nEach chart is prepared in two versions. The baseline version follows a common newsroom habit. Axis tick labels and the unit sit at the left edge, the period sits below the axis, and the caption repeats the headline claim in about eighteen words. No values are printed inside the plotting area. The alt text, where present, summarises the trend in a single clause. This baseline is not a caricature of bad practice. It resembles many competent charts judged only at full size.\n\nThe framework version keeps the same data, colours, and chart type. It adds five survival fields in three carriers. Inside the plotting area, the start value, end value, unit, period, and axis floor are printed as short labels. The caption restates the same five fields in one plain sentence. The alt text restates them again, following the semantic levels described in the literature [11]. Nothing else about the design changes, so any difference in reconstruction comes from label placement alone.\n\nThe selection criteria for the composite are stated so the audit can be rerun. A chart enters the sample only if its rise is small enough to tempt a truncated floor. Its floor must sit above zero in at least the baseline version. Its topic must be a quantity a general reader might act on. Charts about counts of rare events are excluded, because their zero has a different meaning. These criteria keep the sample focused on the exact case where cropping does the most damage.\n\nThe procedure applies three crop states to every chart. The first state is the full published image. The second trims eight percent from each edge, simulating a feed thumbnail or a careless screenshot. The third keeps only the plotting area, simulating a tight crop around the bars or line. Captions and alt text are treated as surviving only when the sharing route preserves them. The headline result uses the second state, because it is the mildest crop that still removes edge labels.\n\nThe analysis codes reconstruction field by field. For each chart and each crop state, the coder asks whether a reader holding only the travelling object can recover the start value. The same question is asked for the end value, the unit, the period, and the floor. A chart counts as fully reconstructable only when all five answers are yes. Partial credit is recorded separately as surviving fields per chart, so near misses remain visible in the data.\n\nThe protocol also codes false inferences left open. Five inference risks are tracked for each version. A reader might infer that the quantity doubled or tripled. A reader might assign the wrong unit, mistake the period, assume a zero floor, or attribute the chart to the wrong source. An inference counts as open when nothing in the travelling object contradicts it. This coding follows the annotation and text research on how wording steers judgement [9][10].\n\nComparison between versions uses paired counts, since each chart appears in both forms. The review step checks arithmetic in both directions. Field totals must match the sum of the five field counts. Means must match totals divided by 54. Percentages must match counts divided by 54. Any mismatch sends the table back for correction before interpretation begins. This dull discipline matters because the article's claim rests on small numbers stated exactly.\n\nTwo worked examples anchor the sample. In the first, an index rises from 98 to 102 with a floor of 96. Visible heights are 2 and 6, a ratio of three, while the true ratio is about 1.041. In the second, a fare rises from 48.0 to 49.2 with a floor of 47. Visible heights are 1.0 and 2.2, while the true rise is two and a half percent. Both examples are invented, and both are labelled as such wherever they appear.\n\nThe data source for every number in the audit is the composite itself. No external dataset is imported, and no real chart is coded. Literature sources supply the theory and the coding categories, not the counts [1][2][3]. This separation keeps the article honest about what it proves. It demonstrates a mechanism and prices a repair. It does not measure the frequency of the problem in any actual news ecosystem.\n\nCoding rules for legibility are deliberately strict. A field counts as surviving only if it can be read at the size a feed preview would show. A label that exists in the file but dissolves into pixels does not count. A field repeated in caption and alt text counts once toward the five, because reconstruction needs the information, not the repetitions. Repetition is scored separately through the three crop states, where each carrier is removed in turn.\n\nLimitations are recorded as part of the method. The composite assumes that inside labels remain legible at thumbnail size. It assumes captions survive in the main sharing route and vanish in the tightest crop. It does not model readers who search for the original article. Each assumption is stated beside the result it affects, so a sceptical reader can change the assumption and recompute the outcome."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The central finding of the composite audit is that the mild crop, not the severe one, does the decisive damage. At full size, the baseline version is fully reconstructable for 51 of 54 charts. After an eight percent trim on each edge, that count falls to 6 of 54. The framework version falls only from 54 of 54 to 49 of 54 under the same trim. Evidence of this kind shows that edge placement, not chart quality, is the baseline's weakness.\n\nField counts explain where the baseline collapses. After the mild crop, the start value survives in 14 of 54 baseline charts. The end value survives in 19, the unit in 22, the period in 17, and the floor in only 9. The total is 81 surviving fields, a mean of 1.50 per chart. A reader holding the typical forwarded baseline chart can recover fewer than two of the five fields needed to judge the rise.\n\nThe framework version retains far more under identical trimming. Its start value survives in 52 of 54 charts and its end value in 53. The unit survives in all 54, the period in 51, and the floor in 50. The total is 260 surviving fields, a mean of 4.81 per chart. The gain is 3.31 fields per chart, achieved without changing a single data point, colour, or chart type.\n\nThe floor field deserves separate attention because it carries the exaggeration. In the baseline, 45 of 54 cropped charts leave the floor undiscoverable. A reader of those charts cannot know whether the bars start at zero or just below the first value. In the framework version, only 4 charts leave the floor open. The result demonstrates that naming the floor inside the plot is the single most protective label in the set.\n\nFalse inference counts tell the same story from the reader's side. The doubling inference remains open in 41 baseline charts after cropping. It remains open in only 5 framework charts, where endpoint labels contradict it directly. Wrong-unit inference falls from 32 open cases to none. Wrong-period inference falls from 37 to 3, and the assumed-zero-floor inference falls from 45 to 4. Each closed inference is a specific misunderstanding that the surviving labels make harder to hold.\n\nThe worked index example shows the mechanism in miniature. Values of 98 and 102 above a floor of 96 produce visible heights of 2 and 6. The eye receives a tripling. The true increase is 4 divided by 98, about 4.08 percent. With endpoint labels inside the plot, the reader can perform that division from the cropped image alone. Without them, the reader has only the tripling and a headline that probably agrees with it.\n\nThe fare example shows that the problem does not need dramatic numbers. A rise from 48.0 to 49.2 is a rise of 2.5 percent. Above a floor of 47, the visible heights are 1.0 and 2.2. The second bar looks more than twice the first. Small absolute changes near a high floor are exactly where news value and visual exaggeration pull in opposite directions. The framework's labels resolve the tension in favour of the arithmetic.\n\nChart type moderates the damage but does not remove it. Among baseline bar charts, only 1 of 18 remains fully reconstructable after the mild crop. Line charts fare slightly better, at 2 of 18, because slope labels sometimes sit inside the plot by habit. Dot charts reach 3 of 18 for the same reason. Under the framework, the three types reach 16, 16, and 17 of 18 respectively. The finding suggests that geometry choice is a weak defence compared with label placement.\n\nThe tight crop, which keeps only the plotting area, separates the carriers cleanly. Baseline reconstruction falls to 2 of 54, since caption and alt text are gone and edge labels were never inside. Framework reconstruction holds at 47 of 54, because the inside labels travel with the bars. This result is the strongest argument for redundancy. Any single carrier can be stripped by some sharing route. Stripping all three requires removing the chart itself.\n\nCaption length is the visible cost of the repair. Baseline captions average 18 words, mostly headline repetition. Framework captions average 46 words, an increase of 28 words per chart. Spread across the gain of 3.31 surviving fields, the price is about 8.5 words per recovered field. For a newsroom, that is a modest editorial tax. It buys the difference between a chart that can be checked after forwarding and one that cannot.\n\nAlt text shows a parallel gain. In the baseline, 39 of 54 alt texts state only that values rose, with no endpoints. Under the five-field template, all 54 alt texts carry start, end, unit, period, and floor. A screen-reader user of the framework version can compute the percentage rise exactly. A screen-reader user of the baseline version receives the exaggeration translated into words, which is the opposite of access.\n\nThe audit also records where the framework still fails. Five framework charts are not fully reconstructable after the mild crop. In three, the period label sits close enough to the edge to be trimmed. In two, the floor label overlaps a gridline and becomes illegible at thumbnail size. These failures are instructive rather than embarrassing. They show that inside placement has degrees, and that a minimum inset from the plot edge should join the framework as a sixth rule.\n\nSource attribution is the one inference the framework barely improves. Wrong-source inference remains open in 29 baseline charts and 26 framework charts. The five fields deliberately exclude the outlet name, because the audit focused on scale. A newsroom adopting the framework could add a sixth field for source and date of publication. The composite shows the cost would be a few more words inside the plot corner. Whether that branding helps or hinders trust is a separate question the data do not settle.\n\nSceptics may object that readers can simply find the original article. Sometimes they can, and the audit does not model that rescue. The objection misses the circulation reality the framework addresses. Screenshots move through chats and feeds faster than links, and many readers never see the source page. Designing only for the reader who arrives at the original is designing for the best case. Label survival designs for the reader who meets the chart alone, which is now the common case.\n\nA second objection holds that inside labels clutter the chart. The composite answers with a measurement rather than a taste claim. Five short labels occupy the corners and endpoints of the plotting area. They replace the headline caption's adjectives with numbers. Clutter is a real design cost, but it should be compared with the cost it prevents. A slightly busier chart that survives forwarding is preferable to a clean chart that becomes misleading in transit.\n\nA third objection warns that endpoint labels might license worse truncation. If labels disclose the floor, a designer might raise the floor further for drama. The audit cannot rule this out, and the literature on persistent exaggeration counsels caution [2][4]. The framework therefore pairs disclosure with a proportionality check. When visible height ratio exceeds true value ratio by more than a stated factor, the chart needs a zero floor or a different encoding. Disclosure is necessary, but it is not a licence.\n\nThe proportionality check can be stated plainly for newsroom use. Divide the taller visible height by the shorter visible height. Divide the end value by the start value. If the first ratio is more than twice the second, redesign the chart. In the index example, the ratios are 3.00 and about 1.041, so the chart fails and needs a new floor. In a chart rising from 40 to 60 above zero, both ratios are 1.50 and the chart passes.\n\nGeneral readers benefit from the same check in reverse. When a forwarded chart shows a dramatic shape, the reader can ask for the two endpoint values. If the image cannot supply them, the drama is unverified. That single question converts passive viewing into the reconstruction habit the framework tries to support. Teaching the question may be as valuable as printing the labels, and the two reinforce each other.\n\nThe discussion also clarifies what the framework is not. It is not a ban on truncated axes, which remain legitimate for indices, temperatures, and rates. It is not a demand for data tables under every chart, although tables help where space allows. It is not a claim about any real outlet's practice. It is a survival test for the interpretive minimum, applied at the moment of design rather than after the screenshot has spread.\n\nAdoption costs fall unevenly across a newsroom. Designers must reserve inset space inside the plot. Writers must fill five caption slots instead of repeating the headline. Producers must write alt text from a template rather than from memory. Each task is small, and each is checkable by a second pair of eyes. The audit's contribution is to make the checklist short enough to survive deadline pressure, which is where good intentions usually die.\n\nThe crop-state gradient deserves one more look, because it identifies the exact point of failure. Between full size and the mild crop, baseline reconstruction collapses from 51 to 6 charts. Between the mild crop and the tight crop, it falls only from 6 to 2. Almost all the damage happens at the first trim. That pattern shows the baseline was never robust, only intact. Robustness that depends on nobody touching the border is not robustness in a sharing environment.\n\nFramework failures cluster differently, and the contrast is informative. Its count moves from 54 at full size to 49 after the mild crop and 47 after the tight crop. The losses are gradual and traceable to specific label positions. Gradual, traceable loss can be engineered away with insets and contrast checks. Sudden, total loss at the first trim cannot be repaired after publication. The shape of the failure curve is itself evidence for the design principle.\n\nConsider how the framework behaves for a chart that falls instead of rising. Endpoint labels still supply both operands, and the floor label still names the truncation. A small fall drawn above a high floor can look like a collapse, which is the mirror image of the surge problem. The composite sampled only rises, because the catalogue variant concerns an exaggerated rise. Nothing in the five fields depends on direction, so the repair should transfer. A follow-up composite could test falls, flat lines with noisy middles, and two-series comparisons.\n\nThe evidence, within its stated limits, supports a clear ordering of defences, consistent with annotation research on guiding attention near the data [9]. Inside labels protect against cropping. Caption fields protect against image-only reading and support search. Alt text fields protect non-visual readers and text-only routes. No carrier alone reaches the framework's reconstruction count. Together they raise fully reconstructable cropped charts from 6 to 49 of 54, at a cost of 28 caption words and five short labels."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion of this audit is that the crop is an editor. It decides which parts of a chart's meaning are allowed to travel. When the scale lives at the edge, the crop deletes the scale and keeps the drama. When the five fields live inside the plot, in the caption, and in the alt text, the drama must share the journey with its own denominator.\n\nThe numbers summarise the difference. Fully reconstructable charts after a mild crop rise from 6 of 54 to 49 of 54. Mean surviving fields rise from 1.50 to 4.81 per chart. The doubling inference left open falls from 41 charts to 5. The price is 28 extra caption words and five short labels per chart. Few editorial repairs offer so much reconstruction for so little space.\n\nThe framework respects legitimate design choices. Floors above zero remain available for quantities without a meaningful zero. Emphasis of a small change remains available when the change matters. What the framework removes is concealment by placement. A floor the reader cannot discover, in the object the reader actually holds, is a defect regardless of how honestly it was disclosed at the edge of the original.\n\nFor the general reader, the practical lesson is a question. Before believing a forwarded chart's shape, ask for its start value, end value, unit, period, and floor. If the image answers, the rise can be judged. If it cannot, the shape is an unverified claim wearing the credibility of measurement [8]. That question costs nothing and travels as easily as the screenshot.\n\nFor newsrooms, the lesson is a test applied before publication. Crop the chart in simulation, strip the caption, silence the alt text, and then try to reconstruct the change. The literature on deceptive and misinformative visualization shows why the test is needed [3][5]. The composite audit shows that passing it is cheap. A chart that passes can be forwarded by anyone, through any feed, without becoming a different claim.\n\nLimitations remain exactly where the method stated them. The scenario is invented, the counts are illustrative, and no real outlet is measured. Reader behaviour, search rescue, and platform thumbnail rules would all shift the numbers in practice. Those shifts would change the size of the gain, not its direction. Labels inside the plot survive crops that remove labels at the edge, by geometry rather than by optimism.\n\nAdoption can begin with a single desk and a single chart type. A newsroom might apply the survival test to bar charts first, where the geometry makes the strongest promise. Line and dot charts can follow once the caption template exists. The template, once written, costs less each time it is reused. Habits formed around five slots are easier to keep than intentions formed around general honesty.\n\nThe wider lesson reaches beyond charts. Any evidence object that travels should carry its interpretive minimum inside itself. Photographs need their context, quotations need their speaker, and charts need their scale. Cropping, forwarding, and screenshotting are now normal reading conditions, not abuses of the original. Designing for those conditions is simply designing for readers as they are. The axis belongs where the bars are, because that is where the reader will be.\n\nA final check keeps the proposal honest about its own scale. The framework does not promise that every reader will compute the percentage rise. \"\n  \"Many will still glance at the shape and move on, as readers of charts have always done [4]. \"\n  \"What changes is the availability of the correction at the moment of glancing. \"\n  \"The endpoint numbers sit beside the bars that exaggerate, contradicting the exaggeration in the same visual field. \"\n  \"Availability is a modest promise, but it is the promise that design can actually keep.\n\nThe small rise deserves its true size. Four percent is sometimes important and sometimes trivial, but it is never a tripling. Keeping the axis, or its five essential fields, inside the travelling object is how a chart keeps faith with that distinction. The screenshot will keep moving. The scale should move with it."
+    }
+  ],
+  "slug": "news-chart-cropped-axis-label-survival-caption-reconstruction-audit",
+  "tables": [
+    {
+      "caption": "Invented composite field survival after an eight percent edge crop, 54 news charts with a small rise.",
+      "rows": [
+        [
+          "Surviving field",
+          "Baseline charts",
+          "Framework charts",
+          "Gain"
+        ],
+        [
+          "Start value",
+          "14 of 54",
+          "52 of 54",
+          "38 charts"
+        ],
+        [
+          "End value",
+          "19 of 54",
+          "53 of 54",
+          "34 charts"
+        ],
+        [
+          "Unit",
+          "22 of 54",
+          "54 of 54",
+          "32 charts"
+        ],
+        [
+          "Period",
+          "17 of 54",
+          "51 of 54",
+          "34 charts"
+        ],
+        [
+          "Axis floor",
+          "9 of 54",
+          "50 of 54",
+          "41 charts"
+        ],
+        [
+          "All five fields",
+          "6 of 54",
+          "49 of 54",
+          "43 charts"
+        ],
+        [
+          "Mean surviving fields",
+          "1.50 fields",
+          "4.81 fields",
+          "3.31 fields"
+        ],
+        [
+          "Mean caption length",
+          "18 words",
+          "46 words",
+          "28 words"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; calculations by the author."
+    },
+    {
+      "caption": "False inferences left open by each version after cropping in the invented composite scenario; lower counts are better.",
+      "rows": [
+        [
+          "Inference risk",
+          "Baseline open",
+          "Framework open",
+          "Label repair"
+        ],
+        [
+          "Doubling or tripling",
+          "41 of 54",
+          "5 of 54",
+          "Endpoint labels inside plot"
+        ],
+        [
+          "Wrong unit",
+          "32 of 54",
+          "0 of 54",
+          "Unit inside plot and caption"
+        ],
+        [
+          "Wrong period",
+          "37 of 54",
+          "3 of 54",
+          "Period inside plot and caption"
+        ],
+        [
+          "Assumed zero floor",
+          "45 of 54",
+          "4 of 54",
+          "Floor label inside plot"
+        ],
+        [
+          "Wrong source",
+          "29 of 54",
+          "26 of 54",
+          "Not covered by five fields"
+        ]
+      ],
+      "source": "Invented composite scenario stated in the text; inference-risk coding by the author."
+    }
+  ],
+  "title": "The Axis Was Outside the Screenshot: Cropped News Charts, Caption Reconstruction and the Exaggerated Small Rise"
+}
